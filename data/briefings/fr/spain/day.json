@@ -1,8 +1,101 @@
 {
   "clusters": [
     {
-      "cluster_id": "subject-canaries-551fcdef9847",
-      "coherence": 0.5247764601087753,
+      "cluster_id": "subject-espagne-dd11bc9abcb5",
+      "coherence": 0.3833830129658262,
+      "consequence": 3,
+      "countries": [
+        "france"
+      ],
+      "country_count": 1,
+      "editorial_day": "2026-11-29",
+      "headline": "Les élections législatives en Espagne placent Pedro Sánchez en difficulté face à la droite",
+      "independent_source_count": 5,
+      "members": [
+        {
+          "language": "fr",
+          "source": "lemonde.fr",
+          "source_country": "france",
+          "url": "https://www.lemonde.fr/international/article/2026/11/29/elections-parlementaires-en-espagne-le-risque-d-une-entree-de-l-extreme-droite-au-gouvernement_6816223_3210.html"
+        },
+        {
+          "language": "fr",
+          "source": "lemonde.fr",
+          "source_country": "france",
+          "url": "https://www.lemonde.fr/international/visuel/2026/11/28/elections-legislatives-en-espagne-l-ultime-pari-de-pedro-sanchez_6816122_3210.html"
+        },
+        {
+          "language": "fr",
+          "source": "lefigaro.fr",
+          "source_country": "france",
+          "url": "https://www.lefigaro.fr/international/legislatives-en-espagne-pedro-sanchez-en-mauvaise-posture-face-a-l-alliance-entre-le-parti-populaire-et-l-extreme-droite-20261127"
+        },
+        {
+          "language": "fr",
+          "source": "rfi.fr",
+          "source_country": "france",
+          "url": "https://www.rfi.fr/fr/europe/20261129-l%C3%A9gislatives-en-espagne-sanchez-dos-au-mur-la-droite-et-l-extr%C3%AAme-droite-aux-portes-du-pouvoir"
+        },
+        {
+          "language": "fr",
+          "source": "nouvelobs.com",
+          "source_country": "france",
+          "url": "https://www.nouvelobs.com/monde/20261128.OBS121400/elections-en-espagne-le-pari-risque-de-pedro-sanchez-l-un-des-derniers-leaders-de-gauche-europeens.html"
+        },
+        {
+          "language": "fr",
+          "source": "radiofrance.fr",
+          "source_country": "france",
+          "url": "https://www.radiofrance.fr/franceinter/podcasts/le-8h20-du-week-end/le-grand-entretien-du-dimanche-29-novembre-2026-7340332"
+        }
+      ],
+      "mentioned_countries": [
+        "spain"
+      ],
+      "origin_country": "france",
+      "outbound_source": "lefigaro.fr",
+      "outbound_url": "https://www.lefigaro.fr/international/legislatives-en-espagne-pedro-sanchez-en-mauvaise-posture-face-a-l-alliance-entre-le-parti-populaire-et-l-extreme-droite-20261127",
+      "rank": 1,
+      "reference_newsroom_count": 5,
+      "reference_newsrooms": [
+        "lefigaro.fr",
+        "lemonde.fr",
+        "nouvelobs.com",
+        "radiofrance.fr",
+        "rfi.fr"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.3834,
+          "corroboration": 0.3333,
+          "editorial_weight": 0.3846,
+          "freshness": 1.0,
+          "geographic_relevance": 1.0,
+          "impact": 1.0,
+          "novelty": 1.0,
+          "prominence": 0.5556,
+          "source_reliability": 0.6923
+        },
+        "total": 0.6829,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "espagne",
+      "subject_names": [
+        "abascal",
+        "espagne",
+        "espana",
+        "franco",
+        "pedro sanchez",
+        "sanchez",
+        "spain",
+        "vox"
+      ],
+      "subject_newsroom_count": 20,
+      "summary": "Les articles s'accordent pour dire que les législatives espagnoles mettent en péril la majorité de Pedro Sánchez, confronté à une alliance renforcée entre le Parti populaire et les formations d'extrême droite qui pourrait les amener aux portes du pouvoir, faisant de ces scrutins un pari risqué pour le chef du gouvernement et un moment crucial pour la gauche en Espagne."
+    },
+    {
+      "cluster_id": "subject-migration-39e3ed35cc15",
+      "coherence": null,
       "consequence": 3,
       "countries": [
         "france"
@@ -17,12 +110,6 @@
           "source": "lemonde.fr",
           "source_country": "france",
           "url": "https://www.lemonde.fr/international/article/2026/11/28/en-espagne-14-migrants-retrouves-morts-au-large-des-canaries_6816100_3210.html"
-        },
-        {
-          "language": "fr",
-          "source": "lemonde.fr",
-          "source_country": "france",
-          "url": "https://www.lemonde.fr/international/article/2026/11/27/en-espagne-au-moins-huit-migrants-retrouves-morts-au-large-des-canaries-et-plus-de-80-autres-secourus_6815893_3210.html"
         },
         {
           "language": "fr",
@@ -43,7 +130,7 @@
       "origin_country": "france",
       "outbound_source": "la-croix.com",
       "outbound_url": "https://www.la-croix.com/international/migration-au-moins-huit-morts-et-six-blesses-graves-retrouves-au-large-des-canaries-20261127",
-      "rank": 1,
+      "rank": 2,
       "reference_newsroom_count": 3,
       "reference_newsrooms": [
         "la-croix.com",
@@ -52,145 +139,71 @@
       ],
       "score": {
         "components": {
-          "coherence": 0.5248,
+          "coherence": 0.5,
           "corroboration": 0.3333,
           "editorial_weight": 0.2727,
-          "freshness": 1.0,
+          "freshness": 0.7071,
           "geographic_relevance": 1.0,
           "impact": 1.0,
           "novelty": 1.0,
           "prominence": 0.4286,
-          "source_reliability": 0.6
+          "source_reliability": 0.5294
         },
-        "total": 0.6646,
+        "total": 0.623,
         "weights_version": "2026-08-20.4"
       },
-      "subject_label": "canaries",
+      "subject_label": "migration",
       "subject_names": [
         "canaries",
+        "kreta",
         "migration"
       ],
-      "subject_newsroom_count": 5,
-      "summary": "Des restes de quatorze personnes ont été retrouvés après le naufrage d’une embarcation au large des îles Canaries ; plusieurs dizaines d’autres migrants ont été secourus lors des opérations de sauvetage menées en mer."
+      "subject_newsroom_count": 7,
+      "summary": "Au large des îles Canaries, les secours ont retrouvé quatorze migrants morts après le naufrage d’une embarcation. Les corps ont été découverts en mer autour des îles, sans information détaillée dans les articles sur l’origine précise des personnes ni sur le nombre de survivants ou de disparus."
     },
     {
-      "cluster_id": "subject-cartagena-4f28808d1963",
-      "coherence": 0.4820347069722223,
+      "cluster_id": "subject-espagne-8380ef0f24c8",
+      "coherence": null,
       "consequence": 2,
       "countries": [
         "spain"
       ],
       "country_count": 1,
-      "editorial_day": "2026-11-28",
-      "headline": "Le gouvernement de Murcie saisit la justice pour empêcher l’arrivée du navire naufragé à Cartagena",
-      "independent_source_count": 4,
+      "editorial_day": "2026-11-29",
+      "headline": "Santiago Abascal appelle à une participation massive aux élections",
+      "independent_source_count": 3,
       "members": [
         {
           "language": "es",
-          "source": "elpais.com",
+          "source": "abc.es",
           "source_country": "spain",
-          "url": "https://elpais.com/espana/2026-11-28/el-gobierno-murciano-pedira-a-la-justicia-impedir-que-el-buque-naufragado-llegue-a-cartagena.html"
+          "url": "https://www.abc.es/espana/abascal-20261129112520-nt.html"
         },
         {
           "language": "es",
-          "source": "eldiario.es",
+          "source": "elconfidencial.com",
           "source_country": "spain",
-          "url": "https://www.eldiario.es/murcia/gobierno-murcia-pedira-justicia-medidas-cautelarisimas-impedir-buque-naufragado-llegue-cartagena_1_13701200.html"
+          "url": "https://www.elconfidencial.com/espana/2026-11-29/santiago-abascal-anima-votar-masivamente-1tps_4474994/"
         },
         {
           "language": "es",
-          "source": "infolibre.es",
+          "source": "europapress.es",
           "source_country": "spain",
-          "url": "https://www.infolibre.es/medioambiente/murcia-recurre-justicia-impedir-llegada-cartagena-buque-accidentado-ibiza_1_2241470.html"
-        },
-        {
-          "language": "es",
-          "source": "elespanol.com",
-          "source_country": "spain",
-          "url": "https://www.elespanol.com/espana/20261128/gobierno-murcia-acudira-justicia-tratar-impedir-buque-naufragado-ibiza-llegue-cartagena/1003744476002_0.html"
+          "url": "https://www.europapress.es/nacional/noticia-abascal-anima-espanoles-votar-forma-masiva-no-haya-arrepentirse-manana-20261129115843.html"
         }
       ],
       "mentioned_countries": [
         "spain"
       ],
       "origin_country": "spain",
-      "outbound_source": "eldiario.es",
-      "outbound_url": "https://www.eldiario.es/murcia/gobierno-murcia-pedira-justicia-medidas-cautelarisimas-impedir-buque-naufragado-llegue-cartagena_1_13701200.html",
-      "rank": 2,
-      "reference_newsroom_count": 4,
-      "reference_newsrooms": [
-        "eldiario.es",
-        "elespanol.com",
-        "elpais.com",
-        "infolibre.es"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.482,
-          "corroboration": 0.3333,
-          "editorial_weight": 0.3333,
-          "freshness": 1.0,
-          "geographic_relevance": 1.0,
-          "impact": 0.6667,
-          "novelty": 1.0,
-          "prominence": 0.5,
-          "source_reliability": 0.6
-        },
-        "total": 0.6028,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "cartagena",
-      "subject_names": [
-        "cartagena",
-        "ibiza",
-        "murcia"
-      ],
-      "subject_newsroom_count": 7,
-      "summary": "Le gouvernement régional de Murcie a engagé des recours judiciaires visant à empêcher le transfert du pétrolier naufragé en Ibiza vers le port de Cartagena ; les articles indiquent qu’il considère Cartagena comme la seule escale viable et cherche à obtenir une décision de justice pour bloquer son arrivée."
-    },
-    {
-      "cluster_id": "subject-espagne-5e165c7d1565",
-      "coherence": null,
-      "consequence": 2,
-      "countries": [
-        "france"
-      ],
-      "country_count": 1,
-      "editorial_day": "2026-11-28",
-      "headline": "La crise du logement devient un enjeu majeur des législatives en Espagne",
-      "independent_source_count": 3,
-      "members": [
-        {
-          "language": "fr",
-          "source": "lefigaro.fr",
-          "source_country": "france",
-          "url": "https://www.lefigaro.fr/international/crise-du-logement-corruption-tensions-migratoires-en-espagne-une-campagne-legislative-bousculee-par-les-imprevus-20261128"
-        },
-        {
-          "language": "fr",
-          "source": "nouvelobs.com",
-          "source_country": "france",
-          "url": "https://www.nouvelobs.com/monde/20261127.OBS121392/elections-legislatives-en-espagne-le-c-ur-de-la-crise-du-logement-c-est-qu-il-n-y-en-a-pas-assez.html"
-        },
-        {
-          "language": "fr",
-          "source": "challenges.fr",
-          "source_country": "france",
-          "url": "https://www.challenges.fr/monde/je-ne-vois-pas-le-bout-du-tunnel-en-espagne-la-crise-du-logement-simpose-comme-un-enjeu-cle-des-legislatives_647141"
-        }
-      ],
-      "mentioned_countries": [
-        "spain"
-      ],
-      "origin_country": "france",
-      "outbound_source": "nouvelobs.com",
-      "outbound_url": "https://www.nouvelobs.com/monde/20261127.OBS121392/elections-legislatives-en-espagne-le-c-ur-de-la-crise-du-logement-c-est-qu-il-n-y-en-a-pas-assez.html",
+      "outbound_source": "europapress.es",
+      "outbound_url": "https://www.europapress.es/nacional/noticia-abascal-anima-espanoles-votar-forma-masiva-no-haya-arrepentirse-manana-20261129115843.html",
       "rank": 3,
       "reference_newsroom_count": 3,
       "reference_newsrooms": [
-        "challenges.fr",
-        "lefigaro.fr",
-        "nouvelobs.com"
+        "abc.es",
+        "elconfidencial.com",
+        "europapress.es"
       ],
       "score": {
         "components": {
@@ -209,137 +222,57 @@
       },
       "subject_label": "espagne",
       "subject_names": [
+        "abascal",
         "espagne",
-        "spain"
+        "pedro sanchez",
+        "vox"
       ],
-      "subject_newsroom_count": 14,
-      "summary": "Les trois articles soulignent que la pénurie de logements abordables et la hausse des loyers placent la crise du logement au cœur de la campagne législative espagnole, exacerbant les tensions sociales et contraignant les partis à proposer des réponses face à une situation perçue comme durablement insatisfaisante."
+      "subject_newsroom_count": 20,
+      "summary": "Santiago Abascal a appelé les Espagnols à voter « de façon massive » pour éviter de « s’en vouloir demain ». Les articles indiquent qu’il encourage une forte mobilisation des électeurs en lien avec les prochaines élections."
     },
     {
-      "cluster_id": "subject-feijoo-6e26ab201f76",
-      "coherence": 0.45562339281696973,
-      "consequence": 1,
+      "cluster_id": "subject-feijoo-af5dab09f026",
+      "coherence": null,
+      "consequence": 2,
       "countries": [
         "spain"
       ],
       "country_count": 1,
-      "editorial_day": "2026-11-28",
-      "headline": "Feijóo se rend à Ceuta pendant la journée de réflexion pour montrer son soutien",
-      "independent_source_count": 4,
+      "editorial_day": "2026-11-29",
+      "headline": "Feijóo appelle les Espagnols à voter sans peur et avec mémoire",
+      "independent_source_count": 3,
       "members": [
-        {
-          "language": "es",
-          "source": "elpais.com",
-          "source_country": "spain",
-          "url": "https://elpais.com/espana/elecciones-generales/2026-11-28/feijoo-viaja-a-ceuta-en-la-jornada-de-reflexion-para-pelear-los-ultimos-votos.html"
-        },
         {
           "language": "es",
           "source": "elespanol.com",
           "source_country": "spain",
-          "url": "https://www.elespanol.com/espana/politica/20261128/feijoo-cumple-promesa-vivas-pasa-dia-reflexion-ceuta-acto-solidaridad-sin-hacer-campana/1003744476022_0.html"
-        },
-        {
-          "language": "es",
-          "source": "elmundo.es",
-          "source_country": "spain",
-          "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/28/6b0abb9921efa09a3f8b459a.html"
+          "url": "https://www.elespanol.com/espana/politica/20261129/feijoo-pide-espanoles-no-voten-miedo-memoria-sanchez-anima-movilizarse-participar/1003744476437_0.html"
         },
         {
           "language": "es",
           "source": "elconfidencial.com",
           "source_country": "spain",
-          "url": "https://www.elconfidencial.com/espana/2026-11-28/feijoo-ceuta-jornada-reflexion-elecciones_4474701/"
+          "url": "https://www.elconfidencial.com/espana/2026-11-29/feijoo-vota-elecciones-espana-1tps_4474993/"
+        },
+        {
+          "language": "es",
+          "source": "europapress.es",
+          "source_country": "spain",
+          "url": "https://www.europapress.es/nacional/noticia-feijoo-pide-espanoles-no-voten-miedo-voten-memoria-20261129110606.html"
         }
       ],
       "mentioned_countries": [
         "spain"
       ],
       "origin_country": "spain",
-      "outbound_source": "elconfidencial.com",
-      "outbound_url": "https://www.elconfidencial.com/espana/2026-11-28/feijoo-ceuta-jornada-reflexion-elecciones_4474701/",
+      "outbound_source": "europapress.es",
+      "outbound_url": "https://www.europapress.es/nacional/noticia-feijoo-pide-espanoles-no-voten-miedo-voten-memoria-20261129110606.html",
       "rank": 4,
-      "reference_newsroom_count": 4,
+      "reference_newsroom_count": 3,
       "reference_newsrooms": [
         "elconfidencial.com",
         "elespanol.com",
-        "elmundo.es",
-        "elpais.com"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.4556,
-          "corroboration": 0.3333,
-          "editorial_weight": 0.3333,
-          "freshness": 1.0,
-          "geographic_relevance": 1.0,
-          "impact": 0.3333,
-          "novelty": 1.0,
-          "prominence": 0.5,
-          "source_reliability": 0.6
-        },
-        "total": 0.5263,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "feijoo",
-      "subject_names": [
-        "abascal",
-        "almodovar",
-        "ceuta",
-        "espana",
-        "feijoo",
-        "madrid",
-        "montero",
-        "pedro sanchez",
-        "sanchez",
-        "sevilla"
-      ],
-      "subject_newsroom_count": 14,
-      "summary": "Alberto Núñez Feijóo s’est rendu à Ceuta durant la journée de réflexion du 29-N pour manifester son soutien et sa solidarité avec la ville; selon les articles, il a passé la journée là-bas en réponse à une demande de Juan Vivas et sans mener d’actes de campagne explicites."
-    },
-    {
-      "cluster_id": "subject-copa-davis-f414f1b6d22c",
-      "coherence": null,
-      "consequence": 0,
-      "countries": [
-        "spain"
-      ],
-      "country_count": 1,
-      "editorial_day": "2026-11-28",
-      "headline": "Carlos Alcaraz domine Arthur Fery lors du premier set des demi‑finales de la Coupe Davis",
-      "independent_source_count": 3,
-      "members": [
-        {
-          "language": "es",
-          "source": "elpais.com",
-          "source_country": "spain",
-          "url": "https://elpais.com/deportes/2026-11-28/espana-reino-unido-en-directo-el-partido-de-la-copa-davis-en-vivo.html"
-        },
-        {
-          "language": "es",
-          "source": "abc.es",
-          "source_country": "spain",
-          "url": "https://www.abc.es/deportes/tenis/alcaraz-fery-sigue-directo-segundo-partido-semifinal-20261128142815-di.html"
-        },
-        {
-          "language": "es",
-          "source": "elespanol.com",
-          "source_country": "spain",
-          "url": "https://www.elespanol.com/deportes/20261128/arthur-fery-carlos-alcaraz-tenis-hoy-directo-marcador-estadisticas-narracion-vivo-semis-copa-davis/1003744476049_22.html"
-        }
-      ],
-      "mentioned_countries": [
-        "spain"
-      ],
-      "origin_country": "spain",
-      "outbound_source": "elespanol.com",
-      "outbound_url": "https://www.elespanol.com/deportes/20261128/arthur-fery-carlos-alcaraz-tenis-hoy-directo-marcador-estadisticas-narracion-vivo-semis-copa-davis/1003744476049_22.html",
-      "rank": 5,
-      "reference_newsroom_count": 3,
-      "reference_newsrooms": [
-        "abc.es",
-        "elespanol.com",
-        "elpais.com"
+        "europapress.es"
       ],
       "score": {
         "components": {
@@ -348,32 +281,119 @@
           "editorial_weight": 0.2727,
           "freshness": 1.0,
           "geographic_relevance": 1.0,
-          "impact": 0.0,
+          "impact": 0.6667,
           "novelty": 1.0,
           "prominence": 0.4286,
           "source_reliability": 0.5294
         },
-        "total": 0.4381,
+        "total": 0.5848,
         "weights_version": "2026-08-20.4"
       },
-      "subject_label": "copa davis",
+      "subject_label": "feijoo",
       "subject_names": [
-        "abascal",
-        "alcaraz",
-        "almodovar",
-        "copa davis",
-        "espana",
-        "madrid",
-        "pedro sanchez",
-        "sanchez"
+        "feijoo",
+        "moncloa"
       ],
-      "subject_newsroom_count": 5,
-      "summary": "Lors du deuxième match des demi‑finales entre l’Espagne et la Grande‑Bretagne en Coupe Davis, Carlos Alcaraz a pris l’avantage en écrasant Arthur Fery dans le premier set; les articles suivent en direct le déroulement du match avec scores et statistiques."
+      "subject_newsroom_count": 9,
+      "summary": "Les articles indiquent que le dirigeant conservateur Alberto Núñez Feijóo a demandé aux électeurs espagnols de « ne pas voter avec peur, mais avec mémoire » et a affirmé être démocrate et avoir confiance dans le système du pays ; ils mentionnent également que le président Pedro Sánchez a appelé à la mobilisation et à la participation électorale."
+    },
+    {
+      "cluster_id": "subject-ukraine-d2c1a6cea998",
+      "coherence": 0.3946082487496322,
+      "consequence": 3,
+      "countries": [
+        "france",
+        "germany"
+      ],
+      "country_count": 2,
+      "editorial_day": "2026-11-29",
+      "filled_from": "europe",
+      "headline": "Une fuite de données révèle l'ampleur des lourdes pertes russes en Ukraine",
+      "independent_source_count": 5,
+      "members": [
+        {
+          "language": "fr",
+          "source": "lefigaro.fr",
+          "source_country": "france",
+          "url": "https://www.lefigaro.fr/international/la-russie-minee-par-le-cout-humain-insoutenable-de-sa-guerre-contre-l-ukraine-20261126"
+        },
+        {
+          "language": "fr",
+          "source": "francetvinfo.fr",
+          "source_country": "france",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/profil-des-soldats-tues-batailles-les-plus-meurtrieres-ce-que-revele-la-gigantesque-fuite-de-donnees-russes-sur-le-bilan-de-la-guerre-en-ukraine_8297457.html#xtor=RSS-3-[lestitres]"
+        },
+        {
+          "language": "fr",
+          "source": "rfi.fr",
+          "source_country": "france",
+          "url": "https://www.rfi.fr/fr/podcasts/lignes-de-d%C3%A9fense/20261128-la-russie-subit-des-pertes-vertigineuses-dans-la-guerre-en-ukraine"
+        },
+        {
+          "language": "fr",
+          "source": "lexpress.fr",
+          "source_country": "france",
+          "url": "https://www.lexpress.fr/monde/europe/guerre-en-ukraine-le-bilan-vertigineux-des-pertes-militaires-russes-ISEDKE2FOBERZB4ER5BV7KZKAQ/"
+        },
+        {
+          "language": "de",
+          "source": "tagesschau.de",
+          "source_country": "germany",
+          "url": "https://www.tagesschau.de/ausland/europa/russland-rosstat-datenleak-hacker-100.html"
+        }
+      ],
+      "mentioned_countries": [
+        "up",
+        "rs"
+      ],
+      "origin_country": "france",
+      "outbound_source": "lexpress.fr",
+      "outbound_url": "https://www.lexpress.fr/monde/europe/guerre-en-ukraine-le-bilan-vertigineux-des-pertes-militaires-russes-ISEDKE2FOBERZB4ER5BV7KZKAQ/",
+      "rank": 5,
+      "reference_newsroom_count": 5,
+      "reference_newsrooms": [
+        "francetvinfo.fr",
+        "lefigaro.fr",
+        "lexpress.fr",
+        "rfi.fr",
+        "tagesschau.de"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.3946,
+          "corroboration": 0.5,
+          "editorial_weight": 0.3846,
+          "freshness": 1.0,
+          "geographic_relevance": 0.5,
+          "impact": 1.0,
+          "novelty": 1.0,
+          "prominence": 0.5556,
+          "source_reliability": 0.6522
+        },
+        "total": 0.6489,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "ukraine",
+      "subject_names": [
+        "africa",
+        "kiev",
+        "kyiv",
+        "otan",
+        "rusia",
+        "russia",
+        "russian",
+        "russie",
+        "ucrania",
+        "ukraine",
+        "ukraine's"
+      ],
+      "subject_newsroom_count": 20,
+      "summary": "Une gigantesque fuite de données confirme que la Russie subit des pertes humaines et militaires très importantes dans la guerre en Ukraine : les documents exposent le profil des soldats morts, détaillent des combats particulièrement meurtriers et confirment un bilan élevé de victimes et d'équipements perdus pour les forces russes."
     }
   ],
-  "discarded_ingested": 20,
+  "discarded_ingested": 19,
   "discarded_kept": 5,
-  "generated_at": "2026-11-28T14:26:05.816502+00:00",
+  "generated_at": "2026-11-29T14:28:10.299516+00:00",
   "language": "fr",
   "period": "day",
   "schema_version": 2,

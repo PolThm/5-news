@@ -1,0 +1,28 @@
+{
+  "articles_collected": 12091,
+  "briefings_path": "data/briefings",
+  "clusters_after_grouping": 10543,
+  "clusters_selected": 13,
+  "completed": true,
+  "cycle_id": "2026-12-03T05-25-56Z",
+  "degraded": true,
+  "failures": [
+    {
+      "adapter": "rss",
+      "detail": "nouvelobs.com: HTTP 404"
+    },
+    {
+      "adapter": "rss",
+      "detail": "euronews.com: HTTP 404"
+    },
+    {
+      "adapter": "claude",
+      "detail": "cluster subject-congres-a8e8b07e90e9: response was not valid JSON (likely truncated or refused): Expecting value: line 1 column 1 (char 0)"
+    }
+  ],
+  "groups_after_dedupe": 10732,
+  "phase": "published",
+  "published": true,
+  "started_at": "2026-12-03T05:25:56.402782+00:00",
+  "summarize_batches": {}
+}

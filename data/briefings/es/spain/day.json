@@ -1,310 +1,291 @@
 {
   "clusters": [
     {
-      "cluster_id": "subject-tezanos-2607fcadc89d",
-      "coherence": 0.5322403685156818,
+      "cluster_id": "subject-rae-855645dfdc93",
+      "coherence": 0.45688813703914066,
+      "consequence": 2,
+      "countries": [
+        "spain"
+      ],
+      "country_count": 1,
+      "editorial_day": "2026-12-04",
+      "headline": "La RAE convocará una segunda votación entre Inés Fernández-Ordóñez y Juan Luis Cebrián",
+      "independent_source_count": 5,
+      "members": [
+        {
+          "language": "es",
+          "source": "elpais.com",
+          "source_country": "spain",
+          "url": "https://elpais.com/cultura/2026-12-03/la-rae-no-llega-a-un-consenso-y-aplaza-una-semana-la-eleccion-de-su-nuevo-director.html"
+        },
+        {
+          "language": "es",
+          "source": "abc.es",
+          "source_country": "spain",
+          "url": "https://www.abc.es/cultura/fumata-negra-rae-elegir-director-dentro-semana-20261203193454-nt.html"
+        },
+        {
+          "language": "es",
+          "source": "eldiario.es",
+          "source_country": "spain",
+          "url": "https://www.eldiario.es/cultura/juan-luis-cebrian-e-ines-fernandez-ordonez-no-logran-mayoria-pugna-dirigir-rae-habra-segunda-vuelta_1_13715597.html"
+        },
+        {
+          "language": "es",
+          "source": "elespanol.com",
+          "source_country": "spain",
+          "url": "https://www.elespanol.com/el-cultural/letras/20261203/juan-luis-cebrian-ines-fernandez-ordonez-disputaran-direccion-rae-proximo-jueves/1003744483215_0.html"
+        },
+        {
+          "language": "es",
+          "source": "lavozdegalicia.es",
+          "source_country": "spain",
+          "url": "https://www.lavozdegalicia.es:443/noticia/cultura/2026/12/03/rae-decidira-proxima-semana-cebrian-ines-fernandez-ordonez/00031796323349790897284.htm"
+        }
+      ],
+      "mentioned_countries": [
+        "spain"
+      ],
+      "origin_country": "spain",
+      "outbound_source": "elpais.com",
+      "outbound_url": "https://elpais.com/cultura/2026-12-03/la-rae-no-llega-a-un-consenso-y-aplaza-una-semana-la-eleccion-de-su-nuevo-director.html",
+      "rank": 1,
+      "reference_newsroom_count": 4,
+      "reference_newsrooms": [
+        "abc.es",
+        "eldiario.es",
+        "elespanol.com",
+        "elpais.com"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.4569,
+          "corroboration": 0.3333,
+          "editorial_weight": 0.3333,
+          "freshness": 1.0,
+          "geographic_relevance": 1.0,
+          "impact": 0.6667,
+          "novelty": 1.0,
+          "prominence": 0.5556,
+          "source_reliability": 0.6364
+        },
+        "total": 0.6033,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "rae",
+      "subject_names": [
+        "cebrian",
+        "ines fernandez-ordonez",
+        "juan luis",
+        "rae"
+      ],
+      "subject_newsroom_count": 4,
+      "summary": "La primera votación para elegir director de la Real Academia Española no arrojó mayoría absoluta, por lo que la institución celebrará la próxima semana una segunda ronda en la que competirán Inés Fernández-Ordóñez y Juan Luis Cebrián."
+    },
+    {
+      "cluster_id": "subject-feijoo-513a4c774153",
+      "coherence": 0.4413845360747761,
+      "consequence": 2,
+      "countries": [
+        "ar",
+        "spain",
+        "ve"
+      ],
+      "country_count": 3,
+      "editorial_day": "2026-12-03",
+      "headline": "Feijóo y Abascal se reúnen para iniciar negociaciones para formar un nuevo Gobierno",
+      "independent_source_count": 6,
+      "members": [
+        {
+          "language": "es",
+          "source": "eldiario.es",
+          "source_country": "spain",
+          "url": "https://www.eldiario.es/politica/feijoo-abascal-pactan-mantener-secreto-equipos-negociadores-conversaciones-gobierno-conjunto_1_13713368.html"
+        },
+        {
+          "language": "es",
+          "source": "elmundo.es",
+          "source_country": "spain",
+          "url": "https://www.elmundo.es/espana/2026/12/03/6b114028e4d4d8004f8b457b.html"
+        },
+        {
+          "language": "es",
+          "source": "europapress.es",
+          "source_country": "spain",
+          "url": "https://www.europapress.es/nacional/noticia-feijoo-abascal-vieron-miercoles-empezar-negociar-gobierno-esperan-sea-mas-pronto-posible-20261203110837.html"
+        },
+        {
+          "language": "es",
+          "source": "lanacion.com.ar",
+          "source_country": "ar",
+          "url": "https://www.lanacion.com.ar/el-mundo/nunez-feijoo-y-abascal-se-reunieron-por-primera-vez-para-formar-gobierno-lo-mas-pronto-posible-nid03122026/"
+        },
+        {
+          "language": "es",
+          "source": "elpais.com",
+          "source_country": "spain",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-12-03/feijoo-y-abascal-se-reunen-presencialmente-para-arrancar-las-negociaciones.html"
+        },
+        {
+          "language": "es",
+          "source": "globovision.com",
+          "source_country": "ve",
+          "url": "https://www.globovision.com/internacional/65552/feijoo-y-abascal-inician-las-conversaciones-para-formar-un-nuevo-gobierno-en-espana"
+        }
+      ],
+      "mentioned_countries": [
+        "spain"
+      ],
+      "origin_country": "ar",
+      "outbound_source": "europapress.es",
+      "outbound_url": "https://www.europapress.es/nacional/noticia-feijoo-abascal-vieron-miercoles-empezar-negociar-gobierno-esperan-sea-mas-pronto-posible-20261203110837.html",
+      "rank": 2,
+      "reference_newsroom_count": 4,
+      "reference_newsrooms": [
+        "eldiario.es",
+        "elmundo.es",
+        "elpais.com",
+        "europapress.es"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.4414,
+          "corroboration": 0.6,
+          "editorial_weight": 0.3333,
+          "freshness": 0.7071,
+          "geographic_relevance": 1.0,
+          "impact": 0.6667,
+          "novelty": 1.0,
+          "prominence": 0.6,
+          "source_reliability": 0.6667
+        },
+        "total": 0.5958,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "feijoo",
+      "subject_names": [
+        "abascal",
+        "feijoo"
+      ],
+      "subject_newsroom_count": 9,
+      "summary": "Los líderes de los partidos se encontraron para empezar a negociar la formación de un Gobierno conjunto y dijeron que esperan cerrarlo \"lo más pronto posible\"; además acordaron mantener en secreto las conversaciones y sus equipos negociadores."
+    },
+    {
+      "cluster_id": "subject-granada-e8f659cfd16d",
+      "coherence": 0.6067809944239255,
       "consequence": 2,
       "countries": [
         "spain"
       ],
       "country_count": 1,
       "editorial_day": "2026-12-03",
-      "headline": "José Félix Tezanos dimite como presidente del CIS",
-      "independent_source_count": 13,
+      "headline": "Granada ha sido designada Capital Europea de la Cultura para 2031",
+      "independent_source_count": 7,
       "members": [
         {
           "language": "es",
           "source": "elpais.com",
           "source_country": "spain",
-          "url": "https://elpais.com/espana/elecciones-generales/2026-12-02/el-presidente-del-cis-dimite-dos-dias-despues-de-sanchez-tras-una-catarata-de-polemicas-por-sobreestimar-a-la-izquierda-en-sus-encuestas.html"
+          "url": "https://elpais.com/cultura/2026-12-03/granada-sera-capital-europea-de-la-cultura-2031.html"
         },
         {
           "language": "es",
           "source": "eldiario.es",
           "source_country": "spain",
-          "url": "https://www.eldiario.es/politica/jose-felix-tezanos-dimite-presidente-cis_1_13710708.html"
+          "url": "https://www.eldiario.es/andalucia/granada/granada-impone-sera-capital-cultura-europea-2031_1_13714089.html"
         },
         {
           "language": "es",
-          "source": "elmundo.es",
+          "source": "elespanol.com",
           "source_country": "spain",
-          "url": "https://www.elmundo.es/espana/2026/12/02/6b1000effc6c83ff7c8b45a1.html"
-        },
-        {
-          "language": "es",
-          "source": "infolibre.es",
-          "source_country": "spain",
-          "url": "https://www.infolibre.es/investigacion/dimision-diferido-tezanos-deja-cis-preguntas-respuestas_130_2241938.html"
-        },
-        {
-          "language": "es",
-          "source": "europapress.es",
-          "source_country": "spain",
-          "url": "https://www.europapress.es/nacional/noticia-tezanos-dimite-presidente-cis-dice-seguira-cargo-llegue-nuevo-gobierno-20261202123310.html"
-        },
-        {
-          "language": "es",
-          "source": "lacerca.com",
-          "source_country": "spain",
-          "url": "https://www.lacerca.com/noticias/espana/tezanos-presidente-cis-dice-seguira-cargo-nuevo-gobierno-839635-1.html"
-        },
-        {
-          "language": "es",
-          "source": "hispanidad.com",
-          "source_country": "spain",
-          "url": "https://www.hispanidad.com:443/politica/espana/antes-echen-tezanos-presenta-su-dimision-como-presidente-cis_20002257_102.html"
-        },
-        {
-          "language": "es",
-          "source": "lavozdegalicia.es",
-          "source_country": "spain",
-          "url": "https://www.lavozdegalicia.es:443/noticia/elecciones-29n/2026/12/02/tezanos-anuncia-dimision-presidente-cis/00031796211418188379894.htm"
-        },
-        {
-          "language": "es",
-          "source": "canarias7.es",
-          "source_country": "spain",
-          "url": "https://www.canarias7.es/nacional/politica/tezanos-dimite-presidente-cis-apenas-horas-despues-20261202123706-ntrc.html"
-        },
-        {
-          "language": "es",
-          "source": "lasprovincias.es",
-          "source_country": "spain",
-          "url": "https://www.lasprovincias.es/politica/tezanos-dimite-presidente-cis-apenas-horas-despues-20261202123706-ntrc.html"
+          "url": "https://www.elespanol.com/el-cultural/20261203/granada-impone-capital-europea-cultura/1003744482346_0.html"
         },
         {
           "language": "es",
           "source": "diariovasco.com",
           "source_country": "spain",
-          "url": "https://www.diariovasco.com/politica/tezanos-dimite-presidente-cis-apenas-horas-despues-20261202123706-ntrc.html"
+          "url": "https://www.diariovasco.com/culturas/granada-capital-europea-cultura-2031-20261203132753-ntrc.html"
         },
         {
           "language": "es",
-          "source": "hoy.es",
+          "source": "abc.es",
           "source_country": "spain",
-          "url": "https://www.hoy.es/nacional/tezanos-dimite-presidente-cis-apenas-horas-despues-20261202123706-ntrc.html"
+          "url": "https://www.abc.es/cultura/granada-capital-europea-cultura-2031-20261203141555-nt.html"
         },
         {
           "language": "es",
-          "source": "larazon.es",
+          "source": "latribunadetoledo.es",
           "source_country": "spain",
-          "url": "https://www.larazon.es/espana/jose-felix-tezanos-quien-que-dimitido-como-presidente-cis-quien-sustituira_202612026b100a6dc0d5c85b96cca7d9.html"
+          "url": "https://www.latribunadetoledo.es/noticia/z6d37d898-e5b5-40d5-945980481bd9b1cf/202612/granada-se-convierte-en-capital-europea-de-la-cultura-2031"
+        },
+        {
+          "language": "es",
+          "source": "andaluciainformacion.es",
+          "source_country": "spain",
+          "url": "https://www.andaluciainformacion.es/granada/gobierno-andaluz-celebra-designacion-granada-2031-como-hito-que-simboliza-excelencia-cultural-sur/202612031416313556910.html"
         }
       ],
       "mentioned_countries": [
         "spain"
       ],
       "origin_country": "spain",
-      "outbound_source": "europapress.es",
-      "outbound_url": "https://www.europapress.es/nacional/noticia-tezanos-dimite-presidente-cis-dice-seguira-cargo-llegue-nuevo-gobierno-20261202123310.html",
-      "rank": 1,
-      "reference_newsroom_count": 5,
+      "outbound_source": "elespanol.com",
+      "outbound_url": "https://www.elespanol.com/el-cultural/20261203/granada-impone-capital-europea-cultura/1003744482346_0.html",
+      "rank": 3,
+      "reference_newsroom_count": 4,
       "reference_newsrooms": [
+        "abc.es",
         "eldiario.es",
-        "elmundo.es",
-        "elpais.com",
-        "europapress.es",
-        "infolibre.es"
+        "elespanol.com",
+        "elpais.com"
       ],
       "score": {
         "components": {
-          "coherence": 0.5322,
+          "coherence": 0.6068,
           "corroboration": 0.3333,
-          "editorial_weight": 0.3846,
-          "freshness": 1.0,
+          "editorial_weight": 0.3333,
+          "freshness": 0.7071,
           "geographic_relevance": 1.0,
           "impact": 0.6667,
           "novelty": 1.0,
-          "prominence": 0.7647,
-          "source_reliability": 0.7949
+          "prominence": 0.6364,
+          "source_reliability": 0.6923
         },
-        "total": 0.6389,
+        "total": 0.5914,
         "weights_version": "2026-08-20.4"
       },
-      "subject_label": "tezanos",
+      "subject_label": "granada",
       "subject_names": [
-        "cis",
-        "guardia civil",
-        "pedro sanchez",
-        "psoe",
-        "sanchez",
-        "tezanos"
+        "capital europea",
+        "granada"
       ],
-      "subject_newsroom_count": 7,
-      "summary": "José Félix Tezanos, presidente del Centro de Investigaciones Sociológicas (CIS), ha anunciado su dimisión 48 horas después de la salida de Pedro Sánchez; según las informaciones, comunicó que permanecerá de manera interina en el cargo hasta la formación del nuevo Gobierno, y su marcha se produce tras críticas por la sobrestimación de la izquierda en encuestas y dudas planteadas sobre la gestión del organismo."
+      "subject_newsroom_count": 5,
+      "summary": "Varias fuentes informan que Granada ha sido elegida como Capital Europea de la Cultura para 2031; la elección ha sido celebrada por autoridades andaluzas que la consideran un reconocimiento a la excelencia cultural del sur."
     },
     {
-      "cluster_id": "subject-fiscalia-9d222536c9f0",
+      "cluster_id": "subject-sanchez-ad74f4ab8de2",
       "coherence": null,
-      "consequence": 3,
-      "countries": [
-        "spain"
-      ],
-      "country_count": 1,
-      "editorial_day": "2026-12-02",
-      "headline": "La Fiscalía solicita imputar a la secretaria de Estado de Seguridad por la entrada masiva de migrantes en Ceuta",
-      "independent_source_count": 3,
-      "members": [
-        {
-          "language": "es",
-          "source": "eldiario.es",
-          "source_country": "spain",
-          "url": "https://www.eldiario.es/politica/fiscalia-pide-imputacion-secretaria-seguridad-entrada-masiva-migrantes-ceuta_1_13711552.html"
-        },
-        {
-          "language": "es",
-          "source": "elmundo.es",
-          "source_country": "spain",
-          "url": "https://www.elmundo.es/espana/2026/12/02/6b1023efe9cf4acf358b4584.html"
-        },
-        {
-          "language": "es",
-          "source": "europapress.es",
-          "source_country": "spain",
-          "url": "https://www.europapress.es/nacional/noticia-fiscalia-pide-imputar-numero-dos-interior-gestion-crisis-migratoria-ceuta-20261202150235.html"
-        }
-      ],
-      "mentioned_countries": [
-        "spain"
-      ],
-      "origin_country": "spain",
-      "outbound_source": "europapress.es",
-      "outbound_url": "https://www.europapress.es/nacional/noticia-fiscalia-pide-imputar-numero-dos-interior-gestion-crisis-migratoria-ceuta-20261202150235.html",
-      "rank": 2,
-      "reference_newsroom_count": 3,
-      "reference_newsrooms": [
-        "eldiario.es",
-        "elmundo.es",
-        "europapress.es"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.5,
-          "corroboration": 0.3333,
-          "editorial_weight": 0.2727,
-          "freshness": 0.7071,
-          "geographic_relevance": 1.0,
-          "impact": 1.0,
-          "novelty": 1.0,
-          "prominence": 0.4286,
-          "source_reliability": 0.5294
-        },
-        "total": 0.623,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "fiscalia",
-      "subject_names": [
-        "ceuta",
-        "fiscalia",
-        "marruecos",
-        "melilla"
-      ],
-      "subject_newsroom_count": 4,
-      "summary": "La Fiscalía ha pedido la imputación de la secretaria de Estado de Seguridad (la 'número dos' del Ministerio del Interior) por su gestión durante el asalto masivo de migrantes en Ceuta, abriendo diligencias por la actuación del área que dirige en la crisis fronteriza."
-    },
-    {
-      "cluster_id": "subject-europa-1dfac0cb6274",
-      "coherence": null,
-      "consequence": 3,
-      "countries": [
-        "united-kingdom",
-        "united-states"
-      ],
-      "country_count": 2,
-      "editorial_day": "2026-12-02",
-      "headline": "La irrupción de Vox en las elecciones cambia el mapa político español",
-      "independent_source_count": 2,
-      "members": [
-        {
-          "language": "en",
-          "source": "bbc.co.uk",
-          "source_country": "united-kingdom",
-          "url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "language": "en",
-          "source": "euronews.com",
-          "source_country": "united-states",
-          "url": "https://www.euronews.com/2026/12/02/how-far-will-vox-pull-spain-and-europe-further-to-the-right-meps-clash-in-the-ring"
-        }
-      ],
-      "mentioned_countries": [
-        "spain"
-      ],
-      "origin_country": "united-kingdom",
-      "outbound_source": "bbc.co.uk",
-      "outbound_url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
-      "rank": 3,
-      "reference_newsroom_count": 2,
-      "reference_newsrooms": [
-        "bbc.co.uk",
-        "euronews.com"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.5,
-          "corroboration": 0.5,
-          "editorial_weight": 0.2,
-          "freshness": 0.7071,
-          "geographic_relevance": 1.0,
-          "impact": 1.0,
-          "novelty": 1.0,
-          "prominence": 0.3333,
-          "source_reliability": 0.4286
-        },
-        "total": 0.6143,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "europa",
-      "subject_names": [
-        "europa",
-        "europe"
-      ],
-      "subject_newsroom_count": 18,
-      "summary": "Las piezas coinciden en que el avance de Vox en las elecciones sitúa a la extrema derecha como actor clave en la formación de mayorías en España y obligará a otros partidos a replantear alianzas y políticas; también señalan que este giro tendrá repercusiones para la política y la dinámica de la derecha en Europa."
-    },
-    {
-      "cluster_id": "subject-sanchez-f603350ea532",
-      "coherence": 0.5031973466730993,
       "consequence": 2,
       "countries": [
         "brazil",
         "france"
       ],
       "country_count": 2,
-      "editorial_day": "2026-12-02",
-      "headline": "Pedro Sánchez investigado en España por una pesquisa sobre el Partido Socialista",
-      "independent_source_count": 5,
+      "editorial_day": "2026-12-03",
+      "headline": "Pedro Sánchez investigado en pesquisa sobre el Partido Socialista",
+      "independent_source_count": 2,
       "members": [
         {
           "language": "fr",
-          "source": "lemonde.fr",
+          "source": "la-croix.com",
           "source_country": "france",
-          "url": "https://www.lemonde.fr/international/article/2026/12/03/en-espagne-pedro-sanchez-rattrape-par-une-enquete-visant-le-parti-socialiste_6817672_3210.html"
-        },
-        {
-          "language": "fr",
-          "source": "francetvinfo.fr",
-          "source_country": "france",
-          "url": "https://www.franceinfo.fr/monde/espagne/le-premier-ministre-espagnol-sortant-pedro-sanchez-nommement-mis-en-cause-dans-une-enquete-sur-le-parti-socialiste_8311644.html#xtor=RSS-3-%5Bmonde%5D"
-        },
-        {
-          "language": "fr",
-          "source": "rfi.fr",
-          "source_country": "france",
-          "url": "https://www.rfi.fr/fr/europe/20261202-espagne-pedro-sanchez-rattrap%C3%A9-par-une-enqu%C3%AAte-sur-le-parti-socialiste"
+          "url": "https://www.la-croix.com/international/espagne-pedro-sanchez-rattrape-par-une-enquete-visant-le-parti-socialiste-20261203"
         },
         {
           "language": "pt",
           "source": "globo.com",
           "source_country": "brazil",
           "url": "https://g1.globo.com/mundo/noticia/2026/12/02/apos-perder-eleicoes-sanchez-envolvido-investigacao-partido-socialista.ghtml"
-        },
-        {
-          "language": "fr",
-          "source": "franceinfo.fr",
-          "source_country": "france",
-          "url": "https://www.franceinfo.fr/monde/espagne/le-premier-ministre-espagnol-sortant-pedro-sanchez-nommement-mis-en-cause-dans-une-enquete-sur-le-parti-socialiste_8311644.html"
         }
       ],
       "mentioned_countries": [
@@ -314,116 +295,146 @@
       "outbound_source": "globo.com",
       "outbound_url": "https://g1.globo.com/mundo/noticia/2026/12/02/apos-perder-eleicoes-sanchez-envolvido-investigacao-partido-socialista.ghtml",
       "rank": 4,
-      "reference_newsroom_count": 4,
+      "reference_newsroom_count": 2,
       "reference_newsrooms": [
-        "francetvinfo.fr",
         "globo.com",
-        "lemonde.fr",
-        "rfi.fr"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.5032,
-          "corroboration": 0.5,
-          "editorial_weight": 0.3333,
-          "freshness": 0.7071,
-          "geographic_relevance": 1.0,
-          "impact": 0.6667,
-          "novelty": 1.0,
-          "prominence": 0.5556,
-          "source_reliability": 0.6364
-        },
-        "total": 0.5904,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "sanchez",
-      "subject_names": [
-        "espagne",
-        "feijoo",
-        "guardia civil",
-        "pedro sanchez",
-        "pp-vox",
-        "psoe",
-        "puigdemont",
-        "sanchez",
-        "vox"
-      ],
-      "subject_newsroom_count": 16,
-      "summary": "Los artículos coinciden en que Pedro Sánchez, primer ministro saliente de España, está vinculado por su nombre a una investigación abierta sobre el Partido Socialista; la investigación se conoce tras la derrota electoral y lo sitúa formalmente como persona mencionada en las pesquisas."
-    },
-    {
-      "cluster_id": "subject-michelin-8996ff0dbad7",
-      "coherence": null,
-      "consequence": 0,
-      "countries": [
-        "spain"
-      ],
-      "country_count": 1,
-      "editorial_day": "2026-12-03",
-      "headline": "La Guía Michelin añade nuevos restaurantes en España y destaca su relación calidad‑precio",
-      "independent_source_count": 3,
-      "members": [
-        {
-          "language": "es",
-          "source": "elpais.com",
-          "source_country": "spain",
-          "url": "https://elpais.com/gastronomia/2026-12-03/que-se-come-y-cuanto-cuesta-comer-en-los-nuevos-restaurantes-de-dos-y-tres-estrellas-michelin-de-espana.html"
-        },
-        {
-          "language": "es",
-          "source": "eldiario.es",
-          "source_country": "spain",
-          "url": "https://www.eldiario.es/viajes/nuevos-restaurantes-estrella-michelin-espana-comer-100-euros_1_13710546.html"
-        },
-        {
-          "language": "es",
-          "source": "elmundo.es",
-          "source_country": "spain",
-          "url": "https://www.elmundo.es/metropoli/gastronomia/2026/12/03/6b0ff35de4d4d844418b45c8.html"
-        }
-      ],
-      "mentioned_countries": [
-        "spain"
-      ],
-      "origin_country": "spain",
-      "outbound_source": "eldiario.es",
-      "outbound_url": "https://www.eldiario.es/viajes/nuevos-restaurantes-estrella-michelin-espana-comer-100-euros_1_13710546.html",
-      "rank": 5,
-      "reference_newsroom_count": 3,
-      "reference_newsrooms": [
-        "eldiario.es",
-        "elmundo.es",
-        "elpais.com"
+        "la-croix.com"
       ],
       "score": {
         "components": {
           "coherence": 0.5,
-          "corroboration": 0.3333,
-          "editorial_weight": 0.2727,
-          "freshness": 1.0,
+          "corroboration": 0.5,
+          "editorial_weight": 0.2,
+          "freshness": 0.7071,
           "geographic_relevance": 1.0,
-          "impact": 0.0,
+          "impact": 0.6667,
           "novelty": 1.0,
-          "prominence": 0.4286,
-          "source_reliability": 0.5294
+          "prominence": 0.3333,
+          "source_reliability": 0.4286
         },
-        "total": 0.4381,
+        "total": 0.5409,
         "weights_version": "2026-08-20.4"
       },
-      "subject_label": "michelin",
+      "subject_label": "sanchez",
       "subject_names": [
-        "abascal",
-        "espana",
-        "guia michelin",
-        "michelin"
+        "pedro sanchez",
+        "psoe",
+        "sanchez",
+        "uco"
       ],
-      "subject_newsroom_count": 4,
-      "summary": "Las tres piezas coinciden en que la Guía Michelin ha incluido nuevos restaurantes en España —con establecimientos de dos y tres estrellas y otros con una estrella— y subrayan que varios de esos locales ofrecen una buena relación calidad‑precio, con opciones donde se puede comer por menos de 100 euros. También describen menús, platos y precios aproximados para ilustrar qué se come y cuánto cuesta en esos restaurantes destacados."
+      "subject_newsroom_count": 17,
+      "summary": "Tras perder las elecciones, Pedro Sánchez se ha visto implicado en una investigación que afecta al Partido Socialista en España; las informaciones indican que la pesquisa se centra en actividades vinculadas al partido y ha surgido después de los comicios."
+    },
+    {
+      "cluster_id": "subject-putin-bcd787cc680e",
+      "coherence": 0.648534113378989,
+      "consequence": 3,
+      "countries": [
+        "ke",
+        "united-kingdom",
+        "united-states"
+      ],
+      "country_count": 3,
+      "editorial_day": "2026-12-04",
+      "filled_from": "europe",
+      "headline": "Marco Rubio advierte que la guerra en Ucrania podría extenderse a otros países",
+      "independent_source_count": 8,
+      "members": [
+        {
+          "language": "en",
+          "source": "bbc.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "language": "en",
+          "source": "npr.org",
+          "source_country": "united-states",
+          "url": "https://www.npr.org/2026/12/03/nx-s1-6062210/marco-rubio-says-russia-ukraine-war-could-spill-into-other-countries"
+        },
+        {
+          "language": "en",
+          "source": "pbs.org",
+          "source_country": "united-states",
+          "url": "https://www.pbs.org/newshour/world/rubio-warns-against-widening-the-ukraine-war-as-poland-seeks-missile-shootdowns-at-nato"
+        },
+        {
+          "language": "en",
+          "source": "kenya-today.com",
+          "source_country": "ke",
+          "url": "https://kenya-today.com/report-rubio-warns-ukraine-conflict-could-spread-as-nato-debates-missile-interceptions-37882/"
+        },
+        {
+          "language": "en",
+          "source": "iowapublicradio.org",
+          "source_country": "united-states",
+          "url": "https://www.iowapublicradio.org/news-from-npr/2026-12-03/marco-rubio-says-russia-ukraine-war-could-spill-into-other-countries"
+        },
+        {
+          "language": "en",
+          "source": "kwbu.org",
+          "source_country": "united-states",
+          "url": "https://www.kwbu.org/latest-from-npr/2026-12-03/marco-rubio-says-russia-ukraine-war-could-spill-into-other-countries"
+        },
+        {
+          "language": "en",
+          "source": "klcc.org",
+          "source_country": "united-states",
+          "url": "https://www.klcc.org/npr-world-news/2026-12-03/marco-rubio-says-russia-ukraine-war-could-spill-into-other-countries"
+        },
+        {
+          "language": "en",
+          "source": "ksmu.org",
+          "source_country": "united-states",
+          "url": "https://www.ksmu.org/2026-12-03/marco-rubio-says-russia-ukraine-war-could-spill-into-other-countries"
+        }
+      ],
+      "mentioned_countries": [
+        "up",
+        "rs"
+      ],
+      "origin_country": "ke",
+      "outbound_source": "pbs.org",
+      "outbound_url": "https://www.pbs.org/newshour/world/rubio-warns-against-widening-the-ukraine-war-as-poland-seeks-missile-shootdowns-at-nato",
+      "rank": 5,
+      "reference_newsroom_count": 3,
+      "reference_newsrooms": [
+        "bbc.co.uk",
+        "npr.org",
+        "pbs.org"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.6485,
+          "corroboration": 0.6,
+          "editorial_weight": 0.2727,
+          "freshness": 1.0,
+          "geographic_relevance": 0.5,
+          "impact": 1.0,
+          "novelty": 1.0,
+          "prominence": 0.6667,
+          "source_reliability": 0.7037
+        },
+        "total": 0.6685,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "putin",
+      "subject_names": [
+        "kiev",
+        "pologne",
+        "putin",
+        "rubio",
+        "russia",
+        "russie",
+        "ukraine"
+      ],
+      "subject_newsroom_count": 13,
+      "summary": "Varios artículos informan que el senador Marco Rubio advirtió que el conflicto entre Rusia y Ucrania corre el riesgo de propagarse a otros países mientras debate en foros internacionales la posibilidad de ampliar medidas como la interceptación de misiles, y menciona preocupaciones sobre la escalada regional sin dar cifras ni citas textuales adicionales."
     }
   ],
-  "discarded_ingested": 38,
+  "discarded_ingested": 35,
   "discarded_kept": 5,
-  "generated_at": "2026-12-03T05:25:56.402782+00:00",
+  "generated_at": "2026-12-04T06:13:28.685884+00:00",
   "language": "es",
   "period": "day",
   "schema_version": 2,

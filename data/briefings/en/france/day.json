@@ -1,48 +1,262 @@
 {
   "clusters": [
     {
-      "cluster_id": "subject-france-d3192b0374f6",
+      "cluster_id": "subject-lyon-3362e35faeeb",
       "coherence": null,
-      "consequence": 3,
+      "consequence": 2,
       "countries": [
         "france"
       ],
       "country_count": 1,
-      "editorial_day": "2026-12-05",
-      "headline": "France to cut tourist visas for Russian nationals by 50% in 2027",
+      "editorial_day": "2026-12-06",
+      "headline": "Prefect in Lyon refers extremist group’s xenophobic banner to justice",
       "independent_source_count": 3,
       "members": [
         {
           "language": "fr",
           "source": "lemonde.fr",
           "source_country": "france",
-          "url": "https://www.lemonde.fr/international/live/2026/12/05/en-direct-guerre-en-ukraine-le-nombre-de-visas-de-touristes-delivres-par-la-france-aux-ressortissants-russes-va-baisser-de-50-en-2027-par-rapport-a-2025_6816226_3210.html"
+          "url": "https://www.lemonde.fr/societe/article/2026/12/06/a-lyon-le-prefet-annonce-saisir-la-justice-pour-une-banderole-xenophobe-appelant-a-remigrer-les-violeurs-etrangers-en-pleine-fete-des-lumieres_6818817_3224.html"
         },
         {
           "language": "fr",
-          "source": "la-croix.com",
+          "source": "liberation.fr",
           "source_country": "france",
-          "url": "https://www.la-croix.com/international/ukraine-russie-jour-1746-point-conflit-ukrainien-poutine-aujourdhui-20261205"
+          "url": "https://www.liberation.fr/societe/police-justice/a-lyon-la-justice-saisie-pour-une-banderole-xenophobe-de-nemesis-et-des-slogans-contre-la-police-20261206_3KUCDKWWHRHXRNYT76QSOAIGOA/"
         },
         {
           "language": "fr",
           "source": "francetvinfo.fr",
           "source_country": "france",
-          "url": "https://www.franceinfo.fr/monde/russie/la-france-va-baisser-de-50-le-nombre-de-visas-touristiques-octroyes-aux-ressortissants-russes_8316204.html#xtor=RSS-3-%5Bmonde%5D"
+          "url": "https://www.franceinfo.fr/societe/racisme/a-lyon-le-prefet-saisit-la-justice-pour-une-banderole-xenophobe-deployee-par-le-collectif-d-extreme-droite-nemesis_8316921.html#xtor=RSS-3-[lestitres]"
         }
       ],
       "mentioned_countries": [
-        "france",
-        "rs"
+        "france"
       ],
       "origin_country": "france",
-      "outbound_source": "la-croix.com",
-      "outbound_url": "https://www.la-croix.com/international/ukraine-russie-jour-1746-point-conflit-ukrainien-poutine-aujourdhui-20261205",
+      "outbound_source": "francetvinfo.fr",
+      "outbound_url": "https://www.franceinfo.fr/societe/racisme/a-lyon-le-prefet-saisit-la-justice-pour-une-banderole-xenophobe-deployee-par-le-collectif-d-extreme-droite-nemesis_8316921.html#xtor=RSS-3-[lestitres]",
       "rank": 1,
       "reference_newsroom_count": 3,
       "reference_newsrooms": [
         "francetvinfo.fr",
-        "la-croix.com",
+        "lemonde.fr",
+        "liberation.fr"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.5,
+          "corroboration": 0.3333,
+          "editorial_weight": 0.2727,
+          "freshness": 1.0,
+          "geographic_relevance": 1.0,
+          "impact": 0.6667,
+          "novelty": 1.0,
+          "prominence": 0.4286,
+          "source_reliability": 0.5294
+        },
+        "total": 0.5848,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "lyon",
+      "subject_names": [
+        "lyon"
+      ],
+      "subject_newsroom_count": 3,
+      "summary": "Authorities in Lyon will involve the judiciary after the far-right collective Némésis displayed a xenophobic banner calling for the ‘remigration’ of alleged foreign rapists during the Fête des Lumières; the incident also included slogans critical of the police and prompted the prefect of Rhône to announce legal action for xenophobia."
+    },
+    {
+      "cluster_id": "subject-cuba-bbfcab0b84f1",
+      "coherence": 0.4353517684158933,
+      "consequence": 2,
+      "countries": [
+        "united-kingdom",
+        "united-states"
+      ],
+      "country_count": 2,
+      "editorial_day": "2026-12-05",
+      "headline": "Small plane drops leaflets over Havana calling for free elections in Cuba",
+      "independent_source_count": 4,
+      "members": [
+        {
+          "language": "en",
+          "source": "theguardian.com",
+          "source_country": "united-kingdom",
+          "url": "https://www.theguardian.com/world/2026/dec/05/cuba-freedom-leaflets-havana-canada-pilot"
+        },
+        {
+          "language": "en",
+          "source": "bbc.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "language": "en",
+          "source": "npr.org",
+          "source_country": "united-states",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba"
+        },
+        {
+          "language": "en",
+          "source": "pbs.org",
+          "source_country": "united-states",
+          "url": "https://www.pbs.org/newshour/world/small-plane-drops-leaflets-over-havana-calling-for-free-elections-in-cuba"
+        }
+      ],
+      "mentioned_countries": [
+        "france"
+      ],
+      "origin_country": "united-kingdom",
+      "outbound_source": "npr.org",
+      "outbound_url": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
+      "rank": 2,
+      "reference_newsroom_count": 4,
+      "reference_newsrooms": [
+        "bbc.co.uk",
+        "npr.org",
+        "pbs.org",
+        "theguardian.com"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.4354,
+          "corroboration": 0.5,
+          "editorial_weight": 0.3333,
+          "freshness": 0.7071,
+          "geographic_relevance": 1.0,
+          "impact": 0.6667,
+          "novelty": 1.0,
+          "prominence": 0.5,
+          "source_reliability": 0.6
+        },
+        "total": 0.5788,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "cuba",
+      "subject_names": [
+        "cuba",
+        "habana",
+        "havana"
+      ],
+      "subject_newsroom_count": 11,
+      "summary": "A small aircraft flew over Havana and released leaflets urging free elections in Cuba; Cuban authorities said the flight violated their airspace and summoned the plane’s pilot, whom reports identified as Canadian. The incident drew condemnation from Cuban officials and heightened tensions over unauthorized flights near the capital."
+    },
+    {
+      "cluster_id": "subject-malik-oussekine-a935f3aba998",
+      "coherence": 0.5040514450198574,
+      "consequence": 1,
+      "countries": [
+        "france"
+      ],
+      "country_count": 1,
+      "editorial_day": "2026-12-06",
+      "headline": "Paris names an avenue after Malik Oussekine 40 years after his death",
+      "independent_source_count": 4,
+      "members": [
+        {
+          "language": "fr",
+          "source": "francetvinfo.fr",
+          "source_country": "france",
+          "url": "https://www.franceinfo.fr/france/ile-de-france/paris/a-paris-l-avenue-lamoriciere-figure-de-la-colonisation-de-l-algerie-sera-rebaptisee-malik-oussekine-annonce-la-mairie_8316936.html#xtor=RSS-3-[lestitres]"
+        },
+        {
+          "language": "fr",
+          "source": "france24.com",
+          "source_country": "france",
+          "url": "https://www.france24.com/fr/france/20261206-quarante-ans-apres-mort-malik-oussekine-donne-nom-avenue-parisienne-lamoriciere"
+        },
+        {
+          "language": "fr",
+          "source": "rfi.fr",
+          "source_country": "france",
+          "url": "https://www.rfi.fr/fr/france/20261206-france-40-ans-apr%C3%A8s-la-mort-de-malik-oussekine-paris-rend-hommage-%C3%A0-l-%C3%A9tudiant-victime-du-racisme"
+        },
+        {
+          "language": "fr",
+          "source": "radiofrance.fr",
+          "source_country": "france",
+          "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/une-rue-de-paris-rebaptisee-pour-rendre-hommage-a-malik-oussekine-battu-a-mort-par-des-policiers-en-1986-6372270"
+        }
+      ],
+      "mentioned_countries": [
+        "france"
+      ],
+      "origin_country": "france",
+      "outbound_source": "rfi.fr",
+      "outbound_url": "https://www.rfi.fr/fr/france/20261206-france-40-ans-apr%C3%A8s-la-mort-de-malik-oussekine-paris-rend-hommage-%C3%A0-l-%C3%A9tudiant-victime-du-racisme",
+      "rank": 3,
+      "reference_newsroom_count": 4,
+      "reference_newsrooms": [
+        "france24.com",
+        "francetvinfo.fr",
+        "radiofrance.fr",
+        "rfi.fr"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.5041,
+          "corroboration": 0.3333,
+          "editorial_weight": 0.3333,
+          "freshness": 1.0,
+          "geographic_relevance": 1.0,
+          "impact": 0.3333,
+          "novelty": 1.0,
+          "prominence": 0.5,
+          "source_reliability": 0.6
+        },
+        "total": 0.5322,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "malik oussekine",
+      "subject_names": [
+        "malik oussekine"
+      ],
+      "subject_newsroom_count": 6,
+      "summary": "Paris will rename an avenue to honor Malik Oussekine, the student who was beaten to death by police in 1986; the decision, announced on the 40th anniversary of his death, is presented as a tribute to his memory and a recognition of the circumstances of his killing."
+    },
+    {
+      "cluster_id": "subject-raphael-glucksmann-e893dfc63734",
+      "coherence": null,
+      "consequence": 1,
+      "countries": [
+        "france"
+      ],
+      "country_count": 1,
+      "editorial_day": "2026-12-06",
+      "headline": "Raphaël Glucksmann holds first Paris campaign meeting aiming to show strength",
+      "independent_source_count": 3,
+      "members": [
+        {
+          "language": "fr",
+          "source": "lemonde.fr",
+          "source_country": "france",
+          "url": "https://www.lemonde.fr/politique/live/2026/12/06/en-direct-presidentielle-2027-raphael-glucksmann-ambitionne-de-dynamiser-sa-campagne-lors-d-un-meeting-a-paris-fabien-roussel-tient-un-discours-dans-le-pas-de-calais-suivez-la-campagne_6818550_823448.html"
+        },
+        {
+          "language": "fr",
+          "source": "lefigaro.fr",
+          "source_country": "france",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-marine-le-pen-va-rencontrer-giorgia-meloni-ce-dimanche-a-rome-20261206"
+        },
+        {
+          "language": "fr",
+          "source": "france24.com",
+          "source_country": "france",
+          "url": "https://www.france24.com/fr/france/20261206-pr%C3%A9sidentielle-2027-rapha%C3%ABl-glucksmann-joue-gros-pour-son-premier-meeting-%C3%A0-paris"
+        }
+      ],
+      "mentioned_countries": [
+        "france"
+      ],
+      "origin_country": "france",
+      "outbound_source": "france24.com",
+      "outbound_url": "https://www.france24.com/fr/france/20261206-pr%C3%A9sidentielle-2027-rapha%C3%ABl-glucksmann-joue-gros-pour-son-premier-meeting-%C3%A0-paris",
+      "rank": 4,
+      "reference_newsroom_count": 3,
+      "reference_newsrooms": [
+        "france24.com",
+        "lefigaro.fr",
         "lemonde.fr"
       ],
       "score": {
@@ -52,404 +266,96 @@
           "editorial_weight": 0.2727,
           "freshness": 1.0,
           "geographic_relevance": 1.0,
-          "impact": 1.0,
-          "novelty": 1.0,
-          "prominence": 0.4286,
-          "source_reliability": 0.5294
-        },
-        "total": 0.6581,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "france",
-      "subject_names": [
-        "france",
-        "francia",
-        "kiev",
-        "moscou",
-        "nato",
-        "royaume-uni",
-        "ukraine"
-      ],
-      "subject_newsroom_count": 19,
-      "summary": "France will reduce the number of tourist visas issued to Russian nationals by 50% in 2027 compared with 2025, a measure announced amid the war in Ukraine; the decision is reported as a limit on Russian tourist visas and noted alongside Ukrainian casualties in related coverage."
-    },
-    {
-      "cluster_id": "subject-christine-lagarde-bd81473878e3",
-      "coherence": 0.47256378519581077,
-      "consequence": 1,
-      "countries": [
-        "ei",
-        "france",
-        "germany",
-        "india",
-        "spain",
-        "united-states"
-      ],
-      "country_count": 6,
-      "editorial_day": "2026-12-05",
-      "headline": "Christine Lagarde elected chair of the World Economic Forum in Davos",
-      "independent_source_count": 11,
-      "members": [
-        {
-          "language": "fr",
-          "source": "liberation.fr",
-          "source_country": "france",
-          "url": "https://www.liberation.fr/economie/christine-lagarde-en-passe-detre-elue-a-la-tete-du-forum-economique-mondial-de-davos-20261204_THJY7HKCJZBUDOOG2OHEVFAOOA/"
-        },
-        {
-          "language": "fr",
-          "source": "la-croix.com",
-          "source_country": "france",
-          "url": "https://www.la-croix.com/economie/christine-lagarde-elue-a-la-tete-du-forum-economique-mondial-20261204"
-        },
-        {
-          "language": "fr",
-          "source": "challenges.fr",
-          "source_country": "france",
-          "url": "https://www.challenges.fr/economie/christine-lagarde-devient-presidente-du-forum-economique-de-davos-apres-le-vote-unanime-du-conseil-dadministration_647416"
-        },
-        {
-          "language": "es",
-          "source": "eldiario.es",
-          "source_country": "spain",
-          "url": "https://www.eldiario.es/economia/foro-economico-davos-elige-christine-lagarde-nueva-presidenta_1_13718303.html"
-        },
-        {
-          "language": "de",
-          "source": "tagesschau.de",
-          "source_country": "germany",
-          "url": "https://www.tagesschau.de/ausland/europa/weltwirtschaftsforum-davos-lagarde-100.html"
-        },
-        {
-          "language": "en",
-          "source": "dw.com",
-          "source_country": "germany",
-          "url": "https://www.dw.com/en/christine-lagarde-elected-to-head-wef-in-davos-as-ecb-stint-wraps-up/a-80146521?maca=en-rss-en-world-4025-rdf"
-        },
-        {
-          "language": "en",
-          "source": "prokerala.com",
-          "source_country": "india",
-          "url": "https://www.prokerala.com/news/articles/a1844981.html"
-        },
-        {
-          "language": "en",
-          "source": "mainemirror.com",
-          "source_country": "united-states",
-          "url": "http://www.mainemirror.com/news/279484391/christine-lagarde-elected-chair-of-world-economic-forum"
-        },
-        {
-          "language": "en",
-          "source": "irishsun.com",
-          "source_country": "ei",
-          "url": "http://www.irishsun.com/news/279484391/christine-lagarde-elected-chair-of-world-economic-forum"
-        },
-        {
-          "language": "de",
-          "source": "deutschlandfunk.de",
-          "source_country": "germany",
-          "url": "https://www.deutschlandfunk.de/ezb-chefin-lagarde-uebernimmt-spitze-von-weltwirtschaftsforum-102.html"
-        },
-        {
-          "language": "fr",
-          "source": "lanouvellerepublique.fr",
-          "source_country": "france",
-          "url": "https://www.lanouvellerepublique.fr/a-la-une/christine-lagarde-va-prendre-les-renes-du-forum-economique-mondial-1796409279"
-        }
-      ],
-      "mentioned_countries": [
-        "france"
-      ],
-      "origin_country": "ei",
-      "outbound_source": "tagesschau.de",
-      "outbound_url": "https://www.tagesschau.de/ausland/europa/weltwirtschaftsforum-davos-lagarde-100.html",
-      "rank": 2,
-      "reference_newsroom_count": 6,
-      "reference_newsrooms": [
-        "challenges.fr",
-        "dw.com",
-        "eldiario.es",
-        "la-croix.com",
-        "liberation.fr",
-        "tagesschau.de"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.4726,
-          "corroboration": 0.75,
-          "editorial_weight": 0.4286,
-          "freshness": 1.0,
-          "geographic_relevance": 1.0,
           "impact": 0.3333,
           "novelty": 1.0,
-          "prominence": 0.7333,
-          "source_reliability": 0.7778
-        },
-        "total": 0.6088,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "christine lagarde",
-      "subject_names": [
-        "christine lagarde",
-        "davos",
-        "forum"
-      ],
-      "subject_newsroom_count": 6,
-      "summary": "Christine Lagarde was unanimously chosen by the World Economic Forum board to become its new chair in Davos, succeeding her role at the European Central Bank as she prepares to take the leadership of the Forum."
-    },
-    {
-      "cluster_id": "subject-france-9697a8a3dc2d",
-      "coherence": null,
-      "consequence": 2,
-      "countries": [
-        "spain",
-        "united-kingdom"
-      ],
-      "country_count": 2,
-      "editorial_day": "2026-12-04",
-      "headline": "France returns remains of six Indigenous people from 19th-century human zoos",
-      "independent_source_count": 2,
-      "members": [
-        {
-          "language": "es",
-          "source": "elpais.com",
-          "source_country": "spain",
-          "url": "https://elpais.com/internacional/2026-12-04/francia-devuelve-a-la-guayana-los-restos-de-indigenas-exhibidos-en-zoos-humanos-en-el-siglo-xix.html"
-        },
-        {
-          "language": "en",
-          "source": "theguardian.com",
-          "source_country": "united-kingdom",
-          "url": "https://www.theguardian.com/world/2026/dec/04/france-returns-remains-indigenous-people-human-zoo-paris"
-        }
-      ],
-      "mentioned_countries": [
-        "france"
-      ],
-      "origin_country": "spain",
-      "outbound_source": "elpais.com",
-      "outbound_url": "https://elpais.com/internacional/2026-12-04/francia-devuelve-a-la-guayana-los-restos-de-indigenas-exhibidos-en-zoos-humanos-en-el-siglo-xix.html",
-      "rank": 3,
-      "reference_newsroom_count": 2,
-      "reference_newsrooms": [
-        "elpais.com",
-        "theguardian.com"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.5,
-          "corroboration": 0.5,
-          "editorial_weight": 0.2,
-          "freshness": 0.7071,
-          "geographic_relevance": 1.0,
-          "impact": 0.6667,
-          "novelty": 1.0,
-          "prominence": 0.3333,
-          "source_reliability": 0.4286
-        },
-        "total": 0.5409,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "france",
-      "subject_names": [
-        "france",
-        "francia",
-        "royaume-uni"
-      ],
-      "subject_newsroom_count": 19,
-      "summary": "French authorities have repatriated the remains of six Indigenous people who were taken and displayed in 19th-century human zoos; the return followed research and coordination with representatives from the peoples’ territories and is described by officials and community leaders as an effort to address a painful historical injustice."
-    },
-    {
-      "cluster_id": "subject-noruega-cf9b95d53033",
-      "coherence": null,
-      "consequence": 3,
-      "countries": [
-        "brazil",
-        "spain"
-      ],
-      "country_count": 2,
-      "editorial_day": "2026-12-05",
-      "filled_from": "europe",
-      "headline": "Chair of Nobel Peace Prize committee has been removed amid political controversy",
-      "independent_source_count": 3,
-      "members": [
-        {
-          "language": "es",
-          "source": "elpais.com",
-          "source_country": "spain",
-          "url": "https://elpais.com/internacional/2026-12-05/la-destitucion-del-presidente-del-comite-del-nobel-de-la-paz-desata-un-escandalo-politico-en-noruega.html"
-        },
-        {
-          "language": "es",
-          "source": "lavanguardia.com",
-          "source_country": "spain",
-          "url": "https://www.lavanguardia.com/internacional/20261203/11699764/polemica-noruega-destitucion-presidente-comite-nobel-paz.html"
-        },
-        {
-          "language": "pt",
-          "source": "globo.com",
-          "source_country": "brazil",
-          "url": "https://g1.globo.com/mundo/noticia/2026/12/03/a-surpreendente-e-polemica-destituicao-do-presidente-do-comite-que-concede-o-premio-nobel-da-paz.ghtml"
-        }
-      ],
-      "mentioned_countries": [
-        "no",
-        "bl"
-      ],
-      "origin_country": "brazil",
-      "outbound_source": "globo.com",
-      "outbound_url": "https://g1.globo.com/mundo/noticia/2026/12/03/a-surpreendente-e-polemica-destituicao-do-presidente-do-comite-que-concede-o-premio-nobel-da-paz.ghtml",
-      "rank": 4,
-      "reference_newsroom_count": 3,
-      "reference_newsrooms": [
-        "elpais.com",
-        "globo.com",
-        "lavanguardia.com"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.5,
-          "corroboration": 0.5,
-          "editorial_weight": 0.2727,
-          "freshness": 1.0,
-          "geographic_relevance": 0.5,
-          "impact": 1.0,
-          "novelty": 1.0,
           "prominence": 0.4286,
           "source_reliability": 0.5294
         },
-        "total": 0.6248,
+        "total": 0.5114,
         "weights_version": "2026-08-20.4"
       },
-      "subject_label": "noruega",
+      "subject_label": "raphael glucksmann",
       "subject_names": [
-        "nobel",
-        "noruega",
-        "suecia"
+        "raphael glucksmann"
       ],
-      "subject_newsroom_count": 9,
-      "summary": "Norwegian authorities removed the chair of the Nobel Peace Prize committee, prompting a political scandal in Norway; the decision has sparked public debate and criticism domestically and attracted international attention, with media coverage describing the dismissal as surprising and controversial."
+      "subject_newsroom_count": 6,
+      "summary": "Raphaël Glucksmann staged a major campaign meeting in Paris as part of his bid for the 2027 presidential race, aiming to demonstrate mobilization and give momentum to his campaign; the event was presented as a crucial first test of his ability to draw militants, while other left figures such as Fabien Roussel were campaigning elsewhere in the country."
     },
     {
-      "cluster_id": "subject-vannes-0b6b47460c9c",
-      "coherence": 0.4786796867004328,
-      "consequence": 0,
+      "cluster_id": "subject-david-lisnard-53881e38d290",
+      "coherence": null,
+      "consequence": 1,
       "countries": [
         "france"
       ],
       "country_count": 1,
       "editorial_day": "2026-12-05",
-      "headline": "Banquet of the Canon Français in Vannes proceeds under heavy security amid protests",
-      "independent_source_count": 10,
+      "headline": "Mélenchon attacks David Lisnard and accuses Le Pen of alignment in Le Havre rally",
+      "independent_source_count": 3,
       "members": [
-        {
-          "language": "fr",
-          "source": "lefigaro.fr",
-          "source_country": "france",
-          "url": "https://www.lefigaro.fr/actualite-france/en-direct-banquet-du-canon-francais-a-vannes-ce-samedi-un-important-dispositif-de-securite-deploye-deja-plusieurs-interpellations-20261205"
-        },
         {
           "language": "fr",
           "source": "liberation.fr",
           "source_country": "france",
-          "url": "https://www.liberation.fr/politique/canon-francais-samedi-a-vannes-le-prefet-annonce-un-dispositif-de-securite-extremement-important-20261204_Y3SWEB63JVBDBI3DK4I5762GPY/"
+          "url": "https://www.liberation.fr/politique/elections/presidentielle-au-havre-jean-luc-melenchon-denonce-un-alignement-entre-marine-le-pen-et-david-lisnard-20261205_XAT7BNYGFZBQ3K5JJOEW5AMCC4/"
         },
         {
           "language": "fr",
-          "source": "la-croix.com",
+          "source": "mediapart.fr",
           "source_country": "france",
-          "url": "https://www.la-croix.com/manifestation-et-banquet-du-canon-francais-samedi-sous-tension-a-vannes-20261204"
+          "url": "https://www.mediapart.fr/journal/politique/051226/au-havre-jean-luc-melenchon-veut-installer-le-match-avec-l-ultraliberalisme-de-lisnard-et-le-pen"
         },
         {
           "language": "fr",
-          "source": "francetvinfo.fr",
+          "source": "rfi.fr",
           "source_country": "france",
-          "url": "https://www.franceinfo.fr/societe/le-canon-francais/a-vannes-le-banquet-du-canon-francais-place-sous-haute-securite_8316168.html#xtor=RSS-3-[lestitres]"
-        },
-        {
-          "language": "fr",
-          "source": "francetvinfo.fr",
-          "source_country": "france",
-          "url": "https://www.franceinfo.fr/societe/le-canon-francais/deux-personnes-interpellees-en-amont-d-un-nouveau-banquet-du-canon-francais-a-vannes-annonce-le-prefet-du-morbihan_8315973.html#xtor=RSS-3-[lestitres]"
-        },
-        {
-          "language": "fr",
-          "source": "france24.com",
-          "source_country": "france",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261205-manifestation-et-banquet-du-canon-fran%C3%A7ais-vannes-sous-haute-s%C3%A9curit%C3%A9"
-        },
-        {
-          "language": "fr",
-          "source": "lalsace.fr",
-          "source_country": "france",
-          "url": "https://www.lalsace.fr/societe/2026/12/05/banquet-du-canon-francais-a-vannes-un-samedi-sous-tension-et-un-avant-gout-de-la-presidentielle"
-        },
-        {
-          "language": "fr",
-          "source": "leprogres.fr",
-          "source_country": "france",
-          "url": "https://www.leprogres.fr/societe/2026/12/05/banquet-du-canon-francais-a-vannes-un-samedi-sous-tension-et-un-avant-gout-de-la-presidentielle"
-        },
-        {
-          "language": "fr",
-          "source": "bienpublic.com",
-          "source_country": "france",
-          "url": "https://www.bienpublic.com/societe/2026/12/05/banquet-du-canon-francais-a-vannes-un-samedi-sous-tension-et-un-avant-gout-de-la-presidentielle"
-        },
-        {
-          "language": "fr",
-          "source": "bfmtv.com",
-          "source_country": "france",
-          "url": "https://rmc.bfmtv.com/actualites/societe/c-est-anxiogene-les-commercants-de-vannes-redoutent-d-etre-pris-pour-cible-en-marge-du-banquet-du-canon-francais_AV-202612050123.html"
-        },
-        {
-          "language": "fr",
-          "source": "republicain-lorrain.fr",
-          "source_country": "france",
-          "url": "https://www.republicain-lorrain.fr/societe/2026/12/05/banquet-du-canon-francais-a-vannes-un-samedi-sous-tension-et-un-avant-gout-de-la-presidentielle"
+          "url": "https://www.rfi.fr/fr/france/20261205-pr%C3%A9sidentielle-en-france-en-meeting-au-havre-jean-luc-m%C3%A9lenchon-s-attaque-aux-pol%C3%A9miques-et-%C3%A0-david-lisnard"
         }
       ],
       "mentioned_countries": [
         "france"
       ],
       "origin_country": "france",
-      "outbound_source": "bfmtv.com",
-      "outbound_url": "https://rmc.bfmtv.com/actualites/societe/c-est-anxiogene-les-commercants-de-vannes-redoutent-d-etre-pris-pour-cible-en-marge-du-banquet-du-canon-francais_AV-202612050123.html",
+      "outbound_source": "liberation.fr",
+      "outbound_url": "https://www.liberation.fr/politique/elections/presidentielle-au-havre-jean-luc-melenchon-denonce-un-alignement-entre-marine-le-pen-et-david-lisnard-20261205_XAT7BNYGFZBQ3K5JJOEW5AMCC4/",
       "rank": 5,
-      "reference_newsroom_count": 5,
+      "reference_newsroom_count": 3,
       "reference_newsrooms": [
-        "france24.com",
-        "francetvinfo.fr",
-        "la-croix.com",
-        "lefigaro.fr",
-        "liberation.fr"
+        "liberation.fr",
+        "mediapart.fr",
+        "rfi.fr"
       ],
       "score": {
         "components": {
-          "coherence": 0.4787,
+          "coherence": 0.5,
           "corroboration": 0.3333,
-          "editorial_weight": 0.3846,
-          "freshness": 1.0,
+          "editorial_weight": 0.2727,
+          "freshness": 0.7071,
           "geographic_relevance": 1.0,
-          "impact": 0.0,
+          "impact": 0.3333,
           "novelty": 1.0,
-          "prominence": 0.7143,
-          "source_reliability": 0.7778
+          "prominence": 0.4286,
+          "source_reliability": 0.5294
         },
-        "total": 0.4834,
+        "total": 0.4763,
         "weights_version": "2026-08-20.4"
       },
-      "subject_label": "vannes",
+      "subject_label": "david lisnard",
       "subject_names": [
-        "vannes"
+        "david lisnard",
+        "havre",
+        "jean-luc melenchon",
+        "lisnard",
+        "marine",
+        "pen"
       ],
-      "subject_newsroom_count": 5,
-      "summary": "A large annual gathering of the Canon Français took place in Vannes under heightened security after nearby demonstrations and some arrests. Local authorities deployed police, including water cannon and CRS units, to manage tensions; organizers and attendees said they wanted to celebrate, while merchants and officials expressed concern about public order and safety in the city."
+      "subject_newsroom_count": 7,
+      "summary": "At a rally in Le Havre, Jean‑Luc Mélenchon criticized David Lisnard and accused Marine Le Pen of aligning with Lisnard’s positions, framing his remarks as part of a broader confrontation with what he described as ultraliberal politics and responding to recent controversies."
     }
   ],
-  "discarded_ingested": 29,
+  "discarded_ingested": 28,
   "discarded_kept": 5,
-  "generated_at": "2026-12-05T14:37:21.534346+00:00",
+  "generated_at": "2026-12-06T14:36:56.497449+00:00",
   "language": "en",
   "period": "day",
   "schema_version": 2,

@@ -1,182 +1,64 @@
 {
   "clusters": [
     {
-      "cluster_id": "subject-lyon-3362e35faeeb",
-      "coherence": null,
-      "consequence": 2,
-      "countries": [
-        "france"
-      ],
-      "country_count": 1,
-      "editorial_day": "2026-12-06",
-      "headline": "Prefect in Lyon refers extremist group’s xenophobic banner to justice",
-      "independent_source_count": 3,
-      "members": [
-        {
-          "language": "fr",
-          "source": "lemonde.fr",
-          "source_country": "france",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/06/a-lyon-le-prefet-annonce-saisir-la-justice-pour-une-banderole-xenophobe-appelant-a-remigrer-les-violeurs-etrangers-en-pleine-fete-des-lumieres_6818817_3224.html"
-        },
-        {
-          "language": "fr",
-          "source": "liberation.fr",
-          "source_country": "france",
-          "url": "https://www.liberation.fr/societe/police-justice/a-lyon-la-justice-saisie-pour-une-banderole-xenophobe-de-nemesis-et-des-slogans-contre-la-police-20261206_3KUCDKWWHRHXRNYT76QSOAIGOA/"
-        },
-        {
-          "language": "fr",
-          "source": "francetvinfo.fr",
-          "source_country": "france",
-          "url": "https://www.franceinfo.fr/societe/racisme/a-lyon-le-prefet-saisit-la-justice-pour-une-banderole-xenophobe-deployee-par-le-collectif-d-extreme-droite-nemesis_8316921.html#xtor=RSS-3-[lestitres]"
-        }
-      ],
-      "mentioned_countries": [
-        "france"
-      ],
-      "origin_country": "france",
-      "outbound_source": "francetvinfo.fr",
-      "outbound_url": "https://www.franceinfo.fr/societe/racisme/a-lyon-le-prefet-saisit-la-justice-pour-une-banderole-xenophobe-deployee-par-le-collectif-d-extreme-droite-nemesis_8316921.html#xtor=RSS-3-[lestitres]",
-      "rank": 1,
-      "reference_newsroom_count": 3,
-      "reference_newsrooms": [
-        "francetvinfo.fr",
-        "lemonde.fr",
-        "liberation.fr"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.5,
-          "corroboration": 0.3333,
-          "editorial_weight": 0.2727,
-          "freshness": 1.0,
-          "geographic_relevance": 1.0,
-          "impact": 0.6667,
-          "novelty": 1.0,
-          "prominence": 0.4286,
-          "source_reliability": 0.5294
-        },
-        "total": 0.5848,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "lyon",
-      "subject_names": [
-        "lyon"
-      ],
-      "subject_newsroom_count": 3,
-      "summary": "Authorities in Lyon will involve the judiciary after the far-right collective Némésis displayed a xenophobic banner calling for the ‘remigration’ of alleged foreign rapists during the Fête des Lumières; the incident also included slogans critical of the police and prompted the prefect of Rhône to announce legal action for xenophobia."
-    },
-    {
-      "cluster_id": "subject-cuba-bbfcab0b84f1",
-      "coherence": 0.4353517684158933,
-      "consequence": 2,
-      "countries": [
-        "united-kingdom",
-        "united-states"
-      ],
-      "country_count": 2,
-      "editorial_day": "2026-12-05",
-      "headline": "Small plane drops leaflets over Havana calling for free elections in Cuba",
-      "independent_source_count": 4,
-      "members": [
-        {
-          "language": "en",
-          "source": "theguardian.com",
-          "source_country": "united-kingdom",
-          "url": "https://www.theguardian.com/world/2026/dec/05/cuba-freedom-leaflets-havana-canada-pilot"
-        },
-        {
-          "language": "en",
-          "source": "bbc.co.uk",
-          "source_country": "united-kingdom",
-          "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "language": "en",
-          "source": "npr.org",
-          "source_country": "united-states",
-          "url": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba"
-        },
-        {
-          "language": "en",
-          "source": "pbs.org",
-          "source_country": "united-states",
-          "url": "https://www.pbs.org/newshour/world/small-plane-drops-leaflets-over-havana-calling-for-free-elections-in-cuba"
-        }
-      ],
-      "mentioned_countries": [
-        "france"
-      ],
-      "origin_country": "united-kingdom",
-      "outbound_source": "npr.org",
-      "outbound_url": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
-      "rank": 2,
-      "reference_newsroom_count": 4,
-      "reference_newsrooms": [
-        "bbc.co.uk",
-        "npr.org",
-        "pbs.org",
-        "theguardian.com"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.4354,
-          "corroboration": 0.5,
-          "editorial_weight": 0.3333,
-          "freshness": 0.7071,
-          "geographic_relevance": 1.0,
-          "impact": 0.6667,
-          "novelty": 1.0,
-          "prominence": 0.5,
-          "source_reliability": 0.6
-        },
-        "total": 0.5788,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "cuba",
-      "subject_names": [
-        "cuba",
-        "habana",
-        "havana"
-      ],
-      "subject_newsroom_count": 11,
-      "summary": "A small aircraft flew over Havana and released leaflets urging free elections in Cuba; Cuban authorities said the flight violated their airspace and summoned the plane’s pilot, whom reports identified as Canadian. The incident drew condemnation from Cuban officials and heightened tensions over unauthorized flights near the capital."
-    },
-    {
-      "cluster_id": "subject-malik-oussekine-a935f3aba998",
-      "coherence": 0.5040514450198574,
+      "cluster_id": "subject-vincent-bollore-79e244d15fb5",
+      "coherence": 0.4385981882259772,
       "consequence": 1,
       "countries": [
         "france"
       ],
       "country_count": 1,
-      "editorial_day": "2026-12-06",
-      "headline": "Paris names an avenue after Malik Oussekine 40 years after his death",
-      "independent_source_count": 4,
+      "editorial_day": "2026-12-07",
+      "headline": "Vincent Bolloré slapped on arrival at Paris court for corruption trial",
+      "independent_source_count": 7,
       "members": [
+        {
+          "language": "fr",
+          "source": "lemonde.fr",
+          "source_country": "france",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/07/vincent-bollore-gifle-juste-avant-son-proces-pour-corruption-presumee-du-president-du-togo_6819115_3224.html"
+        },
+        {
+          "language": "fr",
+          "source": "lefigaro.fr",
+          "source_country": "france",
+          "url": "https://www.lefigaro.fr/actualite-france/affaire-des-ports-africains-vincent-bollore-gifle-dans-l-enceinte-du-palais-de-justice-de-paris-20261207"
+        },
+        {
+          "language": "fr",
+          "source": "liberation.fr",
+          "source_country": "france",
+          "url": "https://www.liberation.fr/societe/police-justice/vincent-bollore-se-fait-gifler-a-son-arrivee-au-tribunal-de-paris-juste-pour-son-proces-20261207_HINZNYJMTRFODJWE2BNUVMHFCQ/"
+        },
+        {
+          "language": "fr",
+          "source": "la-croix.com",
+          "source_country": "france",
+          "url": "https://www.la-croix.com/societe/proces-de-vincent-bollore-l-homme-daffaires-devant-la-justice-a-paris-pour-corruption-en-afrique-20261206"
+        },
         {
           "language": "fr",
           "source": "francetvinfo.fr",
           "source_country": "france",
-          "url": "https://www.franceinfo.fr/france/ile-de-france/paris/a-paris-l-avenue-lamoriciere-figure-de-la-colonisation-de-l-algerie-sera-rebaptisee-malik-oussekine-annonce-la-mairie_8316936.html#xtor=RSS-3-[lestitres]"
+          "url": "https://www.franceinfo.fr/economie/vincent-bollore/vous-avez-vole-michel-rocard-le-milliardaire-vincent-bollore-gifle-a-son-arrivee-au-tribunal-de-paris-pour-son-proces-pour-corruption-au-togo_8318328.html#xtor=RSS-3-[lestitres]"
+        },
+        {
+          "language": "fr",
+          "source": "francetvinfo.fr",
+          "source_country": "france",
+          "url": "https://www.franceinfo.fr/economie/vincent-bollore/vincent-bollore-au-tribunal-pour-corruption_8318142.html#xtor=RSS-3-%5Bmonde%5D"
         },
         {
           "language": "fr",
           "source": "france24.com",
           "source_country": "france",
-          "url": "https://www.france24.com/fr/france/20261206-quarante-ans-apres-mort-malik-oussekine-donne-nom-avenue-parisienne-lamoriciere"
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261207-vincent-bollor%C3%A9-jug%C3%A9-pour-corruption-son-proc%C3%A8s-perturb%C3%A9-par-une-gifle"
         },
         {
           "language": "fr",
           "source": "rfi.fr",
           "source_country": "france",
-          "url": "https://www.rfi.fr/fr/france/20261206-france-40-ans-apr%C3%A8s-la-mort-de-malik-oussekine-paris-rend-hommage-%C3%A0-l-%C3%A9tudiant-victime-du-racisme"
-        },
-        {
-          "language": "fr",
-          "source": "radiofrance.fr",
-          "source_country": "france",
-          "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/une-rue-de-paris-rebaptisee-pour-rendre-hommage-a-malik-oussekine-battu-a-mort-par-des-policiers-en-1986-6372270"
+          "url": "https://www.rfi.fr/fr/france/20261207-vincent-bollor%C3%A9-comparait-devant-la-justice-fran%C3%A7aise-pour-des-soup%C3%A7ons-de-corruption-au-togo"
         }
       ],
       "mentioned_countries": [
@@ -184,132 +66,102 @@
       ],
       "origin_country": "france",
       "outbound_source": "rfi.fr",
-      "outbound_url": "https://www.rfi.fr/fr/france/20261206-france-40-ans-apr%C3%A8s-la-mort-de-malik-oussekine-paris-rend-hommage-%C3%A0-l-%C3%A9tudiant-victime-du-racisme",
-      "rank": 3,
-      "reference_newsroom_count": 4,
+      "outbound_url": "https://www.rfi.fr/fr/france/20261207-vincent-bollor%C3%A9-comparait-devant-la-justice-fran%C3%A7aise-pour-des-soup%C3%A7ons-de-corruption-au-togo",
+      "rank": 1,
+      "reference_newsroom_count": 7,
       "reference_newsrooms": [
         "france24.com",
         "francetvinfo.fr",
-        "radiofrance.fr",
+        "la-croix.com",
+        "lefigaro.fr",
+        "lemonde.fr",
+        "liberation.fr",
         "rfi.fr"
       ],
       "score": {
         "components": {
-          "coherence": 0.5041,
+          "coherence": 0.4386,
           "corroboration": 0.3333,
-          "editorial_weight": 0.3333,
+          "editorial_weight": 0.4667,
           "freshness": 1.0,
           "geographic_relevance": 1.0,
           "impact": 0.3333,
           "novelty": 1.0,
-          "prominence": 0.5,
-          "source_reliability": 0.6
+          "prominence": 0.6364,
+          "source_reliability": 0.75
         },
-        "total": 0.5322,
+        "total": 0.5679,
         "weights_version": "2026-08-20.4"
       },
-      "subject_label": "malik oussekine",
+      "subject_label": "vincent bollore",
       "subject_names": [
-        "malik oussekine"
+        "france",
+        "paris",
+        "togo",
+        "vincent bollore"
       ],
-      "subject_newsroom_count": 6,
-      "summary": "Paris will rename an avenue to honor Malik Oussekine, the student who was beaten to death by police in 1986; the decision, announced on the 40th anniversary of his death, is presented as a tribute to his memory and a recognition of the circumstances of his killing."
+      "subject_newsroom_count": 11,
+      "summary": "French billionaire Vincent Bolloré appeared in a Paris courtroom facing accusations of corruption linked to port contracts in Africa, and was slapped by a person as he arrived for the trial; the assailant reportedly shouted at him and an investigation into the incident was opened."
     },
     {
-      "cluster_id": "subject-raphael-glucksmann-e893dfc63734",
-      "coherence": null,
+      "cluster_id": "subject-francis-heaulme-2e5f84065e6b",
+      "coherence": 0.5163731266409621,
       "consequence": 1,
       "countries": [
         "france"
       ],
       "country_count": 1,
-      "editorial_day": "2026-12-06",
-      "headline": "Raphaël Glucksmann holds first Paris campaign meeting aiming to show strength",
-      "independent_source_count": 3,
-      "members": [
-        {
-          "language": "fr",
-          "source": "lemonde.fr",
-          "source_country": "france",
-          "url": "https://www.lemonde.fr/politique/live/2026/12/06/en-direct-presidentielle-2027-raphael-glucksmann-ambitionne-de-dynamiser-sa-campagne-lors-d-un-meeting-a-paris-fabien-roussel-tient-un-discours-dans-le-pas-de-calais-suivez-la-campagne_6818550_823448.html"
-        },
-        {
-          "language": "fr",
-          "source": "lefigaro.fr",
-          "source_country": "france",
-          "url": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-marine-le-pen-va-rencontrer-giorgia-meloni-ce-dimanche-a-rome-20261206"
-        },
-        {
-          "language": "fr",
-          "source": "france24.com",
-          "source_country": "france",
-          "url": "https://www.france24.com/fr/france/20261206-pr%C3%A9sidentielle-2027-rapha%C3%ABl-glucksmann-joue-gros-pour-son-premier-meeting-%C3%A0-paris"
-        }
-      ],
-      "mentioned_countries": [
-        "france"
-      ],
-      "origin_country": "france",
-      "outbound_source": "france24.com",
-      "outbound_url": "https://www.france24.com/fr/france/20261206-pr%C3%A9sidentielle-2027-rapha%C3%ABl-glucksmann-joue-gros-pour-son-premier-meeting-%C3%A0-paris",
-      "rank": 4,
-      "reference_newsroom_count": 3,
-      "reference_newsrooms": [
-        "france24.com",
-        "lefigaro.fr",
-        "lemonde.fr"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.5,
-          "corroboration": 0.3333,
-          "editorial_weight": 0.2727,
-          "freshness": 1.0,
-          "geographic_relevance": 1.0,
-          "impact": 0.3333,
-          "novelty": 1.0,
-          "prominence": 0.4286,
-          "source_reliability": 0.5294
-        },
-        "total": 0.5114,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "raphael glucksmann",
-      "subject_names": [
-        "raphael glucksmann"
-      ],
-      "subject_newsroom_count": 6,
-      "summary": "Raphaël Glucksmann staged a major campaign meeting in Paris as part of his bid for the 2027 presidential race, aiming to demonstrate mobilization and give momentum to his campaign; the event was presented as a crucial first test of his ability to draw militants, while other left figures such as Fabien Roussel were campaigning elsewhere in the country."
-    },
-    {
-      "cluster_id": "subject-david-lisnard-53881e38d290",
-      "coherence": null,
-      "consequence": 1,
-      "countries": [
-        "france"
-      ],
-      "country_count": 1,
-      "editorial_day": "2026-12-05",
-      "headline": "Mélenchon attacks David Lisnard and accuses Le Pen of alignment in Le Havre rally",
-      "independent_source_count": 3,
+      "editorial_day": "2026-12-07",
+      "headline": "Serial killer Francis Heaulme dies in prison at age 67",
+      "independent_source_count": 6,
       "members": [
         {
           "language": "fr",
           "source": "liberation.fr",
           "source_country": "france",
-          "url": "https://www.liberation.fr/politique/elections/presidentielle-au-havre-jean-luc-melenchon-denonce-un-alignement-entre-marine-le-pen-et-david-lisnard-20261205_XAT7BNYGFZBQ3K5JJOEW5AMCC4/"
+          "url": "https://www.liberation.fr/societe/police-justice/ma-cliente-perd-un-combat-pour-la-verite-francis-heaulme-meurt-avant-son-ultime-proces-20261207_HU5EMSRGJJCZ3AGZ3RUAHASOMA/"
         },
         {
           "language": "fr",
-          "source": "mediapart.fr",
+          "source": "liberation.fr",
           "source_country": "france",
-          "url": "https://www.mediapart.fr/journal/politique/051226/au-havre-jean-luc-melenchon-veut-installer-le-match-avec-l-ultraliberalisme-de-lisnard-et-le-pen"
+          "url": "https://www.liberation.fr/societe/police-justice/le-tueur-en-serie-francis-heaulme-est-mort-en-prison-selon-plusieurs-medias-20261207_DNLLP7YGCBAHPNAJ7YAKNF6MUM/"
+        },
+        {
+          "language": "fr",
+          "source": "la-croix.com",
+          "source_country": "france",
+          "url": "https://www.la-croix.com/societe/mort-de-francis-heaulme-retour-sur-le-periple-meurtrier-d-un-des-pires-tueurs-en-serie-francais-20261207"
         },
         {
           "language": "fr",
           "source": "rfi.fr",
           "source_country": "france",
-          "url": "https://www.rfi.fr/fr/france/20261205-pr%C3%A9sidentielle-en-france-en-meeting-au-havre-jean-luc-m%C3%A9lenchon-s-attaque-aux-pol%C3%A9miques-et-%C3%A0-david-lisnard"
+          "url": "https://www.rfi.fr/fr/france/20261207-france-le-tueur-en-s%C3%A9rie-francis-heaulme-est-mort-en-prison-%C3%A0-67-ans"
+        },
+        {
+          "language": "fr",
+          "source": "rtl.fr",
+          "source_country": "france",
+          "url": "https://www.rtl.fr/actu/justice-faits-divers/le-tueur-en-serie-francis-heaulme-est-mort-en-prison-a-l-age-de-67-ans-7900704433"
+        },
+        {
+          "language": "fr",
+          "source": "20minutes.fr",
+          "source_country": "france",
+          "url": "https://www.20minutes.fr/faits_divers/4268340-20261207-tueur-serie-francis-heaulme-decede-prison-age-67-ans"
+        },
+        {
+          "language": "fr",
+          "source": "radiofrance.fr",
+          "source_country": "france",
+          "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/le-tueur-en-serie-francis-heaulme-est-mort-en-detention-a-l-age-de-67-ans-3961712"
+        },
+        {
+          "language": "fr",
+          "source": "radiofrance.fr",
+          "source_country": "france",
+          "url": "https://www.radiofrance.fr/franceinter/podcasts/affaires-sensibles/affaires-sensibles-du-mercredi-24-mai-2023-5350743"
         }
       ],
       "mentioned_countries": [
@@ -317,45 +169,339 @@
       ],
       "origin_country": "france",
       "outbound_source": "liberation.fr",
-      "outbound_url": "https://www.liberation.fr/politique/elections/presidentielle-au-havre-jean-luc-melenchon-denonce-un-alignement-entre-marine-le-pen-et-david-lisnard-20261205_XAT7BNYGFZBQ3K5JJOEW5AMCC4/",
-      "rank": 5,
-      "reference_newsroom_count": 3,
+      "outbound_url": "https://www.liberation.fr/societe/police-justice/le-tueur-en-serie-francis-heaulme-est-mort-en-prison-selon-plusieurs-medias-20261207_DNLLP7YGCBAHPNAJ7YAKNF6MUM/",
+      "rank": 2,
+      "reference_newsroom_count": 4,
       "reference_newsrooms": [
+        "la-croix.com",
         "liberation.fr",
-        "mediapart.fr",
+        "radiofrance.fr",
         "rfi.fr"
       ],
       "score": {
         "components": {
-          "coherence": 0.5,
+          "coherence": 0.5164,
           "corroboration": 0.3333,
-          "editorial_weight": 0.2727,
-          "freshness": 0.7071,
+          "editorial_weight": 0.3333,
+          "freshness": 1.0,
           "geographic_relevance": 1.0,
           "impact": 0.3333,
           "novelty": 1.0,
-          "prominence": 0.4286,
-          "source_reliability": 0.5294
+          "prominence": 0.6,
+          "source_reliability": 0.7333
         },
-        "total": 0.4763,
+        "total": 0.5433,
         "weights_version": "2026-08-20.4"
       },
-      "subject_label": "david lisnard",
+      "subject_label": "francis heaulme",
       "subject_names": [
-        "david lisnard",
-        "havre",
-        "jean-luc melenchon",
-        "lisnard",
-        "marine",
-        "pen"
+        "francis heaulme"
       ],
-      "subject_newsroom_count": 7,
-      "summary": "At a rally in Le Havre, Jean‑Luc Mélenchon criticized David Lisnard and accused Marine Le Pen of aligning with Lisnard’s positions, framing his remarks as part of a broader confrontation with what he described as ultraliberal politics and responding to recent controversies."
+      "subject_newsroom_count": 5,
+      "summary": "Francis Heaulme, a convicted French serial killer often nicknamed the \"routard du crime,\" has died in detention at the age of 67. Heaulme was facing further legal proceedings and had a long history of murder convictions; his death occurred before any final appeal or trial could conclude."
+    },
+    {
+      "cluster_id": "subject-afd-84b28ff34e2c",
+      "coherence": 0.8143108243422874,
+      "consequence": 3,
+      "countries": [
+        "united-kingdom",
+        "united-states"
+      ],
+      "country_count": 2,
+      "editorial_day": "2026-12-07",
+      "filled_from": "europe",
+      "headline": "Germany’s far‑right AfD set to enter government in a German state",
+      "independent_source_count": 7,
+      "members": [
+        {
+          "language": "en",
+          "source": "theguardian.com",
+          "source_country": "united-kingdom",
+          "url": "https://www.theguardian.com/world/2026/dec/07/far-right-afd-germany-saxony-anhalt-state-premier-vote"
+        },
+        {
+          "language": "en",
+          "source": "npr.org",
+          "source_country": "united-states",
+          "url": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund"
+        },
+        {
+          "language": "en",
+          "source": "wdiy.org",
+          "source_country": "united-states",
+          "url": "https://www.wdiy.org/npr-news/2026-12-07/as-germanys-far-right-afd-prepares-to-govern-its-first-state-resistance-is-growing"
+        },
+        {
+          "language": "en",
+          "source": "wmra.org",
+          "source_country": "united-states",
+          "url": "https://www.wmra.org/2026-12-07/as-germanys-far-right-afd-prepares-to-govern-its-first-state-resistance-is-growing"
+        },
+        {
+          "language": "en",
+          "source": "kvpr.org",
+          "source_country": "united-states",
+          "url": "https://www.kvpr.org/npr-news/2026-12-07/as-germanys-far-right-afd-prepares-to-govern-its-first-state-resistance-is-growing"
+        },
+        {
+          "language": "en",
+          "source": "wrvo.org",
+          "source_country": "united-states",
+          "url": "https://www.wrvo.org/2026-12-07/as-germanys-far-right-afd-prepares-to-govern-its-first-state-resistance-is-growing"
+        },
+        {
+          "language": "en",
+          "source": "krcu.org",
+          "source_country": "united-states",
+          "url": "https://www.krcu.org/2026-12-07/as-germanys-far-right-afd-prepares-to-govern-its-first-state-resistance-is-growing"
+        }
+      ],
+      "mentioned_countries": [
+        "germany"
+      ],
+      "origin_country": "united-kingdom",
+      "outbound_source": "npr.org",
+      "outbound_url": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund",
+      "rank": 3,
+      "reference_newsroom_count": 2,
+      "reference_newsrooms": [
+        "npr.org",
+        "theguardian.com"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.8143,
+          "corroboration": 0.5,
+          "editorial_weight": 0.2,
+          "freshness": 1.0,
+          "geographic_relevance": 0.5,
+          "impact": 1.0,
+          "novelty": 1.0,
+          "prominence": 0.6364,
+          "source_reliability": 0.6667
+        },
+        "total": 0.6581,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "afd",
+      "subject_names": [
+        "afd"
+      ],
+      "subject_newsroom_count": 5,
+      "summary": "Germany’s Alternative for Germany (AfD) party is poised to enter government in a German state after a vote for the state premier, marking the party’s first time in regional power; the prospect has prompted protests and political resistance from opponents concerned about AfD’s policies and influence."
+    },
+    {
+      "cluster_id": "subject-vox-6956c6a94c06",
+      "coherence": 0.4701108533497613,
+      "consequence": 3,
+      "countries": [
+        "spain"
+      ],
+      "country_count": 1,
+      "editorial_day": "2026-12-07",
+      "filled_from": "europe",
+      "headline": "PP and Vox to challenge Melilla result and push congressional probe into electoral guarantees",
+      "independent_source_count": 6,
+      "members": [
+        {
+          "language": "es",
+          "source": "elpais.com",
+          "source_country": "spain",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-12-07/el-pp-y-vox-ponen-en-cuestion-el-sistema-electoral-tras-su-victoria-del-29-n-y-pactan-una-comision-de-investigacion-en-el-congreso.html"
+        },
+        {
+          "language": "es",
+          "source": "abc.es",
+          "source_country": "spain",
+          "url": "https://www.abc.es/espana/pp-vox-impugnaran-ante-jec-resultado-melilla-20261207102735-nt.html"
+        },
+        {
+          "language": "es",
+          "source": "eldiario.es",
+          "source_country": "spain",
+          "url": "https://www.eldiario.es/politica/pp-vox-impugnaran-jec-elecciones-melilla-gano-psoe_1_13720728.html"
+        },
+        {
+          "language": "es",
+          "source": "elmundo.es",
+          "source_country": "spain",
+          "url": "https://www.elmundo.es/espana/2026/12/07/6b167b6de4d4d895318b457b.html"
+        },
+        {
+          "language": "es",
+          "source": "elespanol.com",
+          "source_country": "spain",
+          "url": "https://www.elespanol.com/espana/politica/20261207/pp-vox-recurriran-resultado-melilla-crearan-comision-investigacion-solidez-sistema-electoral/1003744486128_0.html"
+        },
+        {
+          "language": "es",
+          "source": "europapress.es",
+          "source_country": "spain",
+          "url": "https://www.europapress.es/nacional/noticia-pp-vox-impulsaran-comision-investigacion-congreso-garantias-sistema-electoral-20261207101855.html"
+        }
+      ],
+      "mentioned_countries": [
+        "spain"
+      ],
+      "origin_country": "spain",
+      "outbound_source": "europapress.es",
+      "outbound_url": "https://www.europapress.es/nacional/noticia-pp-vox-impulsaran-comision-investigacion-congreso-garantias-sistema-electoral-20261207101855.html",
+      "rank": 4,
+      "reference_newsroom_count": 6,
+      "reference_newsrooms": [
+        "abc.es",
+        "eldiario.es",
+        "elespanol.com",
+        "elmundo.es",
+        "elpais.com",
+        "europapress.es"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.4701,
+          "corroboration": 0.3333,
+          "editorial_weight": 0.4286,
+          "freshness": 1.0,
+          "geographic_relevance": 0.5,
+          "impact": 1.0,
+          "novelty": 1.0,
+          "prominence": 0.6,
+          "source_reliability": 0.6923
+        },
+        "total": 0.6552,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "vox",
+      "subject_names": [
+        "congreso",
+        "melilla",
+        "moreno",
+        "vox"
+      ],
+      "subject_newsroom_count": 14,
+      "summary": "Spain’s conservative PP and far-right Vox have agreed to contest the election outcome in Melilla and to create a parliamentary commission of inquiry to examine alleged irregularities and the guarantees of the electoral system; both parties say they will impugn the Melilla result and press for the Congress investigation."
+    },
+    {
+      "cluster_id": "subject-notre-dame-5ea772b2e266",
+      "coherence": 0.4625140865985693,
+      "consequence": 0,
+      "countries": [
+        "france",
+        "united-kingdom"
+      ],
+      "country_count": 2,
+      "editorial_day": "2026-12-07",
+      "headline": "President Macron unveils six new stained-glass windows at Notre-Dame",
+      "independent_source_count": 7,
+      "members": [
+        {
+          "language": "fr",
+          "source": "lemonde.fr",
+          "source_country": "france",
+          "url": "https://www.lemonde.fr/incendie-de-notre-dame/article/2026/12/07/notre-dame-de-paris-emmanuel-macron-inaugure-les-nouveaux-vitraux-de-la-cathedrale-voulus-par-l-eglise-mais-critiques-par-les-defenseurs-du-patrimoine_6819077_5450561.html"
+        },
+        {
+          "language": "fr",
+          "source": "la-croix.com",
+          "source_country": "france",
+          "url": "https://www.la-croix.com/culture/notre-dame-de-paris-decouvrez-les-nouveaux-vitraux-de-la-cathedrale-20261207"
+        },
+        {
+          "language": "fr",
+          "source": "la-croix.com",
+          "source_country": "france",
+          "url": "https://www.la-croix.com/culture/notre-dame-de-paris-les-nouveaux-vitraux-rejoignent-enfin-leur-ecrin-20261206"
+        },
+        {
+          "language": "fr",
+          "source": "francetvinfo.fr",
+          "source_country": "france",
+          "url": "https://www.franceinfo.fr/culture/patrimoine/emmanuel-macron-inaugure-les-nouveaux-vitraux-de-notre-dame-de-paris_8318517.html#xtor=RSS-3-[lestitres]"
+        },
+        {
+          "language": "fr",
+          "source": "francetvinfo.fr",
+          "source_country": "france",
+          "url": "https://www.franceinfo.fr/culture/patrimoine/incendie-de-notre-dame-de-paris/reouverture/emmanuel-macron-a-inaugure-les-six-vitraux-controverses-de-la-cathedrale-notre-dame_8318094.html#xtor=RSS-3-[lestitres]"
+        },
+        {
+          "language": "fr",
+          "source": "francetvinfo.fr",
+          "source_country": "france",
+          "url": "https://www.franceinfo.fr/replay-jt/france-2/8-heures/les-nouveaux-vitraux-de-notre-dame-de-paris-inaugures-en-presence-d-emmanuel-macron_8318121.html#xtor=RSS-3-[lestitres]"
+        },
+        {
+          "language": "fr",
+          "source": "france24.com",
+          "source_country": "france",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261207-notre-dame-six-vitraux-controvers%C3%A9s-d%C3%A9voil%C3%A9s-en-pr%C3%A9sence-de-macron"
+        },
+        {
+          "language": "fr",
+          "source": "rfi.fr",
+          "source_country": "france",
+          "url": "https://www.rfi.fr/fr/france/20261207-france-les-six-nouveaux-vitraux-controvers%C3%A9s-de-notre-dame-de-paris-d%C3%A9voil%C3%A9s-ce-lundi"
+        },
+        {
+          "language": "en",
+          "source": "bbc.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.bbc.co.uk/news/articles/cmd71jr7p5qzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "language": "fr",
+          "source": "20minutes.fr",
+          "source_country": "france",
+          "url": "https://www.20minutes.fr/societe/4268337-20261207-dame-paris-emmanuel-macron-va-devoiler-lundi-six-vitraux-contemporains-loin-faire-unanimite"
+        }
+      ],
+      "mentioned_countries": [
+        "france"
+      ],
+      "origin_country": "france",
+      "outbound_source": "la-croix.com",
+      "outbound_url": "https://www.la-croix.com/culture/notre-dame-de-paris-les-nouveaux-vitraux-rejoignent-enfin-leur-ecrin-20261206",
+      "rank": 5,
+      "reference_newsroom_count": 6,
+      "reference_newsrooms": [
+        "bbc.co.uk",
+        "france24.com",
+        "francetvinfo.fr",
+        "la-croix.com",
+        "lemonde.fr",
+        "rfi.fr"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.4625,
+          "corroboration": 0.5,
+          "editorial_weight": 0.4286,
+          "freshness": 1.0,
+          "geographic_relevance": 1.0,
+          "impact": 0.0,
+          "novelty": 1.0,
+          "prominence": 0.6364,
+          "source_reliability": 0.7838
+        },
+        "total": 0.5066,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "notre-dame",
+      "subject_names": [
+        "emmanuel macron",
+        "france",
+        "macron",
+        "notre-dame",
+        "paris"
+      ],
+      "subject_newsroom_count": 11,
+      "summary": "President Emmanuel Macron attended the inauguration unveiling six new contemporary stained-glass windows installed in Notre-Dame de Paris. The windows, recently placed in the cathedral, were presented amid public attention and controversy over their modern style; photographs and reports of the new glass have been published following the ceremony."
     }
   ],
   "discarded_ingested": 28,
   "discarded_kept": 5,
-  "generated_at": "2026-12-06T14:36:56.497449+00:00",
+  "generated_at": "2026-12-07T17:24:42.497893+00:00",
   "language": "en",
   "period": "day",
   "schema_version": 2,

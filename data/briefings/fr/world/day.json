@@ -1,62 +1,881 @@
 {
   "clusters": [
     {
-      "cluster_id": "subject-eisenkot-bc2e9065988c",
-      "coherence": 0.4801718530082767,
+      "cluster_id": "subject-afd-add8a1f26d19",
+      "coherence": 0.5025577682120039,
       "consequence": 3,
       "countries": [
         "as",
         "brazil",
-        "gh",
-        "india",
-        "it",
-        "mx",
+        "france",
         "pk",
-        "po",
         "spain",
+        "tw",
         "united-kingdom",
         "united-states"
       ],
-      "country_count": 11,
-      "editorial_day": "2026-12-07",
-      "headline": "Gadi Eisenkot annonce la formation d’un nouveau gouvernement en Israël",
-      "independent_source_count": 40,
+      "country_count": 8,
+      "editorial_day": "2026-12-08",
+      "headline": "L’extrême droite AfD prend la présidence du Land de Saxe-Anhalt",
+      "independent_source_count": 19,
       "members": [
+        {
+          "language": "fr",
+          "source": "lemonde.fr",
+          "source_country": "france",
+          "url": "https://www.lemonde.fr/international/article/2026/12/08/en-saxe-anhalt-l-afd-sur-le-point-de-faire-rentrer-l-extreme-droite-allemande-aux-portes-du-pouvoir-d-une-region-pour-la-premiere-fois_6819157_3211.html"
+        },
         {
           "language": "es",
           "source": "elpais.com",
           "source_country": "spain",
-          "url": "https://elpais.com/internacional/2026-12-06/eisenkot-anuncia-un-gobierno-en-israel-para-reemplazar-a-netanyahu.html"
+          "url": "https://elpais.com/internacional/2026-12-08/la-extrema-derecha-alemana-pierde-la-primera-votacion-en-el-parlamento-para-elegir-al-presidente-de-sajonia-anhalt.html"
         },
         {
           "language": "es",
           "source": "abc.es",
           "source_country": "spain",
-          "url": "https://www.abc.es/internacional/eisenkot-anuncia-formara-gobierno-israel-desalojar-netanyahu-20261206203241-nt.html"
+          "url": "https://www.abc.es/internacional/fracasa-primera-votacion-investir-candidato-derecha-radical-20261208105512-nt.html"
+        },
+        {
+          "language": "es",
+          "source": "elespanol.com",
+          "source_country": "spain",
+          "url": "https://www.elespanol.com/mundo/europa/20261208/afd-no-logra-apoyos-gobernar-sajonia-anhalt-ulrich-siegmund-enfrentara-segunda-votacion-dias/1003744486801_0.html"
+        },
+        {
+          "language": "es",
+          "source": "elmundo.es",
+          "source_country": "spain",
+          "url": "https://www.elmundo.es/internacional/2026/12/08/6b17cff9e9cf4a91588b456d.html"
+        },
+        {
+          "language": "en",
+          "source": "theguardian.com",
+          "source_country": "united-kingdom",
+          "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates"
+        },
+        {
+          "language": "en",
+          "source": "theguardian.com",
+          "source_country": "united-kingdom",
+          "url": "https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt"
+        },
+        {
+          "language": "en",
+          "source": "bbc.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "language": "en",
+          "source": "npr.org",
+          "source_country": "united-states",
+          "url": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party"
+        },
+        {
+          "language": "en",
+          "source": "npr.org",
+          "source_country": "united-states",
+          "url": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund"
+        },
+        {
+          "language": "en",
+          "source": "pbs.org",
+          "source_country": "united-states",
+          "url": "https://www.pbs.org/newshour/world/a-far-right-party-will-lead-a-german-state-for-the-1st-time-since-the-nazi-era"
+        },
+        {
+          "language": "pt",
+          "source": "globo.com",
+          "source_country": "brazil",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/08/o-que-e-a-afd-partido-de-extrema-direita-que-assumiu-o-governo-de-um-estado-alemao-pela-primeira-vez-desde-o-nazismo.ghtml"
+        },
+        {
+          "language": "pt",
+          "source": "globo.com",
+          "source_country": "brazil",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/08/candidato-da-afd-e-eleito-premie-de-estado-alemao-e-extrema-direita-volta-ao-poder-pela-1o-vez-desde-o-nazismo.ghtml"
+        },
+        {
+          "language": "pt",
+          "source": "globo.com",
+          "source_country": "brazil",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/08/extrema-direita-falha-1a-votacao-governo-saxonia-alemanha.ghtml"
+        },
+        {
+          "language": "en",
+          "source": "wmra.org",
+          "source_country": "united-states",
+          "url": "https://www.wmra.org/2026-12-08/a-far-right-party-will-lead-a-german-state-for-the-first-time-since-the-nazi-era"
+        },
+        {
+          "language": "en",
+          "source": "wamc.org",
+          "source_country": "united-states",
+          "url": "https://www.wamc.org/2026-12-08/a-far-right-party-will-lead-a-german-state-for-the-first-time-since-the-nazi-era"
+        },
+        {
+          "language": "en",
+          "source": "knau.org",
+          "source_country": "united-states",
+          "url": "https://www.knau.org/npr-news/2026-12-08/a-far-right-party-will-lead-a-german-state-for-the-first-time-since-the-nazi-era"
+        },
+        {
+          "language": "en",
+          "source": "houstonpublicmedia.org",
+          "source_country": "united-states",
+          "url": "https://www.houstonpublicmedia.org/npr/2026/12/08/g-s1-158050/a-far-right-party-will-lead-a-german-state-for-the-first-time-since-the-nazi-era/"
+        },
+        {
+          "language": "en",
+          "source": "thenational.scot",
+          "source_country": "united-kingdom",
+          "url": "https://www.thenational.scot/news/26798599.germanys-far-right-afd-takes-power-saxony-anhalt-state/"
+        },
+        {
+          "language": "en",
+          "source": "taipeitimes.com",
+          "source_country": "tw",
+          "url": "https://www.taipeitimes.com/News/front/archives/2026/12/09/2003869136"
+        },
+        {
+          "language": "en",
+          "source": "thenews.com.pk",
+          "source_country": "pk",
+          "url": "https://www.thenews.com.pk/latest/1426881-germanys-far-right-afd-wins-state-premier-post-for-first-time-since-wwii"
+        },
+        {
+          "language": "en",
+          "source": "bendigoadvertiser.com.au",
+          "source_country": "as",
+          "url": "https://www.bendigoadvertiser.com.au/story/9405727/far-right-to-lead-german-state-in-first-since-nazis/"
+        },
+        {
+          "language": "en",
+          "source": "wgcu.org",
+          "source_country": "united-states",
+          "url": "https://www.wgcu.org/2026-12-08/a-far-right-party-will-lead-a-german-state-for-the-first-time-since-the-nazi-era"
+        }
+      ],
+      "mentioned_countries": [
+        "germany"
+      ],
+      "origin_country": "as",
+      "outbound_source": "npr.org",
+      "outbound_url": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund",
+      "rank": 1,
+      "reference_newsroom_count": 10,
+      "reference_newsrooms": [
+        "abc.es",
+        "bbc.co.uk",
+        "elespanol.com",
+        "elmundo.es",
+        "elpais.com",
+        "globo.com",
+        "lemonde.fr",
+        "npr.org",
+        "pbs.org",
+        "theguardian.com"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.5026,
+          "corroboration": 0.8,
+          "editorial_weight": 0.5556,
+          "freshness": 1.0,
+          "geographic_relevance": 1.0,
+          "impact": 1.0,
+          "novelty": 1.0,
+          "prominence": 0.8261,
+          "source_reliability": 0.8824
+        },
+        "total": 0.8025,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "afd",
+      "subject_names": [
+        "afd",
+        "alemania",
+        "allemagne",
+        "cdu",
+        "german",
+        "merz",
+        "sajonia-anhalt",
+        "saxe-anhalt",
+        "siegmund",
+        "ulrich siegmund"
+      ],
+      "subject_newsroom_count": 19,
+      "summary": "Le parti d’extrême droite Alternative pour l’Allemagne (AfD) a obtenu la présidence du gouvernement régional de Saxe-Anhalt, marquant la première fois depuis 1945 qu’un parti classé à l’extrême droite dirige un Land allemand ; les articles précisent que ce changement gouvernemental suscite réactions et inquiétudes au plan national."
+    },
+    {
+      "cluster_id": "subject-trump-ce6fcecf7713",
+      "coherence": 0.4365229567359883,
+      "consequence": 3,
+      "countries": [
+        "france",
+        "germany",
+        "it",
+        "nl",
+        "spain"
+      ],
+      "country_count": 5,
+      "editorial_day": "2026-12-08",
+      "headline": "Trump menace de retirer des troupes d’Europe et d’Asie et de couper l’aide à l’Ukraine",
+      "independent_source_count": 10,
+      "members": [
+        {
+          "language": "fr",
+          "source": "rfi.fr",
+          "source_country": "france",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261208-%C3%A9tats-unis-en-cas-de-shutdown-donald-trump-menace-de-retirer-des-troupes-am%C3%A9ricaines-d-europe-et-d-asie"
+        },
+        {
+          "language": "fr",
+          "source": "lexpress.fr",
+          "source_country": "france",
+          "url": "https://www.lexpress.fr/monde/amerique/aide-a-lukraine-et-troupes-en-europe-le-chantage-de-donald-trump-pour-eviter-un-shutdown-3KPKVXEWVFA3BKMUDDQJXHFO7M/"
         },
         {
           "language": "es",
           "source": "lavanguardia.com",
           "source_country": "spain",
-          "url": "https://www.lavanguardia.com/internacional/20261206/11702275/eisenkot-apura-horas-desbancar-netanyahu.html"
-        },
-        {
-          "language": "es",
-          "source": "lavanguardia.com",
-          "source_country": "spain",
-          "url": "https://www.lavanguardia.com/internacional/20261201/11698215/eisenkot-anuncia-acuerdo-coalicion-allana-camino-sustituir-netanyahu.html"
+          "url": "https://www.lavanguardia.com/internacional/20261207/11702941/trump-dice-retirara-tropas-europa-otan-ucrania-asia-hay-cierre-gobierno.html"
         },
         {
           "language": "es",
           "source": "eldiario.es",
           "source_country": "spain",
-          "url": "https://www.eldiario.es/internacional/eisenkot-anuncia-sometera-investidura-pese-no-apoyos-asegurados_1_13720212.html"
+          "url": "https://www.eldiario.es/internacional/trump-amenaza-retirar-tropas-europa-ayuda-ucrania-si-democratas-no-aprueban-cuentas-evitan-shutdown_1_13721753.html"
+        },
+        {
+          "language": "es",
+          "source": "elespanol.com",
+          "source_country": "spain",
+          "url": "https://www.elespanol.com/mundo/america/eeuu/20261207/trump-amenaza-retirar-tropas-europa-ayuda-kiev-democratas-causan-cierre-parcial-gobierno/1003744486611_0.html"
         },
         {
           "language": "es",
           "source": "20minutos.es",
           "source_country": "spain",
-          "url": "https://www.20minutos.es/internacional/eisenkot-anuncia-formara-gobierno-israel-reemplazar-netanyahu_7070401_0.html"
+          "url": "https://www.20minutos.es/internacional/trump-amenaza-con-retirar-las-tropas-europa-otan-ucrania-asia-si-congreso-eeuu-no-aprueba-los-presupuestos_7070641_0.html"
+        },
+        {
+          "language": "de",
+          "source": "tagesschau.de",
+          "source_country": "germany",
+          "url": "https://www.tagesschau.de/ausland/usa-shutdown-europa-100.html"
+        },
+        {
+          "language": "it",
+          "source": "repubblica.it",
+          "source_country": "it",
+          "url": "https://www.repubblica.it/esteri/2026/12/07/news/trump_shutdown_minaccia_ritiro_esercito-425779316/?rss"
+        },
+        {
+          "language": "nl",
+          "source": "nos.nl",
+          "source_country": "nl",
+          "url": "https://nos.nl/l/2642800"
+        },
+        {
+          "language": "de",
+          "source": "n-tv.de",
+          "source_country": "germany",
+          "url": "https://www.n-tv.de/politik/Trump-droht-mit-Abzug-der-US-Soldaten-aus-Europa-id31620459.html"
+        }
+      ],
+      "mentioned_countries": [
+        "up"
+      ],
+      "origin_country": "france",
+      "outbound_source": "eldiario.es",
+      "outbound_url": "https://www.eldiario.es/internacional/trump-amenaza-retirar-tropas-europa-ayuda-ucrania-si-democratas-no-aprueban-cuentas-evitan-shutdown_1_13721753.html",
+      "rank": 2,
+      "reference_newsroom_count": 9,
+      "reference_newsrooms": [
+        "20minutos.es",
+        "eldiario.es",
+        "elespanol.com",
+        "lavanguardia.com",
+        "lexpress.fr",
+        "nos.nl",
+        "repubblica.it",
+        "rfi.fr",
+        "tagesschau.de"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.4365,
+          "corroboration": 0.7143,
+          "editorial_weight": 0.5294,
+          "freshness": 1.0,
+          "geographic_relevance": 1.0,
+          "impact": 1.0,
+          "novelty": 1.0,
+          "prominence": 0.7143,
+          "source_reliability": 0.7838
+        },
+        "total": 0.7715,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "trump",
+      "subject_names": [
+        "donald trump",
+        "europa",
+        "europe",
+        "mike waltz",
+        "moscou",
+        "rusia",
+        "russia",
+        "tiktok",
+        "trump",
+        "trump's",
+        "ucrania",
+        "ukraine",
+        "washington"
+      ],
+      "subject_newsroom_count": 24,
+      "summary": "Donald Trump a déclaré qu’il pourrait ordonner le retrait des forces américaines déployées en Europe et en Asie et suspendre l’aide à l’Ukraine si le Congrès ne vote pas les crédits demandés et qu’un nouveau shutdown gouvernemental survient."
+    },
+    {
+      "cluster_id": "subject-alexandria-ocasio-cortez-1206af776578",
+      "coherence": 0.5110317483766689,
+      "consequence": 2,
+      "countries": [
+        "france",
+        "gh",
+        "spain",
+        "united-kingdom",
+        "united-states"
+      ],
+      "country_count": 5,
+      "editorial_day": "2026-12-08",
+      "headline": "Alexandria Ocasio‑Cortez annonce sa candidature au Sénat pour 2028",
+      "independent_source_count": 44,
+      "members": [
+        {
+          "language": "fr",
+          "source": "lemonde.fr",
+          "source_country": "france",
+          "url": "https://www.lemonde.fr/international/article/2026/12/08/etats-unis-alexandria-ocasio-cortez-annonce-sa-candidature-au-senat-en-2028_6819495_3210.html"
+        },
+        {
+          "language": "fr",
+          "source": "liberation.fr",
+          "source_country": "france",
+          "url": "https://www.liberation.fr/international/amerique/candidate-au-senat-en-2028-alexandria-ocasio-cortez-renonce-a-la-maison-blanche-20261208_XLO5FC2HMFBSNBFQFCTEELKRJA/"
+        },
+        {
+          "language": "fr",
+          "source": "francetvinfo.fr",
+          "source_country": "france",
+          "url": "https://www.franceinfo.fr/monde/usa/la-figure-de-la-gauche-americaine-alexandria-ocasio-cortez-candidate-au-senat-en-2028_8320206.html#xtor=RSS-3-[lestitres]"
+        },
+        {
+          "language": "fr",
+          "source": "france24.com",
+          "source_country": "france",
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261208-%C3%A9tats-unis-la-d%C3%A9put%C3%A9e-alexandria-ocasio-cortez-annonce-sa-candidature-au-s%C3%A9nat-en-2028"
+        },
+        {
+          "language": "fr",
+          "source": "ouest-france.fr",
+          "source_country": "france",
+          "url": "https://www.ouest-france.fr/monde/etats-unis/alexandria-ocasio-cortez-figure-de-la-gauche-aux-etats-unis-sera-candidate-au-senat-en-2028-et-renonce-a-lelection-presidentielle-c025539a-f322-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+        },
+        {
+          "language": "es",
+          "source": "elpais.com",
+          "source_country": "spain",
+          "url": "https://elpais.com/us/2026-12-08/alexandria-ocasio-corte-anuncia-su-candidatura-al-senado-y-descarta-presentarse-a-la-casa-blanca.html"
+        },
+        {
+          "language": "es",
+          "source": "abc.es",
+          "source_country": "spain",
+          "url": "https://www.abc.es/internacional/democrata-alexandria-ocasiocortez-presentara-candidata-senado-eeuu-20261208145232-nt.html"
+        },
+        {
+          "language": "es",
+          "source": "lavanguardia.com",
+          "source_country": "spain",
+          "url": "https://www.lavanguardia.com/internacional/20261208/11703254/progresista-alexandria-ocasio-cortez-anuncia-presentara-senado-ee-uu-2028.html"
+        },
+        {
+          "language": "es",
+          "source": "eldiario.es",
+          "source_country": "spain",
+          "url": "https://www.eldiario.es/internacional/alexandria-ocasio-cortez-anuncia-candidatura-senado-aparca-carrera-presidencial_1_13722685.html"
+        },
+        {
+          "language": "es",
+          "source": "eldiario.es",
+          "source_country": "spain",
+          "url": "https://www.eldiario.es/internacional/candidata-presidencia-senadora-alexandria-ocasio-cortez-estudia-opciones-2028_1_13721502.html"
+        },
+        {
+          "language": "es",
+          "source": "elespanol.com",
+          "source_country": "spain",
+          "url": "https://www.elespanol.com/mundo/america/eeuu/20261208/ocasio-cortez-anuncia-postulara-senadora-renuncia-candidata-presidencia-eeuu/1003744486961_0.html"
+        },
+        {
+          "language": "es",
+          "source": "elmundo.es",
+          "source_country": "spain",
+          "url": "https://www.elmundo.es/internacional/2026/12/08/6b18092afdddff813e8b457c.html"
+        },
+        {
+          "language": "es",
+          "source": "20minutos.es",
+          "source_country": "spain",
+          "url": "https://www.20minutos.es/internacional/alexandra-ocasio-cortez-descarta-presentarse-casa-blanca-anuncia-su-candidatura-senado-eeuu_7070802_0.html"
+        },
+        {
+          "language": "en",
+          "source": "theguardian.com",
+          "source_country": "united-kingdom",
+          "url": "https://www.theguardian.com/us-news/2026/dec/08/aoc-run-new-york-senate"
+        },
+        {
+          "language": "en",
+          "source": "bbc.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "language": "en",
+          "source": "ksat.com",
+          "source_country": "united-states",
+          "url": "https://www.ksat.com/news/politics/2026/12/08/the-latest-rep-alexandria-ocasio-cortez-announces-2028-campaign-to-replace-sen-schumer/"
+        },
+        {
+          "language": "en",
+          "source": "myjoyonline.com",
+          "source_country": "gh",
+          "url": "https://www.myjoyonline.com/alexandria-ocasio-cortez-to-run-for-senate-in-2028/"
+        },
+        {
+          "language": "en",
+          "source": "fox5ny.com",
+          "source_country": "united-states",
+          "url": "https://www.fox5ny.com/news/new-york-rep-alexandria-ocasio-cortez-launching-2028-us-senate-bid"
+        },
+        {
+          "language": "en",
+          "source": "upnorthlive.com",
+          "source_country": "united-states",
+          "url": "https://upnorthlive.com/news/nation-world/alexandria-ocasio-cortez-announces-run-for-us-senate-in-2028"
+        },
+        {
+          "language": "en",
+          "source": "houstonpublicmedia.org",
+          "source_country": "united-states",
+          "url": "https://www.houstonpublicmedia.org/npr/2026/12/08/nx-s1-6069286/alexandria-ocasio-cortez-says-she-will-run-for-u-s-senate/"
+        },
+        {
+          "language": "en",
+          "source": "local21news.com",
+          "source_country": "united-states",
+          "url": "https://local21news.com/news/nation-world/alexandria-ocasio-cortez-announces-run-for-us-senate-in-2028"
+        },
+        {
+          "language": "en",
+          "source": "iheart.com",
+          "source_country": "united-states",
+          "url": "https://wdov.iheart.com/content/2026-12-08-ocasio-cortez-announces-2028-senate-bid/"
+        },
+        {
+          "language": "en",
+          "source": "abc7.com",
+          "source_country": "united-states",
+          "url": "https://abc7.com/story/alexandria-ocasio-cortez-run-senate-2028/20131548/"
+        },
+        {
+          "language": "en",
+          "source": "iheart.com",
+          "source_country": "united-states",
+          "url": "https://whp580.iheart.com/content/2026-12-08-ocasio-cortez-announces-2028-senate-bid/"
+        },
+        {
+          "language": "en",
+          "source": "mynews4.com",
+          "source_country": "united-states",
+          "url": "https://mynews4.com/news/nation-world/alexandria-ocasio-cortez-announces-run-for-us-senate-in-2028"
+        },
+        {
+          "language": "en",
+          "source": "goskagit.com",
+          "source_country": "united-states",
+          "url": "http://www.goskagit.com/news/politics/the-latest-rep-alexandria-ocasio-cortez-announces-2028-campaign-to-replace-sen-schumer/article_d844a9e3-96f3-502e-8ea6-8283c8c74619.html"
+        },
+        {
+          "language": "en",
+          "source": "ky3.com",
+          "source_country": "united-states",
+          "url": "https://www.ky3.com/2026/12/08/aoc-announces-2028-us-senate-run-replace-schumer/"
+        },
+        {
+          "language": "en",
+          "source": "iheart.com",
+          "source_country": "united-states",
+          "url": "https://kfyi.iheart.com/content/2026-12-08-ocasio-cortez-announces-2028-senate-bid/"
+        },
+        {
+          "language": "en",
+          "source": "iheart.com",
+          "source_country": "united-states",
+          "url": "https://1450wkip.iheart.com/content/2026-12-08-ocasio-cortez-announces-2028-senate-bid/"
+        },
+        {
+          "language": "en",
+          "source": "fox26houston.com",
+          "source_country": "united-states",
+          "url": "https://www.fox26houston.com/news/new-york-rep-alexandria-ocasio-cortez-launching-2028-us-senate-bid"
+        },
+        {
+          "language": "en",
+          "source": "iheart.com",
+          "source_country": "united-states",
+          "url": "https://woodradio.iheart.com/content/2026-12-08-ocasio-cortez-announces-2028-senate-bid/"
+        },
+        {
+          "language": "en",
+          "source": "fox23.com",
+          "source_country": "united-states",
+          "url": "https://fox23.com/news/nation-world/alexandria-ocasio-cortez-announces-run-for-us-senate-in-2028"
+        },
+        {
+          "language": "en",
+          "source": "wowt.com",
+          "source_country": "united-states",
+          "url": "https://www.wowt.com/2026/12/08/aoc-announces-2028-us-senate-run-replace-schumer/"
+        },
+        {
+          "language": "en",
+          "source": "wbaltv.com",
+          "source_country": "united-states",
+          "url": "https://www.wbaltv.com/article/alexandria-occasio-cortez-senate-bid-2028/74639299"
+        },
+        {
+          "language": "en",
+          "source": "wvtm13.com",
+          "source_country": "united-states",
+          "url": "https://www.wvtm13.com/article/alexandria-occasio-cortez-senate-bid-2028/74639299"
+        },
+        {
+          "language": "en",
+          "source": "sfexaminer.com",
+          "source_country": "united-states",
+          "url": "https://www.sfexaminer.com/ocasio-cortez-will-run-for-senate-in-2028-forgoing-a-presidential-bid/article_772875d2-20d0-5275-9ccd-bae69cf151d5.html"
+        },
+        {
+          "language": "en",
+          "source": "iheart.com",
+          "source_country": "united-states",
+          "url": "https://koacolorado.iheart.com/content/2026-12-08-ocasio-cortez-announces-2028-senate-bid/"
+        },
+        {
+          "language": "en",
+          "source": "fox7austin.com",
+          "source_country": "united-states",
+          "url": "https://www.fox7austin.com/news/new-york-rep-alexandria-ocasio-cortez-launching-2028-us-senate-bid"
+        },
+        {
+          "language": "en",
+          "source": "iheart.com",
+          "source_country": "united-states",
+          "url": "https://wtam.iheart.com/content/2026-12-08-ocasio-cortez-announces-2028-senate-bid/"
+        },
+        {
+          "language": "en",
+          "source": "wgal.com",
+          "source_country": "united-states",
+          "url": "https://www.wgal.com/article/alexandria-occasio-cortez-senate-bid-2028/74639299"
+        },
+        {
+          "language": "en",
+          "source": "wabx.net",
+          "source_country": "united-states",
+          "url": "https://wabx.net/2026/12/08/ocasio-cortez-says-she-will-run-for-us-senate-in-2028/"
+        },
+        {
+          "language": "en",
+          "source": "iheart.com",
+          "source_country": "united-states",
+          "url": "https://khvhradio.iheart.com/content/2026-12-08-ocasio-cortez-announces-2028-senate-bid/"
+        },
+        {
+          "language": "en",
+          "source": "iheart.com",
+          "source_country": "united-states",
+          "url": "https://kogo.iheart.com/content/2026-12-08-ocasio-cortez-announces-2028-senate-bid/"
+        },
+        {
+          "language": "en",
+          "source": "knau.org",
+          "source_country": "united-states",
+          "url": "https://www.knau.org/npr-news/2026-12-08/alexandria-ocasio-cortez-says-she-will-run-for-u-s-senate"
+        },
+        {
+          "language": "en",
+          "source": "hawaiinewsnow.com",
+          "source_country": "united-states",
+          "url": "https://www.hawaiinewsnow.com/2026/12/08/aoc-announces-2028-us-senate-run-replace-schumer/"
+        },
+        {
+          "language": "en",
+          "source": "wjcl.com",
+          "source_country": "united-states",
+          "url": "https://www.wjcl.com/article/alexandria-occasio-cortez-senate-bid-2028/74639299"
+        },
+        {
+          "language": "en",
+          "source": "citizensvoice.com",
+          "source_country": "united-states",
+          "url": "https://www.citizensvoice.com/2026/12/08/aoc-2028-senate-campaign-schumer/"
+        },
+        {
+          "language": "en",
+          "source": "wgcu.org",
+          "source_country": "united-states",
+          "url": "https://www.wgcu.org/2026-12-08/alexandria-ocasio-cortez-says-she-will-run-for-u-s-senate"
+        },
+        {
+          "language": "en",
+          "source": "wccbcharlotte.com",
+          "source_country": "united-states",
+          "url": "https://www.wccbcharlotte.com/2026/12/08/ocasio-cortez-announces-2028-senate-campaign-to-replace-schumer-passing-on-a-presidential-run/"
+        },
+        {
+          "language": "en",
+          "source": "wklh.com",
+          "source_country": "united-states",
+          "url": "https://wklh.com/news/030030-ocasio-cortez-announces-2028-senate-campaign-to-replace-schumer-passing-on-a-presidential-run/"
+        },
+        {
+          "language": "en",
+          "source": "wamc.org",
+          "source_country": "united-states",
+          "url": "https://www.wamc.org/2026-12-08/alexandria-ocasio-cortez-says-she-will-run-for-u-s-senate"
+        },
+        {
+          "language": "en",
+          "source": "13wham.com",
+          "source_country": "united-states",
+          "url": "https://13wham.com/news/nation-world/alexandria-ocasio-cortez-announces-run-for-us-senate-in-2028"
+        },
+        {
+          "language": "en",
+          "source": "wmra.org",
+          "source_country": "united-states",
+          "url": "https://www.wmra.org/2026-12-08/alexandria-ocasio-cortez-says-she-will-run-for-u-s-senate"
+        }
+      ],
+      "mentioned_countries": [
+        "united-states"
+      ],
+      "origin_country": "france",
+      "outbound_source": "eldiario.es",
+      "outbound_url": "https://www.eldiario.es/internacional/candidata-presidencia-senadora-alexandria-ocasio-cortez-estudia-opciones-2028_1_13721502.html",
+      "rank": 3,
+      "reference_newsroom_count": 14,
+      "reference_newsrooms": [
+        "20minutos.es",
+        "abc.es",
+        "bbc.co.uk",
+        "eldiario.es",
+        "elespanol.com",
+        "elmundo.es",
+        "elpais.com",
+        "france24.com",
+        "francetvinfo.fr",
+        "lavanguardia.com",
+        "lemonde.fr",
+        "liberation.fr",
+        "ouest-france.fr",
+        "theguardian.com"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.511,
+          "corroboration": 0.7143,
+          "editorial_weight": 0.6364,
+          "freshness": 1.0,
+          "geographic_relevance": 1.0,
+          "impact": 0.6667,
+          "novelty": 1.0,
+          "prominence": 0.9167,
+          "source_reliability": 0.9333
+        },
+        "total": 0.7463,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "alexandria ocasio-cortez",
+      "subject_names": [
+        "alexandria ocasio-cortez",
+        "eeuu",
+        "etats-unis",
+        "ocasio-cortez",
+        "senado",
+        "senat"
+      ],
+      "subject_newsroom_count": 16,
+      "summary": "Les articles rapportent unanimement qu’Alexandria Ocasio‑Cortez, députée et figure de la gauche américaine, a annoncé qu’elle se présentera au Sénat des États‑Unis en 2028 et qu’elle renonce à une candidature à la présidence pour cette échéance, visant à succéder au sénateur sortant."
+    },
+    {
+      "cluster_id": "subject-sebastien-lecornu-e5f3fc2d3627",
+      "coherence": 0.4565222444830974,
+      "consequence": 3,
+      "countries": [
+        "france"
+      ],
+      "country_count": 1,
+      "editorial_day": "2026-12-08",
+      "headline": "Sébastien Lecornu engage le 49.3 sur la première partie du budget de la Sécurité sociale",
+      "independent_source_count": 11,
+      "members": [
+        {
+          "language": "fr",
+          "source": "lemonde.fr",
+          "source_country": "france",
+          "url": "https://www.lemonde.fr/politique/live/2026/12/08/en-direct-budget-de-la-securite-sociale-sebastien-lecornu-engage-par-un-49-3-la-responsabilite-de-son-gouvernement-sur-la-premiere-partie-du-texte-le-ps-et-lfi-deposent-une-motion-de-censure_6819389_823448.html"
+        },
+        {
+          "language": "fr",
+          "source": "lefigaro.fr",
+          "source_country": "france",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/budget-de-la-secu-sebastien-lecornu-declenche-un-premier-49-3-lfi-annonce-le-depot-d-une-motion-de-censure-20261208"
+        },
+        {
+          "language": "fr",
+          "source": "liberation.fr",
+          "source_country": "france",
+          "url": "https://www.liberation.fr/politique/budget-2027-sebastien-lecornu-declenche-son-premier-493-20261208_KQ5HYMKPJFHTRLIW4G4UMTY3L4/"
+        },
+        {
+          "language": "fr",
+          "source": "la-croix.com",
+          "source_country": "france",
+          "url": "https://www.la-croix.com/economie/budget-de-la-secu-lecornu-declenche-un-premier-493-la-gauche-annonce-une-motion-de-censure-20261208"
+        },
+        {
+          "language": "fr",
+          "source": "francetvinfo.fr",
+          "source_country": "france",
+          "url": "https://www.franceinfo.fr/economie/budget/sebastien-lecornu-declenche-le-49-3-sur-la-premiere-partie-du-projet-de-loi-de-financement-de-la-securite-sociale-les-groupes-de-gauche-vont-deposer-deux-motions-de-censure_8320377.html#xtor=RSS-3-[lestitres]"
+        },
+        {
+          "language": "fr",
+          "source": "france24.com",
+          "source_country": "france",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261208-budget-lecornu-engage-la-responsabilit%C3%A9-du-gouvernement-en-recourant-au-49-3"
+        },
+        {
+          "language": "fr",
+          "source": "france24.com",
+          "source_country": "france",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261208-budget-de-la-s%C3%A9curit%C3%A9-sociale-lecornu-se-pr%C3%A9pare-%C3%A0-engager-le-gouvernement-avec-le-49-3"
+        },
+        {
+          "language": "fr",
+          "source": "rfi.fr",
+          "source_country": "france",
+          "url": "https://www.rfi.fr/fr/france/20261208-budget-de-la-s%C3%A9cu-s%C3%A9bastien-lecornu-d%C3%A9gaine-le-49-3-la-gauche-d%C3%A9pose-deux-motions-de-censure"
+        },
+        {
+          "language": "fr",
+          "source": "lexpress.fr",
+          "source_country": "france",
+          "url": "https://www.lexpress.fr/politique/budget-de-la-securite-sociale-sebastien-lecornu-declenche-le-493-la-gauche-replique-par-des-motions-Q5NGQMYZXFEN5I2K4I7YQ5RGZQ/"
+        },
+        {
+          "language": "fr",
+          "source": "challenges.fr",
+          "source_country": "france",
+          "url": "https://www.challenges.fr/economie/pour-avoir-un-texte-solide-il-faut-un-texte-pris-dans-les-temps-sebastien-lecornu-active-le-493-sur-le-budget-2027-de-la-secu_647479"
+        },
+        {
+          "language": "fr",
+          "source": "ouest-france.fr",
+          "source_country": "france",
+          "url": "https://www.ouest-france.fr/economie/budget-collectivites-etat/budget-2027-le-premier-ministre-sebastien-lecornu-recourt-a-larticle-49-3-le-ps-et-lfi-vont-deposer-chacun-une-motion-de-censure-b37a43be-f320-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+        },
+        {
+          "language": "fr",
+          "source": "bienpublic.com",
+          "source_country": "france",
+          "url": "https://www.bienpublic.com/politique/2026/12/08/budget-2027-sebastien-lecornu-devrait-degainer-le-49-3-ce-mardi-le-gouvernement-fait-des-concessions-sur-les-retraites"
+        }
+      ],
+      "mentioned_countries": [
+        "france"
+      ],
+      "origin_country": "france",
+      "outbound_source": "bienpublic.com",
+      "outbound_url": "https://www.bienpublic.com/politique/2026/12/08/budget-2027-sebastien-lecornu-devrait-degainer-le-49-3-ce-mardi-le-gouvernement-fait-des-concessions-sur-les-retraites",
+      "rank": 4,
+      "reference_newsroom_count": 10,
+      "reference_newsrooms": [
+        "challenges.fr",
+        "france24.com",
+        "francetvinfo.fr",
+        "la-croix.com",
+        "lefigaro.fr",
+        "lemonde.fr",
+        "lexpress.fr",
+        "liberation.fr",
+        "ouest-france.fr",
+        "rfi.fr"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.4565,
+          "corroboration": 0.3333,
+          "editorial_weight": 0.5556,
+          "freshness": 1.0,
+          "geographic_relevance": 1.0,
+          "impact": 1.0,
+          "novelty": 1.0,
+          "prominence": 0.7333,
+          "source_reliability": 0.814
+        },
+        "total": 0.7441,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "sebastien lecornu",
+      "subject_names": [
+        "lecornu",
+        "lfi",
+        "sebastien lecornu",
+        "secu"
+      ],
+      "subject_newsroom_count": 12,
+      "summary": "Le gouvernement a utilisé l’article 49.3 pour faire adopter la première partie du projet de loi de financement de la Sécurité sociale, déclenché par le ministre ou le Premier ministre Sébastien Lecornu; en réaction, les groupes de gauche, notamment La France insoumise et le Parti socialiste, annoncent le dépôt de motions de censure contre le gouvernement."
+    },
+    {
+      "cluster_id": "subject-eisenkot-4296a0ace469",
+      "coherence": 0.4378199115312884,
+      "consequence": 3,
+      "countries": [
+        "ar",
+        "brazil",
+        "it",
+        "spain",
+        "united-states"
+      ],
+      "country_count": 5,
+      "editorial_day": "2026-12-08",
+      "headline": "Gadi Eisenkot annonce la formation d’un nouveau gouvernement en Israël",
+      "independent_source_count": 7,
+      "members": [
+        {
+          "language": "es",
+          "source": "lavanguardia.com",
+          "source_country": "spain",
+          "url": "https://www.lavanguardia.com/internacional/20261206/11702275/eisenkot-apura-horas-desbancar-netanyahu.html"
         },
         {
           "language": "en",
@@ -68,19 +887,25 @@
           "language": "en",
           "source": "euronews.com",
           "source_country": "it",
-          "url": "https://www.euronews.com/2026/12/06/israeli-opposition-leader-gadi-eisenkot-says-he-has-formed-a-minority-government"
+          "url": "https://www.euronews.com/2026/12/07/israels-gadi-eisenkot-looks-to-broaden-coalition-after-announcing-minority-government"
         },
         {
-          "language": "it",
-          "source": "repubblica.it",
+          "language": "en",
+          "source": "euronews.com",
           "source_country": "it",
-          "url": "https://www.repubblica.it/esteri/2026/12/06/news/israele_eisenkot_forma_il_nuovo_governo-425777048/?rss"
+          "url": "https://www.euronews.com/2026/12/06/israeli-opposition-leader-gadi-eisenkot-says-he-has-formed-a-minority-government"
         },
         {
           "language": "en",
           "source": "npr.org",
           "source_country": "united-states",
           "url": "https://www.npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government"
+        },
+        {
+          "language": "en",
+          "source": "pbs.org",
+          "source_country": "united-states",
+          "url": "https://www.pbs.org/newshour/show/eisenkot-moves-to-form-new-israeli-government-but-netanyahu-not-giving-up"
         },
         {
           "language": "en",
@@ -96,328 +921,26 @@
         },
         {
           "language": "en",
-          "source": "wnd.com",
+          "source": "econotimes.com",
           "source_country": "united-states",
-          "url": "https://www.wnd.com/2026/12/watch-netanyahu-course-be-ousted-as-gadi-eisenkot/"
-        },
-        {
-          "language": "en",
-          "source": "dawn.com",
-          "source_country": "pk",
-          "url": "https://www.dawn.com/news/2049521/eisenkot-announces-new-israeli-govt-set-to-unseat-netanyahu"
-        },
-        {
-          "language": "en",
-          "source": "ummid.com",
-          "source_country": "india",
-          "url": "https://www.ummid.com/news/2026/12/7/israel-eisenkot-says-have-numbers-to-form-new-govt-oust-netanyahu.html"
-        },
-        {
-          "language": "en",
-          "source": "myjoyonline.com",
-          "source_country": "gh",
-          "url": "https://www.myjoyonline.com/eisenkot-says-hes-ready-to-form-israeli-government/"
-        },
-        {
-          "language": "en",
-          "source": "gdnonline.com",
-          "source_country": "united-states",
-          "url": "https://www.gdnonline.com:443/Details/1415089/Eisenkot-%E2%80%98ready%E2%80%99-to-form-new-Israeli-government"
-        },
-        {
-          "language": "pt",
-          "source": "uol.com.br",
-          "source_country": "brazil",
-          "url": "https://operamundi.uol.com.br/israel/likud-e-aliados-de-netanyahu-pressionam-para-impedir-eventual-governo-liderado-por-eisenkot/"
-        },
-        {
-          "language": "pt",
-          "source": "jornaleconomico.sapo.pt",
-          "source_country": "po",
-          "url": "https://jornaleconomico.sapo.pt/noticias/israel-eisenkot-anuncia-formacao-de-novo-governo/"
+          "url": "https://econotimes.com/Eisenkot-Nears-Israeli-Premiership-as-Minority-Government-Faces-Challenges-1784367"
         },
         {
           "language": "es",
-          "source": "heraldo.es",
-          "source_country": "spain",
-          "url": "https://www.heraldo.es/noticias/internacional/2026/12/07/eisenkot-logra-formar-gobierno-abre-puerta-salida-netanyahu-2075283.html"
-        },
-        {
-          "language": "es",
-          "source": "menorca.info",
-          "source_country": "spain",
-          "url": "https://www.menorca.info/actualidad/internacional/2026/12/06/2765085/eisenkot-comunica-formado-gobierno-abre-via-investidura-netanyahu.html"
-        },
-        {
-          "language": "en",
-          "source": "hamhigh.co.uk",
-          "source_country": "united-kingdom",
-          "url": "https://www.hamhigh.co.uk/news/national/26793212.gadi-eisenkot-forms-new-israeli-government-parliament-approval/"
-        },
-        {
-          "language": "en",
-          "source": "kcci.com",
-          "source_country": "united-states",
-          "url": "https://www.kcci.com/article/israel-gadi-eisenkot-new-government-parliament/74624204"
-        },
-        {
-          "language": "en",
-          "source": "northwaleschronicle.co.uk",
-          "source_country": "united-kingdom",
-          "url": "https://www.northwaleschronicle.co.uk/news/national/26793212.gadi-eisenkot-forms-new-israeli-government-parliament-approval/"
-        },
-        {
-          "language": "en",
-          "source": "kval.com",
-          "source_country": "united-states",
-          "url": "https://kval.com/news/nation-world/gadi-eisenkot-announces-a-government-setting-up-netanyahus-possible-exit"
-        },
-        {
-          "language": "en",
-          "source": "keyt.com",
-          "source_country": "united-states",
-          "url": "https://keyt.com/news/national-world/cnn-world/2026/12/06/netanyahu-on-course-to-be-ousted-as-gadi-eisenkot-announces-new-government-but-challenges-remain-2/"
-        },
-        {
-          "language": "en",
-          "source": "bridgwatermercury.co.uk",
-          "source_country": "united-kingdom",
-          "url": "https://www.bridgwatermercury.co.uk/news/national/26793212.gadi-eisenkot-forms-new-israeli-government-parliament-approval/"
-        },
-        {
-          "language": "en",
-          "source": "wnmufm.org",
-          "source_country": "united-states",
-          "url": "https://www.wnmufm.org/2026-12-06/israels-gadi-eisenkot-announces-formation-of-government"
-        },
-        {
-          "language": "en",
-          "source": "wset.com",
-          "source_country": "united-states",
-          "url": "https://wset.com/news/nation-world/gadi-eisenkot-announces-a-government-setting-up-netanyahus-possible-exit"
-        },
-        {
-          "language": "en",
-          "source": "eadt.co.uk",
-          "source_country": "united-kingdom",
-          "url": "https://www.eadt.co.uk/news/national/26793212.gadi-eisenkot-forms-new-israeli-government-parliament-approval/"
-        },
-        {
-          "language": "en",
-          "source": "mynspr.org",
-          "source_country": "united-states",
-          "url": "https://www.mynspr.org/npr-news/2026-12-06/israels-gadi-eisenkot-announces-formation-of-government"
-        },
-        {
-          "language": "en",
-          "source": "brisbanetimes.com.au",
-          "source_country": "as",
-          "url": "https://www.brisbanetimes.com.au/world/gadi-eisenkot-says-he-s-formed-a-new-government-for-parliament-approval-20261207-p61kd2.html"
-        },
-        {
-          "language": "en",
-          "source": "elystandard.co.uk",
-          "source_country": "united-kingdom",
-          "url": "https://www.elystandard.co.uk/news/national/26793212.gadi-eisenkot-forms-new-israeli-government-parliament-approval/"
-        },
-        {
-          "language": "en",
-          "source": "impartialreporter.com",
-          "source_country": "united-kingdom",
-          "url": "https://www.impartialreporter.com/news/national/26793212.gadi-eisenkot-forms-new-israeli-government-parliament-approval/"
-        },
-        {
-          "language": "en",
-          "source": "theage.com.au",
-          "source_country": "as",
-          "url": "https://www.theage.com.au/world/gadi-eisenkot-says-he-s-formed-a-new-government-for-parliament-approval-20261207-p61kd2.html"
-        },
-        {
-          "language": "en",
-          "source": "asianimage.co.uk",
-          "source_country": "united-kingdom",
-          "url": "https://www.asianimage.co.uk/news/national/26793212.gadi-eisenkot-forms-new-israeli-government-parliament-approval/"
-        },
-        {
-          "language": "en",
-          "source": "andoveradvertiser.co.uk",
-          "source_country": "united-kingdom",
-          "url": "https://www.andoveradvertiser.co.uk/news/national/26793212.gadi-eisenkot-forms-new-israeli-government-parliament-approval/"
-        },
-        {
-          "language": "en",
-          "source": "ksbw.com",
-          "source_country": "united-states",
-          "url": "https://www.ksbw.com/article/israel-gadi-eisenkot-new-government-parliament/74624204"
-        },
-        {
-          "language": "it",
-          "source": "bologna2000.com",
-          "source_country": "it",
-          "url": "https://www.bologna2000.com/2026/12/06/israele-eisenkot-annuncia-a-herzog-la-formazione-del-nuovo-governo/"
-        },
-        {
-          "language": "it",
-          "source": "askanews.it",
-          "source_country": "it",
-          "url": "https://askanews.it/2026/12/06/israele-eisenkot-a-herzog-pronto-il-nuovo-governo/"
-        },
-        {
-          "language": "es",
-          "source": "todotexcoco.com",
-          "source_country": "mx",
-          "url": "https://todotexcoco.com/eisenkot_anuncia_nuevo_gobierno_en_israel_para_reemplazar_a_netanyahu-e3TAwNDY2e3jg.html"
-        },
-        {
-          "language": "hi",
-          "source": "indiatimes.com",
-          "source_country": "india",
-          "url": "https://navbharattimes.indiatimes.com/world/middle-east/gadi-eisenkot-new-government-benjamin-netanyahu-ouster-israel-parliament/articleshow/136511435.cms"
+          "source": "sinmordaza.com",
+          "source_country": "ar",
+          "url": "https://sinmordaza.com/noticia/528008-israel-eisenkot-anuncio-que-formo-gobierno-y-busca-desplazar-a-netanyahu.html"
         }
       ],
       "mentioned_countries": [
         "is"
       ],
-      "origin_country": "as",
+      "origin_country": "ar",
       "outbound_source": "lavanguardia.com",
-      "outbound_url": "https://www.lavanguardia.com/internacional/20261201/11698215/eisenkot-anuncia-acuerdo-coalicion-allana-camino-sustituir-netanyahu.html",
-      "rank": 1,
-      "reference_newsroom_count": 10,
+      "outbound_url": "https://www.lavanguardia.com/internacional/20261206/11702275/eisenkot-apura-horas-desbancar-netanyahu.html",
+      "rank": 5,
+      "reference_newsroom_count": 5,
       "reference_newsrooms": [
-        "20minutos.es",
-        "abc.es",
-        "eldiario.es",
-        "elpais.com",
-        "euronews.com",
-        "globo.com",
-        "lavanguardia.com",
-        "npr.org",
-        "pbs.org",
-        "repubblica.it"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.4802,
-          "corroboration": 0.8462,
-          "editorial_weight": 0.5556,
-          "freshness": 1.0,
-          "geographic_relevance": 1.0,
-          "impact": 1.0,
-          "novelty": 1.0,
-          "prominence": 0.9091,
-          "source_reliability": 0.9231
-        },
-        "total": 0.809,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "eisenkot",
-      "subject_names": [
-        "eisenkot",
-        "gadi eisenkot",
-        "iran",
-        "israel",
-        "netanyahu"
-      ],
-      "subject_newsroom_count": 26,
-      "summary": "Gadi Eisenkot a annoncé qu’il a constitué un nouveau gouvernement en Israël et informé le président, ouvrant la voie à une investiture parlementaire qui pourrait remplacer Benjamin Netanyahu, bien que des obstacles politiques subsistent."
-    },
-    {
-      "cluster_id": "subject-gaza-8a55ffce0506",
-      "coherence": 0.46916009539247716,
-      "consequence": 3,
-      "countries": [
-        "brazil",
-        "india",
-        "it",
-        "my",
-        "pe",
-        "spain",
-        "united-states"
-      ],
-      "country_count": 7,
-      "editorial_day": "2026-12-07",
-      "headline": "Israël tue le chef militaire du Hamas lors d'une frappe à Gaza",
-      "independent_source_count": 11,
-      "members": [
-        {
-          "language": "es",
-          "source": "lavanguardia.com",
-          "source_country": "spain",
-          "url": "https://www.lavanguardia.com/internacional/20261206/11702094/israel-afirma-haber-matado-jefe-militar-hamas-gaza.html"
-        },
-        {
-          "language": "es",
-          "source": "eldiario.es",
-          "source_country": "spain",
-          "url": "https://www.eldiario.es/internacional/israel-mata-lider-brazo-armado-hamas-ataque-edificio-norte-gaza_1_13719774.html"
-        },
-        {
-          "language": "es",
-          "source": "20minutos.es",
-          "source_country": "spain",
-          "url": "https://www.20minutos.es/internacional/ejercito-israeli-anuncia-muerte-jefe-brazo-militar-hamas-franja-gaza_7070294_0.html"
-        },
-        {
-          "language": "en",
-          "source": "euronews.com",
-          "source_country": "it",
-          "url": "https://www.euronews.com/2026/12/06/israel-says-its-forces-targeted-head-of-hamas-military-wing-in-gaza"
-        },
-        {
-          "language": "en",
-          "source": "npr.org",
-          "source_country": "united-states",
-          "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza"
-        },
-        {
-          "language": "en",
-          "source": "pbs.org",
-          "source_country": "united-states",
-          "url": "https://www.pbs.org/newshour/world/israeli-airstrike-kills-hamas-military-chief-and-3-senior-commanders-in-gaza"
-        },
-        {
-          "language": "pt",
-          "source": "globo.com",
-          "source_country": "brazil",
-          "url": "https://g1.globo.com/mundo/noticia/2026/12/06/israel-diz-ter-matado-chefe-militar-hamas-gaza.ghtml"
-        },
-        {
-          "language": "es",
-          "source": "canaln.pe",
-          "source_country": "pe",
-          "url": "https://canaln.pe/internacionales/ejercito-israel-abatio-jefe-brazo-armado-hamas-gaza-n496711"
-        },
-        {
-          "language": "en",
-          "source": "freemalaysiatoday.com",
-          "source_country": "my",
-          "url": "https://www.freemalaysiatoday.com/category/world/2026/12/07/israeli-military-kills-chief-of-hamas-armed-wing-in-gaza-strike"
-        },
-        {
-          "language": "en",
-          "source": "hindustantimes.com",
-          "source_country": "india",
-          "url": "https://www.hindustantimes.com/world-news/hamas-armed-wing-chief-killed-in-israeli-military-strike-in-gaza-101796601369640.html"
-        },
-        {
-          "language": "es",
-          "source": "diariocorreo.pe",
-          "source_country": "pe",
-          "url": "https://diariocorreo.pe/mundo/israel-anuncia-que-mato-al-jefe-militar-de-hamas-en-gaza-noticia/"
-        }
-      ],
-      "mentioned_countries": [
-        "is",
-        "gz"
-      ],
-      "origin_country": "brazil",
-      "outbound_source": "lavanguardia.com",
-      "outbound_url": "https://www.lavanguardia.com/internacional/20261206/11702094/israel-afirma-haber-matado-jefe-militar-hamas-gaza.html",
-      "rank": 2,
-      "reference_newsroom_count": 7,
-      "reference_newsrooms": [
-        "20minutos.es",
-        "eldiario.es",
         "euronews.com",
         "globo.com",
         "lavanguardia.com",
@@ -426,488 +949,33 @@
       ],
       "score": {
         "components": {
-          "coherence": 0.4692,
-          "corroboration": 0.7778,
-          "editorial_weight": 0.4667,
-          "freshness": 1.0,
-          "geographic_relevance": 1.0,
-          "impact": 1.0,
-          "novelty": 1.0,
-          "prominence": 0.7333,
-          "source_reliability": 0.7838
-        },
-        "total": 0.7673,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "gaza",
-      "subject_names": [
-        "gaza",
-        "hamas",
-        "israel",
-        "naza"
-      ],
-      "subject_newsroom_count": 15,
-      "summary": "Les forces israéliennes ont annoncé avoir tué le chef du bras armé du Hamas lors d’une frappe dans la bande de Gaza ; plusieurs commandants supérieurs auraient aussi été tués selon les déclarations militaires."
-    },
-    {
-      "cluster_id": "subject-f-16-c45410ad9090",
-      "coherence": 0.49444591823536355,
-      "consequence": 3,
-      "countries": [
-        "france",
-        "india",
-        "it",
-        "lu",
-        "pk",
-        "united-kingdom",
-        "united-states"
-      ],
-      "country_count": 7,
-      "editorial_day": "2026-12-07",
-      "headline": "Un F-16 abattu près du détroit d’Hormuz par erreur par un autre avion américain",
-      "independent_source_count": 16,
-      "members": [
-        {
-          "language": "fr",
-          "source": "liberation.fr",
-          "source_country": "france",
-          "url": "https://www.liberation.fr/international/moyen-orient/un-avion-de-chasse-americain-f16-se-crashe-pres-de-liran-le-pilote-secouru-20261205_47LQBSCFVFA5LPYYPKWXINYX3Y/"
-        },
-        {
-          "language": "en",
-          "source": "theguardian.com",
-          "source_country": "united-kingdom",
-          "url": "https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting"
-        },
-        {
-          "language": "en",
-          "source": "bbc.co.uk",
-          "source_country": "united-kingdom",
-          "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "language": "en",
-          "source": "euronews.com",
-          "source_country": "it",
-          "url": "https://www.euronews.com/2026/12/07/fighter-jet-downed-near-hormuz-was-incorrectly-targeted-by-own-side-us-military-says"
-        },
-        {
-          "language": "en",
-          "source": "pbs.org",
-          "source_country": "united-states",
-          "url": "https://www.pbs.org/newshour/world/f-16-crashed-near-strait-of-hormuz-after-incorrect-targeting-by-another-u-s-aircraft-military-says"
-        },
-        {
-          "language": "en",
-          "source": "pbs.org",
-          "source_country": "united-states",
-          "url": "https://www.pbs.org/newshour/world/f-16-goes-down-over-strait-of-hormuz-and-drone-boat-helps-rescue-pilot-u-s-says"
-        },
-        {
-          "language": "en",
-          "source": "chronicle.lu",
-          "source_country": "lu",
-          "url": "https://www.chronicle.lu/category/international/65095-another-us-aircraft-downed-f-16-near-strait-of-hormuz-military-says"
-        },
-        {
-          "language": "en",
-          "source": "newstodaynet.com",
-          "source_country": "india",
-          "url": "https://newstodaynet.com/2026/12/07/us-military-reveals-f-16-downed-by-its-own-forces/"
-        },
-        {
-          "language": "en",
-          "source": "wset.com",
-          "source_country": "united-states",
-          "url": "https://wset.com/news/nation-world/us-military-says-f-16-fighter-jet-went-down-after-incorrect-targeting-in-the-middle-east-iran-war-sean-parnell-friendly-fire-strait-of-hormuz-department-of-war-jets-navy-pentagon-american-forces"
-        },
-        {
-          "language": "en",
-          "source": "express.co.uk",
-          "source_country": "united-kingdom",
-          "url": "https://www.express.co.uk/news/world/2272135/f16-fighter-jet-went-down"
-        },
-        {
-          "language": "en",
-          "source": "oann.com",
-          "source_country": "united-states",
-          "url": "https://www.oann.com/newsroom/u-s-confirms-downed-f-16-targeted-by-other-american-aircraft/"
-        },
-        {
-          "language": "en",
-          "source": "abc7news.com",
-          "source_country": "united-states",
-          "url": "https://abc7news.com/post/us-military-says-f16-went-down-mideast-incorrect-targeting-by-another-american-aircraft/20125750/"
-        },
-        {
-          "language": "en",
-          "source": "kval.com",
-          "source_country": "united-states",
-          "url": "https://kval.com/news/nation-world/us-military-says-f-16-fighter-jet-went-down-after-incorrect-targeting-in-the-middle-east-iran-war-sean-parnell-friendly-fire-strait-of-hormuz-department-of-war-jets-navy-pentagon-american-forces"
-        },
-        {
-          "language": "en",
-          "source": "fox17online.com",
-          "source_country": "united-states",
-          "url": "https://www.fox17online.com/us-news/military/f-16-crashed-near-strait-of-hormuz-due-to-incorrect-targeting-by-friendly-aircraft-military-says"
-        },
-        {
-          "language": "en",
-          "source": "kiiitv.com",
-          "source_country": "united-states",
-          "url": "https://www.kiiitv.com/article/news/nation-world/f-16-down-mideast-targeted-by-us-aircraft-military-says/507-6f9c9fec-1792-4233-ad28-1acc2622384d"
-        },
-        {
-          "language": "en",
-          "source": "geo.tv",
-          "source_country": "pk",
-          "url": "https://www.geo.tv/latest/694092-f-16-jet-downed-by-friendly-fire-after-incorrect-targeting-us-military-findings-reveal"
-        },
-        {
-          "language": "en",
-          "source": "firstcoastnews.com",
-          "source_country": "united-states",
-          "url": "https://www.firstcoastnews.com/article/news/nation-world/f-16-down-mideast-targeted-by-us-aircraft-military-says/507-6f9c9fec-1792-4233-ad28-1acc2622384d"
-        }
-      ],
-      "mentioned_countries": [
-        "ir",
-        "united-states"
-      ],
-      "origin_country": "france",
-      "outbound_source": "pbs.org",
-      "outbound_url": "https://www.pbs.org/newshour/world/f-16-goes-down-over-strait-of-hormuz-and-drone-boat-helps-rescue-pilot-u-s-says",
-      "rank": 3,
-      "reference_newsroom_count": 5,
-      "reference_newsrooms": [
-        "bbc.co.uk",
-        "euronews.com",
-        "liberation.fr",
-        "pbs.org",
-        "theguardian.com"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.4944,
-          "corroboration": 0.7778,
+          "coherence": 0.4378,
+          "corroboration": 0.7143,
           "editorial_weight": 0.3846,
           "freshness": 1.0,
           "geographic_relevance": 1.0,
           "impact": 1.0,
           "novelty": 1.0,
-          "prominence": 0.8,
-          "source_reliability": 0.8333
+          "prominence": 0.6364,
+          "source_reliability": 0.7778
         },
-        "total": 0.7551,
+        "total": 0.7343,
         "weights_version": "2026-08-20.4"
       },
-      "subject_label": "f-16",
+      "subject_label": "eisenkot",
       "subject_names": [
-        "eeuu",
-        "f-16",
-        "hormuz",
-        "ormuz"
+        "eisenkot",
+        "gadi eisenkot",
+        "israel",
+        "netanyahu"
       ],
-      "subject_newsroom_count": 12,
-      "summary": "Les articles indiquent que l’armée américaine a confirmé qu’un F-16 s’est écrasé près du détroit d’Hormuz après avoir été « incorrectement ciblé » ou visé par erreur par un autre avion américain ; le pilote a été secouru, avec l’assistance d’un drone de surface mentionnée dans certains comptes rendus."
-    },
-    {
-      "cluster_id": "subject-tesla-6871a445e021",
-      "coherence": 0.5690883606861397,
-      "consequence": 2,
-      "countries": [
-        "ca",
-        "france",
-        "germany",
-        "spain",
-        "united-kingdom",
-        "united-states"
-      ],
-      "country_count": 6,
-      "editorial_day": "2026-12-07",
-      "headline": "Tesla et SpaceX mettent fin aux négociations de fusion",
-      "independent_source_count": 25,
-      "members": [
-        {
-          "language": "fr",
-          "source": "francetvinfo.fr",
-          "source_country": "france",
-          "url": "https://www.franceinfo.fr/internet/spacex/les-negociations-de-fusion-entre-les-deux-groupes-phares-d-elon-musk-spacex-et-tesla-echouent_8318376.html#xtor=RSS-3-%5Bmonde%5D"
-        },
-        {
-          "language": "es",
-          "source": "elpais.com",
-          "source_country": "spain",
-          "url": "https://elpais.com/economia/2026-12-07/spacex-y-tesla-cancelan-su-fusion-tras-discrepar-en-las-condiciones-de-la-operacion.html"
-        },
-        {
-          "language": "es",
-          "source": "abc.es",
-          "source_country": "spain",
-          "url": "https://www.abc.es/economia/tesla-spacex-cancelan-negociaciones-fusion-20261207132112-nt.html"
-        },
-        {
-          "language": "es",
-          "source": "eldiario.es",
-          "source_country": "spain",
-          "url": "https://www.eldiario.es/tecnologia/tesla-spacex-dan-terminadas-conversaciones-posible-fusion_1_13721417.html"
-        },
-        {
-          "language": "es",
-          "source": "elmundo.es",
-          "source_country": "spain",
-          "url": "https://www.elmundo.es/economia/empresas/2026/12/07/6b16a5d2fdddff37278b4586.html"
-        },
-        {
-          "language": "en",
-          "source": "theguardian.com",
-          "source_country": "united-kingdom",
-          "url": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks"
-        },
-        {
-          "language": "en",
-          "source": "bbc.co.uk",
-          "source_country": "united-kingdom",
-          "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "language": "de",
-          "source": "tagesschau.de",
-          "source_country": "germany",
-          "url": "https://www.tagesschau.de/wirtschaft/unternehmen/spacex-tesla-fusion-geplatzt-100.html"
-        },
-        {
-          "language": "en",
-          "source": "winnipegsun.com",
-          "source_country": "ca",
-          "url": "https://www.winnipegsun.com/news/world/musks-spacex-and-tesla-end-merger-talks/article_c4f23f8f-2e49-5c4f-8782-e2e199582746.html"
-        },
-        {
-          "language": "en",
-          "source": "wrvo.org",
-          "source_country": "united-states",
-          "url": "https://www.wrvo.org/2026-12-07/tesla-and-spacex-call-off-a-merger-at-least-for-now"
-        },
-        {
-          "language": "en",
-          "source": "wmra.org",
-          "source_country": "united-states",
-          "url": "https://www.wmra.org/2026-12-07/tesla-and-spacex-call-off-a-merger-at-least-for-now"
-        },
-        {
-          "language": "en",
-          "source": "yahoo.com",
-          "source_country": "united-states",
-          "url": "https://finance.yahoo.com/technology/article/tesla-drops-10-as-spacex-merger-talks-collapse-winners-and-losers-160233369.html"
-        },
-        {
-          "language": "en",
-          "source": "mynbc5.com",
-          "source_country": "united-states",
-          "url": "https://www.mynbc5.com/article/tesla-spacex-call-off-merger-talks/74629449"
-        },
-        {
-          "language": "en",
-          "source": "ksat.com",
-          "source_country": "united-states",
-          "url": "https://www.ksat.com/business/2026/12/07/tesla-and-spacex-call-off-merger-talks-after-failing-to-agree-to-terms/"
-        },
-        {
-          "language": "en",
-          "source": "idahostatejournal.com",
-          "source_country": "united-states",
-          "url": "http://www.idahostatejournal.com/news/national/tesla-and-spacex-call-off-merger-talks-after-failing-to-agree-to-terms/article_813c33ed-e99d-580e-b443-83ed0f2b2000.html"
-        },
-        {
-          "language": "en",
-          "source": "wdiy.org",
-          "source_country": "united-states",
-          "url": "https://www.wdiy.org/npr-news/2026-12-07/tesla-and-spacex-call-off-a-merger-at-least-for-now"
-        },
-        {
-          "language": "en",
-          "source": "aol.com",
-          "source_country": "united-states",
-          "url": "https://www.aol.com/articles/tesla-spacex-just-called-off-152116000.html"
-        },
-        {
-          "language": "en",
-          "source": "jalopnik.com",
-          "source_country": "united-states",
-          "url": "https://www.jalopnik.com/2337859/tesla-spacex-merger-collapses-after-valuation-deadlock/"
-        },
-        {
-          "language": "en",
-          "source": "iheart.com",
-          "source_country": "united-states",
-          "url": "https://wflafm.iheart.com/content/2026-12-07-spacex-tesla-end-merger-talks-over-valuation-dispute/"
-        },
-        {
-          "language": "en",
-          "source": "krcu.org",
-          "source_country": "united-states",
-          "url": "https://www.krcu.org/2026-12-07/tesla-and-spacex-call-off-a-merger-at-least-for-now"
-        },
-        {
-          "language": "en",
-          "source": "wbaltv.com",
-          "source_country": "united-states",
-          "url": "https://www.wbaltv.com/article/tesla-spacex-call-off-merger-talks/74629449"
-        },
-        {
-          "language": "en",
-          "source": "nvdaily.com",
-          "source_country": "united-states",
-          "url": "https://www.nvdaily.com/associated_press_national/tesla-and-spacex-call-off-merger-talks-after-failing-to-agree-to-terms/article_c7db3fca-99f2-5bd9-8577-506b0bc8d921.html"
-        },
-        {
-          "language": "en",
-          "source": "kvpr.org",
-          "source_country": "united-states",
-          "url": "https://www.kvpr.org/npr-news/2026-12-07/tesla-and-spacex-call-off-a-merger-at-least-for-now"
-        },
-        {
-          "language": "en",
-          "source": "kimt.com",
-          "source_country": "united-states",
-          "url": "https://www.kimt.com/news/tesla-and-spacex-call-off-talks-for-history-s-biggest-corporate-merger/article_a91fe413-2815-524b-b9ef-896d5629a1ae.html"
-        },
-        {
-          "language": "en",
-          "source": "baystreet.ca",
-          "source_country": "ca",
-          "url": "https://baystreet.ca/stockstowatch/24553/SpaceX-And-Tesla-End-Merger-Talks"
-        }
-      ],
-      "mentioned_countries": [
-        "united-states",
-        "china"
-      ],
-      "origin_country": "ca",
-      "outbound_source": "elmundo.es",
-      "outbound_url": "https://www.elmundo.es/economia/empresas/2026/12/07/6b16a5d2fdddff37278b4586.html",
-      "rank": 4,
-      "reference_newsroom_count": 8,
-      "reference_newsrooms": [
-        "abc.es",
-        "bbc.co.uk",
-        "eldiario.es",
-        "elmundo.es",
-        "elpais.com",
-        "francetvinfo.fr",
-        "tagesschau.de",
-        "theguardian.com"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.5691,
-          "corroboration": 0.75,
-          "editorial_weight": 0.5,
-          "freshness": 1.0,
-          "geographic_relevance": 1.0,
-          "impact": 0.6667,
-          "novelty": 1.0,
-          "prominence": 0.8621,
-          "source_reliability": 0.8769
-        },
-        "total": 0.7197,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "tesla",
-      "subject_names": [
-        "spacex",
-        "tesla"
-      ],
-      "subject_newsroom_count": 8,
-      "summary": "Les deux sociétés d’Elon Musk ont interrompu leurs discussions en vue d’une fusion après ne pas s’être entendues sur les conditions de l’opération ; les pourparlers sont donc terminés pour l’instant selon les articles fournis."
-    },
-    {
-      "cluster_id": "subject-nigeria-99651b7db72a",
-      "coherence": 0.4882135751348392,
-      "consequence": 3,
-      "countries": [
-        "france",
-        "nl",
-        "united-kingdom",
-        "united-states"
-      ],
-      "country_count": 4,
-      "editorial_day": "2026-12-07",
-      "headline": "Le gouvernement nigérian déclare le pays exempt d’Ebola après 42 jours",
-      "independent_source_count": 5,
-      "members": [
-        {
-          "language": "fr",
-          "source": "lemonde.fr",
-          "source_country": "france",
-          "url": "https://www.lemonde.fr/afrique/article/2026/12/07/nigeria-le-gouvernement-declare-le-pays-exempt-d-ebola-apres-quarante-deux-jours-sans-nouveau-cas_6819111_3212.html"
-        },
-        {
-          "language": "fr",
-          "source": "francetvinfo.fr",
-          "source_country": "france",
-          "url": "https://www.franceinfo.fr/sante/maladie/ebola/le-ministre-de-la-sante-du-nigeria-declare-le-pays-exempt-du-virus-ebola_8318370.html#xtor=RSS-3-[lestitres]"
-        },
-        {
-          "language": "en",
-          "source": "bbc.co.uk",
-          "source_country": "united-kingdom",
-          "url": "https://www.bbc.co.uk/news/articles/c8e39dwndrelo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "language": "nl",
-          "source": "nos.nl",
-          "source_country": "nl",
-          "url": "https://nos.nl/l/2642737"
-        },
-        {
-          "language": "en",
-          "source": "aljazeera.com",
-          "source_country": "united-states",
-          "url": "https://www.aljazeera.com/news/2026/12/7/government-declares-nigeria-ebola-free-after-42-days-without-infection"
-        }
-      ],
-      "mentioned_countries": [
-        "ni"
-      ],
-      "origin_country": "france",
-      "outbound_source": "bbc.co.uk",
-      "outbound_url": "https://www.bbc.co.uk/news/articles/c8e39dwndrelo?at_medium=RSS&at_campaign=rss",
-      "rank": 5,
-      "reference_newsroom_count": 4,
-      "reference_newsrooms": [
-        "bbc.co.uk",
-        "francetvinfo.fr",
-        "lemonde.fr",
-        "nos.nl"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.4882,
-          "corroboration": 0.6667,
-          "editorial_weight": 0.3333,
-          "freshness": 1.0,
-          "geographic_relevance": 1.0,
-          "impact": 1.0,
-          "novelty": 1.0,
-          "prominence": 0.5556,
-          "source_reliability": 0.6364
-        },
-        "total": 0.7137,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "nigeria",
-      "subject_names": [
-        "ebola",
-        "nigeria"
-      ],
-      "subject_newsroom_count": 7,
-      "summary": "Après une période de surveillance de 42 jours sans nouveau cas, le gouvernement du Nigeria, via le ministre de la Santé, a déclaré le pays exempt du virus Ebola."
+      "subject_newsroom_count": 20,
+      "summary": "Les articles indiquent que l’ancien chef d’état‑major Gadi Eisenkot a déclaré avoir formé un gouvernement en Israël, visant à remplacer Benjamin Netanyahu. Il s’agit d’une coalition minoritaire qui doit encore obtenir l’approbation du parlement et qui affronte des défis politiques, tandis que Netanyahu n’a pas renoncé et reste une force dans la scène politique."
     }
   ],
-  "discarded_ingested": 281,
+  "discarded_ingested": 276,
   "discarded_kept": 5,
-  "generated_at": "2026-12-07T17:24:42.497893+00:00",
+  "generated_at": "2026-12-08T16:59:58.475111+00:00",
   "language": "fr",
   "period": "day",
   "schema_version": 2,

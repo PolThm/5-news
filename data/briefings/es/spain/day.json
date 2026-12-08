@@ -1,268 +1,78 @@
 {
   "clusters": [
     {
-      "cluster_id": "subject-vox-6956c6a94c06",
-      "coherence": 0.4701108533497613,
+      "cluster_id": "subject-afd-add8a1f26d19",
+      "coherence": 0.5025577682120039,
       "consequence": 3,
       "countries": [
-        "spain"
+        "as",
+        "brazil",
+        "france",
+        "pk",
+        "spain",
+        "tw",
+        "united-kingdom",
+        "united-states"
       ],
-      "country_count": 1,
-      "editorial_day": "2026-12-07",
-      "headline": "PP y Vox anuncian impugnación de Melilla y crean una comisión de investigación electoral",
-      "independent_source_count": 6,
+      "country_count": 8,
+      "editorial_day": "2026-12-08",
+      "filled_from": "europe",
+      "headline": "El partido AfD asume el gobierno de Sajonia-Anhalt, primera vez desde 1945",
+      "independent_source_count": 19,
       "members": [
+        {
+          "language": "fr",
+          "source": "lemonde.fr",
+          "source_country": "france",
+          "url": "https://www.lemonde.fr/international/article/2026/12/08/en-saxe-anhalt-l-afd-sur-le-point-de-faire-rentrer-l-extreme-droite-allemande-aux-portes-du-pouvoir-d-une-region-pour-la-premiere-fois_6819157_3211.html"
+        },
         {
           "language": "es",
           "source": "elpais.com",
           "source_country": "spain",
-          "url": "https://elpais.com/espana/elecciones-generales/2026-12-07/el-pp-y-vox-ponen-en-cuestion-el-sistema-electoral-tras-su-victoria-del-29-n-y-pactan-una-comision-de-investigacion-en-el-congreso.html"
+          "url": "https://elpais.com/internacional/2026-12-08/la-extrema-derecha-alemana-pierde-la-primera-votacion-en-el-parlamento-para-elegir-al-presidente-de-sajonia-anhalt.html"
         },
         {
           "language": "es",
           "source": "abc.es",
           "source_country": "spain",
-          "url": "https://www.abc.es/espana/pp-vox-impugnaran-ante-jec-resultado-melilla-20261207102735-nt.html"
-        },
-        {
-          "language": "es",
-          "source": "eldiario.es",
-          "source_country": "spain",
-          "url": "https://www.eldiario.es/politica/pp-vox-impugnaran-jec-elecciones-melilla-gano-psoe_1_13720728.html"
-        },
-        {
-          "language": "es",
-          "source": "elmundo.es",
-          "source_country": "spain",
-          "url": "https://www.elmundo.es/espana/2026/12/07/6b167b6de4d4d895318b457b.html"
+          "url": "https://www.abc.es/internacional/fracasa-primera-votacion-investir-candidato-derecha-radical-20261208105512-nt.html"
         },
         {
           "language": "es",
           "source": "elespanol.com",
           "source_country": "spain",
-          "url": "https://www.elespanol.com/espana/politica/20261207/pp-vox-recurriran-resultado-melilla-crearan-comision-investigacion-solidez-sistema-electoral/1003744486128_0.html"
-        },
-        {
-          "language": "es",
-          "source": "europapress.es",
-          "source_country": "spain",
-          "url": "https://www.europapress.es/nacional/noticia-pp-vox-impulsaran-comision-investigacion-congreso-garantias-sistema-electoral-20261207101855.html"
-        }
-      ],
-      "mentioned_countries": [
-        "spain"
-      ],
-      "origin_country": "spain",
-      "outbound_source": "europapress.es",
-      "outbound_url": "https://www.europapress.es/nacional/noticia-pp-vox-impulsaran-comision-investigacion-congreso-garantias-sistema-electoral-20261207101855.html",
-      "rank": 1,
-      "reference_newsroom_count": 6,
-      "reference_newsrooms": [
-        "abc.es",
-        "eldiario.es",
-        "elespanol.com",
-        "elmundo.es",
-        "elpais.com",
-        "europapress.es"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.4701,
-          "corroboration": 0.3333,
-          "editorial_weight": 0.4286,
-          "freshness": 1.0,
-          "geographic_relevance": 1.0,
-          "impact": 1.0,
-          "novelty": 1.0,
-          "prominence": 0.6,
-          "source_reliability": 0.6923
-        },
-        "total": 0.7052,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "vox",
-      "subject_names": [
-        "congreso",
-        "melilla",
-        "moreno",
-        "vox"
-      ],
-      "subject_newsroom_count": 14,
-      "summary": "PP y Vox han anunciado que impugnarán el resultado electoral en Melilla y han pactado impulsar en el Congreso una comisión de investigación para revisar las garantías y posibles irregularidades del sistema electoral tras la victoria del PSOE en esa circunscripción."
-    },
-    {
-      "cluster_id": "subject-marlaska-dad6ba1d0111",
-      "coherence": 0.5364847095286128,
-      "consequence": 2,
-      "countries": [
-        "spain"
-      ],
-      "country_count": 1,
-      "editorial_day": "2026-12-07",
-      "headline": "Fernando Grande-Marlaska renuncia a recoger su acta de diputado y regresará a la carrera judicial",
-      "independent_source_count": 5,
-      "members": [
-        {
-          "language": "es",
-          "source": "elpais.com",
-          "source_country": "spain",
-          "url": "https://elpais.com/espana/2026-12-07/marlaska-renuncia-a-recoger-el-acta-de-diputado-y-volvera-a-la-carrera-judicial.html"
-        },
-        {
-          "language": "es",
-          "source": "eldiario.es",
-          "source_country": "spain",
-          "url": "https://www.eldiario.es/politica/marlaska-no-recogera-acta-diputado-incorporara-tribunal-supremo_1_13721139.html"
+          "url": "https://www.elespanol.com/mundo/europa/20261208/afd-no-logra-apoyos-gobernar-sajonia-anhalt-ulrich-siegmund-enfrentara-segunda-votacion-dias/1003744486801_0.html"
         },
         {
           "language": "es",
           "source": "elmundo.es",
           "source_country": "spain",
-          "url": "https://www.elmundo.es/espana/2026/12/07/6b16a0f2e85eceb2488b4591.html"
+          "url": "https://www.elmundo.es/internacional/2026/12/08/6b17cff9e9cf4a91588b456d.html"
         },
-        {
-          "language": "es",
-          "source": "elespanol.com",
-          "source_country": "spain",
-          "url": "https://www.elespanol.com/espana/politica/20261207/marlaska-no-recogera-acta-diputado-incorporara-tribunal-supremo-volver-audiencia-nacional/1003744486290_0.html"
-        },
-        {
-          "language": "es",
-          "source": "europapress.es",
-          "source_country": "spain",
-          "url": "https://www.europapress.es/nacional/noticia-marlaska-renuncia-recoger-acta-diputado-psoe-madrid-derrota-sanchez-29n-20261207130251.html"
-        }
-      ],
-      "mentioned_countries": [
-        "spain"
-      ],
-      "origin_country": "spain",
-      "outbound_source": "europapress.es",
-      "outbound_url": "https://www.europapress.es/nacional/noticia-marlaska-renuncia-recoger-acta-diputado-psoe-madrid-derrota-sanchez-29n-20261207130251.html",
-      "rank": 2,
-      "reference_newsroom_count": 5,
-      "reference_newsrooms": [
-        "eldiario.es",
-        "elespanol.com",
-        "elmundo.es",
-        "elpais.com",
-        "europapress.es"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.5365,
-          "corroboration": 0.3333,
-          "editorial_weight": 0.3846,
-          "freshness": 1.0,
-          "geographic_relevance": 1.0,
-          "impact": 0.6667,
-          "novelty": 1.0,
-          "prominence": 0.5556,
-          "source_reliability": 0.6522
-        },
-        "total": 0.626,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "marlaska",
-      "subject_names": [
-        "marlaska",
-        "tribunal supremo"
-      ],
-      "subject_newsroom_count": 5,
-      "summary": "Fernando Grande-Marlaska ha decidido no recoger el acta de diputado del PSOE por Madrid tras los resultados del 29N y volverá a desempeñar funciones en la carrera judicial, incorporándose al Tribunal Supremo antes de retomar destino en la Audiencia Nacional."
-    },
-    {
-      "cluster_id": "subject-tetuan-7c31094c2c3d",
-      "coherence": 0.4350091287552986,
-      "consequence": 1,
-      "countries": [
-        "spain"
-      ],
-      "country_count": 1,
-      "editorial_day": "2026-12-07",
-      "headline": "Dos hombres son asesinados en el barrio de Tetuán en la misma madrugada",
-      "independent_source_count": 4,
-      "members": [
-        {
-          "language": "es",
-          "source": "elpais.com",
-          "source_country": "spain",
-          "url": "https://elpais.com/espana/madrid/2026-12-07/un-hombre-muere-tiroteado-en-su-casa-y-otro-apunalado-en-tetuan-madrid-en-dos-homicidios-de-madrugada-sin-relacion-entre-si.html"
-        },
-        {
-          "language": "es",
-          "source": "elespanol.com",
-          "source_country": "spain",
-          "url": "https://www.elespanol.com/madrid/sociedad/20261207/muere-joven-anos-apunalado-cuello-tetuan-media-hora-maniobras-reanimacion/1003744486138_0.html"
-        },
-        {
-          "language": "es",
-          "source": "elmundo.es",
-          "source_country": "spain",
-          "url": "https://www.elmundo.es/madrid/2026/12/07/6b16625de85ece7f7f8b4570.html"
-        },
-        {
-          "language": "es",
-          "source": "lavanguardia.com",
-          "source_country": "spain",
-          "url": "https://www.lavanguardia.com/local/madrid/20261207/11702539/asesinados-dos-hombres-madrileno-barrio-tetuan-tiroteado-degollado.html"
-        }
-      ],
-      "mentioned_countries": [
-        "spain"
-      ],
-      "origin_country": "spain",
-      "outbound_source": "elmundo.es",
-      "outbound_url": "https://www.elmundo.es/madrid/2026/12/07/6b16625de85ece7f7f8b4570.html",
-      "rank": 3,
-      "reference_newsroom_count": 4,
-      "reference_newsrooms": [
-        "elespanol.com",
-        "elmundo.es",
-        "elpais.com",
-        "lavanguardia.com"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.435,
-          "corroboration": 0.3333,
-          "editorial_weight": 0.3333,
-          "freshness": 1.0,
-          "geographic_relevance": 1.0,
-          "impact": 0.3333,
-          "novelty": 1.0,
-          "prominence": 0.5,
-          "source_reliability": 0.6
-        },
-        "total": 0.5239,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "tetuan",
-      "subject_names": [
-        "tetuan"
-      ],
-      "subject_newsroom_count": 5,
-      "summary": "En la madrugada se registraron dos homicidios en el distrito madrileño de Tetuán: un hombre recibió disparos en un piso y murió, y otro hombre fue apuñalado/degollado cerca de una discoteca; los sucesos ocurrieron en un lapso de pocas horas y no están relacionados entre sí según las informaciones."
-    },
-    {
-      "cluster_id": "subject-afd-84b28ff34e2c",
-      "coherence": 0.8143108243422874,
-      "consequence": 3,
-      "countries": [
-        "united-kingdom",
-        "united-states"
-      ],
-      "country_count": 2,
-      "editorial_day": "2026-12-07",
-      "filled_from": "europe",
-      "headline": "El partido de extrema derecha AfD está a punto de gobernar un estado alemán",
-      "independent_source_count": 7,
-      "members": [
         {
           "language": "en",
           "source": "theguardian.com",
           "source_country": "united-kingdom",
-          "url": "https://www.theguardian.com/world/2026/dec/07/far-right-afd-germany-saxony-anhalt-state-premier-vote"
+          "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates"
+        },
+        {
+          "language": "en",
+          "source": "theguardian.com",
+          "source_country": "united-kingdom",
+          "url": "https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt"
+        },
+        {
+          "language": "en",
+          "source": "bbc.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "language": "en",
+          "source": "npr.org",
+          "source_country": "united-states",
+          "url": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party"
         },
         {
           "language": "en",
@@ -272,146 +82,571 @@
         },
         {
           "language": "en",
-          "source": "wdiy.org",
+          "source": "pbs.org",
           "source_country": "united-states",
-          "url": "https://www.wdiy.org/npr-news/2026-12-07/as-germanys-far-right-afd-prepares-to-govern-its-first-state-resistance-is-growing"
+          "url": "https://www.pbs.org/newshour/world/a-far-right-party-will-lead-a-german-state-for-the-1st-time-since-the-nazi-era"
+        },
+        {
+          "language": "pt",
+          "source": "globo.com",
+          "source_country": "brazil",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/08/o-que-e-a-afd-partido-de-extrema-direita-que-assumiu-o-governo-de-um-estado-alemao-pela-primeira-vez-desde-o-nazismo.ghtml"
+        },
+        {
+          "language": "pt",
+          "source": "globo.com",
+          "source_country": "brazil",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/08/candidato-da-afd-e-eleito-premie-de-estado-alemao-e-extrema-direita-volta-ao-poder-pela-1o-vez-desde-o-nazismo.ghtml"
+        },
+        {
+          "language": "pt",
+          "source": "globo.com",
+          "source_country": "brazil",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/08/extrema-direita-falha-1a-votacao-governo-saxonia-alemanha.ghtml"
         },
         {
           "language": "en",
           "source": "wmra.org",
           "source_country": "united-states",
-          "url": "https://www.wmra.org/2026-12-07/as-germanys-far-right-afd-prepares-to-govern-its-first-state-resistance-is-growing"
+          "url": "https://www.wmra.org/2026-12-08/a-far-right-party-will-lead-a-german-state-for-the-first-time-since-the-nazi-era"
         },
         {
           "language": "en",
-          "source": "kvpr.org",
+          "source": "wamc.org",
           "source_country": "united-states",
-          "url": "https://www.kvpr.org/npr-news/2026-12-07/as-germanys-far-right-afd-prepares-to-govern-its-first-state-resistance-is-growing"
+          "url": "https://www.wamc.org/2026-12-08/a-far-right-party-will-lead-a-german-state-for-the-first-time-since-the-nazi-era"
         },
         {
           "language": "en",
-          "source": "wrvo.org",
+          "source": "knau.org",
           "source_country": "united-states",
-          "url": "https://www.wrvo.org/2026-12-07/as-germanys-far-right-afd-prepares-to-govern-its-first-state-resistance-is-growing"
+          "url": "https://www.knau.org/npr-news/2026-12-08/a-far-right-party-will-lead-a-german-state-for-the-first-time-since-the-nazi-era"
         },
         {
           "language": "en",
-          "source": "krcu.org",
+          "source": "houstonpublicmedia.org",
           "source_country": "united-states",
-          "url": "https://www.krcu.org/2026-12-07/as-germanys-far-right-afd-prepares-to-govern-its-first-state-resistance-is-growing"
+          "url": "https://www.houstonpublicmedia.org/npr/2026/12/08/g-s1-158050/a-far-right-party-will-lead-a-german-state-for-the-first-time-since-the-nazi-era/"
+        },
+        {
+          "language": "en",
+          "source": "thenational.scot",
+          "source_country": "united-kingdom",
+          "url": "https://www.thenational.scot/news/26798599.germanys-far-right-afd-takes-power-saxony-anhalt-state/"
+        },
+        {
+          "language": "en",
+          "source": "taipeitimes.com",
+          "source_country": "tw",
+          "url": "https://www.taipeitimes.com/News/front/archives/2026/12/09/2003869136"
+        },
+        {
+          "language": "en",
+          "source": "thenews.com.pk",
+          "source_country": "pk",
+          "url": "https://www.thenews.com.pk/latest/1426881-germanys-far-right-afd-wins-state-premier-post-for-first-time-since-wwii"
+        },
+        {
+          "language": "en",
+          "source": "bendigoadvertiser.com.au",
+          "source_country": "as",
+          "url": "https://www.bendigoadvertiser.com.au/story/9405727/far-right-to-lead-german-state-in-first-since-nazis/"
+        },
+        {
+          "language": "en",
+          "source": "wgcu.org",
+          "source_country": "united-states",
+          "url": "https://www.wgcu.org/2026-12-08/a-far-right-party-will-lead-a-german-state-for-the-first-time-since-the-nazi-era"
         }
       ],
       "mentioned_countries": [
         "germany"
       ],
-      "origin_country": "united-kingdom",
+      "origin_country": "as",
       "outbound_source": "npr.org",
       "outbound_url": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund",
-      "rank": 4,
-      "reference_newsroom_count": 2,
+      "rank": 1,
+      "reference_newsroom_count": 10,
       "reference_newsrooms": [
+        "abc.es",
+        "bbc.co.uk",
+        "elespanol.com",
+        "elmundo.es",
+        "elpais.com",
+        "globo.com",
+        "lemonde.fr",
         "npr.org",
-        "theguardian.com"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.8143,
-          "corroboration": 0.5,
-          "editorial_weight": 0.2,
-          "freshness": 1.0,
-          "geographic_relevance": 0.5,
-          "impact": 1.0,
-          "novelty": 1.0,
-          "prominence": 0.6364,
-          "source_reliability": 0.6667
-        },
-        "total": 0.6581,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "afd",
-      "subject_names": [
-        "afd"
-      ],
-      "subject_newsroom_count": 5,
-      "summary": "El partido de extrema derecha Alternativa para Alemania (AfD) se prepara para asumir el gobierno por primera vez en un estado alemán, con una votación para elegir al primer ministro regional próxima; la posibilidad de su entrada en el poder ha provocado protestas y resistencia pública, y ha generado preocupación y debate político sobre las consecuencias de que el AfD alcance responsabilidades de gobierno."
-    },
-    {
-      "cluster_id": "subject-burnham-d693b41c4328",
-      "coherence": null,
-      "consequence": 3,
-      "countries": [
-        "india",
-        "united-kingdom",
-        "united-states"
-      ],
-      "country_count": 3,
-      "editorial_day": "2026-12-07",
-      "filled_from": "europe",
-      "headline": "Reino Unido suministrará más misiles Storm Shadow a Ucrania",
-      "independent_source_count": 3,
-      "members": [
-        {
-          "language": "en",
-          "source": "theguardian.com",
-          "source_country": "united-kingdom",
-          "url": "https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates"
-        },
-        {
-          "language": "en",
-          "source": "pbs.org",
-          "source_country": "united-states",
-          "url": "https://www.pbs.org/newshour/world/britain-to-supply-ukraine-with-more-long-range-missiles-burnham-says-during-zelenskyy-visit"
-        },
-        {
-          "language": "en",
-          "source": "newindianexpress.com",
-          "source_country": "india",
-          "url": "https://www.newindianexpress.com/world/2026/Dec/07/britain-to-supply-ukraine-with-more-long-range-missiles-burnham-tells-zelenskyy"
-        }
-      ],
-      "mentioned_countries": [
-        "up",
-        "united-kingdom"
-      ],
-      "origin_country": "india",
-      "outbound_source": "pbs.org",
-      "outbound_url": "https://www.pbs.org/newshour/world/britain-to-supply-ukraine-with-more-long-range-missiles-burnham-says-during-zelenskyy-visit",
-      "rank": 5,
-      "reference_newsroom_count": 2,
-      "reference_newsrooms": [
         "pbs.org",
         "theguardian.com"
       ],
       "score": {
         "components": {
-          "coherence": 0.5,
+          "coherence": 0.5026,
+          "corroboration": 0.8,
+          "editorial_weight": 0.5556,
+          "freshness": 1.0,
+          "geographic_relevance": 0.5,
+          "impact": 1.0,
+          "novelty": 1.0,
+          "prominence": 0.8261,
+          "source_reliability": 0.8824
+        },
+        "total": 0.7525,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "afd",
+      "subject_names": [
+        "afd",
+        "alemania",
+        "allemagne",
+        "cdu",
+        "german",
+        "merz",
+        "sajonia-anhalt",
+        "saxe-anhalt",
+        "siegmund",
+        "ulrich siegmund"
+      ],
+      "subject_newsroom_count": 19,
+      "summary": "Los artículos coinciden en que el partido de extrema derecha Alternativa para Alemania (AfD) ha logrado la presidencia del gobierno regional de Sajonia-Anhalt, lo que constituye la primera vez desde 1945 que la extrema derecha llega a gobernar un estado alemán; la elección del líder regional del AfD para ese cargo ha roto el aislamiento político que el partido venía sufriendo y ha provocado reacciones y advertencias en la escena política nacional e internacional."
+    },
+    {
+      "cluster_id": "subject-trump-ce6fcecf7713",
+      "coherence": 0.4365229567359883,
+      "consequence": 3,
+      "countries": [
+        "france",
+        "germany",
+        "it",
+        "nl",
+        "spain"
+      ],
+      "country_count": 5,
+      "editorial_day": "2026-12-08",
+      "filled_from": "europe",
+      "headline": "Trump amenaza con retirar tropas de Europa y cortar ayuda a Ucrania si hay shutdown",
+      "independent_source_count": 10,
+      "members": [
+        {
+          "language": "fr",
+          "source": "rfi.fr",
+          "source_country": "france",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261208-%C3%A9tats-unis-en-cas-de-shutdown-donald-trump-menace-de-retirer-des-troupes-am%C3%A9ricaines-d-europe-et-d-asie"
+        },
+        {
+          "language": "fr",
+          "source": "lexpress.fr",
+          "source_country": "france",
+          "url": "https://www.lexpress.fr/monde/amerique/aide-a-lukraine-et-troupes-en-europe-le-chantage-de-donald-trump-pour-eviter-un-shutdown-3KPKVXEWVFA3BKMUDDQJXHFO7M/"
+        },
+        {
+          "language": "es",
+          "source": "lavanguardia.com",
+          "source_country": "spain",
+          "url": "https://www.lavanguardia.com/internacional/20261207/11702941/trump-dice-retirara-tropas-europa-otan-ucrania-asia-hay-cierre-gobierno.html"
+        },
+        {
+          "language": "es",
+          "source": "eldiario.es",
+          "source_country": "spain",
+          "url": "https://www.eldiario.es/internacional/trump-amenaza-retirar-tropas-europa-ayuda-ucrania-si-democratas-no-aprueban-cuentas-evitan-shutdown_1_13721753.html"
+        },
+        {
+          "language": "es",
+          "source": "elespanol.com",
+          "source_country": "spain",
+          "url": "https://www.elespanol.com/mundo/america/eeuu/20261207/trump-amenaza-retirar-tropas-europa-ayuda-kiev-democratas-causan-cierre-parcial-gobierno/1003744486611_0.html"
+        },
+        {
+          "language": "es",
+          "source": "20minutos.es",
+          "source_country": "spain",
+          "url": "https://www.20minutos.es/internacional/trump-amenaza-con-retirar-las-tropas-europa-otan-ucrania-asia-si-congreso-eeuu-no-aprueba-los-presupuestos_7070641_0.html"
+        },
+        {
+          "language": "de",
+          "source": "tagesschau.de",
+          "source_country": "germany",
+          "url": "https://www.tagesschau.de/ausland/usa-shutdown-europa-100.html"
+        },
+        {
+          "language": "it",
+          "source": "repubblica.it",
+          "source_country": "it",
+          "url": "https://www.repubblica.it/esteri/2026/12/07/news/trump_shutdown_minaccia_ritiro_esercito-425779316/?rss"
+        },
+        {
+          "language": "nl",
+          "source": "nos.nl",
+          "source_country": "nl",
+          "url": "https://nos.nl/l/2642800"
+        },
+        {
+          "language": "de",
+          "source": "n-tv.de",
+          "source_country": "germany",
+          "url": "https://www.n-tv.de/politik/Trump-droht-mit-Abzug-der-US-Soldaten-aus-Europa-id31620459.html"
+        }
+      ],
+      "mentioned_countries": [
+        "up"
+      ],
+      "origin_country": "france",
+      "outbound_source": "eldiario.es",
+      "outbound_url": "https://www.eldiario.es/internacional/trump-amenaza-retirar-tropas-europa-ayuda-ucrania-si-democratas-no-aprueban-cuentas-evitan-shutdown_1_13721753.html",
+      "rank": 2,
+      "reference_newsroom_count": 9,
+      "reference_newsrooms": [
+        "20minutos.es",
+        "eldiario.es",
+        "elespanol.com",
+        "lavanguardia.com",
+        "lexpress.fr",
+        "nos.nl",
+        "repubblica.it",
+        "rfi.fr",
+        "tagesschau.de"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.4365,
+          "corroboration": 0.7143,
+          "editorial_weight": 0.5294,
+          "freshness": 1.0,
+          "geographic_relevance": 0.5,
+          "impact": 1.0,
+          "novelty": 1.0,
+          "prominence": 0.7143,
+          "source_reliability": 0.7838
+        },
+        "total": 0.7215,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "trump",
+      "subject_names": [
+        "donald trump",
+        "europa",
+        "europe",
+        "mike waltz",
+        "moscou",
+        "rusia",
+        "russia",
+        "tiktok",
+        "trump",
+        "trump's",
+        "ucrania",
+        "ukraine",
+        "washington"
+      ],
+      "subject_newsroom_count": 24,
+      "summary": "Varios medios coinciden en que el presidente Donald Trump advirtió que, en caso de un cierre parcial del Gobierno estadounidense (shutdown) si el Congreso no aprueba los presupuestos, podría retirar tropas estadounidenses desplegadas en Europa y Asia y suspender la asistencia militar o económica a Ucrania; las declaraciones se presentan como una presión para evitar el cierre presupuestario."
+    },
+    {
+      "cluster_id": "subject-sebastien-lecornu-e5f3fc2d3627",
+      "coherence": 0.4565222444830974,
+      "consequence": 3,
+      "countries": [
+        "france"
+      ],
+      "country_count": 1,
+      "editorial_day": "2026-12-08",
+      "filled_from": "europe",
+      "headline": "Sébastien Lecornu activa el artículo 49.3 para aprobar la primera parte del presupuesto de la Seguridad Social",
+      "independent_source_count": 11,
+      "members": [
+        {
+          "language": "fr",
+          "source": "lemonde.fr",
+          "source_country": "france",
+          "url": "https://www.lemonde.fr/politique/live/2026/12/08/en-direct-budget-de-la-securite-sociale-sebastien-lecornu-engage-par-un-49-3-la-responsabilite-de-son-gouvernement-sur-la-premiere-partie-du-texte-le-ps-et-lfi-deposent-une-motion-de-censure_6819389_823448.html"
+        },
+        {
+          "language": "fr",
+          "source": "lefigaro.fr",
+          "source_country": "france",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/budget-de-la-secu-sebastien-lecornu-declenche-un-premier-49-3-lfi-annonce-le-depot-d-une-motion-de-censure-20261208"
+        },
+        {
+          "language": "fr",
+          "source": "liberation.fr",
+          "source_country": "france",
+          "url": "https://www.liberation.fr/politique/budget-2027-sebastien-lecornu-declenche-son-premier-493-20261208_KQ5HYMKPJFHTRLIW4G4UMTY3L4/"
+        },
+        {
+          "language": "fr",
+          "source": "la-croix.com",
+          "source_country": "france",
+          "url": "https://www.la-croix.com/economie/budget-de-la-secu-lecornu-declenche-un-premier-493-la-gauche-annonce-une-motion-de-censure-20261208"
+        },
+        {
+          "language": "fr",
+          "source": "francetvinfo.fr",
+          "source_country": "france",
+          "url": "https://www.franceinfo.fr/economie/budget/sebastien-lecornu-declenche-le-49-3-sur-la-premiere-partie-du-projet-de-loi-de-financement-de-la-securite-sociale-les-groupes-de-gauche-vont-deposer-deux-motions-de-censure_8320377.html#xtor=RSS-3-[lestitres]"
+        },
+        {
+          "language": "fr",
+          "source": "france24.com",
+          "source_country": "france",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261208-budget-lecornu-engage-la-responsabilit%C3%A9-du-gouvernement-en-recourant-au-49-3"
+        },
+        {
+          "language": "fr",
+          "source": "france24.com",
+          "source_country": "france",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261208-budget-de-la-s%C3%A9curit%C3%A9-sociale-lecornu-se-pr%C3%A9pare-%C3%A0-engager-le-gouvernement-avec-le-49-3"
+        },
+        {
+          "language": "fr",
+          "source": "rfi.fr",
+          "source_country": "france",
+          "url": "https://www.rfi.fr/fr/france/20261208-budget-de-la-s%C3%A9cu-s%C3%A9bastien-lecornu-d%C3%A9gaine-le-49-3-la-gauche-d%C3%A9pose-deux-motions-de-censure"
+        },
+        {
+          "language": "fr",
+          "source": "lexpress.fr",
+          "source_country": "france",
+          "url": "https://www.lexpress.fr/politique/budget-de-la-securite-sociale-sebastien-lecornu-declenche-le-493-la-gauche-replique-par-des-motions-Q5NGQMYZXFEN5I2K4I7YQ5RGZQ/"
+        },
+        {
+          "language": "fr",
+          "source": "challenges.fr",
+          "source_country": "france",
+          "url": "https://www.challenges.fr/economie/pour-avoir-un-texte-solide-il-faut-un-texte-pris-dans-les-temps-sebastien-lecornu-active-le-493-sur-le-budget-2027-de-la-secu_647479"
+        },
+        {
+          "language": "fr",
+          "source": "ouest-france.fr",
+          "source_country": "france",
+          "url": "https://www.ouest-france.fr/economie/budget-collectivites-etat/budget-2027-le-premier-ministre-sebastien-lecornu-recourt-a-larticle-49-3-le-ps-et-lfi-vont-deposer-chacun-une-motion-de-censure-b37a43be-f320-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+        },
+        {
+          "language": "fr",
+          "source": "bienpublic.com",
+          "source_country": "france",
+          "url": "https://www.bienpublic.com/politique/2026/12/08/budget-2027-sebastien-lecornu-devrait-degainer-le-49-3-ce-mardi-le-gouvernement-fait-des-concessions-sur-les-retraites"
+        }
+      ],
+      "mentioned_countries": [
+        "france"
+      ],
+      "origin_country": "france",
+      "outbound_source": "bienpublic.com",
+      "outbound_url": "https://www.bienpublic.com/politique/2026/12/08/budget-2027-sebastien-lecornu-devrait-degainer-le-49-3-ce-mardi-le-gouvernement-fait-des-concessions-sur-les-retraites",
+      "rank": 3,
+      "reference_newsroom_count": 10,
+      "reference_newsrooms": [
+        "challenges.fr",
+        "france24.com",
+        "francetvinfo.fr",
+        "la-croix.com",
+        "lefigaro.fr",
+        "lemonde.fr",
+        "lexpress.fr",
+        "liberation.fr",
+        "ouest-france.fr",
+        "rfi.fr"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.4565,
+          "corroboration": 0.3333,
+          "editorial_weight": 0.5556,
+          "freshness": 1.0,
+          "geographic_relevance": 0.5,
+          "impact": 1.0,
+          "novelty": 1.0,
+          "prominence": 0.7333,
+          "source_reliability": 0.814
+        },
+        "total": 0.6941,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "sebastien lecornu",
+      "subject_names": [
+        "lecornu",
+        "lfi",
+        "sebastien lecornu",
+        "secu"
+      ],
+      "subject_newsroom_count": 12,
+      "summary": "El primer ministro Sébastien Lecornu empleó el artículo 49.3 de la Constitución para comprometer la responsabilidad del gobierno sobre la primera parte del proyecto de ley de financiación de la Seguridad Social para 2027; los grupos de izquierda, incluidos La France Insoumise y el Partido Socialista, anunciaron el depósito de dos mociones de censura en respuesta."
+    },
+    {
+      "cluster_id": "subject-royaume-uni-ece5c3146d1f",
+      "coherence": 0.45602901083108327,
+      "consequence": 3,
+      "countries": [
+        "be",
+        "brazil",
+        "france",
+        "po",
+        "spain"
+      ],
+      "country_count": 5,
+      "editorial_day": "2026-12-08",
+      "filled_from": "europe",
+      "headline": "El Reino Unido prohibirá el acceso a redes sociales a menores de 16 años en mayo de 2027",
+      "independent_source_count": 6,
+      "members": [
+        {
+          "language": "fr",
+          "source": "lemonde.fr",
+          "source_country": "france",
+          "url": "https://www.lemonde.fr/pixels/article/2026/12/08/au-royaume-uni-l-interdiction-des-reseaux-sociaux-aux-moins-de-16-ans-prendra-effet-en-mai-2027_6819223_4408996.html"
+        },
+        {
+          "language": "fr",
+          "source": "la-croix.com",
+          "source_country": "france",
+          "url": "https://www.la-croix.com/international/reseaux-sociaux-le-royaume-uni-va-interdire-l-acces-aux-moins-de-16-ans-en-2027-20261208"
+        },
+        {
+          "language": "es",
+          "source": "20minutos.es",
+          "source_country": "spain",
+          "url": "https://www.20minutos.es/internacional/reino-unido-prohibira-los-menores-16-anos-acceder-redes-sociales-partir-26-mayo_7070754_0.html"
+        },
+        {
+          "language": "pt",
+          "source": "globo.com",
+          "source_country": "brazil",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/08/como-vai-funcionar-proibicao-de-redes-sociais-para-menores-de-16-anos-no-reino-unido.ghtml"
+        },
+        {
+          "language": "fr",
+          "source": "lalibre.be",
+          "source_country": "be",
+          "url": "https://www.lalibre.be/international/europe/2026/12/08/le-royaume-uni-interdit-les-reseaux-sociaux-aux-moins-de-16-ans-des-le-26-mai-200-plateformes-concernees-B6SV67Q4V5ALPKM3KZT5XWIBE4/"
+        },
+        {
+          "language": "pt",
+          "source": "executivedigest.sapo.pt",
+          "source_country": "po",
+          "url": "https://executivedigest.sapo.pt/menores-de-16-anos-sem-acesso-as-redes-sociais-a-partir-de-maio-de-2027-no-reino-unido/"
+        }
+      ],
+      "mentioned_countries": [
+        "united-kingdom"
+      ],
+      "origin_country": "be",
+      "outbound_source": "lemonde.fr",
+      "outbound_url": "https://www.lemonde.fr/pixels/article/2026/12/08/au-royaume-uni-l-interdiction-des-reseaux-sociaux-aux-moins-de-16-ans-prendra-effet-en-mai-2027_6819223_4408996.html",
+      "rank": 4,
+      "reference_newsroom_count": 4,
+      "reference_newsrooms": [
+        "20minutos.es",
+        "globo.com",
+        "la-croix.com",
+        "lemonde.fr"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.456,
+          "corroboration": 0.7143,
+          "editorial_weight": 0.3333,
+          "freshness": 1.0,
+          "geographic_relevance": 0.5,
+          "impact": 1.0,
+          "novelty": 1.0,
+          "prominence": 0.6,
+          "source_reliability": 0.6667
+        },
+        "total": 0.6675,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "royaume-uni",
+      "subject_names": [
+        "reino unido",
+        "royaume-uni"
+      ],
+      "subject_newsroom_count": 8,
+      "summary": "El gobierno británico ha establecido que, a partir del 26 de mayo de 2027, los menores de 16 años no podrán acceder a redes sociales; la medida afectará a unas 200 plataformas y fija la fecha de entrada en vigor de la prohibición."
+    },
+    {
+      "cluster_id": "subject-amazon-c1f19a188e68",
+      "coherence": 0.5053818679258095,
+      "consequence": 3,
+      "countries": [
+        "france",
+        "germany",
+        "spain"
+      ],
+      "country_count": 3,
+      "editorial_day": "2026-12-08",
+      "filled_from": "europe",
+      "headline": "La Unión Europea impone reglas más estrictas a los servicios en la nube de Amazon y Microsoft",
+      "independent_source_count": 5,
+      "members": [
+        {
+          "language": "fr",
+          "source": "lemonde.fr",
+          "source_country": "france",
+          "url": "https://www.lemonde.fr/pixels/article/2026/12/08/services-de-cloud-l-union-europeenne-impose-des-obligations-renforcees-a-amazon-et-microsoft-pour-eviter-des-abus_6819453_4408996.html"
+        },
+        {
+          "language": "es",
+          "source": "elpais.com",
+          "source_country": "spain",
+          "url": "https://elpais.com/economia/2026-12-08/bruselas-impone-reglas-mas-estrictas-a-los-servicios-en-nube-de-microsoft-y-amazon.html"
+        },
+        {
+          "language": "de",
+          "source": "finanzen.net",
+          "source_country": "germany",
+          "url": "https://www.finanzen.net/nachricht/aktien/eu-nimmt-cloud-von-microsoft-und-amazon-genauer-unter-die-lupe-16107135"
+        },
+        {
+          "language": "de",
+          "source": "weser-kurier.de",
+          "source_country": "germany",
+          "url": "https://www.weser-kurier.de/ratgeber/digitales/eu-reguliert-cloud-dienste-von-amazon-und-microsoft-strenger-doc88t4gawdhbn1hfeoq979"
+        },
+        {
+          "language": "de",
+          "source": "epochtimes.de",
+          "source_country": "germany",
+          "url": "https://www.epochtimes.de/politik/ausland/eu-reguliert-cloud-dienste-von-amazon-und-microsoft-strenger-a5684184.html"
+        }
+      ],
+      "mentioned_countries": [
+        "be"
+      ],
+      "origin_country": "france",
+      "outbound_source": "epochtimes.de",
+      "outbound_url": "https://www.epochtimes.de/politik/ausland/eu-reguliert-cloud-dienste-von-amazon-und-microsoft-strenger-a5684184.html",
+      "rank": 5,
+      "reference_newsroom_count": 2,
+      "reference_newsrooms": [
+        "elpais.com",
+        "lemonde.fr"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.5054,
           "corroboration": 0.6,
           "editorial_weight": 0.2,
           "freshness": 1.0,
           "geographic_relevance": 0.5,
           "impact": 1.0,
           "novelty": 1.0,
-          "prominence": 0.4286,
-          "source_reliability": 0.5
+          "prominence": 0.5556,
+          "source_reliability": 0.6
         },
-        "total": 0.6159,
+        "total": 0.6253,
         "weights_version": "2026-08-20.4"
       },
-      "subject_label": "burnham",
+      "subject_label": "amazon",
       "subject_names": [
-        "burnham",
-        "cia",
-        "russia",
-        "russie",
-        "ukraine"
+        "amazon"
       ],
-      "subject_newsroom_count": 5,
-      "summary": "El gobierno del Reino Unido acordó proporcionar más misiles de largo alcance Storm Shadow a Ucrania; el anuncio se hizo durante la visita del presidente Volodímir Zelenskiy a Reino Unido, en la que se reunió con el ministro Andy Burnham y el príncipe de Gales."
+      "subject_newsroom_count": 3,
+      "summary": "La Unión Europea ha adoptado obligaciones reforzadas para los servicios en la nube de Amazon y Microsoft con el objetivo de prevenir abusos y garantizar un mayor control regulatorio; las medidas implican una supervisión más intensa de sus operaciones en la nube y requisitos adicionales de cumplimiento que ambas empresas deberán respetar."
     }
   ],
-  "discarded_ingested": 15,
+  "discarded_ingested": 7,
   "discarded_kept": 5,
-  "generated_at": "2026-12-07T17:24:42.497893+00:00",
+  "generated_at": "2026-12-08T16:59:58.475111+00:00",
   "language": "es",
   "period": "day",
   "schema_version": 2,

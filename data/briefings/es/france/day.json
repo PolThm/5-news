@@ -1,42 +1,337 @@
 {
   "clusters": [
     {
-      "cluster_id": "subject-france-02e275799e53",
-      "coherence": null,
+      "cluster_id": "subject-france-4a32d1ccb2d9",
+      "coherence": 0.43967458051512465,
       "consequence": 3,
       "countries": [
-        "france",
-        "spain"
+        "france"
       ],
-      "country_count": 2,
-      "editorial_day": "2026-12-09",
-      "headline": "El gobierno francés propone estudiar un cambio en las fechas presidenciales",
-      "independent_source_count": 2,
+      "country_count": 1,
+      "editorial_day": "2026-12-10",
+      "headline": "TF1 lanza un proyecto para adquirir el grupo M6",
+      "independent_source_count": 4,
       "members": [
         {
           "language": "fr",
-          "source": "liberation.fr",
+          "source": "la-croix.com",
           "source_country": "france",
-          "url": "https://www.liberation.fr/politique/elections/dates-de-la-presidentielle-2027-emmanuel-macron-a-demande-a-laurent-nunez-de-nouvelles-consultations-20261209_ZR3OIFPUEJAEBJK3XMV4WT4ZUA/"
+          "url": "https://www.la-croix.com/culture/medias-le-groupe-tf1-lance-un-projet-d-acquisition-de-m6-20261210"
         },
         {
-          "language": "es",
-          "source": "abc.es",
-          "source_country": "spain",
-          "url": "https://www.abc.es/internacional/francia-estudia-posibilidad-cambiar-fechas-elecciones-presidenciales-20261209121248-nt.html"
+          "language": "fr",
+          "source": "rfi.fr",
+          "source_country": "france",
+          "url": "https://www.rfi.fr/fr/%C3%A9conomie/20261210-le-groupe-tf1-veut-racheter-m6-pour-r%C3%A9sister-aux-plateformes-de-streaming"
+        },
+        {
+          "language": "fr",
+          "source": "radiofrance.fr",
+          "source_country": "france",
+          "url": "https://www.radiofrance.fr/franceinter/podcasts/les-lacarnews/les-lacarnews-du-jeudi-10-decembre-2026-1904391"
+        },
+        {
+          "language": "fr",
+          "source": "sixactualites.fr",
+          "source_country": "france",
+          "url": "https://sixactualites.fr/business/tf1-veut-racheter-m6-quatre-ans-apres-lechec-dun-premier-projet-de-rapprochement/134738/"
         }
       ],
       "mentioned_countries": [
         "france"
       ],
       "origin_country": "france",
-      "outbound_source": "abc.es",
-      "outbound_url": "https://www.abc.es/internacional/francia-estudia-posibilidad-cambiar-fechas-elecciones-presidenciales-20261209121248-nt.html",
+      "outbound_source": "sixactualites.fr",
+      "outbound_url": "https://sixactualites.fr/business/tf1-veut-racheter-m6-quatre-ans-apres-lechec-dun-premier-projet-de-rapprochement/134738/",
       "rank": 1,
+      "reference_newsroom_count": 3,
+      "reference_newsrooms": [
+        "la-croix.com",
+        "radiofrance.fr",
+        "rfi.fr"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.4397,
+          "corroboration": 0.3333,
+          "editorial_weight": 0.2727,
+          "freshness": 1.0,
+          "geographic_relevance": 1.0,
+          "impact": 1.0,
+          "novelty": 1.0,
+          "prominence": 0.5,
+          "source_reliability": 0.5789
+        },
+        "total": 0.6555,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "france",
+      "subject_names": [
+        "france",
+        "francia",
+        "paris",
+        "sebastien lecornu",
+        "tf1"
+      ],
+      "subject_newsroom_count": 20,
+      "summary": "TF1 ha presentado un proyecto para comprar el grupo M6; las informaciones coinciden en que la operación busca reagrupar ambas cadenas y se retoma cuatro años después de un primer intento fallido, con el objetivo declarado de fortalecerse frente a las plataformas de streaming."
+    },
+    {
+      "cluster_id": "subject-emmanuel-macron-cf7120342569",
+      "coherence": 0.4654101012466402,
+      "consequence": 2,
+      "countries": [
+        "france",
+        "po"
+      ],
+      "country_count": 2,
+      "editorial_day": "2026-12-10",
+      "headline": "Emmanuel Macron advierte que la IA transforma la guerra y pide preparar las fuerzas",
+      "independent_source_count": 4,
+      "members": [
+        {
+          "language": "fr",
+          "source": "lefigaro.fr",
+          "source_country": "france",
+          "url": "https://www.lefigaro.fr/international/intelligence-artificielle-robotisation-emmanuel-macron-met-en-garde-contre-tout-retard-pris-au-cinquieme-age-de-la-guerre-20261210"
+        },
+        {
+          "language": "fr",
+          "source": "la-croix.com",
+          "source_country": "france",
+          "url": "https://www.la-croix.com/politique/armee-et-ia-les-instructions-d-emmanuel-macron-pour-preparer-un-cinquieme-age-de-la-guerre-20261210"
+        },
+        {
+          "language": "pt",
+          "source": "sapo.pt",
+          "source_country": "po",
+          "url": "https://sapo.pt/artigo/macron-alerta-que-desenvolvimento-da-ia-abre-uma-nova-etapa-na-historia-da-guerra-6b1a969a4ded98ad672de9e2"
+        },
+        {
+          "language": "fr",
+          "source": "presse-citron.net",
+          "source_country": "france",
+          "url": "https://www.presse-citron.net/le-cinquieme-age-de-la-guerre-emmanuel-macron-appelle-a-de-nouvelles-depenses-dans-la-defense-pour-tenir-face-au-chamboulement-de-lia/"
+        }
+      ],
+      "mentioned_countries": [
+        "france"
+      ],
+      "origin_country": "france",
+      "outbound_source": "sapo.pt",
+      "outbound_url": "https://sapo.pt/artigo/macron-alerta-que-desenvolvimento-da-ia-abre-uma-nova-etapa-na-historia-da-guerra-6b1a969a4ded98ad672de9e2",
+      "rank": 2,
       "reference_newsroom_count": 2,
       "reference_newsrooms": [
-        "abc.es",
-        "liberation.fr"
+        "la-croix.com",
+        "lefigaro.fr"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.4654,
+          "corroboration": 0.5,
+          "editorial_weight": 0.2,
+          "freshness": 1.0,
+          "geographic_relevance": 1.0,
+          "impact": 0.6667,
+          "novelty": 1.0,
+          "prominence": 0.5,
+          "source_reliability": 0.5556
+        },
+        "total": 0.5833,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "emmanuel macron",
+      "subject_names": [
+        "emmanuel macron",
+        "macron"
+      ],
+      "subject_newsroom_count": 10,
+      "summary": "Emmanuel Macron dijo que el desarrollo de la inteligencia artificial y la robotización marca un nuevo \"quinto edad de la guerra\" y pidió preparar al ejército ante ese cambio, instando a aumentar esfuerzos y gastos en defensa para no quedarse atrás frente a las consecuencias estratégicas y operativas de la IA."
+    },
+    {
+      "cluster_id": "subject-david-lisnard-05a241cbb22d",
+      "coherence": 0.40167141989844124,
+      "consequence": 2,
+      "countries": [
+        "france"
+      ],
+      "country_count": 1,
+      "editorial_day": "2026-12-10",
+      "headline": "David Lisnard se presenta como alternativa moderada en la presidencial 2027",
+      "independent_source_count": 4,
+      "members": [
+        {
+          "language": "fr",
+          "source": "lemonde.fr",
+          "source_country": "france",
+          "url": "https://www.lemonde.fr/politique/live/2026/12/10/en-direct-presidentielle-2027-les-reactions-se-multiplient-apres-les-revelations-de-mediapart-qui-accuse-jean-luc-melenchon-d-avoir-relaye-des-messages-antisemites-sur-facebook_6819389_823448.html"
+        },
+        {
+          "language": "fr",
+          "source": "la-croix.com",
+          "source_country": "france",
+          "url": "https://www.la-croix.com/politique/presidentielle-2027-david-lisnard-decryptage-du-phenomene-politique-de-l-automne-20261210"
+        },
+        {
+          "language": "fr",
+          "source": "lexpress.fr",
+          "source_country": "france",
+          "url": "https://www.lexpress.fr/politique/presidentielle-2027-david-lisnard-edouard-philippe-le-choc-de-deux-styles-7UABJNGRJZBPJCALFDDT3HLNYY/"
+        },
+        {
+          "language": "fr",
+          "source": "midilibre.fr",
+          "source_country": "france",
+          "url": "https://www.midilibre.fr/2026/12/10/presidentielle-2027-il-est-celui-dont-je-me-sens-le-plus-proche-david-lisnard-futur-premier-ministre-de-bruno-retailleau-13695898.php"
+        }
+      ],
+      "mentioned_countries": [
+        "france"
+      ],
+      "origin_country": "france",
+      "outbound_source": "lexpress.fr",
+      "outbound_url": "https://www.lexpress.fr/politique/presidentielle-2027-david-lisnard-edouard-philippe-le-choc-de-deux-styles-7UABJNGRJZBPJCALFDDT3HLNYY/",
+      "rank": 3,
+      "reference_newsroom_count": 3,
+      "reference_newsrooms": [
+        "la-croix.com",
+        "lemonde.fr",
+        "lexpress.fr"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.4017,
+          "corroboration": 0.3333,
+          "editorial_weight": 0.2727,
+          "freshness": 1.0,
+          "geographic_relevance": 1.0,
+          "impact": 0.6667,
+          "novelty": 1.0,
+          "prominence": 0.5,
+          "source_reliability": 0.5789
+        },
+        "total": 0.5776,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "david lisnard",
+      "subject_names": [
+        "david lisnard",
+        "lisnard"
+      ],
+      "subject_newsroom_count": 9,
+      "summary": "Varios medios coinciden en que David Lisnard ha emergido este otoño como una figura política destacada de la carrera presidencial 2027, presentándose públicamente como un candidato moderado y un freno a los extremos; los artículos también destacan el contraste de estilo con figuras como Édouard Philippe y discuten su posible papel futuro en equipos ministeriales conservadores."
+    },
+    {
+      "cluster_id": "subject-vincent-bollore-cc3bc075b776",
+      "coherence": 0.43798927763063955,
+      "consequence": 1,
+      "countries": [
+        "france"
+      ],
+      "country_count": 1,
+      "editorial_day": "2026-12-10",
+      "headline": "Vincent Bolloré nie las acusaciones de corrupción en su juicio",
+      "independent_source_count": 4,
+      "members": [
+        {
+          "language": "fr",
+          "source": "liberation.fr",
+          "source_country": "france",
+          "url": "https://www.liberation.fr/societe/police-justice/personne-na-fait-quoi-que-ce-soit-de-mal-a-son-proces-vincent-bollore-nie-lensemble-des-faits-20261210_UFDQWHUB4FGQHAX6X5QH67ZCKI/"
+        },
+        {
+          "language": "fr",
+          "source": "la-croix.com",
+          "source_country": "france",
+          "url": "https://www.la-croix.com/societe/vincent-bollore-juge-pour-corruption-pour-moi-le-continent-africain-etait-plein-d-avenir-20261210"
+        },
+        {
+          "language": "fr",
+          "source": "francetvinfo.fr",
+          "source_country": "france",
+          "url": "https://www.franceinfo.fr/economie/vincent-bollore/dans-mon-esprit-personne-n-a-fait-quoi-que-ce-soit-de-mal-juge-pour-corruption-vincent-bollore-nie-les-faits-qui-lui-sont-reproches_8323704.html#xtor=RSS-3-[lestitres]"
+        },
+        {
+          "language": "fr",
+          "source": "rfi.fr",
+          "source_country": "france",
+          "url": "https://www.rfi.fr/fr/france/20261210-france-%C3%A0-son-proc%C3%A8s-vincent-bollor%C3%A9-nie-toute-corruption-dans-l-affaire-des-ports-africains"
+        }
+      ],
+      "mentioned_countries": [
+        "france"
+      ],
+      "origin_country": "france",
+      "outbound_source": "francetvinfo.fr",
+      "outbound_url": "https://www.franceinfo.fr/economie/vincent-bollore/dans-mon-esprit-personne-n-a-fait-quoi-que-ce-soit-de-mal-juge-pour-corruption-vincent-bollore-nie-les-faits-qui-lui-sont-reproches_8323704.html#xtor=RSS-3-[lestitres]",
+      "rank": 4,
+      "reference_newsroom_count": 4,
+      "reference_newsrooms": [
+        "francetvinfo.fr",
+        "la-croix.com",
+        "liberation.fr",
+        "rfi.fr"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.438,
+          "corroboration": 0.3333,
+          "editorial_weight": 0.3333,
+          "freshness": 1.0,
+          "geographic_relevance": 1.0,
+          "impact": 0.3333,
+          "novelty": 1.0,
+          "prominence": 0.5,
+          "source_reliability": 0.6
+        },
+        "total": 0.5242,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "vincent bollore",
+      "subject_names": [
+        "vincent bollore"
+      ],
+      "subject_newsroom_count": 5,
+      "summary": "En el juicio sobre presunta corrupción relacionada con puertos africanos, Vincent Bolloré negó todas las acusaciones que se le imputan, declaró no haber sabido de actos indebidos y defendió su visión de que África era una oportunidad de futuro; su defensa rechazó cualquier conducta corrupta señalada por la fiscalía."
+    },
+    {
+      "cluster_id": "subject-david-lisnard-dae413e1185a",
+      "coherence": null,
+      "consequence": 1,
+      "countries": [
+        "spain",
+        "united-kingdom"
+      ],
+      "country_count": 2,
+      "editorial_day": "2026-12-10",
+      "headline": "Éric Ciotti y Stéphane Lisnard emergen como principales figuras de la derecha francesa",
+      "independent_source_count": 2,
+      "members": [
+        {
+          "language": "es",
+          "source": "lavanguardia.com",
+          "source_country": "spain",
+          "url": "https://www.lavanguardia.com/internacional/20261210/11705213/lisnard-consolida-candidato-mas-fuerte-derecha-francesa.html"
+        },
+        {
+          "language": "en",
+          "source": "bbc.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "mentioned_countries": [
+        "france"
+      ],
+      "origin_country": "spain",
+      "outbound_source": "bbc.co.uk",
+      "outbound_url": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss",
+      "rank": 5,
+      "reference_newsroom_count": 2,
+      "reference_newsrooms": [
+        "bbc.co.uk",
+        "lavanguardia.com"
       ],
       "score": {
         "components": {
@@ -45,369 +340,26 @@
           "editorial_weight": 0.2,
           "freshness": 1.0,
           "geographic_relevance": 1.0,
-          "impact": 1.0,
+          "impact": 0.3333,
           "novelty": 1.0,
           "prominence": 0.3333,
           "source_reliability": 0.4286
         },
-        "total": 0.6494,
+        "total": 0.5028,
         "weights_version": "2026-08-20.4"
       },
-      "subject_label": "france",
+      "subject_label": "david lisnard",
       "subject_names": [
-        "burnham",
-        "emmanuel macron",
-        "france",
-        "francia",
-        "macron",
-        "paris"
+        "david lisnard",
+        "lisnard"
       ],
-      "subject_newsroom_count": 18,
-      "summary": "El gobierno de Francia ha abierto la posibilidad de modificar las fechas de la próxima elección presidencial; las autoridades han iniciado gestiones para estudiar y evaluar esa posibilidad, según informan los artículos citados."
-    },
-    {
-      "cluster_id": "subject-france-8e2ce2f299c8",
-      "coherence": null,
-      "consequence": 2,
-      "countries": [
-        "france"
-      ],
-      "country_count": 1,
-      "editorial_day": "2026-12-09",
-      "headline": "El Gobierno estima en 7.300 millones de euros el coste de catástrofes naturales en 2026",
-      "independent_source_count": 3,
-      "members": [
-        {
-          "language": "fr",
-          "source": "lemonde.fr",
-          "source_country": "france",
-          "url": "https://www.lemonde.fr/planete/article/2026/12/09/le-cout-des-catastrophes-naturelles-en-france-estime-a-7-3-milliards-d-euros-en-2026-un-record-selon-le-ministre-de-l-economie_6819812_3244.html"
-        },
-        {
-          "language": "fr",
-          "source": "la-croix.com",
-          "source_country": "france",
-          "url": "https://www.la-croix.com/economie/catastrophes-naturelles-un-cout-record-de-7-milliards-d-euros-en-2026-en-france-20261209"
-        },
-        {
-          "language": "fr",
-          "source": "francetvinfo.fr",
-          "source_country": "france",
-          "url": "https://www.franceinfo.fr/environnement/crise-climatique/l-impact-des-catastrophes-naturelles-estime-a-7-3-milliards-d-euros-en-2026-un-record-annonce-le-gouvernement_8321862.html#xtor=RSS-3-[lestitres]"
-        }
-      ],
-      "mentioned_countries": [
-        "france"
-      ],
-      "origin_country": "france",
-      "outbound_source": "francetvinfo.fr",
-      "outbound_url": "https://www.franceinfo.fr/environnement/crise-climatique/l-impact-des-catastrophes-naturelles-estime-a-7-3-milliards-d-euros-en-2026-un-record-annonce-le-gouvernement_8321862.html#xtor=RSS-3-[lestitres]",
-      "rank": 2,
-      "reference_newsroom_count": 3,
-      "reference_newsrooms": [
-        "francetvinfo.fr",
-        "la-croix.com",
-        "lemonde.fr"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.5,
-          "corroboration": 0.3333,
-          "editorial_weight": 0.2727,
-          "freshness": 1.0,
-          "geographic_relevance": 1.0,
-          "impact": 0.6667,
-          "novelty": 1.0,
-          "prominence": 0.4286,
-          "source_reliability": 0.5294
-        },
-        "total": 0.5848,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "france",
-      "subject_names": [
-        "france",
-        "francia",
-        "paris"
-      ],
-      "subject_newsroom_count": 18,
-      "summary": "Las tres notas coinciden en que el Gobierno francés ha estimado el coste de las catástrofes naturales en 2026 en torno a 7.300 millones de euros, cifra calificada como un récord por las autoridades."
-    },
-    {
-      "cluster_id": "subject-afd-43da2982d038",
-      "coherence": 0.4246658212366111,
-      "consequence": 3,
-      "countries": [
-        "france",
-        "spain",
-        "united-kingdom"
-      ],
-      "country_count": 3,
-      "editorial_day": "2026-12-09",
-      "filled_from": "europe",
-      "headline": "Ulrich Siegmund, de la AfD, elegido primer ministro‑presidente de Sajonia‑Anhalt desde 1945",
-      "independent_source_count": 4,
-      "members": [
-        {
-          "language": "fr",
-          "source": "lemonde.fr",
-          "source_country": "france",
-          "url": "https://www.lemonde.fr/international/video/2026/12/08/l-election-d-ulrich-siegmund-candidat-du-parti-d-extreme-droite-afd-premier-ministre-president-d-un-land-depuis-1945_6819492_3210.html"
-        },
-        {
-          "language": "fr",
-          "source": "lemonde.fr",
-          "source_country": "france",
-          "url": "https://www.lemonde.fr/international/article/2026/12/08/saxe-anhalt-ulrich-siegmund-candidat-du-parti-d-extreme-droite-afd-elu-a-la-tete-du-land-une-premiere-en-allemagne-depuis-1945_6819455_3211.html"
-        },
-        {
-          "language": "es",
-          "source": "lavanguardia.com",
-          "source_country": "spain",
-          "url": "https://www.lavanguardia.com/internacional/20261209/11703907/ulrich-siegmund-nuevo-rostro-ultraderecha-alemana-preside-sajonia-anhalt.html"
-        },
-        {
-          "language": "es",
-          "source": "20minutos.es",
-          "source_country": "spain",
-          "url": "https://www.20minutos.es/internacional/asi-es-ulrich-siegmund-afd-primer-lider-extrema-derecha-gobernar-un-estado-aleman-desde-segunda-guerra-mundial_7071232_0.html"
-        },
-        {
-          "language": "en",
-          "source": "bbc.co.uk",
-          "source_country": "united-kingdom",
-          "url": "https://www.bbc.co.uk/news/videos/ck0jx2g956w4o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "mentioned_countries": [
-        "germany"
-      ],
-      "origin_country": "france",
-      "outbound_source": "lemonde.fr",
-      "outbound_url": "https://www.lemonde.fr/international/article/2026/12/08/saxe-anhalt-ulrich-siegmund-candidat-du-parti-d-extreme-droite-afd-elu-a-la-tete-du-land-une-premiere-en-allemagne-depuis-1945_6819455_3211.html",
-      "rank": 3,
-      "reference_newsroom_count": 4,
-      "reference_newsrooms": [
-        "20minutos.es",
-        "bbc.co.uk",
-        "lavanguardia.com",
-        "lemonde.fr"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.4247,
-          "corroboration": 0.6,
-          "editorial_weight": 0.3333,
-          "freshness": 1.0,
-          "geographic_relevance": 0.5,
-          "impact": 1.0,
-          "novelty": 1.0,
-          "prominence": 0.5,
-          "source_reliability": 0.6522
-        },
-        "total": 0.6486,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "afd",
-      "subject_names": [
-        "afd",
-        "alemania",
-        "allemagne",
-        "berlino",
-        "german",
-        "germania",
-        "germany",
-        "sajonia-anhalt",
-        "saxe-anhalt",
-        "segunda guerra",
-        "siegmund",
-        "ulrich siegmund"
-      ],
-      "subject_newsroom_count": 19,
-      "summary": "Ulrich Siegmund, candidato del partido de extrema derecha Alternativa para Alemania (AfD), fue elegido primer ministro‑presidente del Land de Sajonia‑Anhalt, convirtiéndose en el primer dirigente regional de extrema derecha en ocupar ese puesto en Alemania desde 1945, según las crónicas que recogen los hechos y su papel al frente de la AfD en la región."
-    },
-    {
-      "cluster_id": "subject-feijoo-4bea7f8896b8",
-      "coherence": 0.47862328126954423,
-      "consequence": 3,
-      "countries": [
-        "spain"
-      ],
-      "country_count": 1,
-      "editorial_day": "2026-12-09",
-      "filled_from": "europe",
-      "headline": "Sánchez y Feijóo se reunirán el lunes 14 en Moncloa para iniciar el traspaso de poderes",
-      "independent_source_count": 5,
-      "members": [
-        {
-          "language": "es",
-          "source": "eldiario.es",
-          "source_country": "spain",
-          "url": "https://www.eldiario.es/politica/gobierno-le-dice-pp-derecho-gobernar-forma-anticipada-e-insiste-traspaso-hara-marco-legal_1_13723913.html"
-        },
-        {
-          "language": "es",
-          "source": "elmundo.es",
-          "source_country": "spain",
-          "url": "https://www.elmundo.es/espana/2026/12/09/6b194af6e85ece10308b457b.html"
-        },
-        {
-          "language": "es",
-          "source": "elespanol.com",
-          "source_country": "spain",
-          "url": "https://www.elespanol.com/espana/politica/20261209/sanchez-reunira-feijoo-proximo-lunes-iniciar-traspaso-ningun-presidente-derrotado-tardado/1003744487945_0.html"
-        },
-        {
-          "language": "es",
-          "source": "elconfidencial.com",
-          "source_country": "spain",
-          "url": "https://www.elconfidencial.com/espana/2026-12-09/sanchez-y-feijoo-se-veran-en-moncloa-el-lunes-para-avanzar-en-el-traspaso-de-poderes_4480715/"
-        },
-        {
-          "language": "es",
-          "source": "europapress.es",
-          "source_country": "spain",
-          "url": "https://www.europapress.es/nacional/noticia-sanchez-feijoo-reuniran-lunes-14-diciembre-moncloa-empezar-trabajar-traspaso-poderes-20261209133558.html"
-        }
-      ],
-      "mentioned_countries": [
-        "spain"
-      ],
-      "origin_country": "spain",
-      "outbound_source": "eldiario.es",
-      "outbound_url": "https://www.eldiario.es/politica/gobierno-le-dice-pp-derecho-gobernar-forma-anticipada-e-insiste-traspaso-hara-marco-legal_1_13723913.html",
-      "rank": 4,
-      "reference_newsroom_count": 5,
-      "reference_newsrooms": [
-        "elconfidencial.com",
-        "eldiario.es",
-        "elespanol.com",
-        "elmundo.es",
-        "europapress.es"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.4786,
-          "corroboration": 0.3333,
-          "editorial_weight": 0.3846,
-          "freshness": 1.0,
-          "geographic_relevance": 0.5,
-          "impact": 1.0,
-          "novelty": 1.0,
-          "prominence": 0.5556,
-          "source_reliability": 0.6522
-        },
-        "total": 0.6424,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "feijoo",
-      "subject_names": [
-        "feijoo",
-        "moncloa",
-        "sanchez"
-      ],
-      "subject_newsroom_count": 10,
-      "summary": "Los artículos coinciden en que el presidente Pedro Sánchez y el líder del PP, Alberto Feijóo, tienen prevista una reunión el lunes 14 en el Palacio de la Moncloa con el objetivo de empezar a trabajar en el traspaso de poderes tras las elecciones; las piezas señalan además que la cita servirá para avanzar en ese proceso de transición."
-    },
-    {
-      "cluster_id": "subject-trump-4e2224862ce0",
-      "coherence": 0.43175250733751835,
-      "consequence": 3,
-      "countries": [
-        "france",
-        "germany",
-        "spain",
-        "united-states"
-      ],
-      "country_count": 4,
-      "editorial_day": "2026-12-09",
-      "filled_from": "europe",
-      "headline": "Trump amenaza con cortar ayuda a Ucrania y retirar tropas europeas",
-      "independent_source_count": 5,
-      "members": [
-        {
-          "language": "fr",
-          "source": "lexpress.fr",
-          "source_country": "france",
-          "url": "https://www.lexpress.fr/monde/amerique/aide-a-lukraine-et-troupes-en-europe-le-chantage-de-donald-trump-pour-eviter-un-shutdown-3KPKVXEWVFA3BKMUDDQJXHFO7M/"
-        },
-        {
-          "language": "es",
-          "source": "lavanguardia.com",
-          "source_country": "spain",
-          "url": "https://www.lavanguardia.com/internacional/20261207/11702941/trump-dice-retirara-tropas-europa-otan-ucrania-asia-hay-cierre-gobierno.html"
-        },
-        {
-          "language": "es",
-          "source": "eldiario.es",
-          "source_country": "spain",
-          "url": "https://www.eldiario.es/internacional/trump-amenaza-retirar-tropas-europa-ayuda-ucrania-si-democratas-no-aprueban-cuentas-evitan-shutdown_1_13721753.html"
-        },
-        {
-          "language": "en",
-          "source": "wtma.com",
-          "source_country": "united-states",
-          "url": "https://www.wtma.com/2026/12/09/trump-threatens-to-halt-ukraine-aid-and-withdraw-us-troops-over-shutdown/"
-        },
-        {
-          "language": "de",
-          "source": "merkur.de",
-          "source_country": "germany",
-          "url": "http://www.merkur.de/politik/shutdown-trump-droht-mit-stopp-der-ukraine-hilfen-und-truppenabzug-zr-94630084.html"
-        }
-      ],
-      "mentioned_countries": [
-        "up"
-      ],
-      "origin_country": "france",
-      "outbound_source": "eldiario.es",
-      "outbound_url": "https://www.eldiario.es/internacional/trump-amenaza-retirar-tropas-europa-ayuda-ucrania-si-democratas-no-aprueban-cuentas-evitan-shutdown_1_13721753.html",
-      "rank": 5,
-      "reference_newsroom_count": 3,
-      "reference_newsrooms": [
-        "eldiario.es",
-        "lavanguardia.com",
-        "lexpress.fr"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.4318,
-          "corroboration": 0.6667,
-          "editorial_weight": 0.2727,
-          "freshness": 1.0,
-          "geographic_relevance": 0.5,
-          "impact": 1.0,
-          "novelty": 1.0,
-          "prominence": 0.5556,
-          "source_reliability": 0.619
-        },
-        "total": 0.6416,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "trump",
-      "subject_names": [
-        "bruselas",
-        "casa blanca",
-        "donald trump",
-        "espana",
-        "europa",
-        "europe",
-        "fed",
-        "house",
-        "kiev",
-        "rusia",
-        "tiktok",
-        "trump",
-        "ucrania",
-        "washington"
-      ],
-      "subject_newsroom_count": 25,
-      "summary": "Donald Trump condicionó la aprobación de su proyecto de cuentas para evitar un cierre de Gobierno a que los demócratas apoyen su plan y dijo que, si no se evita el 'shutdown', detendría la ayuda a Ucrania y retiraría tropas estadounidenses desplegadas en Europa."
+      "subject_newsroom_count": 9,
+      "summary": "Las piezas coinciden en que un candidato de la derecha francesa, Stéphane Lisnard, ha ganado impulso dentro de su campo y está desplazando a figuras establecidas en la carrera presidencial, obligando a reordenar las expectativas sobre los aspirantes de la derecha y planteando un nuevo desafío a los favoritos nacionales."
     }
   ],
-  "discarded_ingested": 11,
+  "discarded_ingested": 33,
   "discarded_kept": 5,
-  "generated_at": "2026-12-09T19:15:22.024746+00:00",
+  "generated_at": "2026-12-10T21:10:45.474574+00:00",
   "language": "es",
   "period": "day",
   "schema_version": 2,

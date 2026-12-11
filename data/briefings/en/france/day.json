@@ -1,189 +1,125 @@
 {
   "clusters": [
     {
-      "cluster_id": "subject-france-4a32d1ccb2d9",
-      "coherence": 0.43967458051512465,
+      "cluster_id": "subject-lecornu-426cb85c48e1",
+      "coherence": 0.5490960353530545,
       "consequence": 3,
       "countries": [
-        "france"
+        "spain"
       ],
       "country_count": 1,
-      "editorial_day": "2026-12-10",
-      "headline": "TF1 launches a new project to acquire rival broadcaster M6",
+      "editorial_day": "2026-12-11",
+      "headline": "French minister Lecornu survives two no-confidence motions with Le Pen's support",
       "independent_source_count": 4,
       "members": [
         {
-          "language": "fr",
-          "source": "la-croix.com",
-          "source_country": "france",
-          "url": "https://www.la-croix.com/culture/medias-le-groupe-tf1-lance-un-projet-d-acquisition-de-m6-20261210"
+          "language": "es",
+          "source": "elpais.com",
+          "source_country": "spain",
+          "url": "https://elpais.com/internacional/2026-12-11/lecornu-supera-dos-mociones-de-censura-gracias-al-apoyo-de-marine-le-pen.html"
         },
         {
-          "language": "fr",
-          "source": "rfi.fr",
-          "source_country": "france",
-          "url": "https://www.rfi.fr/fr/%C3%A9conomie/20261210-le-groupe-tf1-veut-racheter-m6-pour-r%C3%A9sister-aux-plateformes-de-streaming"
+          "language": "es",
+          "source": "abc.es",
+          "source_country": "spain",
+          "url": "https://www.abc.es/internacional/lecornu-supera-dos-primeras-mociones-censura-sobre-20261211133134-nt.html"
         },
         {
-          "language": "fr",
-          "source": "radiofrance.fr",
-          "source_country": "france",
-          "url": "https://www.radiofrance.fr/franceinter/podcasts/les-lacarnews/les-lacarnews-du-jeudi-10-decembre-2026-1904391"
+          "language": "es",
+          "source": "elespanol.com",
+          "source_country": "spain",
+          "url": "https://www.elespanol.com/mundo/europa/20261211/lecornu-supera-mociones-censura-apoyo-extrema-derecha-sigue-sin-apoyos-presupuestos/1003744491130_0.html"
         },
         {
-          "language": "fr",
-          "source": "sixactualites.fr",
-          "source_country": "france",
-          "url": "https://sixactualites.fr/business/tf1-veut-racheter-m6-quatre-ans-apres-lechec-dun-premier-projet-de-rapprochement/134738/"
+          "language": "es",
+          "source": "20minutos.es",
+          "source_country": "spain",
+          "url": "https://www.20minutos.es/internacional/ultraderecha-le-pen-permite-lecornu-superar-dos-mociones-censura-mantiene-presion-por-los-presupuestos-francia_7072446_0.html"
         }
       ],
       "mentioned_countries": [
         "france"
       ],
-      "origin_country": "france",
-      "outbound_source": "sixactualites.fr",
-      "outbound_url": "https://sixactualites.fr/business/tf1-veut-racheter-m6-quatre-ans-apres-lechec-dun-premier-projet-de-rapprochement/134738/",
+      "origin_country": "spain",
+      "outbound_source": "abc.es",
+      "outbound_url": "https://www.abc.es/internacional/lecornu-supera-dos-primeras-mociones-censura-sobre-20261211133134-nt.html",
       "rank": 1,
-      "reference_newsroom_count": 3,
+      "reference_newsroom_count": 4,
       "reference_newsrooms": [
-        "la-croix.com",
-        "radiofrance.fr",
-        "rfi.fr"
+        "20minutos.es",
+        "abc.es",
+        "elespanol.com",
+        "elpais.com"
       ],
       "score": {
         "components": {
-          "coherence": 0.4397,
+          "coherence": 0.5491,
           "corroboration": 0.3333,
-          "editorial_weight": 0.2727,
+          "editorial_weight": 0.3333,
           "freshness": 1.0,
           "geographic_relevance": 1.0,
           "impact": 1.0,
           "novelty": 1.0,
           "prominence": 0.5,
-          "source_reliability": 0.5789
+          "source_reliability": 0.6
         },
-        "total": 0.6555,
+        "total": 0.6842,
         "weights_version": "2026-08-20.4"
       },
-      "subject_label": "france",
+      "subject_label": "lecornu",
       "subject_names": [
-        "france",
         "francia",
-        "paris",
-        "sebastien lecornu",
-        "tf1"
+        "lecornu",
+        "marine",
+        "melenchon",
+        "meloni",
+        "pen",
+        "sebastien lecornu"
       ],
-      "subject_newsroom_count": 20,
-      "summary": "TF1 has initiated a project to buy M6, reviving a merger attempt that failed four years earlier; the move is presented as a strategic response to growing competition from streaming platforms, and the initiative was active as of December 10, 2026."
+      "subject_newsroom_count": 12,
+      "summary": "Interior Minister Sébastien Lecornu survived two no-confidence motions after receiving support from Marine Le Pen's far-right group; while this allowed him to defeat the motions, he still lacks sufficient backing to secure approval of the government budget."
     },
     {
-      "cluster_id": "subject-emmanuel-macron-cf7120342569",
-      "coherence": 0.4654101012466402,
-      "consequence": 2,
-      "countries": [
-        "france",
-        "po"
-      ],
-      "country_count": 2,
-      "editorial_day": "2026-12-10",
-      "headline": "Macron warns AI will usher in a 'fifth age of war' and urges defence preparation",
-      "independent_source_count": 4,
-      "members": [
-        {
-          "language": "fr",
-          "source": "lefigaro.fr",
-          "source_country": "france",
-          "url": "https://www.lefigaro.fr/international/intelligence-artificielle-robotisation-emmanuel-macron-met-en-garde-contre-tout-retard-pris-au-cinquieme-age-de-la-guerre-20261210"
-        },
-        {
-          "language": "fr",
-          "source": "la-croix.com",
-          "source_country": "france",
-          "url": "https://www.la-croix.com/politique/armee-et-ia-les-instructions-d-emmanuel-macron-pour-preparer-un-cinquieme-age-de-la-guerre-20261210"
-        },
-        {
-          "language": "pt",
-          "source": "sapo.pt",
-          "source_country": "po",
-          "url": "https://sapo.pt/artigo/macron-alerta-que-desenvolvimento-da-ia-abre-uma-nova-etapa-na-historia-da-guerra-6b1a969a4ded98ad672de9e2"
-        },
-        {
-          "language": "fr",
-          "source": "presse-citron.net",
-          "source_country": "france",
-          "url": "https://www.presse-citron.net/le-cinquieme-age-de-la-guerre-emmanuel-macron-appelle-a-de-nouvelles-depenses-dans-la-defense-pour-tenir-face-au-chamboulement-de-lia/"
-        }
-      ],
-      "mentioned_countries": [
-        "france"
-      ],
-      "origin_country": "france",
-      "outbound_source": "sapo.pt",
-      "outbound_url": "https://sapo.pt/artigo/macron-alerta-que-desenvolvimento-da-ia-abre-uma-nova-etapa-na-historia-da-guerra-6b1a969a4ded98ad672de9e2",
-      "rank": 2,
-      "reference_newsroom_count": 2,
-      "reference_newsrooms": [
-        "la-croix.com",
-        "lefigaro.fr"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.4654,
-          "corroboration": 0.5,
-          "editorial_weight": 0.2,
-          "freshness": 1.0,
-          "geographic_relevance": 1.0,
-          "impact": 0.6667,
-          "novelty": 1.0,
-          "prominence": 0.5,
-          "source_reliability": 0.5556
-        },
-        "total": 0.5833,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "emmanuel macron",
-      "subject_names": [
-        "emmanuel macron",
-        "macron"
-      ],
-      "subject_newsroom_count": 10,
-      "summary": "President Emmanuel Macron said advances in artificial intelligence and robotics mark a new phase in warfare, which he called a \"fifth age of war,\" and he instructed the military and government to prepare by accelerating defence planning and spending to avoid falling behind."
-    },
-    {
-      "cluster_id": "subject-david-lisnard-05a241cbb22d",
-      "coherence": 0.40167141989844124,
-      "consequence": 2,
+      "cluster_id": "subject-lecornu-824065787064",
+      "coherence": 0.457375061589711,
+      "consequence": 3,
       "countries": [
         "france"
       ],
       "country_count": 1,
-      "editorial_day": "2026-12-10",
-      "headline": "David Lisnard positions himself as center-right candidate for 2027 presidential race",
+      "editorial_day": "2026-12-11",
+      "headline": "French government uses article 49.3 to push through parts of the 2027 budget",
       "independent_source_count": 4,
       "members": [
         {
           "language": "fr",
           "source": "lemonde.fr",
           "source_country": "france",
-          "url": "https://www.lemonde.fr/politique/live/2026/12/10/en-direct-presidentielle-2027-les-reactions-se-multiplient-apres-les-revelations-de-mediapart-qui-accuse-jean-luc-melenchon-d-avoir-relaye-des-messages-antisemites-sur-facebook_6819389_823448.html"
+          "url": "https://www.lemonde.fr/politique/article/2026/12/11/budget-2027-la-copie-finale-de-sebastien-lecornu-avant-de-faire-adopter-le-texte-par-le-biais-du-49-3_6820729_823448.html"
         },
         {
           "language": "fr",
           "source": "la-croix.com",
           "source_country": "france",
-          "url": "https://www.la-croix.com/politique/presidentielle-2027-david-lisnard-decryptage-du-phenomene-politique-de-l-automne-20261210"
+          "url": "https://www.la-croix.com/politique/budget-de-l-etat-sebastien-lecornu-degaine-un-493-sur-la-partie-recettes-deux-motions-de-censure-deposees-20261211"
+        },
+        {
+          "language": "fr",
+          "source": "rfi.fr",
+          "source_country": "france",
+          "url": "https://www.rfi.fr/fr/france/20261211-france-s%C3%A9bastien-lecornu-survit-%C3%A0-deux-motions-de-censure-de-la-gauche-sur-le-budget-de-la-s%C3%A9cu"
         },
         {
           "language": "fr",
           "source": "lexpress.fr",
           "source_country": "france",
-          "url": "https://www.lexpress.fr/politique/presidentielle-2027-david-lisnard-edouard-philippe-le-choc-de-deux-styles-7UABJNGRJZBPJCALFDDT3HLNYY/"
+          "url": "https://www.lexpress.fr/politique/budget-2027-sebastien-lecornu-echappe-a-la-censure-et-declenche-un-nouveau-493-L467P3SLVBHYTNG2SXU7O2GSTA/"
         },
         {
           "language": "fr",
-          "source": "midilibre.fr",
+          "source": "lexpress.fr",
           "source_country": "france",
-          "url": "https://www.midilibre.fr/2026/12/10/presidentielle-2027-il-est-celui-dont-je-me-sens-le-plus-proche-david-lisnard-futur-premier-ministre-de-bruno-retailleau-13695898.php"
+          "url": "https://www.lexpress.fr/politique/budget-de-la-securite-sociale-sebastien-lecornu-declenche-le-493-la-gauche-replique-par-des-motions-Q5NGQMYZXFEN5I2K4I7YQ5RGZQ/"
         }
       ],
       "mentioned_countries": [
@@ -191,121 +127,139 @@
       ],
       "origin_country": "france",
       "outbound_source": "lexpress.fr",
-      "outbound_url": "https://www.lexpress.fr/politique/presidentielle-2027-david-lisnard-edouard-philippe-le-choc-de-deux-styles-7UABJNGRJZBPJCALFDDT3HLNYY/",
-      "rank": 3,
-      "reference_newsroom_count": 3,
+      "outbound_url": "https://www.lexpress.fr/politique/budget-de-la-securite-sociale-sebastien-lecornu-declenche-le-493-la-gauche-replique-par-des-motions-Q5NGQMYZXFEN5I2K4I7YQ5RGZQ/",
+      "rank": 2,
+      "reference_newsroom_count": 4,
       "reference_newsrooms": [
         "la-croix.com",
         "lemonde.fr",
-        "lexpress.fr"
+        "lexpress.fr",
+        "rfi.fr"
       ],
       "score": {
         "components": {
-          "coherence": 0.4017,
+          "coherence": 0.4574,
           "corroboration": 0.3333,
-          "editorial_weight": 0.2727,
+          "editorial_weight": 0.3333,
           "freshness": 1.0,
           "geographic_relevance": 1.0,
-          "impact": 0.6667,
+          "impact": 1.0,
           "novelty": 1.0,
           "prominence": 0.5,
-          "source_reliability": 0.5789
+          "source_reliability": 0.6522
         },
-        "total": 0.5776,
+        "total": 0.6758,
         "weights_version": "2026-08-20.4"
       },
-      "subject_label": "david lisnard",
+      "subject_label": "lecornu",
       "subject_names": [
-        "david lisnard",
-        "lisnard"
+        "france",
+        "lecornu",
+        "paris",
+        "quel",
+        "sebastien lecornu",
+        "vincent bollore"
       ],
-      "subject_newsroom_count": 9,
-      "summary": "Several outlets report that David Lisnard has emerged this autumn as a notable figure in the run-up to France’s 2027 presidential campaign, presenting himself as a moderate, center-right option and an antidote to political extremes. Coverage highlights comparisons between Lisnard and other centre-right personalities, notes the growing attention to his political rise, and mentions speculation about his potential role alongside other leaders in a future centre-right government."
+      "subject_newsroom_count": 12,
+      "summary": "Minister Sébastien Lecornu invoked article 49.3 of the Constitution to force adoption of portions of the 2027 state and social-security budgets without a full parliamentary vote; his move prompted the left to file motions of censure, and Lecornu survived previous censure attempts on social-security measures before triggering the new 49.3."
     },
     {
-      "cluster_id": "subject-vincent-bollore-cc3bc075b776",
-      "coherence": 0.43798927763063955,
+      "cluster_id": "subject-cameroun-02124571373e",
+      "coherence": 0.4780326366714468,
       "consequence": 1,
       "countries": [
         "france"
       ],
       "country_count": 1,
-      "editorial_day": "2026-12-10",
-      "headline": "Vincent Bolloré denies all corruption charges at trial over African ports",
-      "independent_source_count": 4,
+      "editorial_day": "2026-12-11",
+      "headline": "France drawn with Iceland, Jamaica and Cameroon in 2027 Women's World Cup",
+      "independent_source_count": 5,
       "members": [
         {
           "language": "fr",
-          "source": "liberation.fr",
+          "source": "lemonde.fr",
           "source_country": "france",
-          "url": "https://www.liberation.fr/societe/police-justice/personne-na-fait-quoi-que-ce-soit-de-mal-a-son-proces-vincent-bollore-nie-lensemble-des-faits-20261210_UFDQWHUB4FGQHAX6X5QH67ZCKI/"
+          "url": "https://www.lemonde.fr/sport/article/2026/12/11/coupe-du-monde-2027-un-groupe-abordable-pour-les-bleues-qui-affronteront-l-islande-la-jamaique-et-le-cameroun_6820769_3242.html"
         },
         {
           "language": "fr",
           "source": "la-croix.com",
           "source_country": "france",
-          "url": "https://www.la-croix.com/societe/vincent-bollore-juge-pour-corruption-pour-moi-le-continent-africain-etait-plein-d-avenir-20261210"
+          "url": "https://www.la-croix.com/mondial-2027-feminin-la-france-opposee-au-1er-tour-a-l-islande-a-la-jamaique-et-au-cameroun-20261211"
         },
         {
           "language": "fr",
           "source": "francetvinfo.fr",
           "source_country": "france",
-          "url": "https://www.franceinfo.fr/economie/vincent-bollore/dans-mon-esprit-personne-n-a-fait-quoi-que-ce-soit-de-mal-juge-pour-corruption-vincent-bollore-nie-les-faits-qui-lui-sont-reproches_8323704.html#xtor=RSS-3-[lestitres]"
+          "url": "https://www.franceinfo.fr/sports/foot/equipe-de-france/l-equipe-de-france-herite-de-l-islande-la-jamaique-et-le-cameroun-lors-de-la-coupe-du-monde-feminine-2027_8325594.html#xtor=RSS-3-[lestitres]"
+        },
+        {
+          "language": "fr",
+          "source": "france24.com",
+          "source_country": "france",
+          "url": "https://www.france24.com/fr/sports/20261211-mondial-2027-islande-jamaique-cameroun-football-feminin-bleues-bresil"
         },
         {
           "language": "fr",
           "source": "rfi.fr",
           "source_country": "france",
-          "url": "https://www.rfi.fr/fr/france/20261210-france-%C3%A0-son-proc%C3%A8s-vincent-bollor%C3%A9-nie-toute-corruption-dans-l-affaire-des-ports-africains"
+          "url": "https://www.rfi.fr/fr/sports/20261211-mondial-f%C3%A9minin-2027-la-france-affrontera-l-islande-la-jama%C3%AFque-et-le-cameroun-selon-le-tirage-au-sort"
         }
       ],
       "mentioned_countries": [
+        "ic",
         "france"
       ],
       "origin_country": "france",
-      "outbound_source": "francetvinfo.fr",
-      "outbound_url": "https://www.franceinfo.fr/economie/vincent-bollore/dans-mon-esprit-personne-n-a-fait-quoi-que-ce-soit-de-mal-juge-pour-corruption-vincent-bollore-nie-les-faits-qui-lui-sont-reproches_8323704.html#xtor=RSS-3-[lestitres]",
-      "rank": 4,
-      "reference_newsroom_count": 4,
+      "outbound_source": "rfi.fr",
+      "outbound_url": "https://www.rfi.fr/fr/sports/20261211-mondial-f%C3%A9minin-2027-la-france-affrontera-l-islande-la-jama%C3%AFque-et-le-cameroun-selon-le-tirage-au-sort",
+      "rank": 3,
+      "reference_newsroom_count": 5,
       "reference_newsrooms": [
+        "france24.com",
         "francetvinfo.fr",
         "la-croix.com",
-        "liberation.fr",
+        "lemonde.fr",
         "rfi.fr"
       ],
       "score": {
         "components": {
-          "coherence": 0.438,
+          "coherence": 0.478,
           "corroboration": 0.3333,
-          "editorial_weight": 0.3333,
+          "editorial_weight": 0.3846,
           "freshness": 1.0,
           "geographic_relevance": 1.0,
           "impact": 0.3333,
           "novelty": 1.0,
-          "prominence": 0.5,
-          "source_reliability": 0.6
+          "prominence": 0.5556,
+          "source_reliability": 0.6522
         },
-        "total": 0.5242,
+        "total": 0.5456,
         "weights_version": "2026-08-20.4"
       },
-      "subject_label": "vincent bollore",
+      "subject_label": "cameroun",
       "subject_names": [
+        "cameroun",
+        "france",
+        "jamaique",
+        "paris",
+        "quel",
         "vincent bollore"
       ],
       "subject_newsroom_count": 5,
-      "summary": "At his trial in France over alleged corrupt practices linked to African port deals, businessman Vincent Bolloré denied the accusations, saying he never thought things would lead to this and that in his mind no one had done anything wrong; he defended his activities in Africa as driven by belief in the continent’s potential."
+      "summary": "In the 2027 FIFA Women's World Cup group stage draw, France will face Iceland, Jamaica and Cameroon in their opening group, with all outlets reporting the same group composition for Les Bleues."
     },
     {
-      "cluster_id": "subject-david-lisnard-dae413e1185a",
+      "cluster_id": "subject-lisnard-dae413e1185a",
       "coherence": null,
-      "consequence": 1,
+      "consequence": 2,
       "countries": [
         "spain",
         "united-kingdom"
       ],
       "country_count": 2,
       "editorial_day": "2026-12-10",
-      "headline": "Éric Ciotti Lisnard emerges as leading candidate on France’s right",
+      "headline": "Éric Ciotti-Lisnard consolidates position as leading French right-wing candidate",
       "independent_source_count": 2,
       "members": [
         {
@@ -327,7 +281,7 @@
       "origin_country": "spain",
       "outbound_source": "bbc.co.uk",
       "outbound_url": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss",
-      "rank": 5,
+      "rank": 4,
       "reference_newsroom_count": 2,
       "reference_newsrooms": [
         "bbc.co.uk",
@@ -338,28 +292,92 @@
           "coherence": 0.5,
           "corroboration": 0.5,
           "editorial_weight": 0.2,
-          "freshness": 1.0,
+          "freshness": 0.7071,
           "geographic_relevance": 1.0,
-          "impact": 0.3333,
+          "impact": 0.6667,
           "novelty": 1.0,
           "prominence": 0.3333,
           "source_reliability": 0.4286
         },
-        "total": 0.5028,
+        "total": 0.5409,
         "weights_version": "2026-08-20.4"
       },
-      "subject_label": "david lisnard",
+      "subject_label": "lisnard",
       "subject_names": [
         "david lisnard",
         "lisnard"
       ],
-      "subject_newsroom_count": 9,
-      "summary": "Both articles state that Éric Ciotti Lisnard has consolidated his position as the strongest candidate on the French right, unexpectedly reshaping the presidential contest by challenging previously established front-runners and altering the dynamics of the race."
+      "subject_newsroom_count": 7,
+      "summary": "Both articles report that Éric Ciotti-Lisnard has emerged as the strongest candidate on the French right, altering the dynamics of the presidential race by challenging previously established front-runners and becoming a key figure in the contest."
+    },
+    {
+      "cluster_id": "subject-pen-a5e65d1553ba",
+      "coherence": null,
+      "consequence": 2,
+      "countries": [
+        "it",
+        "united-kingdom"
+      ],
+      "country_count": 2,
+      "editorial_day": "2026-12-10",
+      "headline": "French far-right candidate Le Pen attends Italy’s Atreju festival with Meloni",
+      "independent_source_count": 2,
+      "members": [
+        {
+          "language": "en",
+          "source": "bbc.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "language": "en",
+          "source": "ansa.it",
+          "source_country": "it",
+          "url": "https://www.ansa.it/english/news/politics/2026/12/10/meloni-defends-inviting-le-pen-to-fdis-atreju-festival_461d78d7-bd95-4eda-b9ee-bfdbbaf5cdc5.html"
+        }
+      ],
+      "mentioned_countries": [
+        "france"
+      ],
+      "origin_country": "it",
+      "outbound_source": "bbc.co.uk",
+      "outbound_url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
+      "rank": 5,
+      "reference_newsroom_count": 2,
+      "reference_newsrooms": [
+        "ansa.it",
+        "bbc.co.uk"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.5,
+          "corroboration": 0.5,
+          "editorial_weight": 0.2,
+          "freshness": 0.7071,
+          "geographic_relevance": 1.0,
+          "impact": 0.6667,
+          "novelty": 1.0,
+          "prominence": 0.3333,
+          "source_reliability": 0.4286
+        },
+        "total": 0.5409,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "pen",
+      "subject_names": [
+        "francia",
+        "marine",
+        "melenchon",
+        "meloni",
+        "pen"
+      ],
+      "subject_newsroom_count": 18,
+      "summary": "Marine Le Pen, a French presidential hopeful, joined Italian Prime Minister Giorgia Meloni at the Brothers of Italy party’s Atreju festival; Meloni defended inviting Le Pen to the right‑wing event amid criticism. Both accounts note Le Pen’s participation and Meloni’s public defence of the invitation."
     }
   ],
-  "discarded_ingested": 33,
+  "discarded_ingested": 29,
   "discarded_kept": 5,
-  "generated_at": "2026-12-10T21:10:45.474574+00:00",
+  "generated_at": "2026-12-11T22:14:39.884532+00:00",
   "language": "en",
   "period": "day",
   "schema_version": 2,

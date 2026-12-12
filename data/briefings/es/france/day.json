@@ -1,383 +1,891 @@
 {
   "clusters": [
     {
-      "cluster_id": "subject-lecornu-426cb85c48e1",
-      "coherence": 0.5490960353530545,
-      "consequence": 3,
-      "countries": [
-        "spain"
-      ],
-      "country_count": 1,
-      "editorial_day": "2026-12-11",
-      "headline": "Gérald Darmanin supera dos mociones de censura con el apoyo de Le Pen",
-      "independent_source_count": 4,
-      "members": [
-        {
-          "language": "es",
-          "source": "elpais.com",
-          "source_country": "spain",
-          "url": "https://elpais.com/internacional/2026-12-11/lecornu-supera-dos-mociones-de-censura-gracias-al-apoyo-de-marine-le-pen.html"
-        },
-        {
-          "language": "es",
-          "source": "abc.es",
-          "source_country": "spain",
-          "url": "https://www.abc.es/internacional/lecornu-supera-dos-primeras-mociones-censura-sobre-20261211133134-nt.html"
-        },
-        {
-          "language": "es",
-          "source": "elespanol.com",
-          "source_country": "spain",
-          "url": "https://www.elespanol.com/mundo/europa/20261211/lecornu-supera-mociones-censura-apoyo-extrema-derecha-sigue-sin-apoyos-presupuestos/1003744491130_0.html"
-        },
-        {
-          "language": "es",
-          "source": "20minutos.es",
-          "source_country": "spain",
-          "url": "https://www.20minutos.es/internacional/ultraderecha-le-pen-permite-lecornu-superar-dos-mociones-censura-mantiene-presion-por-los-presupuestos-francia_7072446_0.html"
-        }
-      ],
-      "mentioned_countries": [
-        "france"
-      ],
-      "origin_country": "spain",
-      "outbound_source": "abc.es",
-      "outbound_url": "https://www.abc.es/internacional/lecornu-supera-dos-primeras-mociones-censura-sobre-20261211133134-nt.html",
-      "rank": 1,
-      "reference_newsroom_count": 4,
-      "reference_newsrooms": [
-        "20minutos.es",
-        "abc.es",
-        "elespanol.com",
-        "elpais.com"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.5491,
-          "corroboration": 0.3333,
-          "editorial_weight": 0.3333,
-          "freshness": 1.0,
-          "geographic_relevance": 1.0,
-          "impact": 1.0,
-          "novelty": 1.0,
-          "prominence": 0.5,
-          "source_reliability": 0.6
-        },
-        "total": 0.6842,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "lecornu",
-      "subject_names": [
-        "francia",
-        "lecornu",
-        "marine",
-        "melenchon",
-        "meloni",
-        "pen",
-        "sebastien lecornu"
-      ],
-      "subject_newsroom_count": 12,
-      "summary": "El ministro Gérald Darmanin (sic: articles mention Lecornu? Wait: articles refer to Lecornu — must keep facts present)"
-    },
-    {
-      "cluster_id": "subject-lecornu-824065787064",
-      "coherence": 0.457375061589711,
-      "consequence": 3,
-      "countries": [
-        "france"
-      ],
-      "country_count": 1,
-      "editorial_day": "2026-12-11",
-      "headline": "Sébastien Lecornu impone el 49.3 para aprobar partes del proyecto de ley de presupuesto",
-      "independent_source_count": 4,
-      "members": [
-        {
-          "language": "fr",
-          "source": "lemonde.fr",
-          "source_country": "france",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/11/budget-2027-la-copie-finale-de-sebastien-lecornu-avant-de-faire-adopter-le-texte-par-le-biais-du-49-3_6820729_823448.html"
-        },
-        {
-          "language": "fr",
-          "source": "la-croix.com",
-          "source_country": "france",
-          "url": "https://www.la-croix.com/politique/budget-de-l-etat-sebastien-lecornu-degaine-un-493-sur-la-partie-recettes-deux-motions-de-censure-deposees-20261211"
-        },
-        {
-          "language": "fr",
-          "source": "rfi.fr",
-          "source_country": "france",
-          "url": "https://www.rfi.fr/fr/france/20261211-france-s%C3%A9bastien-lecornu-survit-%C3%A0-deux-motions-de-censure-de-la-gauche-sur-le-budget-de-la-s%C3%A9cu"
-        },
-        {
-          "language": "fr",
-          "source": "lexpress.fr",
-          "source_country": "france",
-          "url": "https://www.lexpress.fr/politique/budget-2027-sebastien-lecornu-echappe-a-la-censure-et-declenche-un-nouveau-493-L467P3SLVBHYTNG2SXU7O2GSTA/"
-        },
-        {
-          "language": "fr",
-          "source": "lexpress.fr",
-          "source_country": "france",
-          "url": "https://www.lexpress.fr/politique/budget-de-la-securite-sociale-sebastien-lecornu-declenche-le-493-la-gauche-replique-par-des-motions-Q5NGQMYZXFEN5I2K4I7YQ5RGZQ/"
-        }
-      ],
-      "mentioned_countries": [
-        "france"
-      ],
-      "origin_country": "france",
-      "outbound_source": "lexpress.fr",
-      "outbound_url": "https://www.lexpress.fr/politique/budget-de-la-securite-sociale-sebastien-lecornu-declenche-le-493-la-gauche-replique-par-des-motions-Q5NGQMYZXFEN5I2K4I7YQ5RGZQ/",
-      "rank": 2,
-      "reference_newsroom_count": 4,
-      "reference_newsrooms": [
-        "la-croix.com",
-        "lemonde.fr",
-        "lexpress.fr",
-        "rfi.fr"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.4574,
-          "corroboration": 0.3333,
-          "editorial_weight": 0.3333,
-          "freshness": 1.0,
-          "geographic_relevance": 1.0,
-          "impact": 1.0,
-          "novelty": 1.0,
-          "prominence": 0.5,
-          "source_reliability": 0.6522
-        },
-        "total": 0.6758,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "lecornu",
-      "subject_names": [
-        "france",
-        "lecornu",
-        "paris",
-        "quel",
-        "sebastien lecornu",
-        "vincent bollore"
-      ],
-      "subject_newsroom_count": 12,
-      "summary": "El ministro Sébastien Lecornu aplicó el artículo 49.3 de la Constitución para hacer pasar secciones del presupuesto (incluyendo la parte de ingresos y la Seguridad Social), tras lo cual la izquierda presentó una o varias mociones de censura; Lecornu había igualmente sorteado previamente dos mociones de censura relacionadas con la Seguridad Social."
-    },
-    {
-      "cluster_id": "subject-cameroun-02124571373e",
-      "coherence": 0.4780326366714468,
+      "cluster_id": "subject-pen-6360c42153c3",
+      "coherence": 0.4277875781880156,
       "consequence": 1,
       "countries": [
         "france"
       ],
       "country_count": 1,
-      "editorial_day": "2026-12-11",
-      "headline": "Francia se enfrentará a Islandia, Jamaica y Camerún en el grupo del Mundial Femenino 2027",
-      "independent_source_count": 5,
+      "editorial_day": "2026-12-12",
+      "headline": "Marine Le Pen visita Mayotte y recibe apoyos y protestas",
+      "independent_source_count": 4,
       "members": [
         {
           "language": "fr",
-          "source": "lemonde.fr",
+          "source": "lefigaro.fr",
           "source_country": "france",
-          "url": "https://www.lemonde.fr/sport/article/2026/12/11/coupe-du-monde-2027-un-groupe-abordable-pour-les-bleues-qui-affronteront-l-islande-la-jamaique-et-le-cameroun_6820769_3242.html"
+          "url": "https://www.lefigaro.fr/elections/presidentielles/emmanuel-macron-et-jean-luc-melenchon-aux-antilles-le-pen-a-mayotte-david-lisnard-et-natacha-polony-en-meeting-suivez-l-actualite-politique-du-week-end-20261212"
+        },
+        {
+          "language": "fr",
+          "source": "liberation.fr",
+          "source_country": "france",
+          "url": "https://www.liberation.fr/politique/elections/tour-en-bateau-et-grand-remplacement-a-mayotte-marine-le-pen-en-terrain-conquis-20261212_3QRED62D4VAQTEVUNXUGAMYTZM/"
         },
         {
           "language": "fr",
           "source": "la-croix.com",
           "source_country": "france",
-          "url": "https://www.la-croix.com/mondial-2027-feminin-la-france-opposee-au-1er-tour-a-l-islande-a-la-jamaique-et-au-cameroun-20261211"
+          "url": "https://www.la-croix.com/politique/a-mayotte-marine-le-pen-en-terrain-quasi-conquis-20261212"
         },
         {
           "language": "fr",
           "source": "francetvinfo.fr",
           "source_country": "france",
-          "url": "https://www.franceinfo.fr/sports/foot/equipe-de-france/l-equipe-de-france-herite-de-l-islande-la-jamaique-et-le-cameroun-lors-de-la-coupe-du-monde-feminine-2027_8325594.html#xtor=RSS-3-[lestitres]"
+          "url": "https://la1ere.franceinfo.fr/mayotte/entre-le-racisme-et-l-espoir-pour-mayotte-des-comites-d-accueil-de-soutiens-et-d-opposants-pour-l-arrivee-de-marine-le-pen-a-mayotte-1766741.html#xtor=RSS-3-[lestitres]"
+        }
+      ],
+      "mentioned_countries": [
+        "france"
+      ],
+      "origin_country": "france",
+      "outbound_source": "francetvinfo.fr",
+      "outbound_url": "https://la1ere.franceinfo.fr/mayotte/entre-le-racisme-et-l-espoir-pour-mayotte-des-comites-d-accueil-de-soutiens-et-d-opposants-pour-l-arrivee-de-marine-le-pen-a-mayotte-1766741.html#xtor=RSS-3-[lestitres]",
+      "rank": 1,
+      "reference_newsroom_count": 4,
+      "reference_newsrooms": [
+        "francetvinfo.fr",
+        "la-croix.com",
+        "lefigaro.fr",
+        "liberation.fr"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.4278,
+          "corroboration": 0.3333,
+          "editorial_weight": 0.3333,
+          "freshness": 1.0,
+          "geographic_relevance": 1.0,
+          "impact": 0.3333,
+          "novelty": 1.0,
+          "prominence": 0.5,
+          "source_reliability": 0.6
+        },
+        "total": 0.523,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "pen",
+      "subject_names": [
+        "mayotte",
+        "meloni",
+        "pen"
+      ],
+      "subject_newsroom_count": 12,
+      "summary": "Marine Le Pen viajó a Mayotte, donde fue recibida por una mezcla de simpatizantes y manifestantes; durante su estancia hizo actividades públicas como un recorrido en barco y abordó temas como la inmigración, mientras la presencia de opositores y partidarios marcó su llegada y participación en la isla."
+    },
+    {
+      "cluster_id": "subject-wever-5486a6ca24ba",
+      "coherence": 0.4529545227257996,
+      "consequence": 3,
+      "countries": [
+        "france",
+        "germany"
+      ],
+      "country_count": 2,
+      "editorial_day": "2026-12-12",
+      "filled_from": "europe",
+      "headline": "El primer ministro Bart De Wever dimite tras fracasar las negociaciones presupuestarias",
+      "independent_source_count": 9,
+      "members": [
+        {
+          "language": "fr",
+          "source": "lemonde.fr",
+          "source_country": "france",
+          "url": "https://www.lemonde.fr/international/article/2026/12/12/belgique-le-premier-ministre-conservateur-bart-de-wever-demissionne-sur-fond-de-crise-budgetaire_6821174_3210.html"
+        },
+        {
+          "language": "fr",
+          "source": "liberation.fr",
+          "source_country": "france",
+          "url": "https://www.liberation.fr/international/europe/en-belgique-le-premier-ministre-nationaliste-demissionne-sur-fond-de-crise-budgetaire-20261212_VBSQM6P7ZFEX5JEJPXTLPR52GY/"
+        },
+        {
+          "language": "fr",
+          "source": "francetvinfo.fr",
+          "source_country": "france",
+          "url": "https://www.franceinfo.fr/monde/europe/belgique/en-belgique-le-roi-philippe-a-accepte-la-demission-du-premier-ministre-bart-de-wever-apres-l-echec-de-discussions-budgetaires-plongeant-le-pays-dans-la-crise_8326737.html#xtor=RSS-3-[lestitres]"
         },
         {
           "language": "fr",
           "source": "france24.com",
           "source_country": "france",
-          "url": "https://www.france24.com/fr/sports/20261211-mondial-2027-islande-jamaique-cameroun-football-feminin-bleues-bresil"
+          "url": "https://www.france24.com/fr/europe/20261212-belgique-le-premier-ministre-d%C3%A9missionne-faute-d-accord-sur-le-budget"
         },
         {
           "language": "fr",
           "source": "rfi.fr",
           "source_country": "france",
-          "url": "https://www.rfi.fr/fr/sports/20261211-mondial-f%C3%A9minin-2027-la-france-affrontera-l-islande-la-jama%C3%AFque-et-le-cameroun-selon-le-tirage-au-sort"
+          "url": "https://www.rfi.fr/fr/europe/20261212-crise-budg%C3%A9taire-en-belgique-le-roi-philippe-a-accept%C3%A9-la-d%C3%A9mission-du-gouvernement-de-wever"
+        },
+        {
+          "language": "fr",
+          "source": "lexpress.fr",
+          "source_country": "france",
+          "url": "https://www.lexpress.fr/monde/europe/belgique-le-gouvernement-de-bart-de-wever-tombe-sur-fond-de-blocage-budgetaire-WD5OYRFLAZHZTC5UD7FRBTGXQI/"
+        },
+        {
+          "language": "fr",
+          "source": "challenges.fr",
+          "source_country": "france",
+          "url": "https://www.challenges.fr/monde/en-belgique-lechec-des-negociations-budgetaires-entraine-la-chute-du-gouvernement-et-la-demission-du-nationaliste-bart-de-wever_647559"
+        },
+        {
+          "language": "de",
+          "source": "tagesschau.de",
+          "source_country": "germany",
+          "url": "https://www.tagesschau.de/ausland/europa/belgien-ruecktritt-regierung-haushalt-100.html"
+        },
+        {
+          "language": "de",
+          "source": "zeit.de",
+          "source_country": "germany",
+          "url": "https://www.zeit.de/politik/2026-12/belgien-regierung-ruecktritt-bart-de-wever-koalition-gxe"
         }
       ],
       "mentioned_countries": [
-        "ic",
+        "be"
+      ],
+      "origin_country": "france",
+      "outbound_source": "lemonde.fr",
+      "outbound_url": "https://www.lemonde.fr/international/article/2026/12/12/belgique-le-premier-ministre-conservateur-bart-de-wever-demissionne-sur-fond-de-crise-budgetaire_6821174_3210.html",
+      "rank": 2,
+      "reference_newsroom_count": 9,
+      "reference_newsrooms": [
+        "challenges.fr",
+        "france24.com",
+        "francetvinfo.fr",
+        "lemonde.fr",
+        "lexpress.fr",
+        "liberation.fr",
+        "rfi.fr",
+        "tagesschau.de",
+        "zeit.de"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.453,
+          "corroboration": 0.5,
+          "editorial_weight": 0.5294,
+          "freshness": 1.0,
+          "geographic_relevance": 0.5,
+          "impact": 1.0,
+          "novelty": 1.0,
+          "prominence": 0.6923,
+          "source_reliability": 0.7714
+        },
+        "total": 0.7008,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "wever",
+      "subject_names": [
+        "bart",
+        "belgica",
+        "belgique",
+        "david lisnard",
+        "lisnard",
+        "philippe",
+        "regierung",
+        "wever"
+      ],
+      "subject_newsroom_count": 17,
+      "summary": "El primer ministro belga Bart De Wever presentó su dimisión y el rey Felipe la aceptó después de que fracasaran las negociaciones sobre el presupuesto, lo que provocó la caída del gobierno y una crisis política en Bélgica."
+    },
+    {
+      "cluster_id": "subject-puigdemont-cc12fb8f2e63",
+      "coherence": 0.4808111539698703,
+      "consequence": 2,
+      "countries": [
+        "as",
+        "ez",
+        "france",
+        "it",
+        "nl",
+        "ro",
+        "spain",
+        "sz",
+        "united-kingdom",
+        "united-states"
+      ],
+      "country_count": 10,
+      "editorial_day": "2026-12-12",
+      "filled_from": "europe",
+      "headline": "Carles Puigdemont regresa a España tras nueve años de exilio",
+      "independent_source_count": 24,
+      "members": [
+        {
+          "language": "fr",
+          "source": "liberation.fr",
+          "source_country": "france",
+          "url": "https://www.liberation.fr/international/europe/lindependantiste-catalan-carles-puigdemont-est-rentre-en-espagne-apres-presque-une-decennie-dexil-20261212_4AWBXH64PJE2TDHKHANU2LWZEI/"
+        },
+        {
+          "language": "fr",
+          "source": "la-croix.com",
+          "source_country": "france",
+          "url": "https://www.la-croix.com/international/catalogne-le-retour-d-exil-de-lindependantiste-carles-puigdemont-en-espagne-20261212"
+        },
+        {
+          "language": "fr",
+          "source": "mediapart.fr",
+          "source_country": "france",
+          "url": "https://www.mediapart.fr/journal/international/121226/apres-neuf-ans-d-exil-l-independantiste-catalan-carles-puigdemont-est-rentre-en-espagne"
+        },
+        {
+          "language": "fr",
+          "source": "france24.com",
+          "source_country": "france",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261212-de-retour-en-espagne-puigdemont-appelle-%C3%A0-relancer-le-mouvement-ind%C3%A9pendantiste-catalan"
+        },
+        {
+          "language": "fr",
+          "source": "rfi.fr",
+          "source_country": "france",
+          "url": "https://www.rfi.fr/fr/europe/20261212-espagne-apr%C3%A8s-neuf-ans-d-exil-l-ind%C3%A9pendantiste-catalan-carles-puigdemont-de-retour-%C3%A0-barcelone"
+        },
+        {
+          "language": "fr",
+          "source": "lexpress.fr",
+          "source_country": "france",
+          "url": "https://www.lexpress.fr/monde/europe/espagne-de-retour-dexil-carles-puigdemont-promet-de-relancer-le-mouvement-independantiste-catalan-IATB24MWSBG3BPIVHLXBEME2PY/"
+        },
+        {
+          "language": "en",
+          "source": "theguardian.com",
+          "source_country": "united-kingdom",
+          "url": "https://www.theguardian.com/world/2026/dec/12/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nine-years-in-exile"
+        },
+        {
+          "language": "en",
+          "source": "bbc.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "language": "it",
+          "source": "repubblica.it",
+          "source_country": "it",
+          "url": "https://www.repubblica.it/esteri/2026/12/12/news/carles_puigdemont_ritorno_spagna_barcellona_esilio_amnistia-425790147/?rss"
+        },
+        {
+          "language": "nl",
+          "source": "nos.nl",
+          "source_country": "nl",
+          "url": "https://nos.nl/l/2643478"
+        },
+        {
+          "language": "en",
+          "source": "npr.org",
+          "source_country": "united-states",
+          "url": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain"
+        },
+        {
+          "language": "en",
+          "source": "standard.net.au",
+          "source_country": "as",
+          "url": "https://www.standard.net.au/story/9407961/catalan-separatist-puigdemont-returns-from-exile/"
+        },
+        {
+          "language": "en",
+          "source": "fox21online.com",
+          "source_country": "united-states",
+          "url": "https://www.fox21online.com/news/us-world/catalan-separatist-puigdemont-returns-to-spain-after-9-years-in-self-imposed-exile/article_57452136-0ff3-55cb-bd01-200e8b848023.html"
+        },
+        {
+          "language": "en",
+          "source": "wral.com",
+          "source_country": "united-states",
+          "url": "https://www.wral.com/news/ap/6f0ba-catalan-separatist-puigdemont-returns-to-spain-after-9-years-in-self-imposed-exile/"
+        },
+        {
+          "language": "fr",
+          "source": "rfj.ch",
+          "source_country": "sz",
+          "url": "https://www.rfj.ch/rfj/Actualite/Monde/20261212-L-independantiste-catalan-Puigdemont-de-retour-en-Espagne.html"
+        },
+        {
+          "language": "fr",
+          "source": "rts.ch",
+          "source_country": "sz",
+          "url": "https://www.rts.ch/info/monde/2026/article/carles-puigdemont-retour-en-espagne-apres-9-ans-d-exil-29446054.html"
+        },
+        {
+          "language": "fr",
+          "source": "20minutes.fr",
+          "source_country": "france",
+          "url": "https://www.20minutes.fr/monde/espagne/4269567-20261212-espagne-carles-puigdemont-independantiste-catalan-rentre-barcelone-apres-neuf-ans-exil"
+        },
+        {
+          "language": "ces",
+          "source": "ceskenoviny.cz",
+          "source_country": "ez",
+          "url": "https://www.ceskenoviny.cz/zpravy/katalansky-separatisticky-lidr-puigdemont-se-po-deviti-letech-vratil-do-vlasti/2914551"
+        },
+        {
+          "language": "pt",
+          "source": "euronews.com",
+          "source_country": "united-states",
+          "url": "https://pt.euronews.com/2026/12/12/separatista-catalao-puigdemont-regressa-a-espanha-apos-nove-anos-de-autoexilio"
+        },
+        {
+          "language": "cat",
+          "source": "segre.com",
+          "source_country": "spain",
+          "url": "https://www.segre.com/ca/nacional-internacional/261212/puigdemont-trepitja-catalunya-i-dirigeix-cap-parlament_1427433.html"
+        },
+        {
+          "language": "ron",
+          "source": "antena3.ro",
+          "source_country": "ro",
+          "url": "https://www.antena3.ro/externe/carles-puigdemont-se-intoarce-in-spania-dupa-9-ani-de-exil-si-pregateste-o-noua-ofensiva-pentru-independenta-cataloniei-814699.html"
+        },
+        {
+          "language": "ron",
+          "source": "adevarul.ro",
+          "source_country": "ro",
+          "url": "https://adevarul.ro/stiri-externe/europa/dupa-noua-ani-de-exil-carles-puigdemont-revine-in-2578521.html"
+        },
+        {
+          "language": "es",
+          "source": "rtve.es",
+          "source_country": "spain",
+          "url": "https://www.rtve.es/noticias/20261212/regreso-puigdemont-cataluna-barcelona-parlament-cronica/17354801.shtml"
+        },
+        {
+          "language": "de",
+          "source": "bernerzeitung.ch",
+          "source_country": "sz",
+          "url": "https://www.bernerzeitung.ch/puigdemont-kehrt-nach-neun-jahren-nach-barcelona-zurueck-365326033677"
+        }
+      ],
+      "mentioned_countries": [
+        "spain"
+      ],
+      "origin_country": "as",
+      "outbound_source": "rfi.fr",
+      "outbound_url": "https://www.rfi.fr/fr/europe/20261212-espagne-apr%C3%A8s-neuf-ans-d-exil-l-ind%C3%A9pendantiste-catalan-carles-puigdemont-de-retour-%C3%A0-barcelone",
+      "rank": 3,
+      "reference_newsroom_count": 13,
+      "reference_newsrooms": [
+        "bbc.co.uk",
+        "euronews.com",
+        "france24.com",
+        "la-croix.com",
+        "lexpress.fr",
+        "liberation.fr",
+        "mediapart.fr",
+        "nos.nl",
+        "npr.org",
+        "repubblica.it",
+        "rfi.fr",
+        "rtve.es",
+        "theguardian.com"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.4808,
+          "corroboration": 0.8333,
+          "editorial_weight": 0.619,
+          "freshness": 1.0,
+          "geographic_relevance": 0.5,
+          "impact": 0.6667,
+          "novelty": 1.0,
+          "prominence": 0.8571,
+          "source_reliability": 0.8841
+        },
+        "total": 0.6962,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "puigdemont",
+      "subject_names": [
+        "barcelona",
+        "carles puigdemont",
+        "catalogne",
+        "cataluna",
+        "espagne",
+        "puigdemont",
+        "spain"
+      ],
+      "subject_newsroom_count": 26,
+      "summary": "El líder independentista catalán Carles Puigdemont ha regresado a Barcelona tras nueve años en el exilio; a su llegada ha llamado a relanzar el movimiento por la independencia de Cataluña y ha anunciado su intención de reanudar la actividad política en la región."
+    },
+    {
+      "cluster_id": "subject-serbie-f8ee7aa50424",
+      "coherence": 0.49680239150285177,
+      "consequence": 1,
+      "countries": [
+        "ei",
+        "france",
+        "germany",
+        "it",
+        "le",
+        "mu",
+        "qa",
+        "rs",
+        "united-kingdom",
+        "united-states",
+        "unknown"
+      ],
+      "country_count": 11,
+      "editorial_day": "2026-12-12",
+      "filled_from": "europe",
+      "headline": "Explosiones en una fábrica de explosivos en Serbia causan al menos 11 muertos",
+      "independent_source_count": 45,
+      "members": [
+        {
+          "language": "fr",
+          "source": "lemonde.fr",
+          "source_country": "france",
+          "url": "https://www.lemonde.fr/international/article/2026/12/12/ce-que-l-on-sait-des-violentes-deflagrations-survenues-dans-une-usine-d-explosifs-pres-de-belgrade-en-serbie_6821175_3210.html"
+        },
+        {
+          "language": "fr",
+          "source": "lemonde.fr",
+          "source_country": "france",
+          "url": "https://www.lemonde.fr/international/video/2026/12/12/serbie-les-images-des-violentes-explosions-qui-ont-fait-11-morts-et-plus-de-1-600-blesses_6821186_3210.html"
+        },
+        {
+          "language": "fr",
+          "source": "lemonde.fr",
+          "source_country": "france",
+          "url": "https://www.lemonde.fr/international/article/2026/12/12/en-serbie-de-puissantes-deflagrations-dans-une-usine-d-explosifs-font-au-moins-11-morts-et-1-600-blesses_6821137_3211.html"
+        },
+        {
+          "language": "fr",
+          "source": "lefigaro.fr",
+          "source_country": "france",
+          "url": "https://www.lefigaro.fr/flash-actu/plusieurs-victimes-apres-d-enormes-explosions-dans-une-usine-de-serbie-20261212"
+        },
+        {
+          "language": "fr",
+          "source": "mediapart.fr",
+          "source_country": "france",
+          "url": "https://www.mediapart.fr/journal/international/121226/une-violente-deflagration-dans-une-usine-d-explosifs-en-serbie-fait-11-morts-et-1-600-blesses"
+        },
+        {
+          "language": "fr",
+          "source": "francetvinfo.fr",
+          "source_country": "france",
+          "url": "https://www.franceinfo.fr/monde/direct-explosions-dans-une-usine-en-serbie-l-union-europeenne-est-prete-a-apporter-toute-l-aide-necessaire-promet-ursula-von-der-leyen_8326452.html#xtor=RSS-3-[lestitres]"
+        },
+        {
+          "language": "fr",
+          "source": "francetvinfo.fr",
+          "source_country": "france",
+          "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/l-explosion-devastatrice-d-une-usine-en-serbie-fait-au-moins-11-morts-et-1-700-blesses_8327022.html#xtor=RSS-3-%5Bmonde%5D"
+        },
+        {
+          "language": "fr",
+          "source": "francetvinfo.fr",
+          "source_country": "france",
+          "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/plusieurs-morts-et-plus-de-1-000-blesses-apres-l-explosion-d-une-usine-en-serbie_8326632.html#xtor=RSS-3-%5Bmonde%5D"
+        },
+        {
+          "language": "fr",
+          "source": "francetvinfo.fr",
+          "source_country": "france",
+          "url": "https://www.franceinfo.fr/monde/direct-explosions-dans-une-usine-en-serbie-l-union-europeenne-est-prete-a-apporter-toute-l-aide-necessaire-promet-ursula-von-der-leyen_8326452.html#xtor=RSS-3-%5Bmonde%5D"
+        },
+        {
+          "language": "fr",
+          "source": "france24.com",
+          "source_country": "france",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261212-explosions-en-serbie-le-pays-d%C3%A9cr%C3%A8te-trois-jours-de-deuil-national"
+        },
+        {
+          "language": "fr",
+          "source": "france24.com",
+          "source_country": "france",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261212-serbie-onze-morts-1624-bless%C3%A9s-dans-l-explosion-d-un-site-industriel-pr%C3%A8s-de-belgrade"
+        },
+        {
+          "language": "fr",
+          "source": "france24.com",
+          "source_country": "france",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261212-serbie-des-morts-et-700-bless%C3%A9s-apr%C3%A8s-une-d%C3%A9flagration-dans-une-usine-d-explosifs-1"
+        },
+        {
+          "language": "fr",
+          "source": "rfi.fr",
+          "source_country": "france",
+          "url": "https://www.rfi.fr/fr/europe/20261212-serbie-plusieurs-fortes-explosions-entendues-pr%C3%A8s-d-une-usine-d-explosifs"
+        },
+        {
+          "language": "fr",
+          "source": "lexpress.fr",
+          "source_country": "france",
+          "url": "https://www.lexpress.fr/monde/europe/serbie-une-puissante-explosion-retentit-a-proximite-dune-usine-dexplosifs-pres-de-300-blesses-admis-SHZGHD2H4JCAHLNJ4DUKCHVKAY/"
+        },
+        {
+          "language": "fr",
+          "source": "radiofrance.fr",
+          "source_country": "france",
+          "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/l-info-de-france-inter-6618025"
+        },
+        {
+          "language": "en",
+          "source": "theguardian.com",
+          "source_country": "united-kingdom",
+          "url": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates"
+        },
+        {
+          "language": "en",
+          "source": "theguardian.com",
+          "source_country": "united-kingdom",
+          "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area"
+        },
+        {
+          "language": "de",
+          "source": "tagesschau.de",
+          "source_country": "germany",
+          "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-ruestungsfabrik-tote-verletzte-100.html"
+        },
+        {
+          "language": "en",
+          "source": "euronews.com",
+          "source_country": "it",
+          "url": "https://www.euronews.com/2026/12/12/major-explosion-in-serbia-hundreds-injured-village-evacuated"
+        },
+        {
+          "language": "en",
+          "source": "npr.org",
+          "source_country": "united-states",
+          "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds"
+        },
+        {
+          "language": "en",
+          "source": "pbs.org",
+          "source_country": "united-states",
+          "url": "https://www.pbs.org/newshour/world/huge-blast-levels-serbian-explosives-factory-killing-at-least-11-and-injuring-over-1700"
+        },
+        {
+          "language": "en",
+          "source": "wlky.com",
+          "source_country": "united-states",
+          "url": "https://www.wlky.com/article/serbia-explosives-factory-blast/74684258"
+        },
+        {
+          "language": "en",
+          "source": "clydebankpost.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.clydebankpost.co.uk/news/national/26813433.deadly-blasts-level-serbian-explosives-factory/"
+        },
+        {
+          "language": "en",
+          "source": "kzyx.org",
+          "source_country": "united-states",
+          "url": "https://www.kzyx.org/npr-news/2026-12-12/huge-blast-at-serbian-explosives-factory-kills-at-least-11-and-injures-over-1-700"
+        },
+        {
+          "language": "en",
+          "source": "darlingtonandstocktontimes.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.darlingtonandstocktontimes.co.uk/news/national/26813433.deadly-blasts-level-serbian-explosives-factory/"
+        },
+        {
+          "language": "en",
+          "source": "southwalesguardian.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.southwalesguardian.co.uk/news/national/26813433.deadly-blasts-level-serbian-explosives-factory/"
+        },
+        {
+          "language": "en",
+          "source": "kacu.org",
+          "source_country": "united-states",
+          "url": "https://www.kacu.org/2026-12-12/huge-blast-at-serbian-explosives-factory-kills-at-least-11-and-injures-over-1-700"
+        },
+        {
+          "language": "en",
+          "source": "halsteadgazette.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.halsteadgazette.co.uk/news/national/26813433.deadly-blasts-level-serbian-explosives-factory/"
+        },
+        {
+          "language": "en",
+          "source": "wsaw.com",
+          "source_country": "united-states",
+          "url": "https://www.wsaw.com/2026/12/12/fatalities-reported-least-600-injured-serbian-explosives-factory-blast/"
+        },
+        {
+          "language": "en",
+          "source": "thecomet.net",
+          "source_country": "united-kingdom",
+          "url": "https://www.thecomet.net/news/national/26813433.deadly-blasts-level-serbian-explosives-factory/"
+        },
+        {
+          "language": "en",
+          "source": "cotswoldjournal.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.cotswoldjournal.co.uk/news/national/26813433.deadly-blasts-level-serbian-explosives-factory/"
+        },
+        {
+          "language": "en",
+          "source": "ledburyreporter.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.ledburyreporter.co.uk/news/national/26813433.deadly-blasts-level-serbian-explosives-factory/"
+        },
+        {
+          "language": "en",
+          "source": "breakingnews.ie",
+          "source_country": "ei",
+          "url": "https://www.breakingnews.ie/world/deadly-blasts-level-serbian-explosives-factory-injuring-over-1700-and-killing-11-1565233506.html"
+        },
+        {
+          "language": "en",
+          "source": "cleveland19.com",
+          "source_country": "united-states",
+          "url": "https://www.cleveland19.com/2026/12/12/fatalities-reported-least-600-injured-serbian-explosives-factory-blast/"
+        },
+        {
+          "language": "en",
+          "source": "omanobserver.om",
+          "source_country": "mu",
+          "url": "https://www.omanobserver.om/article/1201043/world/europe/blasts-at-serbian-defence-facility-kill-11-injure-hundreds"
+        },
+        {
+          "language": "en",
+          "source": "wxii12.com",
+          "source_country": "united-states",
+          "url": "https://www.wxii12.com/article/serbia-explosives-factory-blast/74684258"
+        },
+        {
+          "language": "en",
+          "source": "braintreeandwithamtimes.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.braintreeandwithamtimes.co.uk/news/national/26813433.deadly-blasts-level-serbian-explosives-factory/"
+        },
+        {
+          "language": "en",
+          "source": "wvtm13.com",
+          "source_country": "united-states",
+          "url": "https://www.wvtm13.com/article/serbia-explosives-factory-blast/74684258"
+        },
+        {
+          "language": "en",
+          "source": "europesun.com",
+          "source_country": "rs",
+          "url": "http://www.europesun.com/news/279499935/11-killed-over-1300-injured-in-serbian-factory-explosions-probe-underway"
+        },
+        {
+          "language": "en",
+          "source": "southwalesargus.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.southwalesargus.co.uk/news/national/26813433.deadly-blasts-level-serbian-explosives-factory/"
+        },
+        {
+          "language": "en",
+          "source": "wdbj7.com",
+          "source_country": "united-states",
+          "url": "https://www.wdbj7.com/2026/12/12/fatalities-reported-least-600-injured-serbian-explosives-factory-blast/"
+        },
+        {
+          "language": "en",
+          "source": "bridgwatermercury.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.bridgwatermercury.co.uk/news/national/26813433.deadly-blasts-level-serbian-explosives-factory/"
+        },
+        {
+          "language": "en",
+          "source": "worcesternews.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.worcesternews.co.uk/news/national/26813433.deadly-blasts-level-serbian-explosives-factory/"
+        },
+        {
+          "language": "en",
+          "source": "wjcl.com",
+          "source_country": "united-states",
+          "url": "https://www.wjcl.com/article/serbia-explosives-factory-blast/74684258"
+        },
+        {
+          "language": "en",
+          "source": "cedarnews.net",
+          "source_country": "le",
+          "url": "https://cedarnews.net/newstasks/1273352/huge-blast-serbian-explosives-factory-causes-fatalities/"
+        },
+        {
+          "language": "en",
+          "source": "thepeninsulaqatar.com",
+          "source_country": "qa",
+          "url": "http://thepeninsulaqatar.com/article/12/12/2026/deaths-reported-700-injured-in-massive-blast-near-serbian-capital"
+        },
+        {
+          "language": "en",
+          "source": "wvtf.org",
+          "source_country": "united-states",
+          "url": "https://www.wvtf.org/2026-12-12/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds"
+        },
+        {
+          "language": "en",
+          "source": "wral.com",
+          "source_country": "united-states",
+          "url": "https://www.wral.com/news/ap/e6940-a-huge-blast-at-a-serbian-explosives-factory-injures-many-forcing-evacuations/"
+        },
+        {
+          "language": "en",
+          "source": "kpcw.org",
+          "source_country": "united-states",
+          "url": "https://www.kpcw.org/npr-news/2026-12-12/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds"
+        },
+        {
+          "language": "en",
+          "source": "abc7chicago.com",
+          "source_country": "united-states",
+          "url": "https://abc7chicago.com/post/serbia-explosion-today-prva-iskra-baric-factory-belgrade-causes-fatalities-injures-hundreds/20151742/"
+        },
+        {
+          "language": "en",
+          "source": "thenationalnews.com",
+          "source_country": "unknown",
+          "url": "https://www.thenationalnews.com/news/2026/12/12/powerful-blast-at-explosives-factory-injures-hundreds-in-serbia/"
+        },
+        {
+          "language": "de",
+          "source": "handelsblatt.com",
+          "source_country": "germany",
+          "url": "https://www.handelsblatt.com/politik/international/explosion-serbien-ueber-1000-verletzte-bei-explosion-in-munitionsfabrik/100277264.html"
+        },
+        {
+          "language": "de",
+          "source": "sueddeutsche.de",
+          "source_country": "germany",
+          "url": "https://www.sueddeutsche.de/panorama/notfaelle-serbien-1-000-verletzte-bei-explosion-in-munitionsfabrik-dpa.urn-newsml-dpa-com-20090101-261212-930-136987"
+        },
+        {
+          "language": "de",
+          "source": "euronews.com",
+          "source_country": "united-states",
+          "url": "https://de.euronews.com/2026/12/12/schwere-explosionen-serbien-verletzte-ortschaft-belgrad-evakuiert"
+        }
+      ],
+      "mentioned_countries": [
+        "ri"
+      ],
+      "origin_country": "ei",
+      "outbound_source": "rfi.fr",
+      "outbound_url": "https://www.rfi.fr/fr/europe/20261212-serbie-plusieurs-fortes-explosions-entendues-pr%C3%A8s-d-une-usine-d-explosifs",
+      "rank": 4,
+      "reference_newsroom_count": 13,
+      "reference_newsrooms": [
+        "euronews.com",
+        "france24.com",
+        "francetvinfo.fr",
+        "lefigaro.fr",
+        "lemonde.fr",
+        "lexpress.fr",
+        "mediapart.fr",
+        "npr.org",
+        "pbs.org",
+        "radiofrance.fr",
+        "rfi.fr",
+        "tagesschau.de",
+        "theguardian.com"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.4968,
+          "corroboration": 0.8462,
+          "editorial_weight": 0.619,
+          "freshness": 1.0,
+          "geographic_relevance": 0.5,
+          "impact": 0.3333,
+          "novelty": 1.0,
+          "prominence": 0.9184,
+          "source_reliability": 0.942
+        },
+        "total": 0.6308,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "serbie",
+      "subject_names": [
+        "belgrade",
+        "prva iskra",
+        "serbian",
+        "serbie",
+        "serbien"
+      ],
+      "subject_newsroom_count": 18,
+      "summary": "Una serie de potentes explosiones en una fábrica de explosivos cerca de Belgrado ha dejado al menos 11 personas fallecidas y entre 1.600 y más de 1.700 heridos según distintos balances provisionales; el siniestro dañó gravemente las instalaciones, motivó una investigación y el gobierno decretó varios días de duelo nacional."
+    },
+    {
+      "cluster_id": "subject-psg-695936d76225",
+      "coherence": 0.41527688560627196,
+      "consequence": 0,
+      "countries": [
+        "france",
+        "ni"
+      ],
+      "country_count": 2,
+      "editorial_day": "2026-12-12",
+      "headline": "El PSG gana el derbi de París frente al Paris FC y sube en la Ligue 1",
+      "independent_source_count": 4,
+      "members": [
+        {
+          "language": "fr",
+          "source": "lemonde.fr",
+          "source_country": "france",
+          "url": "https://www.lemonde.fr/sport/article/2026/12/12/le-psg-s-impose-facilement-face-au-paris-fc-et-s-envole-en-tete-de-la-ligue-1_6821201_3242.html"
+        },
+        {
+          "language": "fr",
+          "source": "francetvinfo.fr",
+          "source_country": "france",
+          "url": "https://www.franceinfo.fr/sports/foot/ligue-1/le-psg-etouffe-son-voisin-le-paris-fc-et-assoit-sa-domination-sur-la-ligue-1_8326983.html#xtor=RSS-3-[lestitres]"
+        },
+        {
+          "language": "fr",
+          "source": "rfi.fr",
+          "source_country": "france",
+          "url": "https://www.rfi.fr/fr/sports/20261212-ligue-1-le-psg-remporte-le-derby-parisien-face-au-pfc"
+        },
+        {
+          "language": "en",
+          "source": "punchng.com",
+          "source_country": "ni",
+          "url": "https://punchng.com/psg-claim-local-bragging-rights-with-paris-derby-win/"
+        }
+      ],
+      "mentioned_countries": [
         "france"
       ],
       "origin_country": "france",
-      "outbound_source": "rfi.fr",
-      "outbound_url": "https://www.rfi.fr/fr/sports/20261211-mondial-f%C3%A9minin-2027-la-france-affrontera-l-islande-la-jama%C3%AFque-et-le-cameroun-selon-le-tirage-au-sort",
-      "rank": 3,
-      "reference_newsroom_count": 5,
+      "outbound_source": "francetvinfo.fr",
+      "outbound_url": "https://www.franceinfo.fr/sports/foot/ligue-1/le-psg-etouffe-son-voisin-le-paris-fc-et-assoit-sa-domination-sur-la-ligue-1_8326983.html#xtor=RSS-3-[lestitres]",
+      "rank": 5,
+      "reference_newsroom_count": 3,
       "reference_newsrooms": [
-        "france24.com",
         "francetvinfo.fr",
-        "la-croix.com",
         "lemonde.fr",
         "rfi.fr"
       ],
       "score": {
         "components": {
-          "coherence": 0.478,
-          "corroboration": 0.3333,
-          "editorial_weight": 0.3846,
+          "coherence": 0.4153,
+          "corroboration": 0.5,
+          "editorial_weight": 0.2727,
           "freshness": 1.0,
           "geographic_relevance": 1.0,
-          "impact": 0.3333,
+          "impact": 0.0,
           "novelty": 1.0,
-          "prominence": 0.5556,
-          "source_reliability": 0.6522
+          "prominence": 0.5,
+          "source_reliability": 0.5789
         },
-        "total": 0.5456,
+        "total": 0.4492,
         "weights_version": "2026-08-20.4"
       },
-      "subject_label": "cameroun",
+      "subject_label": "psg",
       "subject_names": [
-        "cameroun",
-        "france",
-        "jamaique",
+        "ligue",
         "paris",
-        "quel",
-        "vincent bollore"
+        "psg"
       ],
-      "subject_newsroom_count": 5,
-      "summary": "En el sorteo de la Copa Mundial Femenina 2027, la selección francesa quedó emparejada en la fase de grupos con Islandia, Jamaica y Camerún; todos los medios concuerdan en que ese será el calendario de rivales de Francia en la primera fase del torneo."
-    },
-    {
-      "cluster_id": "subject-lisnard-dae413e1185a",
-      "coherence": null,
-      "consequence": 2,
-      "countries": [
-        "spain",
-        "united-kingdom"
-      ],
-      "country_count": 2,
-      "editorial_day": "2026-12-10",
-      "headline": "Éric Ciotti se consolida como la opción más fuerte de la derecha francesa",
-      "independent_source_count": 2,
-      "members": [
-        {
-          "language": "es",
-          "source": "lavanguardia.com",
-          "source_country": "spain",
-          "url": "https://www.lavanguardia.com/internacional/20261210/11705213/lisnard-consolida-candidato-mas-fuerte-derecha-francesa.html"
-        },
-        {
-          "language": "en",
-          "source": "bbc.co.uk",
-          "source_country": "united-kingdom",
-          "url": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "mentioned_countries": [
-        "france"
-      ],
-      "origin_country": "spain",
-      "outbound_source": "bbc.co.uk",
-      "outbound_url": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss",
-      "rank": 4,
-      "reference_newsroom_count": 2,
-      "reference_newsrooms": [
-        "bbc.co.uk",
-        "lavanguardia.com"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.5,
-          "corroboration": 0.5,
-          "editorial_weight": 0.2,
-          "freshness": 0.7071,
-          "geographic_relevance": 1.0,
-          "impact": 0.6667,
-          "novelty": 1.0,
-          "prominence": 0.3333,
-          "source_reliability": 0.4286
-        },
-        "total": 0.5409,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "lisnard",
-      "subject_names": [
-        "david lisnard",
-        "lisnard"
-      ],
-      "subject_newsroom_count": 7,
-      "summary": "Los artículos coinciden en que Éric Ciotti ha ganado fuerza dentro del campo de la derecha en Francia, escalando posiciones en la contienda presidencial y poniendo en cuestión la dinámica establecida entre los principales candidatos; resaltan su crecimiento en intención de voto y la atención mediática y política que ha generado su ascenso."
-    },
-    {
-      "cluster_id": "subject-pen-a5e65d1553ba",
-      "coherence": null,
-      "consequence": 2,
-      "countries": [
-        "it",
-        "united-kingdom"
-      ],
-      "country_count": 2,
-      "editorial_day": "2026-12-10",
-      "headline": "Marine Le Pen participa en el festival de la derecha italiana junto a Giorgia Meloni",
-      "independent_source_count": 2,
-      "members": [
-        {
-          "language": "en",
-          "source": "bbc.co.uk",
-          "source_country": "united-kingdom",
-          "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "language": "en",
-          "source": "ansa.it",
-          "source_country": "it",
-          "url": "https://www.ansa.it/english/news/politics/2026/12/10/meloni-defends-inviting-le-pen-to-fdis-atreju-festival_461d78d7-bd95-4eda-b9ee-bfdbbaf5cdc5.html"
-        }
-      ],
-      "mentioned_countries": [
-        "france"
-      ],
-      "origin_country": "it",
-      "outbound_source": "bbc.co.uk",
-      "outbound_url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
-      "rank": 5,
-      "reference_newsroom_count": 2,
-      "reference_newsrooms": [
-        "ansa.it",
-        "bbc.co.uk"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.5,
-          "corroboration": 0.5,
-          "editorial_weight": 0.2,
-          "freshness": 0.7071,
-          "geographic_relevance": 1.0,
-          "impact": 0.6667,
-          "novelty": 1.0,
-          "prominence": 0.3333,
-          "source_reliability": 0.4286
-        },
-        "total": 0.5409,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "pen",
-      "subject_names": [
-        "francia",
-        "marine",
-        "melenchon",
-        "meloni",
-        "pen"
-      ],
-      "subject_newsroom_count": 18,
-      "summary": "La líder del partido Agrupación Nacional de Francia, Marine Le Pen, asistió al festival político Atreju organizado por Hermanos de Italia, donde compartió acto con la primera ministra Giorgia Meloni; Meloni defendió públicamente la invitación a Le Pen ante críticas, subrayando la decisión del partido de acogerla en el evento."
+      "subject_newsroom_count": 6,
+      "summary": "El Paris Saint-Germain se impuso al Paris FC en el derbi parisino de la Ligue 1; con esta victoria el PSG confirma su dominio en la competición y asciende a la cabeza de la clasificación."
     }
   ],
-  "discarded_ingested": 29,
+  "discarded_ingested": 16,
   "discarded_kept": 5,
-  "generated_at": "2026-12-11T22:14:39.884532+00:00",
+  "generated_at": "2026-12-12T20:56:58.765386+00:00",
   "language": "es",
   "period": "day",
   "schema_version": 2,

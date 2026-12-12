@@ -1,26 +1,354 @@
 {
   "clusters": [
     {
-      "cluster_id": "subject-israel-43737d859d70",
-      "coherence": 0.465960745515839,
+      "cluster_id": "subject-wever-5486a6ca24ba",
+      "coherence": 0.4529545227257996,
+      "consequence": 3,
+      "countries": [
+        "france",
+        "germany"
+      ],
+      "country_count": 2,
+      "editorial_day": "2026-12-12",
+      "headline": "El primer ministro Bart De Wever dimite tras fracasar las negociaciones presupuestarias",
+      "independent_source_count": 9,
+      "members": [
+        {
+          "language": "fr",
+          "source": "lemonde.fr",
+          "source_country": "france",
+          "url": "https://www.lemonde.fr/international/article/2026/12/12/belgique-le-premier-ministre-conservateur-bart-de-wever-demissionne-sur-fond-de-crise-budgetaire_6821174_3210.html"
+        },
+        {
+          "language": "fr",
+          "source": "liberation.fr",
+          "source_country": "france",
+          "url": "https://www.liberation.fr/international/europe/en-belgique-le-premier-ministre-nationaliste-demissionne-sur-fond-de-crise-budgetaire-20261212_VBSQM6P7ZFEX5JEJPXTLPR52GY/"
+        },
+        {
+          "language": "fr",
+          "source": "francetvinfo.fr",
+          "source_country": "france",
+          "url": "https://www.franceinfo.fr/monde/europe/belgique/en-belgique-le-roi-philippe-a-accepte-la-demission-du-premier-ministre-bart-de-wever-apres-l-echec-de-discussions-budgetaires-plongeant-le-pays-dans-la-crise_8326737.html#xtor=RSS-3-[lestitres]"
+        },
+        {
+          "language": "fr",
+          "source": "france24.com",
+          "source_country": "france",
+          "url": "https://www.france24.com/fr/europe/20261212-belgique-le-premier-ministre-d%C3%A9missionne-faute-d-accord-sur-le-budget"
+        },
+        {
+          "language": "fr",
+          "source": "rfi.fr",
+          "source_country": "france",
+          "url": "https://www.rfi.fr/fr/europe/20261212-crise-budg%C3%A9taire-en-belgique-le-roi-philippe-a-accept%C3%A9-la-d%C3%A9mission-du-gouvernement-de-wever"
+        },
+        {
+          "language": "fr",
+          "source": "lexpress.fr",
+          "source_country": "france",
+          "url": "https://www.lexpress.fr/monde/europe/belgique-le-gouvernement-de-bart-de-wever-tombe-sur-fond-de-blocage-budgetaire-WD5OYRFLAZHZTC5UD7FRBTGXQI/"
+        },
+        {
+          "language": "fr",
+          "source": "challenges.fr",
+          "source_country": "france",
+          "url": "https://www.challenges.fr/monde/en-belgique-lechec-des-negociations-budgetaires-entraine-la-chute-du-gouvernement-et-la-demission-du-nationaliste-bart-de-wever_647559"
+        },
+        {
+          "language": "de",
+          "source": "tagesschau.de",
+          "source_country": "germany",
+          "url": "https://www.tagesschau.de/ausland/europa/belgien-ruecktritt-regierung-haushalt-100.html"
+        },
+        {
+          "language": "de",
+          "source": "zeit.de",
+          "source_country": "germany",
+          "url": "https://www.zeit.de/politik/2026-12/belgien-regierung-ruecktritt-bart-de-wever-koalition-gxe"
+        }
+      ],
+      "mentioned_countries": [
+        "be"
+      ],
+      "origin_country": "france",
+      "outbound_source": "lemonde.fr",
+      "outbound_url": "https://www.lemonde.fr/international/article/2026/12/12/belgique-le-premier-ministre-conservateur-bart-de-wever-demissionne-sur-fond-de-crise-budgetaire_6821174_3210.html",
+      "rank": 1,
+      "reference_newsroom_count": 9,
+      "reference_newsrooms": [
+        "challenges.fr",
+        "france24.com",
+        "francetvinfo.fr",
+        "lemonde.fr",
+        "lexpress.fr",
+        "liberation.fr",
+        "rfi.fr",
+        "tagesschau.de",
+        "zeit.de"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.453,
+          "corroboration": 0.5,
+          "editorial_weight": 0.5294,
+          "freshness": 1.0,
+          "geographic_relevance": 1.0,
+          "impact": 1.0,
+          "novelty": 1.0,
+          "prominence": 0.6923,
+          "source_reliability": 0.7714
+        },
+        "total": 0.7508,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "wever",
+      "subject_names": [
+        "bart",
+        "belgica",
+        "belgique",
+        "david lisnard",
+        "lisnard",
+        "philippe",
+        "regierung",
+        "wever"
+      ],
+      "subject_newsroom_count": 17,
+      "summary": "El primer ministro belga Bart De Wever presentó su dimisión y el rey Felipe la aceptó después de que fracasaran las negociaciones sobre el presupuesto, lo que provocó la caída del gobierno y una crisis política en Bélgica."
+    },
+    {
+      "cluster_id": "subject-puigdemont-cc12fb8f2e63",
+      "coherence": 0.4808111539698703,
+      "consequence": 2,
+      "countries": [
+        "as",
+        "ez",
+        "france",
+        "it",
+        "nl",
+        "ro",
+        "spain",
+        "sz",
+        "united-kingdom",
+        "united-states"
+      ],
+      "country_count": 10,
+      "editorial_day": "2026-12-12",
+      "headline": "Carles Puigdemont regresa a España tras nueve años de exilio",
+      "independent_source_count": 24,
+      "members": [
+        {
+          "language": "fr",
+          "source": "liberation.fr",
+          "source_country": "france",
+          "url": "https://www.liberation.fr/international/europe/lindependantiste-catalan-carles-puigdemont-est-rentre-en-espagne-apres-presque-une-decennie-dexil-20261212_4AWBXH64PJE2TDHKHANU2LWZEI/"
+        },
+        {
+          "language": "fr",
+          "source": "la-croix.com",
+          "source_country": "france",
+          "url": "https://www.la-croix.com/international/catalogne-le-retour-d-exil-de-lindependantiste-carles-puigdemont-en-espagne-20261212"
+        },
+        {
+          "language": "fr",
+          "source": "mediapart.fr",
+          "source_country": "france",
+          "url": "https://www.mediapart.fr/journal/international/121226/apres-neuf-ans-d-exil-l-independantiste-catalan-carles-puigdemont-est-rentre-en-espagne"
+        },
+        {
+          "language": "fr",
+          "source": "france24.com",
+          "source_country": "france",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261212-de-retour-en-espagne-puigdemont-appelle-%C3%A0-relancer-le-mouvement-ind%C3%A9pendantiste-catalan"
+        },
+        {
+          "language": "fr",
+          "source": "rfi.fr",
+          "source_country": "france",
+          "url": "https://www.rfi.fr/fr/europe/20261212-espagne-apr%C3%A8s-neuf-ans-d-exil-l-ind%C3%A9pendantiste-catalan-carles-puigdemont-de-retour-%C3%A0-barcelone"
+        },
+        {
+          "language": "fr",
+          "source": "lexpress.fr",
+          "source_country": "france",
+          "url": "https://www.lexpress.fr/monde/europe/espagne-de-retour-dexil-carles-puigdemont-promet-de-relancer-le-mouvement-independantiste-catalan-IATB24MWSBG3BPIVHLXBEME2PY/"
+        },
+        {
+          "language": "en",
+          "source": "theguardian.com",
+          "source_country": "united-kingdom",
+          "url": "https://www.theguardian.com/world/2026/dec/12/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nine-years-in-exile"
+        },
+        {
+          "language": "en",
+          "source": "bbc.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "language": "it",
+          "source": "repubblica.it",
+          "source_country": "it",
+          "url": "https://www.repubblica.it/esteri/2026/12/12/news/carles_puigdemont_ritorno_spagna_barcellona_esilio_amnistia-425790147/?rss"
+        },
+        {
+          "language": "nl",
+          "source": "nos.nl",
+          "source_country": "nl",
+          "url": "https://nos.nl/l/2643478"
+        },
+        {
+          "language": "en",
+          "source": "npr.org",
+          "source_country": "united-states",
+          "url": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain"
+        },
+        {
+          "language": "en",
+          "source": "standard.net.au",
+          "source_country": "as",
+          "url": "https://www.standard.net.au/story/9407961/catalan-separatist-puigdemont-returns-from-exile/"
+        },
+        {
+          "language": "en",
+          "source": "fox21online.com",
+          "source_country": "united-states",
+          "url": "https://www.fox21online.com/news/us-world/catalan-separatist-puigdemont-returns-to-spain-after-9-years-in-self-imposed-exile/article_57452136-0ff3-55cb-bd01-200e8b848023.html"
+        },
+        {
+          "language": "en",
+          "source": "wral.com",
+          "source_country": "united-states",
+          "url": "https://www.wral.com/news/ap/6f0ba-catalan-separatist-puigdemont-returns-to-spain-after-9-years-in-self-imposed-exile/"
+        },
+        {
+          "language": "fr",
+          "source": "rfj.ch",
+          "source_country": "sz",
+          "url": "https://www.rfj.ch/rfj/Actualite/Monde/20261212-L-independantiste-catalan-Puigdemont-de-retour-en-Espagne.html"
+        },
+        {
+          "language": "fr",
+          "source": "rts.ch",
+          "source_country": "sz",
+          "url": "https://www.rts.ch/info/monde/2026/article/carles-puigdemont-retour-en-espagne-apres-9-ans-d-exil-29446054.html"
+        },
+        {
+          "language": "fr",
+          "source": "20minutes.fr",
+          "source_country": "france",
+          "url": "https://www.20minutes.fr/monde/espagne/4269567-20261212-espagne-carles-puigdemont-independantiste-catalan-rentre-barcelone-apres-neuf-ans-exil"
+        },
+        {
+          "language": "ces",
+          "source": "ceskenoviny.cz",
+          "source_country": "ez",
+          "url": "https://www.ceskenoviny.cz/zpravy/katalansky-separatisticky-lidr-puigdemont-se-po-deviti-letech-vratil-do-vlasti/2914551"
+        },
+        {
+          "language": "pt",
+          "source": "euronews.com",
+          "source_country": "united-states",
+          "url": "https://pt.euronews.com/2026/12/12/separatista-catalao-puigdemont-regressa-a-espanha-apos-nove-anos-de-autoexilio"
+        },
+        {
+          "language": "cat",
+          "source": "segre.com",
+          "source_country": "spain",
+          "url": "https://www.segre.com/ca/nacional-internacional/261212/puigdemont-trepitja-catalunya-i-dirigeix-cap-parlament_1427433.html"
+        },
+        {
+          "language": "ron",
+          "source": "antena3.ro",
+          "source_country": "ro",
+          "url": "https://www.antena3.ro/externe/carles-puigdemont-se-intoarce-in-spania-dupa-9-ani-de-exil-si-pregateste-o-noua-ofensiva-pentru-independenta-cataloniei-814699.html"
+        },
+        {
+          "language": "ron",
+          "source": "adevarul.ro",
+          "source_country": "ro",
+          "url": "https://adevarul.ro/stiri-externe/europa/dupa-noua-ani-de-exil-carles-puigdemont-revine-in-2578521.html"
+        },
+        {
+          "language": "es",
+          "source": "rtve.es",
+          "source_country": "spain",
+          "url": "https://www.rtve.es/noticias/20261212/regreso-puigdemont-cataluna-barcelona-parlament-cronica/17354801.shtml"
+        },
+        {
+          "language": "de",
+          "source": "bernerzeitung.ch",
+          "source_country": "sz",
+          "url": "https://www.bernerzeitung.ch/puigdemont-kehrt-nach-neun-jahren-nach-barcelona-zurueck-365326033677"
+        }
+      ],
+      "mentioned_countries": [
+        "spain"
+      ],
+      "origin_country": "as",
+      "outbound_source": "rfi.fr",
+      "outbound_url": "https://www.rfi.fr/fr/europe/20261212-espagne-apr%C3%A8s-neuf-ans-d-exil-l-ind%C3%A9pendantiste-catalan-carles-puigdemont-de-retour-%C3%A0-barcelone",
+      "rank": 2,
+      "reference_newsroom_count": 13,
+      "reference_newsrooms": [
+        "bbc.co.uk",
+        "euronews.com",
+        "france24.com",
+        "la-croix.com",
+        "lexpress.fr",
+        "liberation.fr",
+        "mediapart.fr",
+        "nos.nl",
+        "npr.org",
+        "repubblica.it",
+        "rfi.fr",
+        "rtve.es",
+        "theguardian.com"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.4808,
+          "corroboration": 0.8333,
+          "editorial_weight": 0.619,
+          "freshness": 1.0,
+          "geographic_relevance": 1.0,
+          "impact": 0.6667,
+          "novelty": 1.0,
+          "prominence": 0.8571,
+          "source_reliability": 0.8841
+        },
+        "total": 0.7462,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "puigdemont",
+      "subject_names": [
+        "barcelona",
+        "carles puigdemont",
+        "catalogne",
+        "cataluna",
+        "espagne",
+        "puigdemont",
+        "spain"
+      ],
+      "subject_newsroom_count": 26,
+      "summary": "El líder independentista catalán Carles Puigdemont ha regresado a Barcelona tras nueve años en el exilio; a su llegada ha llamado a relanzar el movimiento por la independencia de Cataluña y ha anunciado su intención de reanudar la actividad política en la región."
+    },
+    {
+      "cluster_id": "subject-eisenkot-605a328cc3a0",
+      "coherence": 0.4226062571927116,
       "consequence": 3,
       "countries": [
         "brazil",
         "france",
-        "germany",
-        "gt",
-        "india",
         "it",
-        "md",
-        "pk",
         "spain",
         "united-kingdom",
         "united-states"
       ],
-      "country_count": 11,
+      "country_count": 6,
       "editorial_day": "2026-12-11",
-      "headline": "Gadi Eisenkot asume como primer ministro de Israel y reemplaza a Netanyahu",
-      "independent_source_count": 18,
+      "headline": "Gadi Eisenkot es investido primer ministro de Israel y sustituye a Netanyahu",
+      "independent_source_count": 8,
       "members": [
         {
           "language": "fr",
@@ -36,27 +364,33 @@
         },
         {
           "language": "es",
+          "source": "lavanguardia.com",
+          "source_country": "spain",
+          "url": "https://www.lavanguardia.com/internacional/20261210/11705198/eisenkot-nuevo-primer-ministro-israeli-minima.html"
+        },
+        {
+          "language": "es",
+          "source": "lavanguardia.com",
+          "source_country": "spain",
+          "url": "https://www.lavanguardia.com/internacional/20261210/11704800/israel-pasa-pagina-netanyahu-gobierno-mas-moderado.html"
+        },
+        {
+          "language": "es",
+          "source": "eldiario.es",
+          "source_country": "spain",
+          "url": "https://www.eldiario.es/internacional/eisenkot-acaba-netanyahu-momento-nefasto-legado-politico-tiempo-gobernado-israel_1_13725112.html"
+        },
+        {
+          "language": "es",
           "source": "eldiario.es",
           "source_country": "spain",
           "url": "https://www.eldiario.es/internacional/eisenkot-investido-primer-ministro-israel-desaloja-netanyahu-tres-anos-genocidio_1_13727915.html"
         },
         {
           "language": "en",
-          "source": "theguardian.com",
-          "source_country": "united-kingdom",
-          "url": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu"
-        },
-        {
-          "language": "en",
           "source": "bbc.co.uk",
           "source_country": "united-kingdom",
           "url": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "language": "de",
-          "source": "tagesschau.de",
-          "source_country": "germany",
-          "url": "https://www.tagesschau.de/ausland/asien/eisenkot-wird-premier-in-israel-100.html"
         },
         {
           "language": "en",
@@ -83,518 +417,555 @@
           "url": "https://www.pbs.org/newshour/world/eisenkot-sworn-in-as-israels-next-prime-minister-after-winning-vote-in-parliament"
         },
         {
-          "language": "en",
-          "source": "pbs.org",
-          "source_country": "united-states",
-          "url": "https://www.pbs.org/newshour/world/israel-will-have-a-new-prime-minister-if-parliament-backs-eisenkots-government"
-        },
-        {
           "language": "pt",
           "source": "globo.com",
           "source_country": "brazil",
           "url": "https://g1.globo.com/mundo/noticia/2026/12/10/gadi-eisenkot-rival-de-netanyahu-e-eleito-primeiro-ministro-de-israel.ghtml"
-        },
-        {
-          "language": "en",
-          "source": "wn.com",
-          "source_country": "united-states",
-          "url": "https://article.wn.com/view/2026/12/11/gadi_eisenkot_takes_over_as_israel_8217s_prime_minister_unse/"
-        },
-        {
-          "language": "en",
-          "source": "wn.com",
-          "source_country": "united-states",
-          "url": "https://article.wn.com/view/2026/12/11/netanyahu_dumped_eisenkot_takes_israel_8217s_top_job/"
-        },
-        {
-          "language": "es",
-          "source": "publinews.gt",
-          "source_country": "gt",
-          "url": "https://www.publinews.gt/noticias/2026/12/11/gadi-eisenkot-asume-como-nuevo-primer-ministro-de-israel/"
-        },
-        {
-          "language": "en",
-          "source": "arynews.tv",
-          "source_country": "pk",
-          "url": "https://arynews.tv/israels-gadi-eisenkot-ousts-netanyahu-takes-power"
-        },
-        {
-          "language": "en",
-          "source": "foreignpolicy.com",
-          "source_country": "united-states",
-          "url": "https://foreignpolicy.com/2026/12/10/israel-eisenkot-coalition-government-netanyahu-knesset-vote/?tpcc=recirc_trending062921"
-        },
-        {
-          "language": "en",
-          "source": "leadertelegram.com",
-          "source_country": "united-states",
-          "url": "http://www.leadertelegram.com/news/world/gadi-eisenkot-becomes-israel-s-prime-minister-in-photos/article_553cfccb-9c52-5c76-8bfe-fd3d1c4da504.html"
-        },
-        {
-          "language": "en",
-          "source": "goskagit.com",
-          "source_country": "united-states",
-          "url": "http://www.goskagit.com/news/nation/gadi-eisenkot-becomes-israel-s-prime-minister-after-narrow-confidence-vote/article_7504b18a-9e25-542f-b125-87205b736f0c.html"
-        },
-        {
-          "language": "en",
-          "source": "thehindu.com",
-          "source_country": "india",
-          "url": "https://www.thehindu.com/news/international/eisenkot-ousts-netanyahu-as-israels-pm-but-challenges-await/article71802736.ece"
-        },
-        {
-          "language": "en",
-          "source": "oneindia.com",
-          "source_country": "india",
-          "url": "https://www.oneindia.com/international/netanyahu-s-19-year-political-dominance-ends-as-gadi-eisenkot-takes-charge-as-israel-s-new-prime-min-8285781.html"
-        },
-        {
-          "language": "ron",
-          "source": "news.yam.md",
-          "source_country": "md",
-          "url": "https://news.yam.md/ro/story/96462630"
         }
       ],
       "mentioned_countries": [
         "is"
       ],
       "origin_country": "brazil",
-      "outbound_source": "pbs.org",
-      "outbound_url": "https://www.pbs.org/newshour/world/israel-will-have-a-new-prime-minister-if-parliament-backs-eisenkots-government",
-      "rank": 1,
-      "reference_newsroom_count": 9,
+      "outbound_source": "lavanguardia.com",
+      "outbound_url": "https://www.lavanguardia.com/internacional/20261210/11704800/israel-pasa-pagina-netanyahu-gobierno-mas-moderado.html",
+      "rank": 3,
+      "reference_newsroom_count": 8,
       "reference_newsrooms": [
         "bbc.co.uk",
         "eldiario.es",
         "elpais.com",
         "euronews.com",
         "globo.com",
+        "lavanguardia.com",
         "lexpress.fr",
-        "pbs.org",
-        "tagesschau.de",
-        "theguardian.com"
+        "pbs.org"
       ],
       "score": {
         "components": {
-          "coherence": 0.466,
-          "corroboration": 0.8462,
-          "editorial_weight": 0.5294,
-          "freshness": 1.0,
+          "coherence": 0.4226,
+          "corroboration": 0.75,
+          "editorial_weight": 0.5,
+          "freshness": 0.7071,
           "geographic_relevance": 1.0,
           "impact": 1.0,
           "novelty": 1.0,
-          "prominence": 0.8182,
-          "source_reliability": 0.875
+          "prominence": 0.6667,
+          "source_reliability": 0.8182
         },
-        "total": 0.7959,
+        "total": 0.7315,
         "weights_version": "2026-08-20.4"
       },
-      "subject_label": "israel",
+      "subject_label": "eisenkot",
       "subject_names": [
-        "benyamin netanyahou",
         "donald trump",
-        "eeuu",
         "eisenkot",
-        "fbi",
-        "g20",
         "gadi eisenkot",
         "gaza",
         "israel",
         "israel's",
         "netanyahu",
-        "trump",
-        "washington"
+        "trump"
       ],
-      "subject_newsroom_count": 26,
-      "summary": "El parlamento israelí confirmó a Gadi Eisenkot como nuevo primer ministro tras una votación de investidura, poniendo fin al mandato de Benjamin Netanyahu; la formación de un nuevo gobierno en coalición fue anunciada y la medida provocó reacciones públicas en Israel."
+      "subject_newsroom_count": 22,
+      "summary": "Los artículos coinciden en que Gadi Eisenkot ha sido confirmado e investido como el nuevo primer ministro de Israel, poniendo fin al largo mandato de Benyamin Netanyahu; la toma de posesión fue aprobada por el parlamento y ha generado reacciones públicas en el país, con señales de que el nuevo gobierno tendrá un perfil más moderado según las coberturas."
     },
     {
-      "cluster_id": "subject-kiev-8b396811fa14",
-      "coherence": 0.4595757948276231,
-      "consequence": 2,
+      "cluster_id": "subject-senado-82f0206ca628",
+      "coherence": 0.5183358684204411,
+      "consequence": 3,
       "countries": [
-        "aj",
-        "it",
-        "nl",
-        "po",
-        "sg",
-        "spain",
-        "unknown"
+        "brazil",
+        "gt",
+        "spain"
       ],
-      "country_count": 7,
-      "editorial_day": "2026-12-11",
-      "headline": "Explosión de un coche en el centro de Kiev mata al menos a cuatro personas",
-      "independent_source_count": 14,
+      "country_count": 3,
+      "editorial_day": "2026-12-12",
+      "headline": "El Senado de EE. UU. aprueba una prórroga presupuestaria para evitar el cierre del Gobierno",
+      "independent_source_count": 6,
       "members": [
         {
           "language": "es",
           "source": "elpais.com",
           "source_country": "spain",
-          "url": "https://elpais.com/internacional/2026-12-11/varios-muertos-al-explotar-un-coche-en-el-centro-de-kiev-en-un-acto-terrorista.html"
-        },
-        {
-          "language": "es",
-          "source": "abc.es",
-          "source_country": "spain",
-          "url": "https://www.abc.es/internacional/cuatro-muertos-explosion-coche-centro-kiev-20261211121431-nt.html"
+          "url": "https://elpais.com/us/2026-12-12/el-senado-aprueba-un-financiamiento-de-corto-plazo-y-evita-un-cierre-parcial-del-gobierno-de-ee-uu.html"
         },
         {
           "language": "es",
           "source": "lavanguardia.com",
           "source_country": "spain",
-          "url": "https://www.lavanguardia.com/internacional/20261211/11705958/al-menos-cuatro-muertos-al-explotar-un-coche-en-el-centro-de-kyiv.html"
+          "url": "https://www.lavanguardia.com/internacional/20261212/11706703/senado-ee-uu-aprueba-prorroga-presupuestaria-evita-ultima-hora-cierre-gobierno.html"
+        },
+        {
+          "language": "es",
+          "source": "lavanguardia.com",
+          "source_country": "spain",
+          "url": "https://www.lavanguardia.com/internacional/20261210/11705261/senado-ee-uu-votara-manana-evitar-in-extremis-cierre-gobierno.html"
         },
         {
           "language": "es",
           "source": "eldiario.es",
           "source_country": "spain",
-          "url": "https://www.eldiario.es/internacional/coche-bomba-mata-general-ucraniano-centro-kiev-bbc_1_13730210.html"
-        },
-        {
-          "language": "es",
-          "source": "elespanol.com",
-          "source_country": "spain",
-          "url": "https://www.elespanol.com/mundo/europa/20261211/terror-centro-kiev-muertos-explosion-coche-bomba/1003744490764_0.html"
+          "url": "https://www.eldiario.es/internacional/senado-eeuu-aprueba-prorroga-presupuestaria-marzo-evita-cierre-gobierno_1_13730734.html"
         },
         {
           "language": "es",
           "source": "20minutos.es",
           "source_country": "spain",
-          "url": "https://www.20minutos.es/internacional/explosion-un-coche-bomba-centro-kiev-deja-menos-cuatro-muertos-se-investiga-como-posible-atentado-terrorista_7072326_0.html"
-        },
-        {
-          "language": "en",
-          "source": "euronews.com",
-          "source_country": "it",
-          "url": "https://www.euronews.com/video/2026/12/11/ukraine-four-killed-in-car-explosion-in-central-kyiv"
-        },
-        {
-          "language": "nl",
-          "source": "nos.nl",
-          "source_country": "nl",
-          "url": "https://nos.nl/l/2643303"
-        },
-        {
-          "language": "en",
-          "source": "azernews.az",
-          "source_country": "aj",
-          "url": "https://www.azernews.az/region/269050.html"
-        },
-        {
-          "language": "es",
-          "source": "eldiariomontanes.es",
-          "source_country": "spain",
-          "url": "https://www.eldiariomontanes.es/internacional/europa/cuatro-muertos-explosion-coche-centro-kiev-20261211130916-ntrc.html"
-        },
-        {
-          "language": "es",
-          "source": "elnacional.com",
-          "source_country": "unknown",
-          "url": "https://www.elnacional.com/2026/12/cuatro-muertos-por-la-explosion-de-un-carro-en-kyiv/"
-        },
-        {
-          "language": "fr",
-          "source": "senenews.com",
-          "source_country": "sg",
-          "url": "https://www.senenews.com/actualites/societe/ukraine-au-moins-4-morts-dans-lexplosion-dune-voiture-a-kiev_609237.html"
-        },
-        {
-          "language": "nl",
-          "source": "metronieuws.nl",
-          "source_country": "nl",
-          "url": "https://www.metronieuws.nl/in-het-nieuws/buitenland/2026/12/generaal-sirchenko-gedood-auto-explosie-br/"
-        },
-        {
-          "language": "pt",
-          "source": "sapo.pt",
-          "source_country": "po",
-          "url": "https://sapo.pt/artigo/ucrania-explosao-de-carro-em-kiev-mata-quatro-durante-ataque-aereo-russo-6b1bf5047663c142d72e4cca"
-        }
-      ],
-      "mentioned_countries": [
-        "up"
-      ],
-      "origin_country": "aj",
-      "outbound_source": "nos.nl",
-      "outbound_url": "https://nos.nl/l/2643303",
-      "rank": 2,
-      "reference_newsroom_count": 8,
-      "reference_newsrooms": [
-        "20minutos.es",
-        "abc.es",
-        "eldiario.es",
-        "elespanol.com",
-        "elpais.com",
-        "euronews.com",
-        "lavanguardia.com",
-        "nos.nl"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.4596,
-          "corroboration": 0.7778,
-          "editorial_weight": 0.5,
-          "freshness": 1.0,
-          "geographic_relevance": 1.0,
-          "impact": 0.6667,
-          "novelty": 1.0,
-          "prominence": 0.7778,
-          "source_reliability": 0.8182
-        },
-        "total": 0.7038,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "kiev",
-      "subject_names": [
-        "kiev",
-        "kyiv",
-        "russian",
-        "ukraine"
-      ],
-      "subject_newsroom_count": 17,
-      "summary": "Una explosión de un coche en el centro de Kiev dejó al menos cuatro muertos y un herido; entre las víctimas figura un general ucraniano y varios altos cargos militares. El suceso se investiga como un posible atentado terrorista."
-    },
-    {
-      "cluster_id": "subject-angelina-jolie-b939ea561122",
-      "coherence": 0.43768961941685025,
-      "consequence": 3,
-      "countries": [
-        "brazil",
-        "nl",
-        "spain"
-      ],
-      "country_count": 3,
-      "editorial_day": "2026-12-11",
-      "headline": "Fuga masiva de datos expone millones de pasaportes, incluidos famosos",
-      "independent_source_count": 4,
-      "members": [
-        {
-          "language": "es",
-          "source": "eldiario.es",
-          "source_country": "spain",
-          "url": "https://www.eldiario.es/tecnologia/millones-pasaportes-incluidos-macron-bill-gates-angelina-jolie-vista-internet-fallo-seguridad_1_13729782.html"
-        },
-        {
-          "language": "es",
-          "source": "elmundo.es",
-          "source_country": "spain",
-          "url": "https://www.elmundo.es/tecnologia/2026/12/11/6b1c3e09e4d4d898048b457e.html"
-        },
-        {
-          "language": "nl",
-          "source": "nos.nl",
-          "source_country": "nl",
-          "url": "https://nos.nl/l/2643343"
+          "url": "https://www.20minutos.es/internacional/senado-eeuu-vota-favor-evitar-cierre-gobierno-antes-medianoche_7072540_0.html"
         },
         {
           "language": "pt",
           "source": "globo.com",
           "source_country": "brazil",
-          "url": "https://g1.globo.com/mundo/noticia/2026/12/11/reino-unido-investiga-possivel-vazamento-passaportes-familia-real.ghtml"
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/12/senado-dos-eua-aprova-financiamento-para-evitar-paralisacao-do-governo.ghtml"
+        },
+        {
+          "language": "es",
+          "source": "prensalibre.com",
+          "source_country": "gt",
+          "url": "https://www.prensalibre.com/ahora/internacional/senado-de-ee-uu-aprueba-fondos-provisionales-para-evitar-un-nuevo-cierre-del-gobierno-federal/"
         }
       ],
       "mentioned_countries": [
-        "united-kingdom"
+        "ir"
       ],
       "origin_country": "brazil",
-      "outbound_source": "globo.com",
-      "outbound_url": "https://g1.globo.com/mundo/noticia/2026/12/11/reino-unido-investiga-possivel-vazamento-passaportes-familia-real.ghtml",
-      "rank": 3,
-      "reference_newsroom_count": 4,
+      "outbound_source": "lavanguardia.com",
+      "outbound_url": "https://www.lavanguardia.com/internacional/20261210/11705261/senado-ee-uu-votara-manana-evitar-in-extremis-cierre-gobierno.html",
+      "rank": 4,
+      "reference_newsroom_count": 5,
       "reference_newsrooms": [
+        "20minutos.es",
         "eldiario.es",
-        "elmundo.es",
+        "elpais.com",
         "globo.com",
-        "nos.nl"
+        "lavanguardia.com"
       ],
       "score": {
         "components": {
-          "coherence": 0.4377,
+          "coherence": 0.5183,
           "corroboration": 0.6,
-          "editorial_weight": 0.3333,
+          "editorial_weight": 0.3846,
           "freshness": 1.0,
           "geographic_relevance": 1.0,
           "impact": 1.0,
           "novelty": 1.0,
-          "prominence": 0.5,
-          "source_reliability": 0.6
+          "prominence": 0.6,
+          "source_reliability": 0.7143
         },
-        "total": 0.6975,
+        "total": 0.7282,
         "weights_version": "2026-08-20.4"
       },
-      "subject_label": "angelina jolie",
+      "subject_label": "senado",
       "subject_names": [
-        "angelina jolie",
-        "bill gates",
-        "emmanuel macron",
-        "harry",
-        "londres",
-        "macron",
-        "meghan",
-        "meghan markle",
-        "reino unido"
+        "eeuu",
+        "estados unidos",
+        "senado"
       ],
-      "subject_newsroom_count": 6,
-      "summary": "Una brecha de seguridad dejó accesibles en internet millones de datos de pasaportes, entre ellos los de personalidades como Angelina Jolie, Bill Gates y los duques de Sussex; el incidente fue atribuido a un hacker que afirmó haber filtrado los archivos y ha provocado investigaciones oficiales en al menos el Reino Unido."
+      "subject_newsroom_count": 8,
+      "summary": "El Senado aprobó una financiación provisional que extiende el presupuesto federal hasta marzo (o hasta una fecha interina) para evitar un cierre parcial del Gobierno de Estados Unidos, con la votación realizada antes de la medianoche límite; la medida busca mantener abiertos servicios y autorizaciones mientras se negocia una solución presupuestaria más amplia."
     },
     {
-      "cluster_id": "subject-leyen-10004ff15c36",
-      "coherence": 0.44871818476627623,
-      "consequence": 3,
+      "cluster_id": "subject-serbie-f8ee7aa50424",
+      "coherence": 0.49680239150285177,
+      "consequence": 1,
       "countries": [
+        "ei",
         "france",
         "germany",
-        "spain",
-        "tu"
+        "it",
+        "le",
+        "mu",
+        "qa",
+        "rs",
+        "united-kingdom",
+        "united-states",
+        "unknown"
       ],
-      "country_count": 4,
-      "editorial_day": "2026-12-11",
-      "headline": "Ursula von der Leyen descarta optar a un tercer mandato al frente de la Comisión Europea",
-      "independent_source_count": 4,
+      "country_count": 11,
+      "editorial_day": "2026-12-12",
+      "headline": "Explosiones en una fábrica de explosivos en Serbia causan al menos 11 muertos",
+      "independent_source_count": 45,
       "members": [
+        {
+          "language": "fr",
+          "source": "lemonde.fr",
+          "source_country": "france",
+          "url": "https://www.lemonde.fr/international/article/2026/12/12/ce-que-l-on-sait-des-violentes-deflagrations-survenues-dans-une-usine-d-explosifs-pres-de-belgrade-en-serbie_6821175_3210.html"
+        },
+        {
+          "language": "fr",
+          "source": "lemonde.fr",
+          "source_country": "france",
+          "url": "https://www.lemonde.fr/international/video/2026/12/12/serbie-les-images-des-violentes-explosions-qui-ont-fait-11-morts-et-plus-de-1-600-blesses_6821186_3210.html"
+        },
+        {
+          "language": "fr",
+          "source": "lemonde.fr",
+          "source_country": "france",
+          "url": "https://www.lemonde.fr/international/article/2026/12/12/en-serbie-de-puissantes-deflagrations-dans-une-usine-d-explosifs-font-au-moins-11-morts-et-1-600-blesses_6821137_3211.html"
+        },
         {
           "language": "fr",
           "source": "lefigaro.fr",
           "source_country": "france",
-          "url": "https://www.lefigaro.fr/international/ursula-von-der-leyen-ne-briguera-pas-de-troisieme-mandat-a-la-tete-de-la-commission-europeenne-20261211"
+          "url": "https://www.lefigaro.fr/flash-actu/plusieurs-victimes-apres-d-enormes-explosions-dans-une-usine-de-serbie-20261212"
         },
         {
-          "language": "es",
-          "source": "lavanguardia.com",
-          "source_country": "spain",
-          "url": "https://www.lavanguardia.com/internacional/20261210/11705447/presidenta-comision-europea-von-der-leyen-afirma-buscara-tercer-mandato.html"
+          "language": "fr",
+          "source": "mediapart.fr",
+          "source_country": "france",
+          "url": "https://www.mediapart.fr/journal/international/121226/une-violente-deflagration-dans-une-usine-d-explosifs-en-serbie-fait-11-morts-et-1-600-blesses"
+        },
+        {
+          "language": "fr",
+          "source": "francetvinfo.fr",
+          "source_country": "france",
+          "url": "https://www.franceinfo.fr/monde/direct-explosions-dans-une-usine-en-serbie-l-union-europeenne-est-prete-a-apporter-toute-l-aide-necessaire-promet-ursula-von-der-leyen_8326452.html#xtor=RSS-3-[lestitres]"
+        },
+        {
+          "language": "fr",
+          "source": "francetvinfo.fr",
+          "source_country": "france",
+          "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/l-explosion-devastatrice-d-une-usine-en-serbie-fait-au-moins-11-morts-et-1-700-blesses_8327022.html#xtor=RSS-3-%5Bmonde%5D"
+        },
+        {
+          "language": "fr",
+          "source": "francetvinfo.fr",
+          "source_country": "france",
+          "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/plusieurs-morts-et-plus-de-1-000-blesses-apres-l-explosion-d-une-usine-en-serbie_8326632.html#xtor=RSS-3-%5Bmonde%5D"
+        },
+        {
+          "language": "fr",
+          "source": "francetvinfo.fr",
+          "source_country": "france",
+          "url": "https://www.franceinfo.fr/monde/direct-explosions-dans-une-usine-en-serbie-l-union-europeenne-est-prete-a-apporter-toute-l-aide-necessaire-promet-ursula-von-der-leyen_8326452.html#xtor=RSS-3-%5Bmonde%5D"
+        },
+        {
+          "language": "fr",
+          "source": "france24.com",
+          "source_country": "france",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261212-explosions-en-serbie-le-pays-d%C3%A9cr%C3%A8te-trois-jours-de-deuil-national"
+        },
+        {
+          "language": "fr",
+          "source": "france24.com",
+          "source_country": "france",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261212-serbie-onze-morts-1624-bless%C3%A9s-dans-l-explosion-d-un-site-industriel-pr%C3%A8s-de-belgrade"
+        },
+        {
+          "language": "fr",
+          "source": "france24.com",
+          "source_country": "france",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261212-serbie-des-morts-et-700-bless%C3%A9s-apr%C3%A8s-une-d%C3%A9flagration-dans-une-usine-d-explosifs-1"
+        },
+        {
+          "language": "fr",
+          "source": "rfi.fr",
+          "source_country": "france",
+          "url": "https://www.rfi.fr/fr/europe/20261212-serbie-plusieurs-fortes-explosions-entendues-pr%C3%A8s-d-une-usine-d-explosifs"
+        },
+        {
+          "language": "fr",
+          "source": "lexpress.fr",
+          "source_country": "france",
+          "url": "https://www.lexpress.fr/monde/europe/serbie-une-puissante-explosion-retentit-a-proximite-dune-usine-dexplosifs-pres-de-300-blesses-admis-SHZGHD2H4JCAHLNJ4DUKCHVKAY/"
+        },
+        {
+          "language": "fr",
+          "source": "radiofrance.fr",
+          "source_country": "france",
+          "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/l-info-de-france-inter-6618025"
         },
         {
           "language": "en",
-          "source": "dw.com",
+          "source": "theguardian.com",
+          "source_country": "united-kingdom",
+          "url": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates"
+        },
+        {
+          "language": "en",
+          "source": "theguardian.com",
+          "source_country": "united-kingdom",
+          "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area"
+        },
+        {
+          "language": "de",
+          "source": "tagesschau.de",
           "source_country": "germany",
-          "url": "https://www.dw.com/en/ursula-von-der-leyen-rules-out-third-term-as-eu-chief/a-80196001?maca=en-rss-en-world-4025-rdf"
+          "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-ruestungsfabrik-tote-verletzte-100.html"
         },
         {
-          "language": "tur",
-          "source": "aa.com.tr",
-          "source_country": "tu",
-          "url": "https://www.aa.com.tr/tr/dunya/ab-komisyonu-baskani-ursula-von-der-leyen-ucuncu-donem-icin-aday-olmayacak/4155793"
+          "language": "en",
+          "source": "euronews.com",
+          "source_country": "it",
+          "url": "https://www.euronews.com/2026/12/12/major-explosion-in-serbia-hundreds-injured-village-evacuated"
+        },
+        {
+          "language": "en",
+          "source": "npr.org",
+          "source_country": "united-states",
+          "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds"
+        },
+        {
+          "language": "en",
+          "source": "pbs.org",
+          "source_country": "united-states",
+          "url": "https://www.pbs.org/newshour/world/huge-blast-levels-serbian-explosives-factory-killing-at-least-11-and-injuring-over-1700"
+        },
+        {
+          "language": "en",
+          "source": "wlky.com",
+          "source_country": "united-states",
+          "url": "https://www.wlky.com/article/serbia-explosives-factory-blast/74684258"
+        },
+        {
+          "language": "en",
+          "source": "clydebankpost.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.clydebankpost.co.uk/news/national/26813433.deadly-blasts-level-serbian-explosives-factory/"
+        },
+        {
+          "language": "en",
+          "source": "kzyx.org",
+          "source_country": "united-states",
+          "url": "https://www.kzyx.org/npr-news/2026-12-12/huge-blast-at-serbian-explosives-factory-kills-at-least-11-and-injures-over-1-700"
+        },
+        {
+          "language": "en",
+          "source": "darlingtonandstocktontimes.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.darlingtonandstocktontimes.co.uk/news/national/26813433.deadly-blasts-level-serbian-explosives-factory/"
+        },
+        {
+          "language": "en",
+          "source": "southwalesguardian.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.southwalesguardian.co.uk/news/national/26813433.deadly-blasts-level-serbian-explosives-factory/"
+        },
+        {
+          "language": "en",
+          "source": "kacu.org",
+          "source_country": "united-states",
+          "url": "https://www.kacu.org/2026-12-12/huge-blast-at-serbian-explosives-factory-kills-at-least-11-and-injures-over-1-700"
+        },
+        {
+          "language": "en",
+          "source": "halsteadgazette.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.halsteadgazette.co.uk/news/national/26813433.deadly-blasts-level-serbian-explosives-factory/"
+        },
+        {
+          "language": "en",
+          "source": "wsaw.com",
+          "source_country": "united-states",
+          "url": "https://www.wsaw.com/2026/12/12/fatalities-reported-least-600-injured-serbian-explosives-factory-blast/"
+        },
+        {
+          "language": "en",
+          "source": "thecomet.net",
+          "source_country": "united-kingdom",
+          "url": "https://www.thecomet.net/news/national/26813433.deadly-blasts-level-serbian-explosives-factory/"
+        },
+        {
+          "language": "en",
+          "source": "cotswoldjournal.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.cotswoldjournal.co.uk/news/national/26813433.deadly-blasts-level-serbian-explosives-factory/"
+        },
+        {
+          "language": "en",
+          "source": "ledburyreporter.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.ledburyreporter.co.uk/news/national/26813433.deadly-blasts-level-serbian-explosives-factory/"
+        },
+        {
+          "language": "en",
+          "source": "breakingnews.ie",
+          "source_country": "ei",
+          "url": "https://www.breakingnews.ie/world/deadly-blasts-level-serbian-explosives-factory-injuring-over-1700-and-killing-11-1565233506.html"
+        },
+        {
+          "language": "en",
+          "source": "cleveland19.com",
+          "source_country": "united-states",
+          "url": "https://www.cleveland19.com/2026/12/12/fatalities-reported-least-600-injured-serbian-explosives-factory-blast/"
+        },
+        {
+          "language": "en",
+          "source": "omanobserver.om",
+          "source_country": "mu",
+          "url": "https://www.omanobserver.om/article/1201043/world/europe/blasts-at-serbian-defence-facility-kill-11-injure-hundreds"
+        },
+        {
+          "language": "en",
+          "source": "wxii12.com",
+          "source_country": "united-states",
+          "url": "https://www.wxii12.com/article/serbia-explosives-factory-blast/74684258"
+        },
+        {
+          "language": "en",
+          "source": "braintreeandwithamtimes.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.braintreeandwithamtimes.co.uk/news/national/26813433.deadly-blasts-level-serbian-explosives-factory/"
+        },
+        {
+          "language": "en",
+          "source": "wvtm13.com",
+          "source_country": "united-states",
+          "url": "https://www.wvtm13.com/article/serbia-explosives-factory-blast/74684258"
+        },
+        {
+          "language": "en",
+          "source": "europesun.com",
+          "source_country": "rs",
+          "url": "http://www.europesun.com/news/279499935/11-killed-over-1300-injured-in-serbian-factory-explosions-probe-underway"
+        },
+        {
+          "language": "en",
+          "source": "southwalesargus.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.southwalesargus.co.uk/news/national/26813433.deadly-blasts-level-serbian-explosives-factory/"
+        },
+        {
+          "language": "en",
+          "source": "wdbj7.com",
+          "source_country": "united-states",
+          "url": "https://www.wdbj7.com/2026/12/12/fatalities-reported-least-600-injured-serbian-explosives-factory-blast/"
+        },
+        {
+          "language": "en",
+          "source": "bridgwatermercury.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.bridgwatermercury.co.uk/news/national/26813433.deadly-blasts-level-serbian-explosives-factory/"
+        },
+        {
+          "language": "en",
+          "source": "worcesternews.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.worcesternews.co.uk/news/national/26813433.deadly-blasts-level-serbian-explosives-factory/"
+        },
+        {
+          "language": "en",
+          "source": "wjcl.com",
+          "source_country": "united-states",
+          "url": "https://www.wjcl.com/article/serbia-explosives-factory-blast/74684258"
+        },
+        {
+          "language": "en",
+          "source": "cedarnews.net",
+          "source_country": "le",
+          "url": "https://cedarnews.net/newstasks/1273352/huge-blast-serbian-explosives-factory-causes-fatalities/"
+        },
+        {
+          "language": "en",
+          "source": "thepeninsulaqatar.com",
+          "source_country": "qa",
+          "url": "http://thepeninsulaqatar.com/article/12/12/2026/deaths-reported-700-injured-in-massive-blast-near-serbian-capital"
+        },
+        {
+          "language": "en",
+          "source": "wvtf.org",
+          "source_country": "united-states",
+          "url": "https://www.wvtf.org/2026-12-12/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds"
+        },
+        {
+          "language": "en",
+          "source": "wral.com",
+          "source_country": "united-states",
+          "url": "https://www.wral.com/news/ap/e6940-a-huge-blast-at-a-serbian-explosives-factory-injures-many-forcing-evacuations/"
+        },
+        {
+          "language": "en",
+          "source": "kpcw.org",
+          "source_country": "united-states",
+          "url": "https://www.kpcw.org/npr-news/2026-12-12/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds"
+        },
+        {
+          "language": "en",
+          "source": "abc7chicago.com",
+          "source_country": "united-states",
+          "url": "https://abc7chicago.com/post/serbia-explosion-today-prva-iskra-baric-factory-belgrade-causes-fatalities-injures-hundreds/20151742/"
+        },
+        {
+          "language": "en",
+          "source": "thenationalnews.com",
+          "source_country": "unknown",
+          "url": "https://www.thenationalnews.com/news/2026/12/12/powerful-blast-at-explosives-factory-injures-hundreds-in-serbia/"
+        },
+        {
+          "language": "de",
+          "source": "handelsblatt.com",
+          "source_country": "germany",
+          "url": "https://www.handelsblatt.com/politik/international/explosion-serbien-ueber-1000-verletzte-bei-explosion-in-munitionsfabrik/100277264.html"
+        },
+        {
+          "language": "de",
+          "source": "sueddeutsche.de",
+          "source_country": "germany",
+          "url": "https://www.sueddeutsche.de/panorama/notfaelle-serbien-1-000-verletzte-bei-explosion-in-munitionsfabrik-dpa.urn-newsml-dpa-com-20090101-261212-930-136987"
+        },
+        {
+          "language": "de",
+          "source": "euronews.com",
+          "source_country": "united-states",
+          "url": "https://de.euronews.com/2026/12/12/schwere-explosionen-serbien-verletzte-ortschaft-belgrad-evakuiert"
         }
       ],
       "mentioned_countries": [
-        "is"
+        "ri"
       ],
-      "origin_country": "france",
-      "outbound_source": "lavanguardia.com",
-      "outbound_url": "https://www.lavanguardia.com/internacional/20261210/11705447/presidenta-comision-europea-von-der-leyen-afirma-buscara-tercer-mandato.html",
-      "rank": 4,
-      "reference_newsroom_count": 3,
-      "reference_newsrooms": [
-        "dw.com",
-        "lavanguardia.com",
-        "lefigaro.fr"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.4487,
-          "corroboration": 0.6667,
-          "editorial_weight": 0.2727,
-          "freshness": 1.0,
-          "geographic_relevance": 1.0,
-          "impact": 1.0,
-          "novelty": 1.0,
-          "prominence": 0.5,
-          "source_reliability": 0.5789
-        },
-        "total": 0.6899,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "leyen",
-      "subject_names": [
-        "leyen"
-      ],
-      "subject_newsroom_count": 4,
-      "summary": "Ursula von der Leyen ha anunciado que no buscará un tercer mandato como presidenta de la Comisión Europea. Las informaciones coinciden en que la mandataria ha comunicado su decisión de no presentarse nuevamente para liderar la Comisión en un próximo periodo."
-    },
-    {
-      "cluster_id": "subject-lecornu-426cb85c48e1",
-      "coherence": 0.5490960353530545,
-      "consequence": 3,
-      "countries": [
-        "spain"
-      ],
-      "country_count": 1,
-      "editorial_day": "2026-12-11",
-      "headline": "Gérald Darmanin supera dos mociones de censura con el apoyo de Le Pen",
-      "independent_source_count": 4,
-      "members": [
-        {
-          "language": "es",
-          "source": "elpais.com",
-          "source_country": "spain",
-          "url": "https://elpais.com/internacional/2026-12-11/lecornu-supera-dos-mociones-de-censura-gracias-al-apoyo-de-marine-le-pen.html"
-        },
-        {
-          "language": "es",
-          "source": "abc.es",
-          "source_country": "spain",
-          "url": "https://www.abc.es/internacional/lecornu-supera-dos-primeras-mociones-censura-sobre-20261211133134-nt.html"
-        },
-        {
-          "language": "es",
-          "source": "elespanol.com",
-          "source_country": "spain",
-          "url": "https://www.elespanol.com/mundo/europa/20261211/lecornu-supera-mociones-censura-apoyo-extrema-derecha-sigue-sin-apoyos-presupuestos/1003744491130_0.html"
-        },
-        {
-          "language": "es",
-          "source": "20minutos.es",
-          "source_country": "spain",
-          "url": "https://www.20minutos.es/internacional/ultraderecha-le-pen-permite-lecornu-superar-dos-mociones-censura-mantiene-presion-por-los-presupuestos-francia_7072446_0.html"
-        }
-      ],
-      "mentioned_countries": [
-        "france"
-      ],
-      "origin_country": "spain",
-      "outbound_source": "abc.es",
-      "outbound_url": "https://www.abc.es/internacional/lecornu-supera-dos-primeras-mociones-censura-sobre-20261211133134-nt.html",
+      "origin_country": "ei",
+      "outbound_source": "rfi.fr",
+      "outbound_url": "https://www.rfi.fr/fr/europe/20261212-serbie-plusieurs-fortes-explosions-entendues-pr%C3%A8s-d-une-usine-d-explosifs",
       "rank": 5,
-      "reference_newsroom_count": 4,
+      "reference_newsroom_count": 13,
       "reference_newsrooms": [
-        "20minutos.es",
-        "abc.es",
-        "elespanol.com",
-        "elpais.com"
+        "euronews.com",
+        "france24.com",
+        "francetvinfo.fr",
+        "lefigaro.fr",
+        "lemonde.fr",
+        "lexpress.fr",
+        "mediapart.fr",
+        "npr.org",
+        "pbs.org",
+        "radiofrance.fr",
+        "rfi.fr",
+        "tagesschau.de",
+        "theguardian.com"
       ],
       "score": {
         "components": {
-          "coherence": 0.5491,
-          "corroboration": 0.3333,
-          "editorial_weight": 0.3333,
+          "coherence": 0.4968,
+          "corroboration": 0.8462,
+          "editorial_weight": 0.619,
           "freshness": 1.0,
           "geographic_relevance": 1.0,
-          "impact": 1.0,
+          "impact": 0.3333,
           "novelty": 1.0,
-          "prominence": 0.5,
-          "source_reliability": 0.6
+          "prominence": 0.9184,
+          "source_reliability": 0.942
         },
-        "total": 0.6842,
+        "total": 0.6808,
         "weights_version": "2026-08-20.4"
       },
-      "subject_label": "lecornu",
+      "subject_label": "serbie",
       "subject_names": [
-        "francia",
-        "lecornu",
-        "marine",
-        "melenchon",
-        "meloni",
-        "pen",
-        "sebastien lecornu"
+        "belgrade",
+        "prva iskra",
+        "serbian",
+        "serbie",
+        "serbien"
       ],
-      "subject_newsroom_count": 12,
-      "summary": "El ministro Gérald Darmanin (sic: articles mention Lecornu? Wait: articles refer to Lecornu — must keep facts present)"
+      "subject_newsroom_count": 18,
+      "summary": "Una serie de potentes explosiones en una fábrica de explosivos cerca de Belgrado ha dejado al menos 11 personas fallecidas y entre 1.600 y más de 1.700 heridos según distintos balances provisionales; el siniestro dañó gravemente las instalaciones, motivó una investigación y el gobierno decretó varios días de duelo nacional."
     }
   ],
-  "discarded_ingested": 313,
+  "discarded_ingested": 307,
   "discarded_kept": 5,
-  "generated_at": "2026-12-11T22:14:39.884532+00:00",
+  "generated_at": "2026-12-12T20:56:58.765386+00:00",
   "language": "es",
   "period": "day",
   "schema_version": 2,

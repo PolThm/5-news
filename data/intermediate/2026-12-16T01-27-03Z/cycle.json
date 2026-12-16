@@ -1,0 +1,48 @@
+{
+  "articles_collected": 10899,
+  "briefings_path": "data/briefings",
+  "clusters_after_grouping": 9459,
+  "clusters_selected": 14,
+  "completed": true,
+  "cycle_id": "2026-12-16T01-27-03Z",
+  "degraded": true,
+  "failures": [
+    {
+      "adapter": "rss",
+      "detail": "francetvinfo.fr: HTTP 403"
+    },
+    {
+      "adapter": "rss",
+      "detail": "francetvinfo.fr: HTTP 403"
+    },
+    {
+      "adapter": "rss",
+      "detail": "nouvelobs.com: HTTP 404"
+    },
+    {
+      "adapter": "rss",
+      "detail": "euronews.com: HTTP 404"
+    },
+    {
+      "adapter": "gdelt",
+      "detail": "http://data.gdeltproject.org/gdeltv2/20261216010000.translation.gkg.csv.zip: HTTP 404"
+    },
+    {
+      "adapter": "gateway",
+      "detail": "subject-feijoo-4e8f793b8c5d: HTTP 400"
+    },
+    {
+      "adapter": "gateway",
+      "detail": "subject-feijoo-4e8f793b8c5d: HTTP 400"
+    },
+    {
+      "adapter": "gateway",
+      "detail": "subject-feijoo-4e8f793b8c5d: HTTP 400"
+    }
+  ],
+  "groups_after_dedupe": 9651,
+  "phase": "published",
+  "published": true,
+  "started_at": "2026-12-16T01:27:03.600586+00:00",
+  "summarize_batches": {}
+}

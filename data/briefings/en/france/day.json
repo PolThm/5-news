@@ -1,130 +1,439 @@
 {
   "clusters": [
     {
-      "cluster_id": "subject-europa-d38a00ea297a",
-      "coherence": 0.44110177852873544,
-      "consequence": 3,
+      "cluster_id": "subject-pen-7580dde5cf92",
+      "coherence": null,
+      "consequence": 1,
       "countries": [
-        "france",
-        "po",
-        "spain",
-        "united-states"
+        "france"
       ],
-      "country_count": 4,
-      "editorial_day": "2026-12-15",
-      "headline": "EU approves Tesla’s assisted‑driving system for use across member states",
-      "independent_source_count": 7,
+      "country_count": 1,
+      "editorial_day": "2026-12-16",
+      "headline": "Marine Le Pen says she is willing to run 2027 campaign despite constraints",
+      "independent_source_count": 3,
       "members": [
         {
           "language": "fr",
-          "source": "liberation.fr",
+          "source": "lefigaro.fr",
           "source_country": "france",
-          "url": "https://www.liberation.fr/economie/transports/conduite-assistee-les-vingt-sept-ouvrent-la-voie-a-tesla-pour-deployer-sa-technologie-en-france-et-dans-le-reste-de-leurope-20261215_SY4J5GJUP5HUZKZ6JXRU7AC2E4/"
+          "url": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-marine-le-pen-david-lisnard-marine-tondelier-jean-luc-melenchon-20261216"
         },
         {
           "language": "fr",
           "source": "la-croix.com",
           "source_country": "france",
-          "url": "https://www.la-croix.com/economie/conduite-assistee-tesla-obtient-un-feu-vert-pour-deployer-son-systeme-dans-l-ue-20261215"
+          "url": "https://www.la-croix.com/politique/presidentielle-2027-jour-123-candidats-programmes-propositions-election-aujourdhui-20261216"
         },
         {
-          "language": "es",
-          "source": "elpais.com",
-          "source_country": "spain",
-          "url": "https://elpais.com/economia/2026-12-15/tesla-consigue-la-autorizacion-previa-de-la-ue-para-desplegar-la-conduccion-asistida-en-toda-europa.html"
-        },
-        {
-          "language": "es",
-          "source": "eldiario.es",
-          "source_country": "spain",
-          "url": "https://www.eldiario.es/economia/ue-autoriza-coche-autonomo-tesla-circule-europa_1_13737371.html"
-        },
-        {
-          "language": "it",
-          "source": "euronews.com",
-          "source_country": "united-states",
-          "url": "https://it.euronews.com/2026/12/15/tesla-ottiene-il-via-libera-dei-paesi-ue-alla-guida-assistita-in-tutti-i-27-stati-membri"
-        },
-        {
-          "language": "es",
-          "source": "publico.es",
-          "source_country": "spain",
-          "url": "https://www.publico.es/economia/veintisiete-autorizan-sistema-conduccion-asistida-tesla-toda-ue.html"
-        },
-        {
-          "language": "pt",
-          "source": "pplware.sapo.pt",
-          "source_country": "po",
-          "url": "https://pplware.sapo.pt/motores/tesla-consegue-luz-verde-na-europa-conducao-assistida-esta-mais-perto-de-chegar-a-portugal/"
+          "language": "fr",
+          "source": "francetvinfo.fr",
+          "source_country": "france",
+          "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/marine-le-pen-se-dit-prete-a-mener-sa-campagne-presidentielle-avec-un-boulet-au-pied-pour-sauver-la-france_8332059.html#xtor=RSS-3-[lestitres]"
         }
       ],
       "mentioned_countries": [
         "france"
       ],
       "origin_country": "france",
-      "outbound_source": "eldiario.es",
-      "outbound_url": "https://www.eldiario.es/economia/ue-autoriza-coche-autonomo-tesla-circule-europa_1_13737371.html",
+      "outbound_source": "la-croix.com",
+      "outbound_url": "https://www.la-croix.com/politique/presidentielle-2027-jour-123-candidats-programmes-propositions-election-aujourdhui-20261216",
       "rank": 1,
-      "reference_newsroom_count": 5,
+      "reference_newsroom_count": 3,
       "reference_newsrooms": [
-        "eldiario.es",
-        "elpais.com",
-        "euronews.com",
+        "francetvinfo.fr",
         "la-croix.com",
-        "liberation.fr"
+        "lefigaro.fr"
       ],
       "score": {
         "components": {
-          "coherence": 0.4411,
-          "corroboration": 0.6667,
-          "editorial_weight": 0.3846,
-          "freshness": 0.7071,
+          "coherence": 0.5,
+          "corroboration": 0.3333,
+          "editorial_weight": 0.2727,
+          "freshness": 1.0,
           "geographic_relevance": 1.0,
-          "impact": 1.0,
+          "impact": 0.3333,
           "novelty": 1.0,
-          "prominence": 0.6364,
-          "source_reliability": 0.7037
+          "prominence": 0.4286,
+          "source_reliability": 0.5294
         },
-        "total": 0.691,
+        "total": 0.5114,
         "weights_version": "2026-08-20.4"
       },
-      "subject_label": "europa",
+      "subject_label": "pen",
       "subject_names": [
-        "bruselas",
-        "europa",
-        "europe",
+        "chine",
         "france",
-        "paris",
-        "parlamento europeo",
-        "parlement",
-        "tesla"
+        "marine",
+        "pen"
       ],
-      "subject_newsroom_count": 20,
-      "summary": "European Union authorities have given authorization for Tesla to deploy its assisted‑driving technology across the 27 EU member states, allowing the company to roll out the system in France, Portugal and other parts of Europe under EU approval."
+      "subject_newsroom_count": 13,
+      "summary": "Marine Le Pen stated she is ready to conduct her 2027 presidential campaign \"with a ball and chain\" or \"with a boulet at her foot\" if doing so is necessary to \"save\" France, signaling her willingness to persevere despite political handicaps."
     },
     {
-      "cluster_id": "subject-ginette-kolinka-fef067afdc46",
-      "coherence": 0.4639444871545011,
-      "consequence": 2,
+      "cluster_id": "subject-ukraine-098cb9434f63",
+      "coherence": 0.5954846241681917,
+      "consequence": 3,
+      "countries": [
+        "ei",
+        "germany",
+        "gh",
+        "india",
+        "united-kingdom",
+        "united-states"
+      ],
+      "country_count": 6,
+      "editorial_day": "2026-12-16",
+      "filled_from": "europe",
+      "headline": "Russia and Ukraine begin large prisoner exchange, returning hundreds each",
+      "independent_source_count": 32,
+      "members": [
+        {
+          "language": "de",
+          "source": "tagesschau.de",
+          "source_country": "germany",
+          "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-128.html"
+        },
+        {
+          "language": "de",
+          "source": "zeit.de",
+          "source_country": "germany",
+          "url": "https://www.zeit.de/politik/ausland/2026-12/gefangenenaustausch-ukraine-russland-kriegsgefangene-usa-jared-kushner-steve-witkoff-belarus"
+        },
+        {
+          "language": "en",
+          "source": "npr.org",
+          "source_country": "united-states",
+          "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap"
+        },
+        {
+          "language": "en",
+          "source": "pbs.org",
+          "source_country": "united-states",
+          "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-say-theyve-exchanged-500-prisoners-of-war-from-each-side"
+        },
+        {
+          "language": "en",
+          "source": "warringtonguardian.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.warringtonguardian.co.uk/news/national/26823856.russia-ukraine-swap-502-prisoners-side-moscow-officials-say/"
+        },
+        {
+          "language": "en",
+          "source": "somersetcountygazette.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.somersetcountygazette.co.uk/news/national/26823856.russia-ukraine-swap-502-prisoners-side-moscow-officials-say/"
+        },
+        {
+          "language": "en",
+          "source": "siasat.com",
+          "source_country": "india",
+          "url": "https://www.siasat.com/russia-ukraine-swap-502-prisoners-in-deal-overseen-by-us-envoys-3602665/"
+        },
+        {
+          "language": "en",
+          "source": "bordertelegraph.com",
+          "source_country": "united-kingdom",
+          "url": "https://www.bordertelegraph.com/news/national/26823856.russia-ukraine-swap-502-prisoners-side-moscow-officials-say/"
+        },
+        {
+          "language": "en",
+          "source": "huntspost.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.huntspost.co.uk/news/national/26823856.russia-ukraine-swap-502-prisoners-side-moscow-officials-say/"
+        },
+        {
+          "language": "en",
+          "source": "hamhigh.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.hamhigh.co.uk/news/national/26823856.russia-ukraine-swap-502-prisoners-side-moscow-officials-say/"
+        },
+        {
+          "language": "en",
+          "source": "ijpr.org",
+          "source_country": "united-states",
+          "url": "https://www.ijpr.org/npr-news/2026-12-15/russia-and-ukraine-say-theyve-exchanged-500-prisoners-from-each-side"
+        },
+        {
+          "language": "en",
+          "source": "chesterstandard.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.chesterstandard.co.uk/news/national/26823856.russia-ukraine-swap-502-prisoners-side-moscow-officials-say/"
+        },
+        {
+          "language": "en",
+          "source": "dudleynews.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.dudleynews.co.uk/news/national/26823856.russia-ukraine-swap-502-prisoners-side-moscow-officials-say/"
+        },
+        {
+          "language": "en",
+          "source": "breakingnews.ie",
+          "source_country": "ei",
+          "url": "https://www.breakingnews.ie/world/russia-and-ukraine-swap-502-prisoners-on-each-side-moscow-officials-say-1541891352.html"
+        },
+        {
+          "language": "en",
+          "source": "decaturdaily.com",
+          "source_country": "united-states",
+          "url": "https://www.decaturdaily.com/news/other_news/international/russia-and-ukraine-say-theyve-exchanged-500-prisoners-from-each-side-in-the-first-stage/article_71bc7503-0b11-4ba9-887c-d8c58d470589.html"
+        },
+        {
+          "language": "en",
+          "source": "wypr.org",
+          "source_country": "united-states",
+          "url": "https://www.wypr.org/2026-12-16/russia-and-ukraine-say-theyve-exchanged-500-prisoners-from-each-side"
+        },
+        {
+          "language": "en",
+          "source": "wvtf.org",
+          "source_country": "united-states",
+          "url": "https://www.wvtf.org/2026-12-16/russia-and-ukraine-say-theyve-exchanged-500-prisoners-from-each-side"
+        },
+        {
+          "language": "en",
+          "source": "hngnews.com",
+          "source_country": "united-states",
+          "url": "http://www.hngnews.com/nation_world/russia-and-ukraine-say-theyve-exchanged-500-prisoners-from-each-side-in-the-first-stage/article_ca98c9e5-285d-5f7e-8c21-2d1a9ad9acfc.html"
+        },
+        {
+          "language": "en",
+          "source": "newindianexpress.com",
+          "source_country": "india",
+          "url": "https://www.newindianexpress.com/world/2026/Dec/16/russia-and-ukraine-say-they-have-exchanged-500-prisoners-from-each-side-in-the-first-stage-of-a-swap"
+        },
+        {
+          "language": "en",
+          "source": "wsiu.org",
+          "source_country": "united-states",
+          "url": "https://www.wsiu.org/2026-12-16/russia-and-ukraine-say-theyve-exchanged-500-prisoners-from-each-side"
+        },
+        {
+          "language": "en",
+          "source": "thechronicle.com.gh",
+          "source_country": "gh",
+          "url": "https://thechronicle.com.gh/russia-and-ukraine-begin-largest-prisoner-exchange-of-the-war/"
+        },
+        {
+          "language": "en",
+          "source": "lancashiretelegraph.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.lancashiretelegraph.co.uk/news/national/26821794.hundreds-prisoners-war-exchanged-russia-ukraine/"
+        },
+        {
+          "language": "en",
+          "source": "leaderlive.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.leaderlive.co.uk/news/national/26821794.hundreds-prisoners-war-exchanged-russia-ukraine/"
+        },
+        {
+          "language": "en",
+          "source": "fox56.com",
+          "source_country": "united-states",
+          "url": "https://fox56.com/news/nation-world/russia-and-ukraine-exchange-500-prisoners-in-first-stage-of-3404-person-swap-zelenskyy-putin"
+        },
+        {
+          "language": "en",
+          "source": "richmondandtwickenhamtimes.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.richmondandtwickenhamtimes.co.uk/news/national/26821794.hundreds-prisoners-war-exchanged-russia-ukraine/"
+        },
+        {
+          "language": "en",
+          "source": "keighleynews.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.keighleynews.co.uk/news/national/26821794.hundreds-prisoners-war-exchanged-russia-ukraine/"
+        },
+        {
+          "language": "en",
+          "source": "southwalesguardian.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.southwalesguardian.co.uk/news/national/26821794.hundreds-prisoners-war-exchanged-russia-ukraine/"
+        },
+        {
+          "language": "en",
+          "source": "thurrockgazette.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.thurrockgazette.co.uk/news/national/26821794.hundreds-prisoners-war-exchanged-russia-ukraine/"
+        },
+        {
+          "language": "en",
+          "source": "northsomersettimes.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.northsomersettimes.co.uk/news/national/26821794.hundreds-prisoners-war-exchanged-russia-ukraine/"
+        },
+        {
+          "language": "en",
+          "source": "northwaleschronicle.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.northwaleschronicle.co.uk/news/national/26821794.hundreds-prisoners-war-exchanged-russia-ukraine/"
+        },
+        {
+          "language": "en",
+          "source": "ktul.com",
+          "source_country": "united-states",
+          "url": "https://ktul.com/news/nation-world/russia-and-ukraine-exchange-500-prisoners-in-first-stage-of-3404-person-swap-zelenskyy-putin"
+        },
+        {
+          "language": "en",
+          "source": "kpic.com",
+          "source_country": "united-states",
+          "url": "https://kpic.com/news/nation-world/russia-and-ukraine-exchange-500-prisoners-in-first-stage-of-3404-person-swap-zelenskyy-putin"
+        }
+      ],
+      "mentioned_countries": [
+        "up",
+        "rs"
+      ],
+      "origin_country": "ei",
+      "outbound_source": "tagesschau.de",
+      "outbound_url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-128.html",
+      "rank": 2,
+      "reference_newsroom_count": 4,
+      "reference_newsrooms": [
+        "npr.org",
+        "pbs.org",
+        "tagesschau.de",
+        "zeit.de"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.5955,
+          "corroboration": 0.75,
+          "editorial_weight": 0.3333,
+          "freshness": 1.0,
+          "geographic_relevance": 0.5,
+          "impact": 1.0,
+          "novelty": 1.0,
+          "prominence": 0.8889,
+          "source_reliability": 0.8947
+        },
+        "total": 0.7079,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "ukraine",
+      "subject_names": [
+        "kiev",
+        "kyiv",
+        "moscou",
+        "rusia",
+        "russia",
+        "russie",
+        "ucrania",
+        "ukraine"
+      ],
+      "subject_newsroom_count": 21,
+      "summary": "Russia and Ukraine have carried out a major prisoner swap in which each side exchanged about 500 prisoners in the first stage of a broader exchange. Reports say 502 prisoners were exchanged on each side in this initial phase, part of a larger multi-thousand-person swap overseen in part by U.S. envoys."
+    },
+    {
+      "cluster_id": "subject-bruselas-e02722d0bfdb",
+      "coherence": 0.5659270987794048,
+      "consequence": 3,
+      "countries": [
+        "spain"
+      ],
+      "country_count": 1,
+      "editorial_day": "2026-12-16",
+      "filled_from": "europe",
+      "headline": "European Commission refers Spain to EU Court over public sector temporary contracts",
+      "independent_source_count": 5,
+      "members": [
+        {
+          "language": "es",
+          "source": "elpais.com",
+          "source_country": "spain",
+          "url": "https://elpais.com/economia/2026-12-16/bruselas-lleva-a-espana-ante-la-justicia-europea-por-el-abuso-de-temporalidad-en-el-sector-publico.html"
+        },
+        {
+          "language": "es",
+          "source": "eldiario.es",
+          "source_country": "spain",
+          "url": "https://www.eldiario.es/economia/bruselas-lleva-espana-tribunal-justicia-ue-abuso-temporalidad-empleo-publico_1_13740780.html"
+        },
+        {
+          "language": "es",
+          "source": "elespanol.com",
+          "source_country": "spain",
+          "url": "https://www.elespanol.com/invertia/economia/empleo/20261216/bruselas-lleva-espana-tjue-fracaso-sanchez-combatir-temporalidad-sector-publico/1003744496789_0.html"
+        },
+        {
+          "language": "es",
+          "source": "elmundo.es",
+          "source_country": "spain",
+          "url": "https://www.elmundo.es/economia/2026/12/16/6b22af8c21efa01d198b459a.html"
+        },
+        {
+          "language": "es",
+          "source": "europapress.es",
+          "source_country": "spain",
+          "url": "https://www.europapress.es/economia/laboral-00346/noticia-bruselas-denuncia-espana-tjue-temporalidad-sector-publico-20261216133247.html"
+        }
+      ],
+      "mentioned_countries": [
+        "be",
+        "spain"
+      ],
+      "origin_country": "spain",
+      "outbound_source": "elespanol.com",
+      "outbound_url": "https://www.elespanol.com/invertia/economia/empleo/20261216/bruselas-lleva-espana-tjue-fracaso-sanchez-combatir-temporalidad-sector-publico/1003744496789_0.html",
+      "rank": 3,
+      "reference_newsroom_count": 5,
+      "reference_newsrooms": [
+        "eldiario.es",
+        "elespanol.com",
+        "elmundo.es",
+        "elpais.com",
+        "europapress.es"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.5659,
+          "corroboration": 0.3333,
+          "editorial_weight": 0.3846,
+          "freshness": 1.0,
+          "geographic_relevance": 0.5,
+          "impact": 1.0,
+          "novelty": 1.0,
+          "prominence": 0.5556,
+          "source_reliability": 0.6522
+        },
+        "total": 0.6528,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "bruselas",
+      "subject_names": [
+        "bruselas",
+        "espana",
+        "franco",
+        "madrid",
+        "sanchez",
+        "tjue"
+      ],
+      "subject_newsroom_count": 10,
+      "summary": "The European Commission has taken legal action against Spain by referring the country to the Court of Justice of the European Union, alleging repeated and widespread misuse of temporary contracts in the public sector. The move follows Brussels' finding that Spain has failed to effectively tackle excessive temporary employment among public workers, prompting the formal referral to enforce compliance with EU law."
+    },
+    {
+      "cluster_id": "subject-ginette-kolinka-8b9ee14338aa",
+      "coherence": 0.4812094265417215,
+      "consequence": 0,
       "countries": [
         "france"
       ],
       "country_count": 1,
       "editorial_day": "2026-12-16",
-      "headline": "National homage to Holocaust survivor Ginette Kolinka proceeds amid RN insistence on attendance",
+      "headline": "National tribute to Holocaust survivor Ginette Kolinka proceeds with RN attendance",
       "independent_source_count": 9,
       "members": [
         {
           "language": "fr",
-          "source": "lemonde.fr",
+          "source": "lefigaro.fr",
           "source_country": "france",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/15/l-hommage-national-a-ginette-kolinka-ne-peut-pas-avoir-lieu-en-excluant-le-rn-estime-marine-le-pen_6821803_823448.html"
+          "url": "https://www.lefigaro.fr/flash-actu/hommage-a-ginette-kolinka-sa-famille-bien-presente-malgre-la-presence-d-elus-du-rn-20261216"
         },
         {
           "language": "fr",
           "source": "lefigaro.fr",
           "source_country": "france",
-          "url": "https://www.lefigaro.fr/politique/presence-du-rn-a-l-hommage-a-ginette-kolinka-emmanuel-macron-en-appelle-a-l-esprit-de-decence-et-a-la-dignite-20261215"
+          "url": "https://www.lefigaro.fr/politique/presence-du-rn-a-l-hommage-a-ginette-kolinka-emmanuel-macron-ne-comprend-rien-a-la-republique-estime-marine-le-pen-20261216"
         },
         {
           "language": "fr",
@@ -134,27 +443,15 @@
         },
         {
           "language": "fr",
-          "source": "liberation.fr",
+          "source": "lefigaro.fr",
           "source_country": "france",
-          "url": "https://www.liberation.fr/politique/elections/obseques-de-ginette-kolinka-le-rn-sinvite-aux-invalides-contre-la-volonte-de-la-famille-20261215_F2ILYT7K5ZAXXDXQNVXLEMBDTU/"
+          "url": "https://www.lefigaro.fr/politique/le-rn-doit-il-assister-a-l-hommage-national-a-ginette-kolinka-20261216"
         },
         {
           "language": "fr",
           "source": "liberation.fr",
           "source_country": "france",
-          "url": "https://www.liberation.fr/idees-et-debats/editorial/hommage-a-ginette-kolinka-lindecence-du-rn-20261215_VH5NDZNO45CNLMABBR422GBTFM/"
-        },
-        {
-          "language": "fr",
-          "source": "liberation.fr",
-          "source_country": "france",
-          "url": "https://www.liberation.fr/checknews/le-rn-impose-sa-presence-a-lhommage-national-a-ginette-kolinka-quels-sont-les-precedents-20261215_LMN2M3ADBJBQRI3XSNYH2ABIWI/"
-        },
-        {
-          "language": "fr",
-          "source": "la-croix.com",
-          "source_country": "france",
-          "url": "https://www.la-croix.com/politique/hommage-a-ginette-kolinka-ce-que-la-rescapee-des-camps-disait-du-rn-20261215"
+          "url": "https://www.liberation.fr/politique/en-direct-hommage-a-ginette-kolinka-le-rn-sentete-macron-appelle-a-lesprit-de-decence-20261216_YIBSGXQTIFH3FOIF47L2W4FQT4/"
         },
         {
           "language": "fr",
@@ -164,9 +461,27 @@
         },
         {
           "language": "fr",
+          "source": "francetvinfo.fr",
+          "source_country": "france",
+          "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/la-famille-de-ginette-kolinka-confirme-sa-presence-a-l-hommage-national-de-jeudi_8331876.html#xtor=RSS-3-[lestitres]"
+        },
+        {
+          "language": "fr",
+          "source": "francetvinfo.fr",
+          "source_country": "france",
+          "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-national-a-ginette-kolinka-emmanuel-macron-appelle-le-rn-a-tirer-les-conclusions-de-l-opposition-de-la-famille-a-sa-presence_8330961.html#xtor=RSS-3-[lestitres]"
+        },
+        {
+          "language": "fr",
           "source": "france24.com",
           "source_country": "france",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-hommage-%C3%A0-ginette-kolinka-malgr%C3%A9-le-refus-de-la-famille-le-rn-maintient-sa-pr%C3%A9sence"
+          "url": "https://www.france24.com/fr/%C3%A9missions/face-%C3%A0-face/20261216-hommage-%C3%A0-ginette-kolinka-les-limites-de-la-d%C3%A9diabolisation-du-rn"
+        },
+        {
+          "language": "fr",
+          "source": "france24.com",
+          "source_country": "france",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-hommage-%C3%A0-ginette-kolinka-le-rn-pr%C3%A9sent-malgr%C3%A9-l-opposition-de-sa-famille"
         },
         {
           "language": "fr",
@@ -176,30 +491,36 @@
         },
         {
           "language": "fr",
-          "source": "ouest-france.fr",
+          "source": "lexpress.fr",
           "source_country": "france",
-          "url": "https://www.ouest-france.fr/culture/histoire/hommage-a-ginette-kolinka-le-rn-defend-sa-presence-emmanuel-macron-en-appelle-a-la-decence-182cc366-f8d7-11f1-8d3c-6c4c1e8f88a2?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+          "url": "https://www.lexpress.fr/politique/hommage-a-ginette-kolinka-aux-appels-a-la-decence-le-rn-oppose-sa-legitimite-republicaine-XPCZLQ2E65FWFBDYEI3M3SPPGY/"
         },
         {
           "language": "fr",
-          "source": "bfmtv.com",
+          "source": "ouest-france.fr",
           "source_country": "france",
-          "url": "https://www.bfmtv.com/politique/front-national/toute-sa-vie-elle-a-combattu-le-r-haine-que-dire-de-plus-le-fils-de-ginette-kolinka-evoque-les-polemiques-nauseabondes-autour-de-la-presence-du-rn-a-l-hommage-national_AN-202612150619.html"
+          "url": "https://www.ouest-france.fr/culture/histoire/la-famille-de-ginette-kolinka-assistera-a-lhommage-national-qui-lui-est-rendu-jeudi-malgre-la-presence-annoncee-du-rn-dbe77b52-f963-11f1-8d3c-6c4c1e8f88a2?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+        },
+        {
+          "language": "fr",
+          "source": "sudouest.fr",
+          "source_country": "france",
+          "url": "https://www.sudouest.fr:443/culture/histoire/hommage-a-ginette-kolinka-le-rn-defend-sa-presence-macron-en-appelle-a-la-decence-31936943.php"
         }
       ],
       "mentioned_countries": [
         "france"
       ],
       "origin_country": "france",
-      "outbound_source": "lemonde.fr",
-      "outbound_url": "https://www.lemonde.fr/politique/article/2026/12/15/l-hommage-national-a-ginette-kolinka-ne-peut-pas-avoir-lieu-en-excluant-le-rn-estime-marine-le-pen_6821803_823448.html",
-      "rank": 2,
+      "outbound_source": "rfi.fr",
+      "outbound_url": "https://www.rfi.fr/fr/france/20261215-hommage-national-%C3%A0-ginette-kolinka-le-rn-maintient-sa-participation-malgr%C3%A9-l-opposition-de-la-famille",
+      "rank": 4,
       "reference_newsroom_count": 8,
       "reference_newsrooms": [
         "france24.com",
-        "la-croix.com",
+        "francetvinfo.fr",
         "lefigaro.fr",
-        "lemonde.fr",
+        "lexpress.fr",
         "liberation.fr",
         "mediapart.fr",
         "ouest-france.fr",
@@ -207,261 +528,106 @@
       ],
       "score": {
         "components": {
-          "coherence": 0.4639,
+          "coherence": 0.4812,
           "corroboration": 0.3333,
           "editorial_weight": 0.5,
           "freshness": 1.0,
           "geographic_relevance": 1.0,
-          "impact": 0.6667,
+          "impact": 0.0,
           "novelty": 1.0,
           "prominence": 0.6923,
-          "source_reliability": 0.814
+          "source_reliability": 0.8367
         },
-        "total": 0.6571,
+        "total": 0.5137,
         "weights_version": "2026-08-20.4"
       },
       "subject_label": "ginette kolinka",
       "subject_names": [
         "emmanuel macron",
         "ginette kolinka",
-        "macron"
-      ],
-      "subject_newsroom_count": 9,
-      "summary": "France held a national tribute to Holocaust survivor Ginette Kolinka while the far‑right party Rassemblement National (RN) insisted on being present despite the wishes of Kolinka’s family; the RN defended its decision, the family opposed it, and President Emmanuel Macron called for decency and dignity in how the ceremony was conducted."
-    },
-    {
-      "cluster_id": "subject-david-lisnard-f2fc3445b5df",
-      "coherence": null,
-      "consequence": 2,
-      "countries": [
-        "spain",
-        "united-kingdom"
-      ],
-      "country_count": 2,
-      "editorial_day": "2026-12-15",
-      "headline": "David Lisnard emerges as a leading right‑wing candidate in French presidential race",
-      "independent_source_count": 3,
-      "members": [
-        {
-          "language": "es",
-          "source": "lavanguardia.com",
-          "source_country": "spain",
-          "url": "https://www.lavanguardia.com/internacional/20261210/11705213/lisnard-consolida-candidato-mas-fuerte-derecha-francesa.html"
-        },
-        {
-          "language": "es",
-          "source": "eldiario.es",
-          "source_country": "spain",
-          "url": "https://www.eldiario.es/internacional/irrupcion-ultraliberal-david-lisnard-agita-batalla-derecha-francesa_1_13738924.html"
-        },
-        {
-          "language": "en",
-          "source": "bbc.co.uk",
-          "source_country": "united-kingdom",
-          "url": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "mentioned_countries": [
-        "france"
-      ],
-      "origin_country": "spain",
-      "outbound_source": "bbc.co.uk",
-      "outbound_url": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss",
-      "rank": 3,
-      "reference_newsroom_count": 3,
-      "reference_newsrooms": [
-        "bbc.co.uk",
-        "eldiario.es",
-        "lavanguardia.com"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.5,
-          "corroboration": 0.5,
-          "editorial_weight": 0.2727,
-          "freshness": 0.7071,
-          "geographic_relevance": 1.0,
-          "impact": 0.6667,
-          "novelty": 1.0,
-          "prominence": 0.4286,
-          "source_reliability": 0.5294
-        },
-        "total": 0.5663,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "david lisnard",
-      "subject_names": [
-        "david lisnard",
-        "lisnard"
-      ],
-      "subject_newsroom_count": 7,
-      "summary": "Across the articles, journalists report that David Lisnard, a right‑wing and economically liberal politician, has surged in prominence within the French right and altered the dynamics of the presidential contest by challenging established front‑runners and consolidating support among conservative voters."
-    },
-    {
-      "cluster_id": "subject-ucrania-df7754b6346a",
-      "coherence": 0.44464821543387456,
-      "consequence": 3,
-      "countries": [
-        "brazil",
-        "spain"
-      ],
-      "country_count": 2,
-      "editorial_day": "2026-12-15",
-      "filled_from": "europe",
-      "headline": "Russia and Ukraine carry out largest prisoner swap of the war",
-      "independent_source_count": 6,
-      "members": [
-        {
-          "language": "es",
-          "source": "elpais.com",
-          "source_country": "spain",
-          "url": "https://elpais.com/internacional/2026-12-15/ucrania-y-rusia-llevan-a-cabo-el-mayor-intercambio-de-prisioneros-de-la-guerra-3400-soldados.html"
-        },
-        {
-          "language": "es",
-          "source": "abc.es",
-          "source_country": "spain",
-          "url": "https://www.abc.es/internacional/bielorrusia-anuncia-mayor-intercambio-prisioneros-rusia-ucrania-20261215103013-nt.html"
-        },
-        {
-          "language": "es",
-          "source": "lavanguardia.com",
-          "source_country": "spain",
-          "url": "https://www.lavanguardia.com/internacional/20261215/11709267/rusia-y-ucrania-llevan-a-cabo-el-mayor-intercambio-de-prisioneros-de-toda-la-guerra.html"
-        },
-        {
-          "language": "es",
-          "source": "20minutos.es",
-          "source_country": "spain",
-          "url": "https://www.20minutos.es/internacional/rusia-ucrania-ejecutan-mayor-intercambio-prisioneros-guerra-mas-3-400-soldados-seran-liberados_7073769_0.html"
-        },
-        {
-          "language": "pt",
-          "source": "jornaldebrasilia.com.br",
-          "source_country": "brazil",
-          "url": "https://jornaldebrasilia.com.br/noticias/mundo/russia-e-ucrania-trocam-500-prisioneiros-de-guerra/"
-        },
-        {
-          "language": "es",
-          "source": "latribunadetoledo.es",
-          "source_country": "spain",
-          "url": "https://www.latribunadetoledo.es/noticia/z848adb2c-3595-4f12-8758da526730897f/202612/rusia-y-ucrania-ultiman-el-mayor-canje-de-prisioneros"
-        }
-      ],
-      "mentioned_countries": [
-        "rs",
-        "up"
-      ],
-      "origin_country": "brazil",
-      "outbound_source": "latribunadetoledo.es",
-      "outbound_url": "https://www.latribunadetoledo.es/noticia/z848adb2c-3595-4f12-8758da526730897f/202612/rusia-y-ucrania-ultiman-el-mayor-canje-de-prisioneros",
-      "rank": 4,
-      "reference_newsroom_count": 4,
-      "reference_newsrooms": [
-        "20minutos.es",
-        "abc.es",
-        "elpais.com",
-        "lavanguardia.com"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.4446,
-          "corroboration": 0.5,
-          "editorial_weight": 0.3333,
-          "freshness": 0.7071,
-          "geographic_relevance": 0.5,
-          "impact": 1.0,
-          "novelty": 1.0,
-          "prominence": 0.6,
-          "source_reliability": 0.6667
-        },
-        "total": 0.6095,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "ucrania",
-      "subject_names": [
-        "kiev",
-        "rusia",
-        "russia",
-        "ucrania",
-        "ukraine"
+        "macron",
+        "paris"
       ],
       "subject_newsroom_count": 8,
-      "summary": "Russia and Ukraine conducted the largest prisoner exchange of the war, freeing more than 3,400 soldiers in a coordinated transfer that involved Belarus as a transit point; multiple outlets report the operation released thousands of combatants in a single exchange."
+      "summary": "French authorities held a national homage to Holocaust survivor Ginette Kolinka while members of the far‑right National Rally (RN) attended despite the family’s public opposition; the family nevertheless confirmed they would be present, and the event sparked criticism and calls from President Emmanuel Macron for decency and for the RN to heed the family’s wishes."
     },
     {
-      "cluster_id": "subject-ukraine-7d5f0bf867e4",
-      "coherence": null,
-      "consequence": 3,
+      "cluster_id": "subject-imane-khelif-b3248814ce57",
+      "coherence": 0.4446806146973008,
+      "consequence": 0,
       "countries": [
         "france",
-        "is"
+        "lu"
       ],
       "country_count": 2,
       "editorial_day": "2026-12-16",
-      "filled_from": "europe",
-      "headline": "Russian ballistic missile attack kills seven people in Kyiv",
-      "independent_source_count": 3,
+      "headline": "Olympic champion Imane Khelif wins on professional debut",
+      "independent_source_count": 4,
       "members": [
         {
           "language": "fr",
           "source": "lemonde.fr",
           "source_country": "france",
-          "url": "https://www.lemonde.fr/international/live/2026/12/15/en-direct-guerre-en-ukraine-sept-morts-dans-une-attaque-de-missiles-balistiques-sur-kiev_6821338_3210.html"
+          "url": "https://www.lemonde.fr/videos/video/2026/12/16/imane-khelif-les-images-de-son-retour-sur-le-ring-deux-ans-apres-sa-medaille-d-or-aux-jeux-olympiques_6822197_1669088.html"
+        },
+        {
+          "language": "fr",
+          "source": "liberation.fr",
+          "source_country": "france",
+          "url": "https://www.liberation.fr/sports/deux-ans-apres-son-titre-aux-jo-2024-la-boxeuse-algerienne-imane-khelif-simpose-pour-ses-debuts-professionnels-20261216_BVYVPFFHTJGHTBDUOUMZNJNJYI/"
         },
         {
           "language": "fr",
           "source": "france24.com",
           "source_country": "france",
-          "url": "https://www.france24.com/fr/europe/20261215-en-direct-ukraine-russie-attaques-missiles-balistiques-kiev-morts-zelensky-poutine"
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-boxe-imane-khelif-de-retour-sur-le-ring-sa-premi%C3%A8re-victoire-en-professionnel"
         },
         {
-          "language": "en",
-          "source": "israelnationalnews.com",
-          "source_country": "is",
-          "url": "https://www.israelnationalnews.com/flashes/700536"
+          "language": "fr",
+          "source": "lessentiel.lu",
+          "source_country": "lu",
+          "url": "https://www.lessentiel.lu/fr/story/boxe-l-algerienne-imane-khelif-reussit-son-retour-sur-les-rings-103686190"
         }
       ],
       "mentioned_countries": [
-        "up"
+        "france"
       ],
       "origin_country": "france",
-      "outbound_source": "lemonde.fr",
-      "outbound_url": "https://www.lemonde.fr/international/live/2026/12/15/en-direct-guerre-en-ukraine-sept-morts-dans-une-attaque-de-missiles-balistiques-sur-kiev_6821338_3210.html",
+      "outbound_source": "lessentiel.lu",
+      "outbound_url": "https://www.lessentiel.lu/fr/story/boxe-l-algerienne-imane-khelif-reussit-son-retour-sur-les-rings-103686190",
       "rank": 5,
-      "reference_newsroom_count": 2,
+      "reference_newsroom_count": 3,
       "reference_newsrooms": [
         "france24.com",
-        "lemonde.fr"
+        "lemonde.fr",
+        "liberation.fr"
       ],
       "score": {
         "components": {
-          "coherence": 0.5,
+          "coherence": 0.4447,
           "corroboration": 0.5,
-          "editorial_weight": 0.2,
+          "editorial_weight": 0.2727,
           "freshness": 1.0,
-          "geographic_relevance": 0.5,
-          "impact": 1.0,
+          "geographic_relevance": 1.0,
+          "impact": 0.0,
           "novelty": 1.0,
-          "prominence": 0.4286,
-          "source_reliability": 0.5
+          "prominence": 0.5,
+          "source_reliability": 0.5789
         },
-        "total": 0.6059,
+        "total": 0.4528,
         "weights_version": "2026-08-20.4"
       },
-      "subject_label": "ukraine",
+      "subject_label": "imane khelif",
       "subject_names": [
-        "kiev",
-        "russia",
-        "ukraine"
+        "imane khelif"
       ],
-      "subject_newsroom_count": 19,
-      "summary": "At least seven people were killed in Kyiv after Russian forces launched a ballistic missile attack on the Ukrainian capital, according to the reporting in the provided articles. The attack struck the city directly and resulted in multiple fatalities; the articles agree on the death toll and that the strike was carried out with ballistic missiles."
+      "subject_newsroom_count": 3,
+      "summary": "Two years after winning Olympic gold at the 2024 Games, Algerian boxer Imane Khelif returned to the ring and secured a victory in her first professional fight."
     }
   ],
-  "discarded_ingested": 24,
+  "discarded_ingested": 28,
   "discarded_kept": 5,
-  "generated_at": "2026-12-16T01:27:03.600586+00:00",
+  "generated_at": "2026-12-16T16:13:28.032847+00:00",
   "language": "en",
   "period": "day",
   "schema_version": 2,

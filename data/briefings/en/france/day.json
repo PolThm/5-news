@@ -1,383 +1,231 @@
 {
   "clusters": [
     {
-      "cluster_id": "subject-pen-7580dde5cf92",
-      "coherence": null,
-      "consequence": 1,
+      "cluster_id": "subject-xenia-fedorova-dbd382d6608d",
+      "coherence": 0.6576731389352827,
+      "consequence": 2,
       "countries": [
         "france"
       ],
       "country_count": 1,
-      "editorial_day": "2026-12-16",
-      "headline": "Marine Le Pen says she is willing to run 2027 campaign despite constraints",
-      "independent_source_count": 3,
+      "editorial_day": "2026-12-17",
+      "headline": "French authorities open probe into Xenia Fedorova for failing to register as foreign influencer",
+      "independent_source_count": 6,
       "members": [
         {
           "language": "fr",
           "source": "lefigaro.fr",
           "source_country": "france",
-          "url": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-marine-le-pen-david-lisnard-marine-tondelier-jean-luc-melenchon-20261216"
+          "url": "https://www.lefigaro.fr/actualite-france/qu-est-ce-que-le-repertoire-de-l-influence-etrangere-auquel-l-ex-chroniqueuse-russe-xenia-fedorova-ne-s-est-pas-inscrite-20261217"
         },
         {
           "language": "fr",
-          "source": "la-croix.com",
+          "source": "liberation.fr",
           "source_country": "france",
-          "url": "https://www.la-croix.com/politique/presidentielle-2027-jour-123-candidats-programmes-propositions-election-aujourdhui-20261216"
+          "url": "https://www.liberation.fr/societe/police-justice/enquete-ouverte-sur-la-chroniqueuse-prorusse-xenia-fedorova-pour-non-inscription-au-repertoire-de-linfluence-etrangere-20261217_WOTVM63RVZCW7HAFPMKURYA54Y/"
         },
         {
           "language": "fr",
           "source": "francetvinfo.fr",
           "source_country": "france",
-          "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/marine-le-pen-se-dit-prete-a-mener-sa-campagne-presidentielle-avec-un-boulet-au-pied-pour-sauver-la-france_8332059.html#xtor=RSS-3-[lestitres]"
+          "url": "https://www.franceinfo.fr/societe/justice/xenia-fedorova-visee-par-une-enquete-pour-non-declaration-d-activites-d-influence-etrangere_8332968.html#xtor=RSS-3-[lestitres]"
+        },
+        {
+          "language": "fr",
+          "source": "france24.com",
+          "source_country": "france",
+          "url": "https://www.france24.com/fr/france/20261217-xenia-fedorova-vis%C3%A9e-par-une-enqu%C3%AAte-pour-non-d%C3%A9claration-d-activit%C3%A9s-d-influence-%C3%A9trang%C3%A8re"
+        },
+        {
+          "language": "fr",
+          "source": "rfi.fr",
+          "source_country": "france",
+          "url": "https://www.rfi.fr/fr/europe/20261217-france-xenia-fedorova-vis%C3%A9e-par-une-enqu%C3%AAte-pour-non-d%C3%A9claration-d-activit%C3%A9s-d-influence-%C3%A9trang%C3%A8re"
+        },
+        {
+          "language": "fr",
+          "source": "huffingtonpost.fr",
+          "source_country": "france",
+          "url": "https://www.huffingtonpost.fr/france/article/xenia-fedorova-visee-par-une-enquete-pour-non-declaration-d-activites-d-influence-etrangere_375311.html"
+        }
+      ],
+      "mentioned_countries": [
+        "rs",
+        "france"
+      ],
+      "origin_country": "france",
+      "outbound_source": "francetvinfo.fr",
+      "outbound_url": "https://www.franceinfo.fr/societe/justice/xenia-fedorova-visee-par-une-enquete-pour-non-declaration-d-activites-d-influence-etrangere_8332968.html#xtor=RSS-3-[lestitres]",
+      "rank": 1,
+      "reference_newsroom_count": 5,
+      "reference_newsrooms": [
+        "france24.com",
+        "francetvinfo.fr",
+        "lefigaro.fr",
+        "liberation.fr",
+        "rfi.fr"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.6577,
+          "corroboration": 0.3333,
+          "editorial_weight": 0.3846,
+          "freshness": 1.0,
+          "geographic_relevance": 1.0,
+          "impact": 0.6667,
+          "novelty": 1.0,
+          "prominence": 0.6,
+          "source_reliability": 0.68
+        },
+        "total": 0.6432,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "xenia fedorova",
+      "subject_names": [
+        "xenia fedorova"
+      ],
+      "subject_newsroom_count": 5,
+      "summary": "French investigators have opened an inquiry into former columnist Xenia Fedorova on suspicion that she did not register her activities in the official foreign influence register; several outlets report the probe concerns failure to declare activities tied to foreign influence and that Fedorova is described as a pro-Russian commentator."
+    },
+    {
+      "cluster_id": "subject-auschwitz-74633c9eb38c",
+      "coherence": null,
+      "consequence": 2,
+      "countries": [
+        "spain",
+        "united-kingdom"
+      ],
+      "country_count": 2,
+      "editorial_day": "2026-12-17",
+      "headline": "France’s National Rally draws criticism for attending tribute to Auschwitz survivor",
+      "independent_source_count": 2,
+      "members": [
+        {
+          "language": "es",
+          "source": "lavanguardia.com",
+          "source_country": "spain",
+          "url": "https://www.lavanguardia.com/internacional/20261217/11710884/ultraderecha-francesa-crea-polemica-homenaje-superviviente-auschwitz.html"
+        },
+        {
+          "language": "en",
+          "source": "bbc.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss"
         }
       ],
       "mentioned_countries": [
         "france"
       ],
-      "origin_country": "france",
-      "outbound_source": "la-croix.com",
-      "outbound_url": "https://www.la-croix.com/politique/presidentielle-2027-jour-123-candidats-programmes-propositions-election-aujourdhui-20261216",
-      "rank": 1,
-      "reference_newsroom_count": 3,
+      "origin_country": "spain",
+      "outbound_source": "bbc.co.uk",
+      "outbound_url": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
+      "rank": 2,
+      "reference_newsroom_count": 2,
       "reference_newsrooms": [
-        "francetvinfo.fr",
-        "la-croix.com",
-        "lefigaro.fr"
+        "bbc.co.uk",
+        "lavanguardia.com"
       ],
       "score": {
         "components": {
           "coherence": 0.5,
-          "corroboration": 0.3333,
-          "editorial_weight": 0.2727,
+          "corroboration": 0.5,
+          "editorial_weight": 0.2,
           "freshness": 1.0,
           "geographic_relevance": 1.0,
-          "impact": 0.3333,
+          "impact": 0.6667,
           "novelty": 1.0,
-          "prominence": 0.4286,
-          "source_reliability": 0.5294
+          "prominence": 0.3333,
+          "source_reliability": 0.4286
         },
-        "total": 0.5114,
+        "total": 0.5761,
         "weights_version": "2026-08-20.4"
       },
-      "subject_label": "pen",
+      "subject_label": "auschwitz",
       "subject_names": [
-        "chine",
-        "france",
-        "marine",
-        "pen"
+        "auschwitz"
       ],
-      "subject_newsroom_count": 13,
-      "summary": "Marine Le Pen stated she is ready to conduct her 2027 presidential campaign \"with a ball and chain\" or \"with a boulet at her foot\" if doing so is necessary to \"save\" France, signaling her willingness to persevere despite political handicaps."
+      "subject_newsroom_count": 4,
+      "summary": "Members of France’s far-right National Rally planned to attend a public tribute to an Auschwitz survivor, prompting criticism and controversy. The party’s decision to be present at the event was reported as drawing ire from observers and commentators concerned about the appropriateness of their attendance."
     },
     {
-      "cluster_id": "subject-ukraine-098cb9434f63",
-      "coherence": 0.5954846241681917,
-      "consequence": 3,
-      "countries": [
-        "ei",
-        "germany",
-        "gh",
-        "india",
-        "united-kingdom",
-        "united-states"
-      ],
-      "country_count": 6,
-      "editorial_day": "2026-12-16",
-      "filled_from": "europe",
-      "headline": "Russia and Ukraine begin large prisoner exchange, returning hundreds each",
-      "independent_source_count": 32,
-      "members": [
-        {
-          "language": "de",
-          "source": "tagesschau.de",
-          "source_country": "germany",
-          "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-128.html"
-        },
-        {
-          "language": "de",
-          "source": "zeit.de",
-          "source_country": "germany",
-          "url": "https://www.zeit.de/politik/ausland/2026-12/gefangenenaustausch-ukraine-russland-kriegsgefangene-usa-jared-kushner-steve-witkoff-belarus"
-        },
-        {
-          "language": "en",
-          "source": "npr.org",
-          "source_country": "united-states",
-          "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap"
-        },
-        {
-          "language": "en",
-          "source": "pbs.org",
-          "source_country": "united-states",
-          "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-say-theyve-exchanged-500-prisoners-of-war-from-each-side"
-        },
-        {
-          "language": "en",
-          "source": "warringtonguardian.co.uk",
-          "source_country": "united-kingdom",
-          "url": "https://www.warringtonguardian.co.uk/news/national/26823856.russia-ukraine-swap-502-prisoners-side-moscow-officials-say/"
-        },
-        {
-          "language": "en",
-          "source": "somersetcountygazette.co.uk",
-          "source_country": "united-kingdom",
-          "url": "https://www.somersetcountygazette.co.uk/news/national/26823856.russia-ukraine-swap-502-prisoners-side-moscow-officials-say/"
-        },
-        {
-          "language": "en",
-          "source": "siasat.com",
-          "source_country": "india",
-          "url": "https://www.siasat.com/russia-ukraine-swap-502-prisoners-in-deal-overseen-by-us-envoys-3602665/"
-        },
-        {
-          "language": "en",
-          "source": "bordertelegraph.com",
-          "source_country": "united-kingdom",
-          "url": "https://www.bordertelegraph.com/news/national/26823856.russia-ukraine-swap-502-prisoners-side-moscow-officials-say/"
-        },
-        {
-          "language": "en",
-          "source": "huntspost.co.uk",
-          "source_country": "united-kingdom",
-          "url": "https://www.huntspost.co.uk/news/national/26823856.russia-ukraine-swap-502-prisoners-side-moscow-officials-say/"
-        },
-        {
-          "language": "en",
-          "source": "hamhigh.co.uk",
-          "source_country": "united-kingdom",
-          "url": "https://www.hamhigh.co.uk/news/national/26823856.russia-ukraine-swap-502-prisoners-side-moscow-officials-say/"
-        },
-        {
-          "language": "en",
-          "source": "ijpr.org",
-          "source_country": "united-states",
-          "url": "https://www.ijpr.org/npr-news/2026-12-15/russia-and-ukraine-say-theyve-exchanged-500-prisoners-from-each-side"
-        },
-        {
-          "language": "en",
-          "source": "chesterstandard.co.uk",
-          "source_country": "united-kingdom",
-          "url": "https://www.chesterstandard.co.uk/news/national/26823856.russia-ukraine-swap-502-prisoners-side-moscow-officials-say/"
-        },
-        {
-          "language": "en",
-          "source": "dudleynews.co.uk",
-          "source_country": "united-kingdom",
-          "url": "https://www.dudleynews.co.uk/news/national/26823856.russia-ukraine-swap-502-prisoners-side-moscow-officials-say/"
-        },
-        {
-          "language": "en",
-          "source": "breakingnews.ie",
-          "source_country": "ei",
-          "url": "https://www.breakingnews.ie/world/russia-and-ukraine-swap-502-prisoners-on-each-side-moscow-officials-say-1541891352.html"
-        },
-        {
-          "language": "en",
-          "source": "decaturdaily.com",
-          "source_country": "united-states",
-          "url": "https://www.decaturdaily.com/news/other_news/international/russia-and-ukraine-say-theyve-exchanged-500-prisoners-from-each-side-in-the-first-stage/article_71bc7503-0b11-4ba9-887c-d8c58d470589.html"
-        },
-        {
-          "language": "en",
-          "source": "wypr.org",
-          "source_country": "united-states",
-          "url": "https://www.wypr.org/2026-12-16/russia-and-ukraine-say-theyve-exchanged-500-prisoners-from-each-side"
-        },
-        {
-          "language": "en",
-          "source": "wvtf.org",
-          "source_country": "united-states",
-          "url": "https://www.wvtf.org/2026-12-16/russia-and-ukraine-say-theyve-exchanged-500-prisoners-from-each-side"
-        },
-        {
-          "language": "en",
-          "source": "hngnews.com",
-          "source_country": "united-states",
-          "url": "http://www.hngnews.com/nation_world/russia-and-ukraine-say-theyve-exchanged-500-prisoners-from-each-side-in-the-first-stage/article_ca98c9e5-285d-5f7e-8c21-2d1a9ad9acfc.html"
-        },
-        {
-          "language": "en",
-          "source": "newindianexpress.com",
-          "source_country": "india",
-          "url": "https://www.newindianexpress.com/world/2026/Dec/16/russia-and-ukraine-say-they-have-exchanged-500-prisoners-from-each-side-in-the-first-stage-of-a-swap"
-        },
-        {
-          "language": "en",
-          "source": "wsiu.org",
-          "source_country": "united-states",
-          "url": "https://www.wsiu.org/2026-12-16/russia-and-ukraine-say-theyve-exchanged-500-prisoners-from-each-side"
-        },
-        {
-          "language": "en",
-          "source": "thechronicle.com.gh",
-          "source_country": "gh",
-          "url": "https://thechronicle.com.gh/russia-and-ukraine-begin-largest-prisoner-exchange-of-the-war/"
-        },
-        {
-          "language": "en",
-          "source": "lancashiretelegraph.co.uk",
-          "source_country": "united-kingdom",
-          "url": "https://www.lancashiretelegraph.co.uk/news/national/26821794.hundreds-prisoners-war-exchanged-russia-ukraine/"
-        },
-        {
-          "language": "en",
-          "source": "leaderlive.co.uk",
-          "source_country": "united-kingdom",
-          "url": "https://www.leaderlive.co.uk/news/national/26821794.hundreds-prisoners-war-exchanged-russia-ukraine/"
-        },
-        {
-          "language": "en",
-          "source": "fox56.com",
-          "source_country": "united-states",
-          "url": "https://fox56.com/news/nation-world/russia-and-ukraine-exchange-500-prisoners-in-first-stage-of-3404-person-swap-zelenskyy-putin"
-        },
-        {
-          "language": "en",
-          "source": "richmondandtwickenhamtimes.co.uk",
-          "source_country": "united-kingdom",
-          "url": "https://www.richmondandtwickenhamtimes.co.uk/news/national/26821794.hundreds-prisoners-war-exchanged-russia-ukraine/"
-        },
-        {
-          "language": "en",
-          "source": "keighleynews.co.uk",
-          "source_country": "united-kingdom",
-          "url": "https://www.keighleynews.co.uk/news/national/26821794.hundreds-prisoners-war-exchanged-russia-ukraine/"
-        },
-        {
-          "language": "en",
-          "source": "southwalesguardian.co.uk",
-          "source_country": "united-kingdom",
-          "url": "https://www.southwalesguardian.co.uk/news/national/26821794.hundreds-prisoners-war-exchanged-russia-ukraine/"
-        },
-        {
-          "language": "en",
-          "source": "thurrockgazette.co.uk",
-          "source_country": "united-kingdom",
-          "url": "https://www.thurrockgazette.co.uk/news/national/26821794.hundreds-prisoners-war-exchanged-russia-ukraine/"
-        },
-        {
-          "language": "en",
-          "source": "northsomersettimes.co.uk",
-          "source_country": "united-kingdom",
-          "url": "https://www.northsomersettimes.co.uk/news/national/26821794.hundreds-prisoners-war-exchanged-russia-ukraine/"
-        },
-        {
-          "language": "en",
-          "source": "northwaleschronicle.co.uk",
-          "source_country": "united-kingdom",
-          "url": "https://www.northwaleschronicle.co.uk/news/national/26821794.hundreds-prisoners-war-exchanged-russia-ukraine/"
-        },
-        {
-          "language": "en",
-          "source": "ktul.com",
-          "source_country": "united-states",
-          "url": "https://ktul.com/news/nation-world/russia-and-ukraine-exchange-500-prisoners-in-first-stage-of-3404-person-swap-zelenskyy-putin"
-        },
-        {
-          "language": "en",
-          "source": "kpic.com",
-          "source_country": "united-states",
-          "url": "https://kpic.com/news/nation-world/russia-and-ukraine-exchange-500-prisoners-in-first-stage-of-3404-person-swap-zelenskyy-putin"
-        }
-      ],
-      "mentioned_countries": [
-        "up",
-        "rs"
-      ],
-      "origin_country": "ei",
-      "outbound_source": "tagesschau.de",
-      "outbound_url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-128.html",
-      "rank": 2,
-      "reference_newsroom_count": 4,
-      "reference_newsrooms": [
-        "npr.org",
-        "pbs.org",
-        "tagesschau.de",
-        "zeit.de"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.5955,
-          "corroboration": 0.75,
-          "editorial_weight": 0.3333,
-          "freshness": 1.0,
-          "geographic_relevance": 0.5,
-          "impact": 1.0,
-          "novelty": 1.0,
-          "prominence": 0.8889,
-          "source_reliability": 0.8947
-        },
-        "total": 0.7079,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "ukraine",
-      "subject_names": [
-        "kiev",
-        "kyiv",
-        "moscou",
-        "rusia",
-        "russia",
-        "russie",
-        "ucrania",
-        "ukraine"
-      ],
-      "subject_newsroom_count": 21,
-      "summary": "Russia and Ukraine have carried out a major prisoner swap in which each side exchanged about 500 prisoners in the first stage of a broader exchange. Reports say 502 prisoners were exchanged on each side in this initial phase, part of a larger multi-thousand-person swap overseen in part by U.S. envoys."
-    },
-    {
-      "cluster_id": "subject-bruselas-e02722d0bfdb",
-      "coherence": 0.5659270987794048,
+      "cluster_id": "subject-tiktok-ec149fa55651",
+      "coherence": 0.5684792115207153,
       "consequence": 3,
       "countries": [
         "spain"
       ],
       "country_count": 1,
-      "editorial_day": "2026-12-16",
+      "editorial_day": "2026-12-17",
       "filled_from": "europe",
-      "headline": "European Commission refers Spain to EU Court over public sector temporary contracts",
-      "independent_source_count": 5,
+      "headline": "EU fines TikTok about €1.9 billion for harmful addictive design",
+      "independent_source_count": 9,
       "members": [
         {
           "language": "es",
           "source": "elpais.com",
           "source_country": "spain",
-          "url": "https://elpais.com/economia/2026-12-16/bruselas-lleva-a-espana-ante-la-justicia-europea-por-el-abuso-de-temporalidad-en-el-sector-publico.html"
+          "url": "https://elpais.com/tecnologia/2026-12-17/bruselas-multa-a-tiktok-con-1900-millones-por-ignorar-el-diseno-adictivo-de-su-app-funciona-como-una-tragaperras.html"
+        },
+        {
+          "language": "es",
+          "source": "abc.es",
+          "source_country": "spain",
+          "url": "https://www.abc.es/tecnologia/europa-multa-tiktok-1910-millones-impacto-diseno-20261217120530-nt.html"
         },
         {
           "language": "es",
           "source": "eldiario.es",
           "source_country": "spain",
-          "url": "https://www.eldiario.es/economia/bruselas-lleva-espana-tribunal-justicia-ue-abuso-temporalidad-empleo-publico_1_13740780.html"
+          "url": "https://www.eldiario.es/tecnologia/bruselas-impone-multa-record-1-900-millones-tiktok-impacto-perjudicial-diseno-adictivo_1_13741506.html"
         },
         {
           "language": "es",
           "source": "elespanol.com",
           "source_country": "spain",
-          "url": "https://www.elespanol.com/invertia/economia/empleo/20261216/bruselas-lleva-espana-tjue-fracaso-sanchez-combatir-temporalidad-sector-publico/1003744496789_0.html"
+          "url": "https://www.elespanol.com/invertia/observatorios/digital/20261217/bruselas-impone-tiktok-multa-record-diseno-adictivo-grave-riesgo-usuarios/1003744497995_0.html"
         },
         {
           "language": "es",
           "source": "elmundo.es",
           "source_country": "spain",
-          "url": "https://www.elmundo.es/economia/2026/12/16/6b22af8c21efa01d198b459a.html"
+          "url": "https://www.elmundo.es/economia/2026/12/17/6b23c3dee85ece437a8b457d.html"
         },
         {
           "language": "es",
           "source": "europapress.es",
           "source_country": "spain",
-          "url": "https://www.europapress.es/economia/laboral-00346/noticia-bruselas-denuncia-espana-tjue-temporalidad-sector-publico-20261216133247.html"
+          "url": "https://www.europapress.es/sociedad/noticia-bruselas-multa-1910-millones-tiktok-dano-diseno-adictivo-menores-adultos-vulnerables-20261217120257.html"
+        },
+        {
+          "language": "es",
+          "source": "20minutos.es",
+          "source_country": "spain",
+          "url": "https://www.20minutos.es/internacional/multa-record-bruselas-tiktok-por-su-diseno-adictivo-aplicacion-funciona-como-una-tragaperras_7074588_0.html"
+        },
+        {
+          "language": "es",
+          "source": "andaluciainformacion.es",
+          "source_country": "spain",
+          "url": "https://www.andaluciainformacion.es/sociedad/golpe-historico-tiktok-multa-1910-millones-diseno-que-funciona-como-tragaperras-dana-menores/202612171210383568627.html"
+        },
+        {
+          "language": "es",
+          "source": "hoy.es",
+          "source_country": "spain",
+          "url": "https://www.hoy.es/economia/bruselas-multa-tiktok-191-billones-euros-ignorar-20261217120003-ntrc.html"
         }
       ],
       "mentioned_countries": [
-        "be",
-        "spain"
+        "be"
       ],
       "origin_country": "spain",
       "outbound_source": "elespanol.com",
-      "outbound_url": "https://www.elespanol.com/invertia/economia/empleo/20261216/bruselas-lleva-espana-tjue-fracaso-sanchez-combatir-temporalidad-sector-publico/1003744496789_0.html",
+      "outbound_url": "https://www.elespanol.com/invertia/observatorios/digital/20261217/bruselas-impone-tiktok-multa-record-diseno-adictivo-grave-riesgo-usuarios/1003744497995_0.html",
       "rank": 3,
-      "reference_newsroom_count": 5,
+      "reference_newsroom_count": 7,
       "reference_newsrooms": [
+        "20minutos.es",
+        "abc.es",
         "eldiario.es",
         "elespanol.com",
         "elmundo.es",
@@ -386,226 +234,83 @@
       ],
       "score": {
         "components": {
-          "coherence": 0.5659,
+          "coherence": 0.5685,
           "corroboration": 0.3333,
-          "editorial_weight": 0.3846,
+          "editorial_weight": 0.4667,
           "freshness": 1.0,
           "geographic_relevance": 0.5,
           "impact": 1.0,
           "novelty": 1.0,
-          "prominence": 0.5556,
-          "source_reliability": 0.6522
+          "prominence": 0.6923,
+          "source_reliability": 0.7576
         },
-        "total": 0.6528,
+        "total": 0.6822,
         "weights_version": "2026-08-20.4"
       },
-      "subject_label": "bruselas",
+      "subject_label": "tiktok",
       "subject_names": [
         "bruselas",
-        "espana",
-        "franco",
-        "madrid",
-        "sanchez",
-        "tjue"
+        "tiktok"
       ],
-      "subject_newsroom_count": 10,
-      "summary": "The European Commission has taken legal action against Spain by referring the country to the Court of Justice of the European Union, alleging repeated and widespread misuse of temporary contracts in the public sector. The move follows Brussels' finding that Spain has failed to effectively tackle excessive temporary employment among public workers, prompting the formal referral to enforce compliance with EU law."
+      "subject_newsroom_count": 17,
+      "summary": "European regulators have imposed a record fine of roughly €1.9 billion on TikTok, finding that the platform’s design creates addictive effects and poses harm to minors and other vulnerable users; multiple outlets describe the app’s mechanics as akin to a slot machine and characterize the penalty as a historic enforcement action."
     },
     {
-      "cluster_id": "subject-ginette-kolinka-8b9ee14338aa",
-      "coherence": 0.4812094265417215,
+      "cluster_id": "subject-copa-1d2de370546d",
+      "coherence": 0.4295236704864126,
       "consequence": 0,
       "countries": [
-        "france"
-      ],
-      "country_count": 1,
-      "editorial_day": "2026-12-16",
-      "headline": "National tribute to Holocaust survivor Ginette Kolinka proceeds with RN attendance",
-      "independent_source_count": 9,
-      "members": [
-        {
-          "language": "fr",
-          "source": "lefigaro.fr",
-          "source_country": "france",
-          "url": "https://www.lefigaro.fr/flash-actu/hommage-a-ginette-kolinka-sa-famille-bien-presente-malgre-la-presence-d-elus-du-rn-20261216"
-        },
-        {
-          "language": "fr",
-          "source": "lefigaro.fr",
-          "source_country": "france",
-          "url": "https://www.lefigaro.fr/politique/presence-du-rn-a-l-hommage-a-ginette-kolinka-emmanuel-macron-ne-comprend-rien-a-la-republique-estime-marine-le-pen-20261216"
-        },
-        {
-          "language": "fr",
-          "source": "lefigaro.fr",
-          "source_country": "france",
-          "url": "https://www.lefigaro.fr/politique/contre-l-avis-de-la-famille-le-rn-defend-sa-presence-a-l-hommage-a-ginette-kolinka-20261215"
-        },
-        {
-          "language": "fr",
-          "source": "lefigaro.fr",
-          "source_country": "france",
-          "url": "https://www.lefigaro.fr/politique/le-rn-doit-il-assister-a-l-hommage-national-a-ginette-kolinka-20261216"
-        },
-        {
-          "language": "fr",
-          "source": "liberation.fr",
-          "source_country": "france",
-          "url": "https://www.liberation.fr/politique/en-direct-hommage-a-ginette-kolinka-le-rn-sentete-macron-appelle-a-lesprit-de-decence-20261216_YIBSGXQTIFH3FOIF47L2W4FQT4/"
-        },
-        {
-          "language": "fr",
-          "source": "mediapart.fr",
-          "source_country": "france",
-          "url": "https://www.mediapart.fr/journal/politique/151226/hommage-ginette-kolinka-l-indecence-du-rn-l-apathie-d-emmanuel-macron"
-        },
-        {
-          "language": "fr",
-          "source": "francetvinfo.fr",
-          "source_country": "france",
-          "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/la-famille-de-ginette-kolinka-confirme-sa-presence-a-l-hommage-national-de-jeudi_8331876.html#xtor=RSS-3-[lestitres]"
-        },
-        {
-          "language": "fr",
-          "source": "francetvinfo.fr",
-          "source_country": "france",
-          "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-national-a-ginette-kolinka-emmanuel-macron-appelle-le-rn-a-tirer-les-conclusions-de-l-opposition-de-la-famille-a-sa-presence_8330961.html#xtor=RSS-3-[lestitres]"
-        },
-        {
-          "language": "fr",
-          "source": "france24.com",
-          "source_country": "france",
-          "url": "https://www.france24.com/fr/%C3%A9missions/face-%C3%A0-face/20261216-hommage-%C3%A0-ginette-kolinka-les-limites-de-la-d%C3%A9diabolisation-du-rn"
-        },
-        {
-          "language": "fr",
-          "source": "france24.com",
-          "source_country": "france",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-hommage-%C3%A0-ginette-kolinka-le-rn-pr%C3%A9sent-malgr%C3%A9-l-opposition-de-sa-famille"
-        },
-        {
-          "language": "fr",
-          "source": "rfi.fr",
-          "source_country": "france",
-          "url": "https://www.rfi.fr/fr/france/20261215-hommage-national-%C3%A0-ginette-kolinka-le-rn-maintient-sa-participation-malgr%C3%A9-l-opposition-de-la-famille"
-        },
-        {
-          "language": "fr",
-          "source": "lexpress.fr",
-          "source_country": "france",
-          "url": "https://www.lexpress.fr/politique/hommage-a-ginette-kolinka-aux-appels-a-la-decence-le-rn-oppose-sa-legitimite-republicaine-XPCZLQ2E65FWFBDYEI3M3SPPGY/"
-        },
-        {
-          "language": "fr",
-          "source": "ouest-france.fr",
-          "source_country": "france",
-          "url": "https://www.ouest-france.fr/culture/histoire/la-famille-de-ginette-kolinka-assistera-a-lhommage-national-qui-lui-est-rendu-jeudi-malgre-la-presence-annoncee-du-rn-dbe77b52-f963-11f1-8d3c-6c4c1e8f88a2?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-        },
-        {
-          "language": "fr",
-          "source": "sudouest.fr",
-          "source_country": "france",
-          "url": "https://www.sudouest.fr:443/culture/histoire/hommage-a-ginette-kolinka-le-rn-defend-sa-presence-macron-en-appelle-a-la-decence-31936943.php"
-        }
-      ],
-      "mentioned_countries": [
-        "france"
-      ],
-      "origin_country": "france",
-      "outbound_source": "rfi.fr",
-      "outbound_url": "https://www.rfi.fr/fr/france/20261215-hommage-national-%C3%A0-ginette-kolinka-le-rn-maintient-sa-participation-malgr%C3%A9-l-opposition-de-la-famille",
-      "rank": 4,
-      "reference_newsroom_count": 8,
-      "reference_newsrooms": [
-        "france24.com",
-        "francetvinfo.fr",
-        "lefigaro.fr",
-        "lexpress.fr",
-        "liberation.fr",
-        "mediapart.fr",
-        "ouest-france.fr",
-        "rfi.fr"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.4812,
-          "corroboration": 0.3333,
-          "editorial_weight": 0.5,
-          "freshness": 1.0,
-          "geographic_relevance": 1.0,
-          "impact": 0.0,
-          "novelty": 1.0,
-          "prominence": 0.6923,
-          "source_reliability": 0.8367
-        },
-        "total": 0.5137,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "ginette kolinka",
-      "subject_names": [
-        "emmanuel macron",
-        "ginette kolinka",
-        "macron",
-        "paris"
-      ],
-      "subject_newsroom_count": 8,
-      "summary": "French authorities held a national homage to Holocaust survivor Ginette Kolinka while members of the far‑right National Rally (RN) attended despite the family’s public opposition; the family nevertheless confirmed they would be present, and the event sparked criticism and calls from President Emmanuel Macron for decency and for the RN to heed the family’s wishes."
-    },
-    {
-      "cluster_id": "subject-imane-khelif-b3248814ce57",
-      "coherence": 0.4446806146973008,
-      "consequence": 0,
-      "countries": [
+        "ar",
         "france",
-        "lu"
+        "spain"
       ],
-      "country_count": 2,
-      "editorial_day": "2026-12-16",
-      "headline": "Olympic champion Imane Khelif wins on professional debut",
+      "country_count": 3,
+      "editorial_day": "2026-12-17",
+      "headline": "PSG defeats Mamelodi Sundowns to win second Intercontinental Cup",
       "independent_source_count": 4,
       "members": [
         {
           "language": "fr",
-          "source": "lemonde.fr",
-          "source_country": "france",
-          "url": "https://www.lemonde.fr/videos/video/2026/12/16/imane-khelif-les-images-de-son-retour-sur-le-ring-deux-ans-apres-sa-medaille-d-or-aux-jeux-olympiques_6822197_1669088.html"
-        },
-        {
-          "language": "fr",
           "source": "liberation.fr",
           "source_country": "france",
-          "url": "https://www.liberation.fr/sports/deux-ans-apres-son-titre-aux-jo-2024-la-boxeuse-algerienne-imane-khelif-simpose-pour-ses-debuts-professionnels-20261216_BVYVPFFHTJGHTBDUOUMZNJNJYI/"
+          "url": "https://www.liberation.fr/sports/football/le-psg-remporte-sa-deuxieme-coupe-intercontinentale-en-battant-les-mamelodi-sundowns-20261216_HDQRUMD55JCTHK5JRIJDYAFFRE/"
         },
         {
           "language": "fr",
           "source": "france24.com",
           "source_country": "france",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-boxe-imane-khelif-de-retour-sur-le-ring-sa-premi%C3%A8re-victoire-en-professionnel"
+          "url": "https://www.france24.com/fr/%C3%A9missions/sports/20261217-le-psg-de-luis-enrique-remporte-sa-deuxi%C3%A8me-coupe-intercontinentale-et-son-14e-titre"
         },
         {
-          "language": "fr",
-          "source": "lessentiel.lu",
-          "source_country": "lu",
-          "url": "https://www.lessentiel.lu/fr/story/boxe-l-algerienne-imane-khelif-reussit-son-retour-sur-les-rings-103686190"
+          "language": "es",
+          "source": "elpais.com",
+          "source_country": "spain",
+          "url": "https://elpais.com/deportes/futbol/2026-12-16/el-psg-derrota-al-mamelodi-sundowns-y-consigue-su-segunda-copa-intercontinental.html"
+        },
+        {
+          "language": "es",
+          "source": "mdzol.com",
+          "source_country": "ar",
+          "url": "https://www.mdzol.com/deportes/2026/12/16/el-psg-hizo-valer-su-jerarquia-y-volvio-a-quedarse-con-la-copa-intercontinental-2002674.html"
         }
       ],
       "mentioned_countries": [
         "france"
       ],
-      "origin_country": "france",
-      "outbound_source": "lessentiel.lu",
-      "outbound_url": "https://www.lessentiel.lu/fr/story/boxe-l-algerienne-imane-khelif-reussit-son-retour-sur-les-rings-103686190",
-      "rank": 5,
+      "origin_country": "ar",
+      "outbound_source": "elpais.com",
+      "outbound_url": "https://elpais.com/deportes/futbol/2026-12-16/el-psg-derrota-al-mamelodi-sundowns-y-consigue-su-segunda-copa-intercontinental.html",
+      "rank": 4,
       "reference_newsroom_count": 3,
       "reference_newsrooms": [
+        "elpais.com",
         "france24.com",
-        "lemonde.fr",
         "liberation.fr"
       ],
       "score": {
         "components": {
-          "coherence": 0.4447,
-          "corroboration": 0.5,
+          "coherence": 0.4295,
+          "corroboration": 0.6,
           "editorial_weight": 0.2727,
           "freshness": 1.0,
           "geographic_relevance": 1.0,
@@ -614,20 +319,92 @@
           "prominence": 0.5,
           "source_reliability": 0.5789
         },
-        "total": 0.4528,
+        "total": 0.4609,
         "weights_version": "2026-08-20.4"
       },
-      "subject_label": "imane khelif",
+      "subject_label": "copa",
       "subject_names": [
-        "imane khelif"
+        "copa",
+        "psg"
       ],
-      "subject_newsroom_count": 3,
-      "summary": "Two years after winning Olympic gold at the 2024 Games, Algerian boxer Imane Khelif returned to the ring and secured a victory in her first professional fight."
+      "subject_newsroom_count": 5,
+      "summary": "Paris Saint-Germain, coached by Luis Enrique, beat Mamelodi Sundowns to win the Intercontinental Cup, securing the club’s second consecutive edition of the tournament and the 14th title in the club’s history."
+    },
+    {
+      "cluster_id": "subject-france-edf07e5fc2ad",
+      "coherence": null,
+      "consequence": 0,
+      "countries": [
+        "france",
+        "sz"
+      ],
+      "country_count": 2,
+      "editorial_day": "2026-12-17",
+      "headline": "France’s last two baby pandas depart for China",
+      "independent_source_count": 3,
+      "members": [
+        {
+          "language": "fr",
+          "source": "liberation.fr",
+          "source_country": "france",
+          "url": "https://www.liberation.fr/international/asie-pacifique/pandas-geants-la-france-dit-adieu-a-ses-jumelles-en-attendant-larrivee-dun-nouveau-couple-20261217_B2XM6JTHDNHEVAWO7P4TIMIWNE/"
+        },
+        {
+          "language": "fr",
+          "source": "la-croix.com",
+          "source_country": "france",
+          "url": "https://www.la-croix.com/les-derniers-pandas-chinois-quittent-la-france-en-attendant-un-nouveau-couple-20261216"
+        },
+        {
+          "language": "fr",
+          "source": "24heures.ch",
+          "source_country": "sz",
+          "url": "https://www.24heures.ch/panda-les-deux-dernieres-jumelles-quittent-la-france-pour-la-chine-279688017046"
+        }
+      ],
+      "mentioned_countries": [
+        "france",
+        "china"
+      ],
+      "origin_country": "france",
+      "outbound_source": "la-croix.com",
+      "outbound_url": "https://www.la-croix.com/les-derniers-pandas-chinois-quittent-la-france-en-attendant-un-nouveau-couple-20261216",
+      "rank": 5,
+      "reference_newsroom_count": 2,
+      "reference_newsrooms": [
+        "la-croix.com",
+        "liberation.fr"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.5,
+          "corroboration": 0.5,
+          "editorial_weight": 0.2,
+          "freshness": 1.0,
+          "geographic_relevance": 1.0,
+          "impact": 0.0,
+          "novelty": 1.0,
+          "prominence": 0.4286,
+          "source_reliability": 0.5
+        },
+        "total": 0.4359,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "france",
+      "subject_names": [
+        "chine",
+        "france",
+        "italia",
+        "lyon",
+        "union"
+      ],
+      "subject_newsroom_count": 17,
+      "summary": "The two female panda cubs housed at ZooParc de Beauval have left France and returned to China; their departure marks the end of the current panda pair’s stay in France while a new pair is expected to arrive in the future."
     }
   ],
-  "discarded_ingested": 28,
+  "discarded_ingested": 23,
   "discarded_kept": 5,
-  "generated_at": "2026-12-16T16:13:28.032847+00:00",
+  "generated_at": "2026-12-17T11:51:00.917308+00:00",
   "language": "en",
   "period": "day",
   "schema_version": 2,

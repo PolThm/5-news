@@ -1,31 +1,145 @@
 {
   "clusters": [
     {
-      "cluster_id": "subject-trump-24fbcc75410f",
-      "coherence": 0.4738727392276133,
+      "cluster_id": "subject-crimea-9e19fa54112a",
+      "coherence": 0.482137199585707,
       "consequence": 3,
       "countries": [
-        "au",
-        "brazil",
-        "ca",
         "france",
-        "germany",
-        "it",
         "spain",
-        "sz",
-        "united-kingdom",
-        "united-states"
+        "united-kingdom"
       ],
-      "country_count": 10,
-      "editorial_day": "2026-12-17",
-      "headline": "Donald Trump met son veto à une loi obligeant la publication de nouveaux fichiers Epstein",
-      "independent_source_count": 26,
+      "country_count": 3,
+      "editorial_day": "2026-12-18",
+      "headline": "L’Ukraine a de nouveau frappé le pont de Crimée",
+      "independent_source_count": 9,
       "members": [
         {
           "language": "fr",
           "source": "lemonde.fr",
           "source_country": "france",
-          "url": "https://www.lemonde.fr/international/article/2026/12/17/affaire-epstein-donald-trump-met-son-veto-au-dernier-moment-pour-bloquer-une-loi-pour-la-transparence_6822250_3211.html"
+          "url": "https://www.lemonde.fr/international/live/2026/12/18/en-direct-guerre-en-ukraine-l-armee-ukrainienne-a-de-nouveau-attaque-le-pont-de-crimee_6821338_3210.html"
+        },
+        {
+          "language": "fr",
+          "source": "liberation.fr",
+          "source_country": "france",
+          "url": "https://www.liberation.fr/international/europe/lukraine-frappe-de-nouveau-le-pont-de-crimee-20261218_SN4VMOMWWFC2TKZT6DVO7FTYGY/"
+        },
+        {
+          "language": "fr",
+          "source": "la-croix.com",
+          "source_country": "france",
+          "url": "https://www.la-croix.com/international/ukraine-russie-jour-1759-point-conflit-ukrainien-poutine-aujourdhui-20261218"
+        },
+        {
+          "language": "fr",
+          "source": "france24.com",
+          "source_country": "france",
+          "url": "https://www.france24.com/fr/europe/20261218-guerre-ukraine-en-direct-kiev-attaque-pont-crimee-circulation-suspendue-declare-moscou-russie"
+        },
+        {
+          "language": "fr",
+          "source": "rfi.fr",
+          "source_country": "france",
+          "url": "https://www.rfi.fr/fr/europe/20261218-ukraine-le-pont-de-crim%C3%A9e-de-nouveau-attaqu%C3%A9-une-frappe-fait-trois-morts-%C3%A0-lougansk-selon-moscou"
+        },
+        {
+          "language": "fr",
+          "source": "lexpress.fr",
+          "source_country": "france",
+          "url": "https://www.lexpress.fr/monde/europe/guerre-en-ukraine-le-pont-de-crimee-de-nouveau-frappe-par-kiev-DDQEZLAJCVA4JBVIV5PFOZAFPM/"
+        },
+        {
+          "language": "es",
+          "source": "lavanguardia.com",
+          "source_country": "spain",
+          "url": "https://www.lavanguardia.com/internacional/20261218/11711716/ucrania-vuelve-a-atacar-el-puente-de-crimea.html"
+        },
+        {
+          "language": "es",
+          "source": "eldiario.es",
+          "source_country": "spain",
+          "url": "https://www.eldiario.es/internacional/ucrania-vuelve-atacar-puente-conecta-rusia-crimea_1_13745676.html"
+        },
+        {
+          "language": "en",
+          "source": "theguardian.com",
+          "source_country": "united-kingdom",
+          "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia"
+        }
+      ],
+      "mentioned_countries": [
+        "up"
+      ],
+      "origin_country": "france",
+      "outbound_source": "france24.com",
+      "outbound_url": "https://www.france24.com/fr/europe/20261218-guerre-ukraine-en-direct-kiev-attaque-pont-crimee-circulation-suspendue-declare-moscou-russie",
+      "rank": 1,
+      "reference_newsroom_count": 9,
+      "reference_newsrooms": [
+        "eldiario.es",
+        "france24.com",
+        "la-croix.com",
+        "lavanguardia.com",
+        "lemonde.fr",
+        "lexpress.fr",
+        "liberation.fr",
+        "rfi.fr",
+        "theguardian.com"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.4821,
+          "corroboration": 0.6,
+          "editorial_weight": 0.5294,
+          "freshness": 1.0,
+          "geographic_relevance": 1.0,
+          "impact": 1.0,
+          "novelty": 1.0,
+          "prominence": 0.6923,
+          "source_reliability": 0.7714
+        },
+        "total": 0.7643,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "crimea",
+      "subject_names": [
+        "crimea",
+        "crimee",
+        "kiev",
+        "putin",
+        "rusia",
+        "ucrania",
+        "ukraine"
+      ],
+      "subject_newsroom_count": 13,
+      "summary": "Des médias rapportent qu’une attaque menée par l’Ukraine a visé de nouveau le pont de Crimée (pont de Kertch) reliant la Russie à la péninsule annexée ; les récits indiquent que la circulation a été suspendue après l’attaque et que l’offensive s’inscrit dans le cadre des combats en cours, tandis que Moscou signale par ailleurs une frappe à Louhansk ayant causé des morts."
+    },
+    {
+      "cluster_id": "subject-trump-8f5b3432ffb1",
+      "coherence": 0.501075573425604,
+      "consequence": 3,
+      "countries": [
+        "ca",
+        "france"
+      ],
+      "country_count": 2,
+      "editorial_day": "2026-12-18",
+      "headline": "Le Congrès américain passe outre le veto de Donald Trump sur la loi Epstein",
+      "independent_source_count": 11,
+      "members": [
+        {
+          "language": "fr",
+          "source": "lemonde.fr",
+          "source_country": "france",
+          "url": "https://www.lemonde.fr/international/article/2026/12/18/affaire-epstein-le-congres-inflige-une-humiliation-a-donald-trump-en-surmontant-son-veto-et-impose-plus-de-transparence_6822758_3210.html"
+        },
+        {
+          "language": "fr",
+          "source": "lefigaro.fr",
+          "source_country": "france",
+          "url": "https://www.lefigaro.fr/international/affaire-epstein-donald-trump-subit-un-revers-cinglant-face-au-congres-20261217"
         },
         {
           "language": "fr",
@@ -37,31 +151,43 @@
           "language": "fr",
           "source": "la-croix.com",
           "source_country": "france",
-          "url": "https://www.la-croix.com/international/etats-unis-trump-met-son-veto-a-une-loi-pour-la-transparence-dans-l-affaire-epstein-20261217"
+          "url": "https://www.la-croix.com/international/affaire-epstein-le-congres-se-dresse-contre-donald-trump-20261217"
+        },
+        {
+          "language": "fr",
+          "source": "mediapart.fr",
+          "source_country": "france",
+          "url": "https://www.mediapart.fr/journal/international/181226/epstein-le-congres-reprend-son-pouvoir-et-inflige-un-cinglant-revers-donald-trump"
         },
         {
           "language": "fr",
           "source": "francetvinfo.fr",
           "source_country": "france",
-          "url": "https://www.franceinfo.fr/monde/usa/affaire-jeffrey-epstein/donald-trump-met-son-veto-a-une-loi-contraignant-le-ministere-de-la-justice-a-publier-des-documents-dans-l-affaire-epstein_8332989.html#xtor=RSS-3-[lestitres]"
+          "url": "https://www.franceinfo.fr/monde/usa/affaire-jeffrey-epstein/le-congres-americain-contourne-a-la-quasi-unanimite-le-veto-de-donald-trump-qui-s-opposait-a-une-loi-visant-plus-de-transparence-dans-l-affaire-epstein_8334078.html#xtor=RSS-3-[lestitres]"
         },
         {
           "language": "fr",
           "source": "francetvinfo.fr",
           "source_country": "france",
-          "url": "https://www.franceinfo.fr/monde/usa/affaire-jeffrey-epstein/donald-trump-bloque-une-loi-sur-la-transparence-du-dossier-epstein_8333358.html#xtor=RSS-3-%5Bmonde%5D"
+          "url": "https://www.franceinfo.fr/monde/usa/affaire-jeffrey-epstein/affaire-epstein-camouflet-pour-trump-le-congres-contourne-son-veto-pour-obtenir-de-nouveaux-dossiers_8334594.html#xtor=RSS-3-%5Bmonde%5D"
+        },
+        {
+          "language": "fr",
+          "source": "francetvinfo.fr",
+          "source_country": "france",
+          "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/a-suivre-avec-loic-de-la-mornais/a-suivre-jean-christophe-galeazzi-donald-trump-humilie-par-le-congres-apres-son-veto-dans-l-affaire-epstein_8334591.html#xtor=RSS-3-%5Bmonde%5D"
         },
         {
           "language": "fr",
           "source": "france24.com",
           "source_country": "france",
-          "url": "https://www.france24.com/fr/am%C3%A9riques/20261217-trump-met-son-veto-%C3%A0-une-loi-sur-la-transparence-de-documents-li%C3%A9s-%C3%A0-epstein"
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261217-loi-de-transparence-epstein-le-congr%C3%A8s-am%C3%A9ricain-parvient-%C3%A0-outrepasser-le-veto-de-trump"
         },
         {
           "language": "fr",
           "source": "rfi.fr",
           "source_country": "france",
-          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261217-%C3%A9tats-unis-donald-trump-met-son-veto-%C3%A0-une-loi-pour-la-transparence-dans-l-affaire-epstein"
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261217-affaire-epstein-le-congr%C3%A8s-contourne-officiellement-le-veto-de-trump-apr%C3%A8s-un-vote-au-s%C3%A9nat"
         },
         {
           "language": "fr",
@@ -70,228 +196,214 @@
           "url": "https://www.lexpress.fr/monde/amerique/affaire-epstein-trump-met-son-veto-a-un-texte-exigeant-la-publication-de-documents-lies-a-epstein-55L4ENF7EFFYJFZXC566IJYUGY/"
         },
         {
-          "language": "es",
-          "source": "elpais.com",
-          "source_country": "spain",
-          "url": "https://elpais.com/internacional/2026-12-17/trump-veta-la-ley-para-forzar-la-publicacion-de-los-archivos-de-epstein-minutos-antes-de-que-entrara-en-vigor.html"
-        },
-        {
-          "language": "es",
-          "source": "abc.es",
-          "source_country": "spain",
-          "url": "https://www.abc.es/internacional/trump-enfrenta-republicanos-congreso-veta-nueva-ley-20261217071534-nt.html"
-        },
-        {
-          "language": "es",
-          "source": "lavanguardia.com",
-          "source_country": "spain",
-          "url": "https://www.lavanguardia.com/internacional/20261217/11710669/trump-veta-sobre-bocina-ley-epstein-obligaba-publicar-archivos-censurados.html"
-        },
-        {
-          "language": "es",
-          "source": "eldiario.es",
-          "source_country": "spain",
-          "url": "https://www.eldiario.es/internacional/trump-veta-ley-transparencia-archivos-caso-epstein-minutos-entrara-vigor_1_13742641.html"
-        },
-        {
-          "language": "es",
-          "source": "elespanol.com",
-          "source_country": "spain",
-          "url": "https://www.elespanol.com/mundo/america/eeuu/20261217/trump-veta-ley-obligaria-departamento-justicia-publicar-archivos-caso-epstein-ultimo-minuto/1003744497889_0.html"
-        },
-        {
-          "language": "es",
-          "source": "elmundo.es",
-          "source_country": "spain",
-          "url": "https://www.elmundo.es/internacional/2026/12/17/6b23806afc6c83e01b8b457e.html"
-        },
-        {
-          "language": "es",
-          "source": "20minutos.es",
-          "source_country": "spain",
-          "url": "https://www.20minutos.es/internacional/trump-veta-ultima-hora-ley-que-obliga-publicar-mas-archivos-caso-epstein-abre-un-pulso-con-congreso_7074561_0.html"
-        },
-        {
-          "language": "en",
-          "source": "bbc.co.uk",
-          "source_country": "united-kingdom",
-          "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "language": "de",
-          "source": "tagesschau.de",
-          "source_country": "germany",
-          "url": "https://www.tagesschau.de/ausland/amerika/trump-epstein-gesetz-veto-100.html"
-        },
-        {
-          "language": "en",
-          "source": "euronews.com",
-          "source_country": "it",
-          "url": "https://www.euronews.com/2026/12/17/trump-vetoes-bill-forcing-release-of-more-epstein-files"
-        },
-        {
-          "language": "it",
-          "source": "repubblica.it",
-          "source_country": "it",
-          "url": "https://www.repubblica.it/esteri/2026/12/17/news/epstein_trump_veto_legge_pubblicazione_nuovi_file-425801892/?rss"
-        },
-        {
-          "language": "pt",
-          "source": "globo.com",
-          "source_country": "brazil",
-          "url": "https://g1.globo.com/mundo/noticia/2026/12/17/trump-veta-projeto-que-obriga-governo-a-divulgar-mais-documentos-do-caso-epstein.ghtml"
-        },
-        {
-          "language": "en",
-          "source": "iheart.com",
-          "source_country": "united-states",
-          "url": "https://wiod.iheart.com/content/2026-12-17-trump-vetoes-bill-releasing-more-epstein-files/"
-        },
-        {
-          "language": "en",
-          "source": "wibc.com",
-          "source_country": "united-states",
-          "url": "https://wibc.com/905541/trump-vetoes-bill-requiring-release-of-more-epstein-files/"
-        },
-        {
-          "language": "en",
-          "source": "cp24.com",
-          "source_country": "ca",
-          "url": "https://www.cp24.com/news/world/2026/12/17/trump-vetoes-epstein-files-bill-rejecting-calls-for-transparency-and-daring-us-congress-to-override/"
-        },
-        {
-          "language": "en",
-          "source": "wysu.org",
-          "source_country": "united-states",
-          "url": "https://wysu.org/npr-national-news/2026-12-17/trump-vetoes-epstein-transparency-bill-as-lawmakers-look-to-override"
-        },
-        {
-          "language": "en",
-          "source": "iheart.com",
-          "source_country": "united-states",
-          "url": "https://patriotla.iheart.com/content/2026-12-17-trump-vetoes-bill-releasing-more-epstein-files/"
-        },
-        {
-          "language": "en",
-          "source": "iheart.com",
-          "source_country": "united-states",
-          "url": "https://wlac.iheart.com/content/2026-12-17-trump-vetoes-bill-releasing-more-epstein-files/"
-        },
-        {
-          "language": "en",
-          "source": "kawc.org",
-          "source_country": "united-states",
-          "url": "https://www.kawc.org/npr-news/2026-12-16/trump-vetoes-epstein-transparency-bill-as-lawmakers-look-to-override"
-        },
-        {
-          "language": "de",
-          "source": "salzburg24.at",
-          "source_country": "au",
-          "url": "https://www.salzburg24.at/news/welt/neuer-zoff-um-epstein-akten-donald-trump-bremst-herausgabe-per-veto-in-letzter-minute-art-348168"
+          "language": "fr",
+          "source": "corsematin.com",
+          "source_country": "france",
+          "url": "https://www.corsematin.com/article/francemonde/14355861742072/affaire-epstein-les-deputes-americains-votent-largement-pour-contourner-le-veto-de-trump"
         },
         {
           "language": "fr",
-          "source": "latele.ch",
-          "source_country": "sz",
-          "url": "https://latele.ch/articles/trump-bloque-une-loi-pour-la-transparence-dans-l-affaire-epstein"
+          "source": "lactualite.com",
+          "source_country": "ca",
+          "url": "https://lactualite.com/actualites/la-chambre-des-representants-vote-pour-outrepasser-le-veto-de-trump-sur-epstein/"
         }
       ],
       "mentioned_countries": [
         "united-states"
       ],
-      "origin_country": "au",
-      "outbound_source": "lemonde.fr",
-      "outbound_url": "https://www.lemonde.fr/international/article/2026/12/17/affaire-epstein-donald-trump-met-son-veto-au-dernier-moment-pour-bloquer-une-loi-pour-la-transparence_6822250_3211.html",
-      "rank": 1,
-      "reference_newsroom_count": 19,
+      "origin_country": "ca",
+      "outbound_source": "france24.com",
+      "outbound_url": "https://www.france24.com/fr/am%C3%A9riques/20261217-loi-de-transparence-epstein-le-congr%C3%A8s-am%C3%A9ricain-parvient-%C3%A0-outrepasser-le-veto-de-trump",
+      "rank": 2,
+      "reference_newsroom_count": 9,
       "reference_newsrooms": [
-        "20minutos.es",
-        "abc.es",
-        "bbc.co.uk",
-        "eldiario.es",
-        "elespanol.com",
-        "elmundo.es",
-        "elpais.com",
-        "euronews.com",
         "france24.com",
         "francetvinfo.fr",
-        "globo.com",
         "la-croix.com",
-        "lavanguardia.com",
+        "lefigaro.fr",
         "lemonde.fr",
         "lexpress.fr",
         "liberation.fr",
-        "repubblica.it",
-        "rfi.fr",
-        "tagesschau.de"
+        "mediapart.fr",
+        "rfi.fr"
       ],
       "score": {
         "components": {
-          "coherence": 0.4739,
-          "corroboration": 0.8333,
-          "editorial_weight": 0.7037,
+          "coherence": 0.5011,
+          "corroboration": 0.5,
+          "editorial_weight": 0.5294,
           "freshness": 1.0,
           "geographic_relevance": 1.0,
           "impact": 1.0,
           "novelty": 1.0,
-          "prominence": 0.8667,
-          "source_reliability": 0.9036
+          "prominence": 0.7333,
+          "source_reliability": 0.8222
         },
-        "total": 0.8403,
+        "total": 0.7603,
         "weights_version": "2026-08-20.4"
       },
       "subject_label": "trump",
       "subject_names": [
         "affaire epstein",
-        "amazon",
+        "congres",
+        "congress",
         "donald trump",
+        "eeuu",
         "epstein",
-        "etats-unis",
+        "rubio",
         "trump"
       ],
       "subject_newsroom_count": 30,
-      "summary": "Le président Donald Trump a opposé son veto à une loi qui aurait contraint le ministère de la Justice à publier davantage de documents liés à l’affaire Jeffrey Epstein ; le veto a été posé à la dernière minute et la Chambre des représentants prévoit de voter pour tenter de le passer outre."
+      "summary": "Le Congrès américain a voté pour contourner le veto de Donald Trump et faire adopter une loi liée à l’affaire Epstein visant davantage de transparence et l’accès à des dossiers, infligeant ainsi un revers politique à l’ancien président."
     },
     {
-      "cluster_id": "subject-sara-duterte-1c4e24499de7",
-      "coherence": 0.4826334735053691,
+      "cluster_id": "subject-tiktok-a11a130715de",
+      "coherence": 0.5534405115269512,
       "consequence": 3,
       "countries": [
-        "brazil",
-        "ca",
-        "da",
         "france",
-        "gh",
-        "japan",
-        "nl",
-        "rp",
-        "spain",
-        "sz",
+        "it",
+        "mx",
+        "sf",
         "united-kingdom",
         "united-states"
       ],
-      "country_count": 12,
-      "editorial_day": "2026-12-17",
-      "headline": "Le Sénat philippin destitue la vice‑présidente Sara Duterte",
-      "independent_source_count": 27,
+      "country_count": 6,
+      "editorial_day": "2026-12-18",
+      "headline": "L’UE inflige une amende de 2 milliards de dollars à TikTok pour design addictif",
+      "independent_source_count": 12,
       "members": [
         {
           "language": "fr",
-          "source": "liberation.fr",
+          "source": "la-croix.com",
           "source_country": "france",
-          "url": "https://www.liberation.fr/international/asie-pacifique/aux-philippines-la-vice-presidente-sara-duterte-destituee-par-le-senat-20261217_7JAVXATACRCRFHXNYN6VBB65SY/"
+          "url": "https://www.la-croix.com/economie/scrolling-pushs-tiktok-lourdement-sanctionne-par-l-ue-pour-son-caractere-addictif-20261217"
         },
         {
-          "language": "fr",
-          "source": "francetvinfo.fr",
-          "source_country": "france",
-          "url": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/la-vice-presidente-des-philippines-sara-duterte-destituee-par-le-senat-pour-enrichissement-inexplique_8332911.html#xtor=RSS-3-[lestitres]"
+          "language": "en",
+          "source": "bbc.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
         },
         {
+          "language": "en",
+          "source": "npr.org",
+          "source_country": "united-states",
+          "url": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok"
+        },
+        {
+          "language": "en",
+          "source": "pbs.org",
+          "source_country": "united-states",
+          "url": "https://www.pbs.org/newshour/world/eu-fines-tiktok-2-billion-as-regulators-target-features-that-keep-users-scrolling"
+        },
+        {
+          "language": "en",
+          "source": "wuwf.org",
+          "source_country": "united-states",
+          "url": "https://www.wuwf.org/2026-12-17/the-eu-fines-tiktok-2-billion-over-its-addictive-design"
+        },
+        {
+          "language": "en",
+          "source": "krwg.org",
+          "source_country": "united-states",
+          "url": "https://www.krwg.org/national-news/2026-12-17/the-eu-fines-tiktok-2-billion-over-its-addictive-design"
+        },
+        {
+          "language": "en",
+          "source": "kjzz.org",
+          "source_country": "united-states",
+          "url": "https://www.kjzz.org/npr-top-stories/2026-12-17/the-eu-fines-tiktok-2-billion-over-its-addictive-design"
+        },
+        {
+          "language": "en",
+          "source": "kvnf.org",
+          "source_country": "united-states",
+          "url": "https://www.kvnf.org/2026-12-17/eu-fines-tiktok-2-billion-for-addictive-design"
+        },
+        {
+          "language": "en",
+          "source": "southcarolinapublicradio.org",
+          "source_country": "united-states",
+          "url": "https://www.southcarolinapublicradio.org/news/2026-12-17/the-eu-fines-tiktok-2-billion-over-its-addictive-design"
+        },
+        {
+          "language": "en",
+          "source": "news24.com",
+          "source_country": "sf",
+          "url": "https://www.news24.com/business/tech/tiktok-gets-record-fine-over-addictive-design-with-eu-demanding-scrolling-changes-20261217/"
+        },
+        {
+          "language": "es",
+          "source": "lineadirectaportal.com",
+          "source_country": "mx",
+          "url": "https://lineadirectaportal.com/internacional/union-europea-impone-multa-de-2-mil-mdd-a-tiktok-por-diseno-adictivo-exige-eliminar-scroll-infinito-2026-12-17__1752884"
+        },
+        {
+          "language": "it",
+          "source": "ansa.it",
+          "source_country": "it",
+          "url": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/17/ansa-scroll-infinito-e-design-compulsivo-maxi-multa-ue-a-tiktok_63ea0fbc-93df-40b6-abc4-9aefe0a9a980.html"
+        }
+      ],
+      "mentioned_countries": [
+        "be"
+      ],
+      "origin_country": "france",
+      "outbound_source": "la-croix.com",
+      "outbound_url": "https://www.la-croix.com/economie/scrolling-pushs-tiktok-lourdement-sanctionne-par-l-ue-pour-son-caractere-addictif-20261217",
+      "rank": 3,
+      "reference_newsroom_count": 5,
+      "reference_newsrooms": [
+        "ansa.it",
+        "bbc.co.uk",
+        "la-croix.com",
+        "npr.org",
+        "pbs.org"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.5534,
+          "corroboration": 0.75,
+          "editorial_weight": 0.3846,
+          "freshness": 1.0,
+          "geographic_relevance": 1.0,
+          "impact": 1.0,
+          "novelty": 1.0,
+          "prominence": 0.75,
+          "source_reliability": 0.7838
+        },
+        "total": 0.7554,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "tiktok",
+      "subject_names": [
+        "tiktok"
+      ],
+      "subject_newsroom_count": 10,
+      "summary": "L’Union européenne a infligé à TikTok une lourde amende d’environ 1,9–2 milliards d’euros/dollars et lui a ordonné de supprimer ou modifier des fonctions jugées « addictives », notamment le défilement continu et certaines notifications, estimant que ces éléments poussent les utilisateurs à rester sur la plateforme de manière excessive."
+    },
+    {
+      "cluster_id": "subject-sara-duterte-37e0a5c5c6b1",
+      "coherence": 0.5041358564647316,
+      "consequence": 3,
+      "countries": [
+        "brazil",
+        "france",
+        "rp",
+        "spain",
+        "united-states"
+      ],
+      "country_count": 5,
+      "editorial_day": "2026-12-18",
+      "headline": "Le Sénat philippin destitue la vice‑présidente Sara Duterte",
+      "independent_source_count": 8,
+      "members": [
+        {
           "language": "fr",
-          "source": "rfi.fr",
+          "source": "lemonde.fr",
           "source_country": "france",
-          "url": "https://www.rfi.fr/fr/asie-pacifique/20261217-philippines-le-s%C3%A9nat-vote-la-destitution-et-l-in%C3%A9ligibilit%C3%A9-de-la-vice-pr%C3%A9sidente-sara-duterte"
+          "url": "https://www.lemonde.fr/international/article/2026/12/18/le-senat-philippin-destitue-et-rend-ineligible-la-vice-presidente-sara-duterte_6822789_3210.html"
         },
         {
           "language": "es",
@@ -300,34 +412,16 @@
           "url": "https://www.abc.es/internacional/senado-filipinas-destituye-vicepresidenta-sara-duterte-20261217105607-nt.html"
         },
         {
-          "language": "es",
-          "source": "elespanol.com",
-          "source_country": "spain",
-          "url": "https://www.elespanol.com/mundo/asia/20261217/golpe-senado-filipinas-sara-duterte-destituye-enriquecimiento-ilicito-veta-candidatura-presidenta/1003744498055_0.html"
-        },
-        {
-          "language": "en",
-          "source": "theguardian.com",
-          "source_country": "united-kingdom",
-          "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid"
-        },
-        {
-          "language": "en",
-          "source": "bbc.co.uk",
-          "source_country": "united-kingdom",
-          "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "language": "nl",
-          "source": "nos.nl",
-          "source_country": "nl",
-          "url": "https://nos.nl/l/2644315"
-        },
-        {
           "language": "en",
           "source": "npr.org",
           "source_country": "united-states",
           "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial"
+        },
+        {
+          "language": "en",
+          "source": "pbs.org",
+          "source_country": "united-states",
+          "url": "https://www.pbs.org/newshour/world/philippine-senators-remove-vice-president-sara-duterte-from-office-over-unexplained-wealth"
         },
         {
           "language": "pt",
@@ -337,429 +431,163 @@
         },
         {
           "language": "en",
-          "source": "nikkei.com",
-          "source_country": "japan",
-          "url": "https://asia.nikkei.com/politics/philippine-senate-convicts-sara-duterte-removes-her-from-office"
-        },
-        {
-          "language": "en",
-          "source": "kawc.org",
+          "source": "democracynow.org",
           "source_country": "united-states",
-          "url": "https://www.kawc.org/npr-news/2026-12-17/philippine-senators-find-sara-duterte-guilty-of-having-unexplained-wealth"
+          "url": "https://www.democracynow.org/2026/12/17/headlines/philippines_senate_votes_to_impeach_vice_president_sara_duterte"
         },
         {
           "language": "en",
-          "source": "sandiegouniontribune.com",
-          "source_country": "united-states",
-          "url": "https://www.sandiegouniontribune.com/2026/12/16/philippine-senators-remove-vice-president-sara-duterte-from-office-over-unexplained-wealth/"
-        },
-        {
-          "language": "en",
-          "source": "wvtf.org",
-          "source_country": "united-states",
-          "url": "https://www.wvtf.org/2026-12-17/philippine-senators-find-sara-duterte-guilty-of-having-unexplained-wealth"
-        },
-        {
-          "language": "en",
-          "source": "rappler.com",
+          "source": "philippinetimes.com",
           "source_country": "rp",
-          "url": "https://www.rappler.com/philippines/vice-president-sara-duterte-convicted-impeachment-trial/"
+          "url": "http://www.philippinetimes.com/news/279509803/philippine-senate-votes-to-oust-vice-president-sara-duterte"
         },
         {
           "language": "en",
-          "source": "wnyc.org",
+          "source": "sentinelandenterprise.com",
           "source_country": "united-states",
-          "url": "https://wnyc.org/npr/nx-s1-6082614"
-        },
-        {
-          "language": "en",
-          "source": "publicradiotulsa.org",
-          "source_country": "united-states",
-          "url": "https://www.publicradiotulsa.org/npr-national-news/2026-12-17/philippine-senators-find-sara-duterte-guilty-of-having-unexplained-wealth"
-        },
-        {
-          "language": "en",
-          "source": "wfdd.org",
-          "source_country": "united-states",
-          "url": "https://www.wfdd.org/national/2026-12-17/philippine-senators-find-sara-duterte-guilty-of-having-unexplained-wealth"
-        },
-        {
-          "language": "en",
-          "source": "cp24.com",
-          "source_country": "ca",
-          "url": "https://www.cp24.com/news/world/2026/12/17/philippine-senators-find-sara-duterte-guilty-of-having-unexplained-wealth-after-impeachment-trial/"
-        },
-        {
-          "language": "en",
-          "source": "ghanamma.com",
-          "source_country": "gh",
-          "url": "https://www.ghanamma.com/2026/12/17/philippines-senate-removes-sara-duterte-from-office-2/"
-        },
-        {
-          "language": "en",
-          "source": "kdhnews.com",
-          "source_country": "united-states",
-          "url": "https://kdhnews.com/news/world/philippine-senators-remove-vice-president-sara-duterte-from-office-over-unexplained-wealth/article_c35de87b-d643-5695-a0fb-85949aa5981b.html"
-        },
-        {
-          "language": "en",
-          "source": "capeandislands.org",
-          "source_country": "united-states",
-          "url": "https://www.capeandislands.org/2026-12-17/philippine-senators-find-sara-duterte-guilty-of-having-unexplained-wealth"
-        },
-        {
-          "language": "en",
-          "source": "wysu.org",
-          "source_country": "united-states",
-          "url": "https://wysu.org/npr-national-news/2026-12-17/philippine-senators-find-sara-duterte-guilty-of-having-unexplained-wealth"
-        },
-        {
-          "language": "dan",
-          "source": "tidende.dk",
-          "source_country": "da",
-          "url": "https://tidende.dk/ind-og-udland/udland/filippinernes-vicepraesident-sara-duterte-afsat-i-rigsretssag/411329"
-        },
-        {
-          "language": "pt",
-          "source": "cartacapital.com.br",
-          "source_country": "brazil",
-          "url": "https://www.cartacapital.com.br/mundo/senado-das-filipinas-destitui-a-vice-presidente-sara-duterte/"
-        },
-        {
-          "language": "nl",
-          "source": "drimble.nl",
-          "source_country": "nl",
-          "url": "https://drimble.nl/buitenlands-nieuws/108937379/filipijnse-vicepresident-sara-duterte-afgezet-door-senaat.html"
-        },
-        {
-          "language": "nl",
-          "source": "drimble.nl",
-          "source_country": "nl",
-          "url": "https://drimble.nl/buitenlands-nieuws/108938321/sara-duterte-afgezet-door-filipijnse-senaat-na-vonnis.html"
-        },
-        {
-          "language": "fr",
-          "source": "latele.ch",
-          "source_country": "sz",
-          "url": "https://latele.ch/articles/le-senat-philippin-vote-la-destitution-de-la-vice-presidente"
+          "url": "https://www.sentinelandenterprise.com/2026/12/16/philippine-senators-find-sara-duterte-guilty-of-having-unexplained-wealth-after-impeachment-trial/"
         }
       ],
       "mentioned_countries": [
         "rp"
       ],
       "origin_country": "brazil",
-      "outbound_source": "nos.nl",
-      "outbound_url": "https://nos.nl/l/2644315",
-      "rank": 2,
-      "reference_newsroom_count": 10,
+      "outbound_source": "globo.com",
+      "outbound_url": "https://g1.globo.com/mundo/noticia/2026/12/17/filipinas-aprova-impeachment-da-vice-presidente-sara-duterte.ghtml",
+      "rank": 4,
+      "reference_newsroom_count": 5,
       "reference_newsrooms": [
         "abc.es",
-        "bbc.co.uk",
-        "elespanol.com",
-        "francetvinfo.fr",
         "globo.com",
-        "liberation.fr",
-        "nos.nl",
+        "lemonde.fr",
         "npr.org",
-        "rfi.fr",
-        "theguardian.com"
+        "pbs.org"
       ],
       "score": {
         "components": {
-          "coherence": 0.4826,
-          "corroboration": 0.8571,
-          "editorial_weight": 0.5556,
+          "coherence": 0.5041,
+          "corroboration": 0.7143,
+          "editorial_weight": 0.3846,
           "freshness": 1.0,
           "geographic_relevance": 1.0,
           "impact": 1.0,
           "novelty": 1.0,
-          "prominence": 0.871,
-          "source_reliability": 0.8889
+          "prominence": 0.6667,
+          "source_reliability": 0.7241
         },
-        "total": 0.8075,
+        "total": 0.7404,
         "weights_version": "2026-08-20.4"
       },
       "subject_label": "sara duterte",
       "subject_names": [
-        "filipinas",
-        "philippines",
+        "camara",
+        "lores",
         "sara duterte",
-        "senado",
-        "senat"
+        "senado"
       ],
-      "subject_newsroom_count": 10,
-      "summary": "Le Sénat des Philippines a déclaré Sara Duterte coupable d'enrichissement inexpliqué, la destituant de son poste de vice‑présidente et la rendant inéligible à des fonctions publiques ultérieures, mettant fin à sa candidature prévue à la présidentielle de 2028."
+      "subject_newsroom_count": 8,
+      "summary": "Après un procès en destitution, les sénateurs philippins ont déclaré Sara Duterte coupable d’avoir une richesse inexpliquée et l’ont destituée de son poste de vice‑présidente, la rendant également inéligible à de futures fonctions, selon les comptes rendus des articles."
     },
     {
-      "cluster_id": "subject-tiktok-ec149fa55651",
-      "coherence": 0.5684792115207153,
+      "cluster_id": "subject-lampedusa-d3d89daf574d",
+      "coherence": 0.5093290829897753,
       "consequence": 3,
       "countries": [
+        "brazil",
+        "france",
+        "it",
+        "nl",
         "spain"
       ],
-      "country_count": 1,
-      "editorial_day": "2026-12-17",
-      "headline": "Bruxelles inflige une amende d’environ 1,9 milliard d’euros à TikTok",
-      "independent_source_count": 9,
+      "country_count": 5,
+      "editorial_day": "2026-12-18",
+      "headline": "Au moins 14 migrants meurent dans le naufrage d’une embarcation près de Lampedusa",
+      "independent_source_count": 5,
       "members": [
         {
-          "language": "es",
-          "source": "elpais.com",
-          "source_country": "spain",
-          "url": "https://elpais.com/tecnologia/2026-12-17/bruselas-multa-a-tiktok-con-1900-millones-por-ignorar-el-diseno-adictivo-de-su-app-funciona-como-una-tragaperras.html"
+          "language": "fr",
+          "source": "liberation.fr",
+          "source_country": "france",
+          "url": "https://www.liberation.fr/international/europe/italie-au-moins-14-personnes-tuees-dans-le-naufrage-dune-embarcation-de-migrants-au-large-de-lampedusa-20261218_VAUFCBXCIBGAXD7NDKT62IGX34/"
         },
         {
           "language": "es",
           "source": "abc.es",
           "source_country": "spain",
-          "url": "https://www.abc.es/tecnologia/europa-multa-tiktok-1910-millones-impacto-diseno-20261217120530-nt.html"
+          "url": "https://www.abc.es/internacional/mueren-ahogados-migrantes-naufragio-frente-isla-italiana-20261218112701-nt.html"
         },
         {
-          "language": "es",
-          "source": "eldiario.es",
-          "source_country": "spain",
-          "url": "https://www.eldiario.es/tecnologia/bruselas-impone-multa-record-1-900-millones-tiktok-impacto-perjudicial-diseno-adictivo_1_13741506.html"
+          "language": "en",
+          "source": "ansa.it",
+          "source_country": "it",
+          "url": "https://www.ansa.it/english/news/general_news/2026/12/18/at-least-14-dead-including-6-children-in-migrant-boat-wreck-off-lampedusa_1485fd2a-7211-44c0-a795-d9dd2e91fb18.html"
         },
         {
-          "language": "es",
-          "source": "elespanol.com",
-          "source_country": "spain",
-          "url": "https://www.elespanol.com/invertia/observatorios/digital/20261217/bruselas-impone-tiktok-multa-record-diseno-adictivo-grave-riesgo-usuarios/1003744497995_0.html"
+          "language": "en",
+          "source": "ansa.it",
+          "source_country": "it",
+          "url": "https://www.ansa.it/english/news/general_news/2026/12/18/at-least-14-dead-after-migrant-boat-crashes-into-rocks-off-lampedusa_e886a403-da43-4b0e-ba2b-8d26ac8f8e34.html"
         },
         {
-          "language": "es",
-          "source": "elmundo.es",
-          "source_country": "spain",
-          "url": "https://www.elmundo.es/economia/2026/12/17/6b23c3dee85ece437a8b457d.html"
+          "language": "en",
+          "source": "ansa.it",
+          "source_country": "it",
+          "url": "https://www.ansa.it/english/news/general_news/2026/12/18/four-dead-after-migrant-boat-crashes-into-rocks-off-lampedusa_c36db4d5-06cc-4593-a652-96a2871ce40b.html"
         },
         {
-          "language": "es",
-          "source": "europapress.es",
-          "source_country": "spain",
-          "url": "https://www.europapress.es/sociedad/noticia-bruselas-multa-1910-millones-tiktok-dano-diseno-adictivo-menores-adultos-vulnerables-20261217120257.html"
-        },
-        {
-          "language": "es",
-          "source": "20minutos.es",
-          "source_country": "spain",
-          "url": "https://www.20minutos.es/internacional/multa-record-bruselas-tiktok-por-su-diseno-adictivo-aplicacion-funciona-como-una-tragaperras_7074588_0.html"
-        },
-        {
-          "language": "es",
-          "source": "andaluciainformacion.es",
-          "source_country": "spain",
-          "url": "https://www.andaluciainformacion.es/sociedad/golpe-historico-tiktok-multa-1910-millones-diseno-que-funciona-como-tragaperras-dana-menores/202612171210383568627.html"
-        },
-        {
-          "language": "es",
-          "source": "hoy.es",
-          "source_country": "spain",
-          "url": "https://www.hoy.es/economia/bruselas-multa-tiktok-191-billones-euros-ignorar-20261217120003-ntrc.html"
-        }
-      ],
-      "mentioned_countries": [
-        "be"
-      ],
-      "origin_country": "spain",
-      "outbound_source": "elespanol.com",
-      "outbound_url": "https://www.elespanol.com/invertia/observatorios/digital/20261217/bruselas-impone-tiktok-multa-record-diseno-adictivo-grave-riesgo-usuarios/1003744497995_0.html",
-      "rank": 3,
-      "reference_newsroom_count": 7,
-      "reference_newsrooms": [
-        "20minutos.es",
-        "abc.es",
-        "eldiario.es",
-        "elespanol.com",
-        "elmundo.es",
-        "elpais.com",
-        "europapress.es"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.5685,
-          "corroboration": 0.3333,
-          "editorial_weight": 0.4667,
-          "freshness": 1.0,
-          "geographic_relevance": 1.0,
-          "impact": 1.0,
-          "novelty": 1.0,
-          "prominence": 0.6923,
-          "source_reliability": 0.7576
-        },
-        "total": 0.7322,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "tiktok",
-      "subject_names": [
-        "bruselas",
-        "tiktok"
-      ],
-      "subject_newsroom_count": 17,
-      "summary": "La Commission européenne a infligé à TikTok une amende record d’environ 1,9 milliard d’euros, estimant que le design de l’application crée des effets addictifs qui nuisent notamment aux mineurs et aux personnes vulnérables; les autorités ont comparé son fonctionnement à celui d’une machine à sous et considéré le risque comme grave."
-    },
-    {
-      "cluster_id": "subject-cos-8fc448545c37",
-      "coherence": 0.45852779992160453,
-      "consequence": 3,
-      "countries": [
-        "france",
-        "germany",
-        "united-states"
-      ],
-      "country_count": 3,
-      "editorial_day": "2026-12-17",
-      "headline": "Pablo Hernández de Cos nommé président de la Banque centrale européenne",
-      "independent_source_count": 5,
-      "members": [
-        {
-          "language": "fr",
-          "source": "lemonde.fr",
-          "source_country": "france",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/17/l-economiste-espagnol-pablo-hernandez-de-cos-formellement-nomme-a-la-presidence-de-la-bce_6822284_3234.html"
-        },
-        {
-          "language": "fr",
-          "source": "la-croix.com",
-          "source_country": "france",
-          "url": "https://www.la-croix.com/l-espagnol-pablo-hernandez-de-cos-officiellement-nomme-a-la-tete-de-la-bce-20261216"
-        },
-        {
-          "language": "fr",
-          "source": "france24.com",
-          "source_country": "france",
-          "url": "https://www.france24.com/fr/%C3%A9co-tech/20261216-l-espagnol-pablo-hernandez-de-cos-officiellement-nomm%C3%A9-%C3%A0-la-t%C3%AAte-de-la-bce"
-        },
-        {
-          "language": "de",
-          "source": "tagesschau.de",
-          "source_country": "germany",
-          "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/ezb-chef-100.html"
+          "language": "nl",
+          "source": "nos.nl",
+          "source_country": "nl",
+          "url": "https://nos.nl/l/2644488"
         },
         {
           "language": "pt",
-          "source": "euronews.com",
-          "source_country": "united-states",
-          "url": "https://pt.euronews.com/2026/12/17/uniao-europeia-confirma-espanhol-hernandez-de-cos-como-proximo-presidente-do-bce"
+          "source": "globo.com",
+          "source_country": "brazil",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/18/naufragio-lampedusa-mata-migrantes.ghtml"
         }
       ],
       "mentioned_countries": [
-        "spain"
+        "it"
       ],
-      "origin_country": "france",
-      "outbound_source": "france24.com",
-      "outbound_url": "https://www.france24.com/fr/%C3%A9co-tech/20261216-l-espagnol-pablo-hernandez-de-cos-officiellement-nomm%C3%A9-%C3%A0-la-t%C3%AAte-de-la-bce",
-      "rank": 4,
+      "origin_country": "brazil",
+      "outbound_source": "ansa.it",
+      "outbound_url": "https://www.ansa.it/english/news/general_news/2026/12/18/four-dead-after-migrant-boat-crashes-into-rocks-off-lampedusa_c36db4d5-06cc-4593-a652-96a2871ce40b.html",
+      "rank": 5,
       "reference_newsroom_count": 5,
       "reference_newsrooms": [
-        "euronews.com",
-        "france24.com",
-        "la-croix.com",
-        "lemonde.fr",
-        "tagesschau.de"
+        "abc.es",
+        "ansa.it",
+        "globo.com",
+        "liberation.fr",
+        "nos.nl"
       ],
       "score": {
         "components": {
-          "coherence": 0.4585,
-          "corroboration": 0.6,
+          "coherence": 0.5093,
+          "corroboration": 0.7143,
           "editorial_weight": 0.3846,
           "freshness": 1.0,
           "geographic_relevance": 1.0,
           "impact": 1.0,
           "novelty": 1.0,
           "prominence": 0.5556,
-          "source_reliability": 0.6522
+          "source_reliability": 0.7241
         },
-        "total": 0.7166,
+        "total": 0.7377,
         "weights_version": "2026-08-20.4"
       },
-      "subject_label": "cos",
+      "subject_label": "lampedusa",
       "subject_names": [
-        "bce",
-        "cos",
-        "hernandez"
+        "lampedusa"
       ],
       "subject_newsroom_count": 5,
-      "summary": "Les États membres de l’Union européenne ont officiellement nommé l’économiste espagnol Pablo Hernández de Cos président de la Banque centrale européenne, selon les communiqués des institutions impliquées ; sa désignation a été confirmée au terme des procédures européennes et il prendra la tête de l’institution monétaire européenne."
-    },
-    {
-      "cluster_id": "subject-kenya-164c26e754c1",
-      "coherence": 0.7243378263475393,
-      "consequence": 3,
-      "countries": [
-        "germany",
-        "it",
-        "united-states"
-      ],
-      "country_count": 3,
-      "editorial_day": "2026-12-17",
-      "headline": "Viande d’hippopotame infectée par l’anthrax tue cinq personnes au Kenya",
-      "independent_source_count": 4,
-      "members": [
-        {
-          "language": "en",
-          "source": "dw.com",
-          "source_country": "germany",
-          "url": "https://www.dw.com/en/kenya-anthrax-infected-hippo-meat-kills-5-infects-dozens/a-80238714?maca=en-rss-en-world-4025-rdf"
-        },
-        {
-          "language": "en",
-          "source": "euronews.com",
-          "source_country": "it",
-          "url": "https://www.euronews.com/2026/12/16/anthrax-infected-hippo-meat-kills-five-people-and-sends-23-to-hospital-in-kenya"
-        },
-        {
-          "language": "en",
-          "source": "pbs.org",
-          "source_country": "united-states",
-          "url": "https://www.pbs.org/newshour/health/anthrax-infected-hippo-meat-kills-5-people-and-sends-23-others-to-hospital-in-kenya"
-        },
-        {
-          "language": "en",
-          "source": "wpbf.com",
-          "source_country": "united-states",
-          "url": "https://www.wpbf.com/article/sabaki-river-hippo-meat-anthrax-outbreak-kenya/74714698"
-        }
-      ],
-      "mentioned_countries": [
-        "ke"
-      ],
-      "origin_country": "germany",
-      "outbound_source": "euronews.com",
-      "outbound_url": "https://www.euronews.com/2026/12/16/anthrax-infected-hippo-meat-kills-five-people-and-sends-23-to-hospital-in-kenya",
-      "rank": 5,
-      "reference_newsroom_count": 3,
-      "reference_newsrooms": [
-        "dw.com",
-        "euronews.com",
-        "pbs.org"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.7243,
-          "corroboration": 0.6,
-          "editorial_weight": 0.2727,
-          "freshness": 1.0,
-          "geographic_relevance": 1.0,
-          "impact": 1.0,
-          "novelty": 1.0,
-          "prominence": 0.5,
-          "source_reliability": 0.5789
-        },
-        "total": 0.7163,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "kenya",
-      "subject_names": [
-        "anthrax-infected",
-        "kenya"
-      ],
-      "subject_newsroom_count": 4,
-      "summary": "Cinq personnes sont mortes et 23 autres ont été hospitalisées après avoir consommé de la viande d’hippopotame infectée par l’anthrax au Kenya; les cas ont été liés à la consommation de cette viande et les autorités de santé ont pris en charge les malades."
+      "summary": "Une embarcation de migrants a fait naufrage au large de l’île italienne de Lampedusa, causant la mort d’au moins 14 personnes, parmi lesquelles plusieurs enfants selon les articles. Des secours sont intervenus sur place après que le bateau a heurté des rochers ou a coulé, et les bilans rapportés par les sources mentionnent le même nombre de victimes."
     }
   ],
-  "discarded_ingested": 314,
+  "discarded_ingested": 238,
   "discarded_kept": 5,
-  "generated_at": "2026-12-17T11:51:00.917308+00:00",
+  "generated_at": "2026-12-18T11:31:17.688385+00:00",
   "language": "fr",
   "period": "day",
   "schema_version": 2,

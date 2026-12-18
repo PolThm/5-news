@@ -1,106 +1,182 @@
 {
   "clusters": [
     {
-      "cluster_id": "subject-cos-8fc448545c37",
-      "coherence": 0.45852779992160453,
+      "cluster_id": "subject-anthropic-b59ee582f198",
+      "coherence": 0.3924545607346339,
       "consequence": 3,
       "countries": [
+        "china",
         "france",
-        "germany",
+        "sz",
+        "united-kingdom",
         "united-states"
       ],
-      "country_count": 3,
-      "editorial_day": "2026-12-17",
-      "headline": "Pablo Hernández de Cos nommé président de la Banque centrale européenne",
-      "independent_source_count": 5,
+      "country_count": 5,
+      "editorial_day": "2026-12-18",
+      "headline": "Anthropic publie des centaines d’hypothèses biologiques et propose 100 millions de dollars",
+      "independent_source_count": 6,
       "members": [
         {
           "language": "fr",
-          "source": "lemonde.fr",
+          "source": "francetvinfo.fr",
           "source_country": "france",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/17/l-economiste-espagnol-pablo-hernandez-de-cos-formellement-nomme-a-la-presidence-de-la-bce_6822284_3234.html"
+          "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/anthropic-publie-des-pistes-de-decouvertes-en-biologie-et-offre-100-millions-de-dollars-pour-les-tester_8334477.html#xtor=RSS-3-[lestitres]"
+        },
+        {
+          "language": "en",
+          "source": "bbc.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss"
         },
         {
           "language": "fr",
-          "source": "la-croix.com",
-          "source_country": "france",
-          "url": "https://www.la-croix.com/l-espagnol-pablo-hernandez-de-cos-officiellement-nomme-a-la-tete-de-la-bce-20261216"
+          "source": "24heures.ch",
+          "source_country": "sz",
+          "url": "https://www.24heures.ch/anthropic-100-millions-pour-tester-des-decouvertes-biologiques-796116754117"
         },
         {
-          "language": "fr",
-          "source": "france24.com",
-          "source_country": "france",
-          "url": "https://www.france24.com/fr/%C3%A9co-tech/20261216-l-espagnol-pablo-hernandez-de-cos-officiellement-nomm%C3%A9-%C3%A0-la-t%C3%AAte-de-la-bce"
+          "language": "zh",
+          "source": "sina.com.cn",
+          "source_country": "china",
+          "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-18/doc-inkepnxk3088138.shtml"
         },
         {
-          "language": "de",
-          "source": "tagesschau.de",
-          "source_country": "germany",
-          "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/ezb-chef-100.html"
-        },
-        {
-          "language": "pt",
-          "source": "euronews.com",
+          "language": "en",
+          "source": "wired.com",
           "source_country": "united-states",
-          "url": "https://pt.euronews.com/2026/12/17/uniao-europeia-confirma-espanhol-hernandez-de-cos-como-proximo-presidente-do-bce"
+          "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/"
+        },
+        {
+          "language": "en",
+          "source": "digg.com",
+          "source_country": "united-states",
+          "url": "https://digg.com/ai/moiyburf"
         }
       ],
       "mentioned_countries": [
         "spain"
       ],
-      "origin_country": "france",
-      "outbound_source": "france24.com",
-      "outbound_url": "https://www.france24.com/fr/%C3%A9co-tech/20261216-l-espagnol-pablo-hernandez-de-cos-officiellement-nomm%C3%A9-%C3%A0-la-t%C3%AAte-de-la-bce",
+      "origin_country": "china",
+      "outbound_source": "digg.com",
+      "outbound_url": "https://digg.com/ai/moiyburf",
       "rank": 1,
-      "reference_newsroom_count": 5,
+      "reference_newsroom_count": 2,
       "reference_newsrooms": [
-        "euronews.com",
-        "france24.com",
-        "la-croix.com",
-        "lemonde.fr",
-        "tagesschau.de"
+        "bbc.co.uk",
+        "francetvinfo.fr"
       ],
       "score": {
         "components": {
-          "coherence": 0.4585,
-          "corroboration": 0.6,
-          "editorial_weight": 0.3846,
+          "coherence": 0.3925,
+          "corroboration": 0.7143,
+          "editorial_weight": 0.2,
           "freshness": 1.0,
           "geographic_relevance": 1.0,
           "impact": 1.0,
           "novelty": 1.0,
-          "prominence": 0.5556,
-          "source_reliability": 0.6522
+          "prominence": 0.6,
+          "source_reliability": 0.6364
         },
-        "total": 0.7166,
+        "total": 0.6763,
         "weights_version": "2026-08-20.4"
       },
-      "subject_label": "cos",
+      "subject_label": "anthropic",
       "subject_names": [
-        "bce",
-        "cos",
-        "hernandez"
+        "anthropic"
       ],
       "subject_newsroom_count": 5,
-      "summary": "Les États membres de l’Union européenne ont officiellement nommé l’économiste espagnol Pablo Hernández de Cos président de la Banque centrale européenne, selon les communiqués des institutions impliquées ; sa désignation a été confirmée au terme des procédures européennes et il prendra la tête de l’institution monétaire européenne."
+      "summary": "La société Anthropic a rendu publiques des centaines d’idées et hypothèses générées par son IA portant sur la biologie, et elle propose jusqu’à 100 millions de dollars de financement pour que des scientifiques testent et valident ces propositions."
     },
     {
-      "cluster_id": "subject-vox-8cedc8201899",
-      "coherence": 0.4914852582034521,
+      "cluster_id": "subject-espana-3d2a07f9b809",
+      "coherence": 0.4366962708354871,
       "consequence": 2,
       "countries": [
-        "france",
-        "germany",
-        "it",
-        "lu",
-        "tu",
-        "united-kingdom",
-        "united-states"
+        "spain"
       ],
-      "country_count": 7,
+      "country_count": 1,
+      "editorial_day": "2026-12-18",
+      "headline": "La Banque d'Espagne abaisse sa prévision d'inflation 2027 à 3,2 %",
+      "independent_source_count": 4,
+      "members": [
+        {
+          "language": "es",
+          "source": "elpais.com",
+          "source_country": "spain",
+          "url": "https://elpais.com/economia/2026-12-18/el-banco-de-espana-aligera-la-prevision-de-inflacion-para-2027-hasta-el-32.html"
+        },
+        {
+          "language": "es",
+          "source": "eldiario.es",
+          "source_country": "spain",
+          "url": "https://www.eldiario.es/economia/banco-espana-preve-freno-inflacion-caida-petroleo-ipc-seguira-3-2027_1_13745994.html"
+        },
+        {
+          "language": "es",
+          "source": "elespanol.com",
+          "source_country": "spain",
+          "url": "https://www.elespanol.com/invertia/economia/macroeconomia/20261218/banco-espana-rebaja-impacto-combustible-inflacion-recorta-medio-punto-prevision/1003744499345_0.html"
+        },
+        {
+          "language": "es",
+          "source": "europapress.es",
+          "source_country": "spain",
+          "url": "https://www.europapress.es/economia/macroeconomia-00338/noticia-banco-espana-mantiene-26-22-pib-2026-2027-mejora-estimacion-inflacion-20261218120052.html"
+        }
+      ],
+      "mentioned_countries": [
+        "spain"
+      ],
+      "origin_country": "spain",
+      "outbound_source": "eldiario.es",
+      "outbound_url": "https://www.eldiario.es/economia/banco-espana-preve-freno-inflacion-caida-petroleo-ipc-seguira-3-2027_1_13745994.html",
+      "rank": 2,
+      "reference_newsroom_count": 4,
+      "reference_newsrooms": [
+        "eldiario.es",
+        "elespanol.com",
+        "elpais.com",
+        "europapress.es"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.4367,
+          "corroboration": 0.3333,
+          "editorial_weight": 0.3333,
+          "freshness": 1.0,
+          "geographic_relevance": 1.0,
+          "impact": 0.6667,
+          "novelty": 1.0,
+          "prominence": 0.5,
+          "source_reliability": 0.6
+        },
+        "total": 0.5974,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "espana",
+      "subject_names": [
+        "ayuso",
+        "banco",
+        "bruselas",
+        "consejo",
+        "espana",
+        "madrid"
+      ],
+      "subject_newsroom_count": 14,
+      "summary": "La Banque d'Espagne réviserait à la baisse sa prévision d'inflation pour 2027, la portant à 3,2 % en raison d'un moindre impact des carburants après la baisse du pétrole, tout en estimant que l'IPC restera au-dessus de 3 % en 2027; elle maintient par ailleurs ses prévisions de croissance du PIB à 2,6 % pour 2026 et 2,2 % pour 2027."
+    },
+    {
+      "cluster_id": "subject-vox-b19834263e7f",
+      "coherence": null,
+      "consequence": 2,
+      "countries": [
+        "brazil",
+        "france"
+      ],
+      "country_count": 2,
       "editorial_day": "2026-12-17",
-      "headline": "Le siège du parti d’extrême droite Vox perquisitionné à Madrid par des procureurs européens",
-      "independent_source_count": 12,
+      "headline": "Perquisition au siège de Vox à Madrid dans le cadre d’une enquête financière",
+      "independent_source_count": 3,
       "members": [
         {
           "language": "fr",
@@ -110,382 +186,307 @@
         },
         {
           "language": "fr",
-          "source": "liberation.fr",
+          "source": "la-croix.com",
           "source_country": "france",
-          "url": "https://www.liberation.fr/international/europe/extreme-droite-des-perquisitions-menees-au-siege-du-parti-vox-a-madrid-20261217_OOKFG5JJNNCR3FBS2AJ555W6M4/"
+          "url": "https://www.la-croix.com/espagne-perquisition-au-siege-de-vox-en-pleines-negociations-pour-entrer-au-gouvernement-20261217"
+        },
+        {
+          "language": "pt",
+          "source": "globo.com",
+          "source_country": "brazil",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/17/sede-do-vox-de-extrema-direita-e-alvo-de-buscas-em-meio-as-negociacoes-para-integrar-novo-governo-na-espanha.ghtml"
+        }
+      ],
+      "mentioned_countries": [
+        "spain"
+      ],
+      "origin_country": "brazil",
+      "outbound_source": "lemonde.fr",
+      "outbound_url": "https://www.lemonde.fr/international/article/2026/12/17/en-espagne-le-siege-du-parti-d-extreme-droite-vox-perquisitionne-dans-le-cadre-d-une-enquete-sur-un-possible-detournement-de-fonds-de-l-ue_6822522_3210.html",
+      "rank": 3,
+      "reference_newsroom_count": 3,
+      "reference_newsrooms": [
+        "globo.com",
+        "la-croix.com",
+        "lemonde.fr"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.5,
+          "corroboration": 0.5,
+          "editorial_weight": 0.2727,
+          "freshness": 0.7071,
+          "geographic_relevance": 1.0,
+          "impact": 0.6667,
+          "novelty": 1.0,
+          "prominence": 0.4286,
+          "source_reliability": 0.5294
+        },
+        "total": 0.5663,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "vox",
+      "subject_names": [
+        "abascal",
+        "buxade",
+        "fiscalia europea",
+        "moncloa",
+        "parlamento",
+        "sanchez",
+        "vox"
+      ],
+      "subject_newsroom_count": 16,
+      "summary": "Le siège du parti d’extrême droite Vox à Madrid a été perquisitionné dans le cadre d’une enquête portant sur de possibles irrégularités financières impliquant des fonds de l’Union européenne, l’opération intervenant alors que des négociations sont en cours pour la formation du nouveau gouvernement espagnol."
+    },
+    {
+      "cluster_id": "subject-crimea-9e19fa54112a",
+      "coherence": 0.482137199585707,
+      "consequence": 3,
+      "countries": [
+        "france",
+        "spain",
+        "united-kingdom"
+      ],
+      "country_count": 3,
+      "editorial_day": "2026-12-18",
+      "filled_from": "europe",
+      "headline": "L’Ukraine a de nouveau frappé le pont de Crimée",
+      "independent_source_count": 9,
+      "members": [
+        {
+          "language": "fr",
+          "source": "lemonde.fr",
+          "source_country": "france",
+          "url": "https://www.lemonde.fr/international/live/2026/12/18/en-direct-guerre-en-ukraine-l-armee-ukrainienne-a-de-nouveau-attaque-le-pont-de-crimee_6821338_3210.html"
         },
         {
           "language": "fr",
-          "source": "francetvinfo.fr",
+          "source": "liberation.fr",
           "source_country": "france",
-          "url": "https://www.franceinfo.fr/monde/espagne/le-parquet-europeen-ordonne-une-perquisition-au-siege-du-parti-d-extreme-droite-vox-en-pleines-negociations-pour-entrer-au-gouvernement-espagnol_8332881.html#xtor=RSS-3-[lestitres]"
+          "url": "https://www.liberation.fr/international/europe/lukraine-frappe-de-nouveau-le-pont-de-crimee-20261218_SN4VMOMWWFC2TKZT6DVO7FTYGY/"
+        },
+        {
+          "language": "fr",
+          "source": "la-croix.com",
+          "source_country": "france",
+          "url": "https://www.la-croix.com/international/ukraine-russie-jour-1759-point-conflit-ukrainien-poutine-aujourdhui-20261218"
+        },
+        {
+          "language": "fr",
+          "source": "france24.com",
+          "source_country": "france",
+          "url": "https://www.france24.com/fr/europe/20261218-guerre-ukraine-en-direct-kiev-attaque-pont-crimee-circulation-suspendue-declare-moscou-russie"
         },
         {
           "language": "fr",
           "source": "rfi.fr",
           "source_country": "france",
-          "url": "https://www.rfi.fr/fr/europe/20261217-espagne-le-si%C3%A8ge-du-parti-vox-perquisitionn%C3%A9-dans-une-enqu%C3%AAte-sur-des-soup%C3%A7ons-de-fraude"
+          "url": "https://www.rfi.fr/fr/europe/20261218-ukraine-le-pont-de-crim%C3%A9e-de-nouveau-attaqu%C3%A9-une-frappe-fait-trois-morts-%C3%A0-lougansk-selon-moscou"
+        },
+        {
+          "language": "fr",
+          "source": "lexpress.fr",
+          "source_country": "france",
+          "url": "https://www.lexpress.fr/monde/europe/guerre-en-ukraine-le-pont-de-crimee-de-nouveau-frappe-par-kiev-DDQEZLAJCVA4JBVIV5PFOZAFPM/"
+        },
+        {
+          "language": "es",
+          "source": "lavanguardia.com",
+          "source_country": "spain",
+          "url": "https://www.lavanguardia.com/internacional/20261218/11711716/ucrania-vuelve-a-atacar-el-puente-de-crimea.html"
+        },
+        {
+          "language": "es",
+          "source": "eldiario.es",
+          "source_country": "spain",
+          "url": "https://www.eldiario.es/internacional/ucrania-vuelve-atacar-puente-conecta-rusia-crimea_1_13745676.html"
         },
         {
           "language": "en",
           "source": "theguardian.com",
           "source_country": "united-kingdom",
-          "url": "https://www.theguardian.com/world/2026/dec/17/eu-prosecutors-raid-vox-party-hq-inquiry-spain-madrid"
-        },
-        {
-          "language": "de",
-          "source": "zeit.de",
-          "source_country": "germany",
-          "url": "https://www.zeit.de/politik/ausland/2026-12/vox-partei-durchsuchung-madrid-europaeische-staatsanwaltschaft-jorge-buxade-gxe"
-        },
-        {
-          "language": "it",
-          "source": "repubblica.it",
-          "source_country": "it",
-          "url": "https://www.repubblica.it/esteri/2026/12/17/news/spagna_perquisizione_sede_vox_a_madrid_sospetta_frode_fondi_ue-425802364/?rss"
-        },
-        {
-          "language": "en",
-          "source": "hurriyetdailynews.com",
-          "source_country": "tu",
-          "url": "https://www.hurriyetdailynews.com/eu-prosecutors-search-madrid-office-of-vox-230677"
-        },
-        {
-          "language": "en",
-          "source": "thesunchronicle.com",
-          "source_country": "united-states",
-          "url": "https://www.thesunchronicle.com/news/nation_world/european-prosecutors-search-offices-of-spains-far-right-vox-party-as-part-of-fraud-investigation/article_cac58768-47cf-5358-ae66-61c350223d40.html"
-        },
-        {
-          "language": "it",
-          "source": "ilmessaggero.it",
-          "source_country": "it",
-          "url": "https://www.ilmessaggero.it:443/mondo/vox_spagna_frode_fondi_europa_perquisizione_madrid-9957328.html"
-        },
-        {
-          "language": "fr",
-          "source": "lessentiel.lu",
-          "source_country": "lu",
-          "url": "https://www.lessentiel.lu/fr/story/espagne-enquete-sur-des-soupcons-de-fraude-du-parti-d-extreme-droite-vox-103686998"
-        },
-        {
-          "language": "fr",
-          "source": "20minutes.fr",
-          "source_country": "france",
-          "url": "https://www.20minutes.fr/monde/espagne/4270645-20261217-espagne-perquisition-siege-parti-extreme-droite-vox-soupcons-fraude"
+          "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia"
         }
       ],
       "mentioned_countries": [
-        "spain"
+        "up"
       ],
       "origin_country": "france",
-      "outbound_source": "repubblica.it",
-      "outbound_url": "https://www.repubblica.it/esteri/2026/12/17/news/spagna_perquisizione_sede_vox_a_madrid_sospetta_frode_fondi_ue-425802364/?rss",
-      "rank": 2,
-      "reference_newsroom_count": 7,
+      "outbound_source": "france24.com",
+      "outbound_url": "https://www.france24.com/fr/europe/20261218-guerre-ukraine-en-direct-kiev-attaque-pont-crimee-circulation-suspendue-declare-moscou-russie",
+      "rank": 4,
+      "reference_newsroom_count": 9,
       "reference_newsrooms": [
-        "francetvinfo.fr",
+        "eldiario.es",
+        "france24.com",
+        "la-croix.com",
+        "lavanguardia.com",
         "lemonde.fr",
+        "lexpress.fr",
         "liberation.fr",
-        "repubblica.it",
         "rfi.fr",
-        "theguardian.com",
-        "zeit.de"
+        "theguardian.com"
       ],
       "score": {
         "components": {
-          "coherence": 0.4915,
-          "corroboration": 0.7778,
-          "editorial_weight": 0.4667,
+          "coherence": 0.4821,
+          "corroboration": 0.6,
+          "editorial_weight": 0.5294,
           "freshness": 1.0,
-          "geographic_relevance": 1.0,
-          "impact": 0.6667,
+          "geographic_relevance": 0.5,
+          "impact": 1.0,
+          "novelty": 1.0,
+          "prominence": 0.6923,
+          "source_reliability": 0.7714
+        },
+        "total": 0.7143,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "crimea",
+      "subject_names": [
+        "crimea",
+        "crimee",
+        "kiev",
+        "putin",
+        "rusia",
+        "ucrania",
+        "ukraine"
+      ],
+      "subject_newsroom_count": 13,
+      "summary": "Des médias rapportent qu’une attaque menée par l’Ukraine a visé de nouveau le pont de Crimée (pont de Kertch) reliant la Russie à la péninsule annexée ; les récits indiquent que la circulation a été suspendue après l’attaque et que l’offensive s’inscrit dans le cadre des combats en cours, tandis que Moscou signale par ailleurs une frappe à Louhansk ayant causé des morts."
+    },
+    {
+      "cluster_id": "subject-tiktok-a11a130715de",
+      "coherence": 0.5534405115269512,
+      "consequence": 3,
+      "countries": [
+        "france",
+        "it",
+        "mx",
+        "sf",
+        "united-kingdom",
+        "united-states"
+      ],
+      "country_count": 6,
+      "editorial_day": "2026-12-18",
+      "filled_from": "europe",
+      "headline": "L’UE inflige une amende de 2 milliards de dollars à TikTok pour design addictif",
+      "independent_source_count": 12,
+      "members": [
+        {
+          "language": "fr",
+          "source": "la-croix.com",
+          "source_country": "france",
+          "url": "https://www.la-croix.com/economie/scrolling-pushs-tiktok-lourdement-sanctionne-par-l-ue-pour-son-caractere-addictif-20261217"
+        },
+        {
+          "language": "en",
+          "source": "bbc.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "language": "en",
+          "source": "npr.org",
+          "source_country": "united-states",
+          "url": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok"
+        },
+        {
+          "language": "en",
+          "source": "pbs.org",
+          "source_country": "united-states",
+          "url": "https://www.pbs.org/newshour/world/eu-fines-tiktok-2-billion-as-regulators-target-features-that-keep-users-scrolling"
+        },
+        {
+          "language": "en",
+          "source": "wuwf.org",
+          "source_country": "united-states",
+          "url": "https://www.wuwf.org/2026-12-17/the-eu-fines-tiktok-2-billion-over-its-addictive-design"
+        },
+        {
+          "language": "en",
+          "source": "krwg.org",
+          "source_country": "united-states",
+          "url": "https://www.krwg.org/national-news/2026-12-17/the-eu-fines-tiktok-2-billion-over-its-addictive-design"
+        },
+        {
+          "language": "en",
+          "source": "kjzz.org",
+          "source_country": "united-states",
+          "url": "https://www.kjzz.org/npr-top-stories/2026-12-17/the-eu-fines-tiktok-2-billion-over-its-addictive-design"
+        },
+        {
+          "language": "en",
+          "source": "kvnf.org",
+          "source_country": "united-states",
+          "url": "https://www.kvnf.org/2026-12-17/eu-fines-tiktok-2-billion-for-addictive-design"
+        },
+        {
+          "language": "en",
+          "source": "southcarolinapublicradio.org",
+          "source_country": "united-states",
+          "url": "https://www.southcarolinapublicradio.org/news/2026-12-17/the-eu-fines-tiktok-2-billion-over-its-addictive-design"
+        },
+        {
+          "language": "en",
+          "source": "news24.com",
+          "source_country": "sf",
+          "url": "https://www.news24.com/business/tech/tiktok-gets-record-fine-over-addictive-design-with-eu-demanding-scrolling-changes-20261217/"
+        },
+        {
+          "language": "es",
+          "source": "lineadirectaportal.com",
+          "source_country": "mx",
+          "url": "https://lineadirectaportal.com/internacional/union-europea-impone-multa-de-2-mil-mdd-a-tiktok-por-diseno-adictivo-exige-eliminar-scroll-infinito-2026-12-17__1752884"
+        },
+        {
+          "language": "it",
+          "source": "ansa.it",
+          "source_country": "it",
+          "url": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/17/ansa-scroll-infinito-e-design-compulsivo-maxi-multa-ue-a-tiktok_63ea0fbc-93df-40b6-abc4-9aefe0a9a980.html"
+        }
+      ],
+      "mentioned_countries": [
+        "be"
+      ],
+      "origin_country": "france",
+      "outbound_source": "la-croix.com",
+      "outbound_url": "https://www.la-croix.com/economie/scrolling-pushs-tiktok-lourdement-sanctionne-par-l-ue-pour-son-caractere-addictif-20261217",
+      "rank": 5,
+      "reference_newsroom_count": 5,
+      "reference_newsrooms": [
+        "ansa.it",
+        "bbc.co.uk",
+        "la-croix.com",
+        "npr.org",
+        "pbs.org"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.5534,
+          "corroboration": 0.75,
+          "editorial_weight": 0.3846,
+          "freshness": 1.0,
+          "geographic_relevance": 0.5,
+          "impact": 1.0,
           "novelty": 1.0,
           "prominence": 0.75,
-          "source_reliability": 0.7949
+          "source_reliability": 0.7838
         },
-        "total": 0.6977,
+        "total": 0.7054,
         "weights_version": "2026-08-20.4"
       },
-      "subject_label": "vox",
+      "subject_label": "tiktok",
       "subject_names": [
-        "buxade",
-        "espagne",
-        "fiscalia",
-        "fiscalia europea",
-        "madrid",
-        "moncloa",
-        "udef",
-        "vox"
+        "tiktok"
       ],
-      "subject_newsroom_count": 20,
-      "summary": "Des procureurs européens ont perquisitionné le siège du parti d’extrême droite Vox à Madrid dans le cadre d’une enquête sur des soupçons de fraude ou de détournement de fonds de l’Union européenne; l’action judiciaire intervient alors que Vox est impliqué dans des négociations politiques nationales."
-    },
-    {
-      "cluster_id": "subject-oscar-freire-dd46746a63ad",
-      "coherence": 0.6099463711368188,
-      "consequence": 1,
-      "countries": [
-        "spain"
-      ],
-      "country_count": 1,
-      "editorial_day": "2026-12-17",
-      "headline": "L'ancien cycliste Óscar Freire arrêté pour agression présumée",
-      "independent_source_count": 8,
-      "members": [
-        {
-          "language": "es",
-          "source": "elpais.com",
-          "source_country": "spain",
-          "url": "https://elpais.com/sociedad/2026-12-17/detenido-el-exciclista-oscar-freire-por-agredir-a-su-exmujer-y-a-otra-persona.html"
-        },
-        {
-          "language": "es",
-          "source": "abc.es",
-          "source_country": "spain",
-          "url": "https://www.abc.es/deportes/ciclismo/oscar-freire-detenido-tras-agredir-exmujer-hombre-20261217100611-nt.html"
-        },
-        {
-          "language": "es",
-          "source": "eldiario.es",
-          "source_country": "spain",
-          "url": "https://www.eldiario.es/cantabria/exciclista-oscar-freire-detenido-nuevo-presunta-agresion-exmujer-persona_1_13742803.html"
-        },
-        {
-          "language": "es",
-          "source": "elespanol.com",
-          "source_country": "spain",
-          "url": "https://www.elespanol.com/deportes/ciclismo/20261217/detienen-exciclista-oscar-freire-agredir-exmujer-hombre/1003744497964_0.html"
-        },
-        {
-          "language": "es",
-          "source": "elmundo.es",
-          "source_country": "spain",
-          "url": "https://www.elmundo.es/deportes/ciclismo/2026/12/17/6b23a749e85ece07578b4571.html"
-        },
-        {
-          "language": "es",
-          "source": "europapress.es",
-          "source_country": "spain",
-          "url": "https://www.europapress.es/cantabria/noticia-detenido-exciclista-cantabro-oscar-freire-presunta-agresion-exmujer-hombre-estaba-ella-20261217101828.html"
-        },
-        {
-          "language": "es",
-          "source": "lasprovincias.es",
-          "source_country": "spain",
-          "url": "https://www.lasprovincias.es/deportes/ciclismo/oscar-freire-detenido-presunto-delito-lesiones-20261217100550-ntrc.html"
-        },
-        {
-          "language": "es",
-          "source": "hoy.es",
-          "source_country": "spain",
-          "url": "https://www.hoy.es/deportes/ciclismo/oscar-freire-detenido-presunto-delito-lesiones-20261217100550-ntrc.html"
-        }
-      ],
-      "mentioned_countries": [
-        "spain"
-      ],
-      "origin_country": "spain",
-      "outbound_source": "elpais.com",
-      "outbound_url": "https://elpais.com/sociedad/2026-12-17/detenido-el-exciclista-oscar-freire-por-agredir-a-su-exmujer-y-a-otra-persona.html",
-      "rank": 3,
-      "reference_newsroom_count": 6,
-      "reference_newsrooms": [
-        "abc.es",
-        "eldiario.es",
-        "elespanol.com",
-        "elmundo.es",
-        "elpais.com",
-        "europapress.es"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.6099,
-          "corroboration": 0.3333,
-          "editorial_weight": 0.4286,
-          "freshness": 1.0,
-          "geographic_relevance": 1.0,
-          "impact": 0.3333,
-          "novelty": 1.0,
-          "prominence": 0.6667,
-          "source_reliability": 0.7333
-        },
-        "total": 0.5794,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "oscar freire",
-      "subject_names": [
-        "oscar freire"
-      ],
-      "subject_newsroom_count": 6,
-      "summary": "Les articles indiquent qu’Óscar Freire, ancien cycliste professionnel, a été arrêté pour une présumée agression physique contre son ex‑femme et une autre personne (un homme qui l’accompagnait). Les médias rapportent qu’il est placé en garde à vue pour un délit de violences/lesions pendant que les autorités enquêtent sur les faits."
-    },
-    {
-      "cluster_id": "subject-frente-amplio-62fe27e18851",
-      "coherence": 0.455986049735041,
-      "consequence": 2,
-      "countries": [
-        "spain"
-      ],
-      "country_count": 1,
-      "editorial_day": "2026-12-16",
-      "headline": "Ada Colau nommée porte-parole du Frente Amplio au Congrès",
-      "independent_source_count": 4,
-      "members": [
-        {
-          "language": "es",
-          "source": "eldiario.es",
-          "source_country": "spain",
-          "url": "https://www.eldiario.es/politica/colau-promete-no-dara-minuto-tregua-feijoo-pies-barro-frente-psoe-descabezado_1_13741562.html"
-        },
-        {
-          "language": "es",
-          "source": "elmundo.es",
-          "source_country": "spain",
-          "url": "https://www.elmundo.es/espana/2026/12/16/6b22db9d21efa0fd518b4590.html"
-        },
-        {
-          "language": "es",
-          "source": "infolibre.es",
-          "source_country": "spain",
-          "url": "https://www.infolibre.es/politica/ada-colau-sera-portavoz-frente-amplio-congreso_1_2242879.html"
-        },
-        {
-          "language": "es",
-          "source": "elpais.com",
-          "source_country": "spain",
-          "url": "https://elpais.com/espana/elecciones-generales/2026-12-16/colau-sera-la-portavoz-parlamentaria-de-frente-amplio-y-se-compromete-a-no-dar-ni-un-minuto-de-tregua-al-gobierno.html"
-        }
-      ],
-      "mentioned_countries": [
-        "spain"
-      ],
-      "origin_country": "spain",
-      "outbound_source": "eldiario.es",
-      "outbound_url": "https://www.eldiario.es/politica/colau-promete-no-dara-minuto-tregua-feijoo-pies-barro-frente-psoe-descabezado_1_13741562.html",
-      "rank": 4,
-      "reference_newsroom_count": 4,
-      "reference_newsrooms": [
-        "eldiario.es",
-        "elmundo.es",
-        "elpais.com",
-        "infolibre.es"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.456,
-          "corroboration": 0.3333,
-          "editorial_weight": 0.3333,
-          "freshness": 0.7071,
-          "geographic_relevance": 1.0,
-          "impact": 0.6667,
-          "novelty": 1.0,
-          "prominence": 0.5,
-          "source_reliability": 0.6
-        },
-        "total": 0.5646,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "frente amplio",
-      "subject_names": [
-        "colau",
-        "frente amplio"
-      ],
-      "subject_newsroom_count": 4,
-      "summary": "Le Frente Amplio a désigné Ada Colau comme porte-parole de son groupe au Congrès des députés ; Colau a déclaré qu’elle ne donnerait « ni un minute de trêve » au gouvernement de Feijóo. Le groupe a également reporté l’attribution de certains rôles, dont celui d’Emilio Delgado et d’autres partis composant la formation."
-    },
-    {
-      "cluster_id": "subject-muere-86eee9012297",
-      "coherence": 0.4602225357920575,
-      "consequence": 1,
-      "countries": [
-        "spain"
-      ],
-      "country_count": 1,
-      "editorial_day": "2026-12-17",
-      "headline": "Un militaire de 21 ans meurt lors du renversement d’un véhicule en manoeuvres",
-      "independent_source_count": 6,
-      "members": [
-        {
-          "language": "es",
-          "source": "elpais.com",
-          "source_country": "spain",
-          "url": "https://elpais.com/espana/2026-12-17/muere-un-militar-de-21-anos-en-unas-maniobras-en-valladolid.html"
-        },
-        {
-          "language": "es",
-          "source": "abc.es",
-          "source_country": "spain",
-          "url": "https://www.abc.es/espana/castilla-leon/fallece-joven-militar-accidente-campo-maniobras-renedocabezon-20261217085241-nt.html"
-        },
-        {
-          "language": "es",
-          "source": "eldiario.es",
-          "source_country": "spain",
-          "url": "https://www.eldiario.es/castilla-y-leon/sucesos/fallece-militar-durante-maniobras-valladolid_1_13742725.html"
-        },
-        {
-          "language": "es",
-          "source": "elmundo.es",
-          "source_country": "spain",
-          "url": "https://www.elmundo.es/espana/2026/12/17/6b239847e85ece68038b4573.html"
-        },
-        {
-          "language": "es",
-          "source": "elespanol.com",
-          "source_country": "spain",
-          "url": "https://www.elespanol.com/observatorio-defensa/20261217/muere-militar-ejercito-tierra-maniobras-renedo-valladolid/1003744497926_0.html"
-        },
-        {
-          "language": "es",
-          "source": "europapress.es",
-          "source_country": "spain",
-          "url": "https://www.europapress.es/castilla-y-leon/noticia-fallece-militar-accidente-vehiculo-campo-maniobras-renedo-cabezon-valladolid-20261217090902.html"
-        }
-      ],
-      "mentioned_countries": [
-        "spain"
-      ],
-      "origin_country": "spain",
-      "outbound_source": "elespanol.com",
-      "outbound_url": "https://www.elespanol.com/observatorio-defensa/20261217/muere-militar-ejercito-tierra-maniobras-renedo-valladolid/1003744497926_0.html",
-      "rank": 5,
-      "reference_newsroom_count": 6,
-      "reference_newsrooms": [
-        "abc.es",
-        "eldiario.es",
-        "elespanol.com",
-        "elmundo.es",
-        "elpais.com",
-        "europapress.es"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.4602,
-          "corroboration": 0.3333,
-          "editorial_weight": 0.4286,
-          "freshness": 1.0,
-          "geographic_relevance": 1.0,
-          "impact": 0.3333,
-          "novelty": 1.0,
-          "prominence": 0.6,
-          "source_reliability": 0.6923
-        },
-        "total": 0.5574,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "muere",
-      "subject_names": [
-        "muere",
-        "valladolid"
-      ],
-      "subject_newsroom_count": 9,
-      "summary": "Un militaire de 21 ans est décédé après le renversement d’un véhicule militaire pendant des manoeuvres au champ de tir et d’entrainement de Renedo-Cabezón (Valladolid). L’accident a également fait au moins quatre autres militaires blessés selon les dépêches, et les faits se sont produits lors d’exercices de l’Armée de Terre à Valladolid."
+      "subject_newsroom_count": 10,
+      "summary": "L’Union européenne a infligé à TikTok une lourde amende d’environ 1,9–2 milliards d’euros/dollars et lui a ordonné de supprimer ou modifier des fonctions jugées « addictives », notamment le défilement continu et certaines notifications, estimant que ces éléments poussent les utilisateurs à rester sur la plateforme de manière excessive."
     }
   ],
-  "discarded_ingested": 41,
+  "discarded_ingested": 21,
   "discarded_kept": 5,
-  "generated_at": "2026-12-17T11:51:00.917308+00:00",
+  "generated_at": "2026-12-18T11:31:17.688385+00:00",
   "language": "fr",
   "period": "day",
   "schema_version": 2,

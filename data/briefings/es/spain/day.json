@@ -1,228 +1,68 @@
 {
   "clusters": [
     {
-      "cluster_id": "subject-anthropic-b59ee582f198",
-      "coherence": 0.3924545607346339,
-      "consequence": 3,
-      "countries": [
-        "china",
-        "france",
-        "sz",
-        "united-kingdom",
-        "united-states"
-      ],
-      "country_count": 5,
-      "editorial_day": "2026-12-18",
-      "headline": "Anthropic publica cientos de hipótesis biológicas y ofrece 100 millones de dólares para validarlas",
-      "independent_source_count": 6,
-      "members": [
-        {
-          "language": "fr",
-          "source": "francetvinfo.fr",
-          "source_country": "france",
-          "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/anthropic-publie-des-pistes-de-decouvertes-en-biologie-et-offre-100-millions-de-dollars-pour-les-tester_8334477.html#xtor=RSS-3-[lestitres]"
-        },
-        {
-          "language": "en",
-          "source": "bbc.co.uk",
-          "source_country": "united-kingdom",
-          "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "language": "fr",
-          "source": "24heures.ch",
-          "source_country": "sz",
-          "url": "https://www.24heures.ch/anthropic-100-millions-pour-tester-des-decouvertes-biologiques-796116754117"
-        },
-        {
-          "language": "zh",
-          "source": "sina.com.cn",
-          "source_country": "china",
-          "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-18/doc-inkepnxk3088138.shtml"
-        },
-        {
-          "language": "en",
-          "source": "wired.com",
-          "source_country": "united-states",
-          "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/"
-        },
-        {
-          "language": "en",
-          "source": "digg.com",
-          "source_country": "united-states",
-          "url": "https://digg.com/ai/moiyburf"
-        }
-      ],
-      "mentioned_countries": [
-        "spain"
-      ],
-      "origin_country": "china",
-      "outbound_source": "digg.com",
-      "outbound_url": "https://digg.com/ai/moiyburf",
-      "rank": 1,
-      "reference_newsroom_count": 2,
-      "reference_newsrooms": [
-        "bbc.co.uk",
-        "francetvinfo.fr"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.3925,
-          "corroboration": 0.7143,
-          "editorial_weight": 0.2,
-          "freshness": 1.0,
-          "geographic_relevance": 1.0,
-          "impact": 1.0,
-          "novelty": 1.0,
-          "prominence": 0.6,
-          "source_reliability": 0.6364
-        },
-        "total": 0.6763,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "anthropic",
-      "subject_names": [
-        "anthropic"
-      ],
-      "subject_newsroom_count": 5,
-      "summary": "La empresa de inteligencia artificial Anthropic ha divulgado cientos de posibles descubrimientos en biología generados por su modelo y ha anunciado un fondo de hasta 100 millones de dólares para financiar a científicos que verifiquen y prueben esas hipótesis en entornos de investigación."
-    },
-    {
-      "cluster_id": "subject-espana-3d2a07f9b809",
-      "coherence": 0.4366962708354871,
+      "cluster_id": "subject-vox-fd68baac5848",
+      "coherence": 0.4182953802295776,
       "consequence": 2,
       "countries": [
         "spain"
       ],
       "country_count": 1,
       "editorial_day": "2026-12-18",
-      "headline": "El Banco de España recorta su previsión de inflación para 2027 al 3,2%",
-      "independent_source_count": 4,
+      "headline": "La Fiscalía Europea investiga el uso de fondos de la UE vinculado a Vox",
+      "independent_source_count": 3,
       "members": [
         {
           "language": "es",
           "source": "elpais.com",
           "source_country": "spain",
-          "url": "https://elpais.com/economia/2026-12-18/el-banco-de-espana-aligera-la-prevision-de-inflacion-para-2027-hasta-el-32.html"
+          "url": "https://elpais.com/espana/2026-12-18/la-fiscalia-europea-investiga-a-un-diputado-y-exjefe-de-la-oficina-tecnica-de-vox.html"
         },
         {
           "language": "es",
-          "source": "eldiario.es",
+          "source": "elmundo.es",
           "source_country": "spain",
-          "url": "https://www.eldiario.es/economia/banco-espana-preve-freno-inflacion-caida-petroleo-ipc-seguira-3-2027_1_13745994.html"
+          "url": "https://www.elmundo.es/espana/2026/12/18/6b258094e85ece4e2e8b45a4.html"
         },
         {
           "language": "es",
-          "source": "elespanol.com",
+          "source": "elmundo.es",
           "source_country": "spain",
-          "url": "https://www.elespanol.com/invertia/economia/macroeconomia/20261218/banco-espana-rebaja-impacto-combustible-inflacion-recorta-medio-punto-prevision/1003744499345_0.html"
+          "url": "https://www.elmundo.es/espana/2026/12/18/6b24ee01e4d4d8bb058b459a.html"
         },
         {
           "language": "es",
-          "source": "europapress.es",
+          "source": "rtve.es",
           "source_country": "spain",
-          "url": "https://www.europapress.es/economia/macroeconomia-00338/noticia-banco-espana-mantiene-26-22-pib-2026-2027-mejora-estimacion-inflacion-20261218120052.html"
+          "url": "https://www.rtve.es/noticias/20261218/fiscalia-europea-vox-pago-asesores-fondos-europeos/17366226.shtml"
         }
       ],
       "mentioned_countries": [
         "spain"
       ],
       "origin_country": "spain",
-      "outbound_source": "eldiario.es",
-      "outbound_url": "https://www.eldiario.es/economia/banco-espana-preve-freno-inflacion-caida-petroleo-ipc-seguira-3-2027_1_13745994.html",
-      "rank": 2,
-      "reference_newsroom_count": 4,
-      "reference_newsrooms": [
-        "eldiario.es",
-        "elespanol.com",
-        "elpais.com",
-        "europapress.es"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.4367,
-          "corroboration": 0.3333,
-          "editorial_weight": 0.3333,
-          "freshness": 1.0,
-          "geographic_relevance": 1.0,
-          "impact": 0.6667,
-          "novelty": 1.0,
-          "prominence": 0.5,
-          "source_reliability": 0.6
-        },
-        "total": 0.5974,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "espana",
-      "subject_names": [
-        "ayuso",
-        "banco",
-        "bruselas",
-        "consejo",
-        "espana",
-        "madrid"
-      ],
-      "subject_newsroom_count": 14,
-      "summary": "El Banco de España ajusta a la baja su proyección de inflación para 2027 hasta el 3,2%, atribuyendo parte del descenso a la menor influencia del combustible tras la caída del petróleo; además mantiene sus previsiones de crecimiento del PIB en 2,6% para 2026 y 2,2% para 2027."
-    },
-    {
-      "cluster_id": "subject-vox-b19834263e7f",
-      "coherence": null,
-      "consequence": 2,
-      "countries": [
-        "brazil",
-        "france"
-      ],
-      "country_count": 2,
-      "editorial_day": "2026-12-17",
-      "headline": "Registro en la sede de Vox en Madrid en el marco de una investigación sobre fondos",
-      "independent_source_count": 3,
-      "members": [
-        {
-          "language": "fr",
-          "source": "lemonde.fr",
-          "source_country": "france",
-          "url": "https://www.lemonde.fr/international/article/2026/12/17/en-espagne-le-siege-du-parti-d-extreme-droite-vox-perquisitionne-dans-le-cadre-d-une-enquete-sur-un-possible-detournement-de-fonds-de-l-ue_6822522_3210.html"
-        },
-        {
-          "language": "fr",
-          "source": "la-croix.com",
-          "source_country": "france",
-          "url": "https://www.la-croix.com/espagne-perquisition-au-siege-de-vox-en-pleines-negociations-pour-entrer-au-gouvernement-20261217"
-        },
-        {
-          "language": "pt",
-          "source": "globo.com",
-          "source_country": "brazil",
-          "url": "https://g1.globo.com/mundo/noticia/2026/12/17/sede-do-vox-de-extrema-direita-e-alvo-de-buscas-em-meio-as-negociacoes-para-integrar-novo-governo-na-espanha.ghtml"
-        }
-      ],
-      "mentioned_countries": [
-        "spain"
-      ],
-      "origin_country": "brazil",
-      "outbound_source": "lemonde.fr",
-      "outbound_url": "https://www.lemonde.fr/international/article/2026/12/17/en-espagne-le-siege-du-parti-d-extreme-droite-vox-perquisitionne-dans-le-cadre-d-une-enquete-sur-un-possible-detournement-de-fonds-de-l-ue_6822522_3210.html",
-      "rank": 3,
+      "outbound_source": "rtve.es",
+      "outbound_url": "https://www.rtve.es/noticias/20261218/fiscalia-europea-vox-pago-asesores-fondos-europeos/17366226.shtml",
+      "rank": 1,
       "reference_newsroom_count": 3,
       "reference_newsrooms": [
-        "globo.com",
-        "la-croix.com",
-        "lemonde.fr"
+        "elmundo.es",
+        "elpais.com",
+        "rtve.es"
       ],
       "score": {
         "components": {
-          "coherence": 0.5,
-          "corroboration": 0.5,
+          "coherence": 0.4183,
+          "corroboration": 0.3333,
           "editorial_weight": 0.2727,
           "freshness": 0.7071,
           "geographic_relevance": 1.0,
           "impact": 0.6667,
           "novelty": 1.0,
           "prominence": 0.4286,
-          "source_reliability": 0.5294
+          "source_reliability": 0.6
         },
-        "total": 0.5663,
+        "total": 0.5434,
         "weights_version": "2026-08-20.4"
       },
       "subject_label": "vox",
@@ -230,65 +70,93 @@
         "abascal",
         "buxade",
         "fiscalia europea",
-        "moncloa",
-        "parlamento",
-        "sanchez",
+        "psoe",
         "vox"
       ],
-      "subject_newsroom_count": 16,
-      "summary": "La sede del partido de extrema derecha Vox en Madrid fue registrada por las autoridades en relación con una investigación sobre un posible desvío de fondos de la Unión Europea; la diligencia se produjo mientras se llevaban a cabo negociaciones para la formación del nuevo gobierno en España, según coinciden los artículos."
+      "subject_newsroom_count": 12,
+      "summary": "La Fiscalía Europea ha abierto investigaciones sobre el presunto uso indebido de fondos europeos relacionadas con miembros y cargos vinculados a Vox; entre los investigados están un cargo de la Oficina Técnica del partido y un diputado electo que fue jefe de esa oficina, y la Fiscalía solicitará al Congreso autorización para ampliar la investigación sobre el diputado por contratos con fondos de la UE."
     },
     {
-      "cluster_id": "subject-crimea-9e19fa54112a",
-      "coherence": 0.482137199585707,
+      "cluster_id": "subject-reino-unido-4142812d4c31",
+      "coherence": null,
+      "consequence": 1,
+      "countries": [
+        "spain"
+      ],
+      "country_count": 1,
+      "editorial_day": "2026-12-19",
+      "headline": "Detienen en Torrevieja a un fugitivo reclamado por Reino Unido por 15 delitos sexuales",
+      "independent_source_count": 3,
+      "members": [
+        {
+          "language": "es",
+          "source": "elmundo.es",
+          "source_country": "spain",
+          "url": "https://www.elmundo.es/comunidad-valenciana/2026/12/19/6b26451dfc6c832c308b45c9.html"
+        },
+        {
+          "language": "es",
+          "source": "elconfidencial.com",
+          "source_country": "spain",
+          "url": "https://www.elconfidencial.com/espana/comunidad-valenciana/2026-12-19/detenido-torrevieja-abuso-menores-extradicion-1tna-1tps_4488276/"
+        },
+        {
+          "language": "es",
+          "source": "europapress.es",
+          "source_country": "spain",
+          "url": "https://www.europapress.es/comunitat-valenciana/noticia-detenido-torrevieja-fugitivo-73-anos-reclamado-reino-unido-15-delitos-sexuales-20261219103237.html"
+        }
+      ],
+      "mentioned_countries": [
+        "united-kingdom",
+        "spain"
+      ],
+      "origin_country": "spain",
+      "outbound_source": "elmundo.es",
+      "outbound_url": "https://www.elmundo.es/comunidad-valenciana/2026/12/19/6b26451dfc6c832c308b45c9.html",
+      "rank": 2,
+      "reference_newsroom_count": 3,
+      "reference_newsrooms": [
+        "elconfidencial.com",
+        "elmundo.es",
+        "europapress.es"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.5,
+          "corroboration": 0.3333,
+          "editorial_weight": 0.2727,
+          "freshness": 1.0,
+          "geographic_relevance": 1.0,
+          "impact": 0.3333,
+          "novelty": 1.0,
+          "prominence": 0.4286,
+          "source_reliability": 0.5294
+        },
+        "total": 0.5114,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "reino unido",
+      "subject_names": [
+        "reino unido"
+      ],
+      "subject_newsroom_count": 9,
+      "summary": "Las tres crónicas coinciden en que la Policía detuvo en Torrevieja (Alicante) a un hombre de 73 años reclamado por las autoridades del Reino Unido por un total de 15 delitos de índole sexual contra menores; la detención se produjo tras la localización del fugitivo en la localidad alicantina y su puesta a disposición de las fuerzas policiales."
+    },
+    {
+      "cluster_id": "subject-crimea-df887829f73c",
+      "coherence": 0.4837114590616185,
       "consequence": 3,
       "countries": [
-        "france",
         "spain",
         "united-kingdom"
       ],
-      "country_count": 3,
-      "editorial_day": "2026-12-18",
+      "country_count": 2,
+      "editorial_day": "2026-12-19",
       "filled_from": "europe",
-      "headline": "Ucrania atacó de nuevo el puente de Crimea que conecta con Rusia",
-      "independent_source_count": 9,
+      "headline": "Ucrania vuelve a atacar el puente de Kerch que une Crimea con Rusia",
+      "independent_source_count": 4,
       "members": [
-        {
-          "language": "fr",
-          "source": "lemonde.fr",
-          "source_country": "france",
-          "url": "https://www.lemonde.fr/international/live/2026/12/18/en-direct-guerre-en-ukraine-l-armee-ukrainienne-a-de-nouveau-attaque-le-pont-de-crimee_6821338_3210.html"
-        },
-        {
-          "language": "fr",
-          "source": "liberation.fr",
-          "source_country": "france",
-          "url": "https://www.liberation.fr/international/europe/lukraine-frappe-de-nouveau-le-pont-de-crimee-20261218_SN4VMOMWWFC2TKZT6DVO7FTYGY/"
-        },
-        {
-          "language": "fr",
-          "source": "la-croix.com",
-          "source_country": "france",
-          "url": "https://www.la-croix.com/international/ukraine-russie-jour-1759-point-conflit-ukrainien-poutine-aujourdhui-20261218"
-        },
-        {
-          "language": "fr",
-          "source": "france24.com",
-          "source_country": "france",
-          "url": "https://www.france24.com/fr/europe/20261218-guerre-ukraine-en-direct-kiev-attaque-pont-crimee-circulation-suspendue-declare-moscou-russie"
-        },
-        {
-          "language": "fr",
-          "source": "rfi.fr",
-          "source_country": "france",
-          "url": "https://www.rfi.fr/fr/europe/20261218-ukraine-le-pont-de-crim%C3%A9e-de-nouveau-attaqu%C3%A9-une-frappe-fait-trois-morts-%C3%A0-lougansk-selon-moscou"
-        },
-        {
-          "language": "fr",
-          "source": "lexpress.fr",
-          "source_country": "france",
-          "url": "https://www.lexpress.fr/monde/europe/guerre-en-ukraine-le-pont-de-crimee-de-nouveau-frappe-par-kiev-DDQEZLAJCVA4JBVIV5PFOZAFPM/"
-        },
         {
           "language": "es",
           "source": "lavanguardia.com",
@@ -306,40 +174,41 @@
           "source": "theguardian.com",
           "source_country": "united-kingdom",
           "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia"
+        },
+        {
+          "language": "en",
+          "source": "bbc.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
         }
       ],
       "mentioned_countries": [
         "up"
       ],
-      "origin_country": "france",
-      "outbound_source": "france24.com",
-      "outbound_url": "https://www.france24.com/fr/europe/20261218-guerre-ukraine-en-direct-kiev-attaque-pont-crimee-circulation-suspendue-declare-moscou-russie",
-      "rank": 4,
-      "reference_newsroom_count": 9,
+      "origin_country": "spain",
+      "outbound_source": "lavanguardia.com",
+      "outbound_url": "https://www.lavanguardia.com/internacional/20261218/11711716/ucrania-vuelve-a-atacar-el-puente-de-crimea.html",
+      "rank": 3,
+      "reference_newsroom_count": 4,
       "reference_newsrooms": [
+        "bbc.co.uk",
         "eldiario.es",
-        "france24.com",
-        "la-croix.com",
         "lavanguardia.com",
-        "lemonde.fr",
-        "lexpress.fr",
-        "liberation.fr",
-        "rfi.fr",
         "theguardian.com"
       ],
       "score": {
         "components": {
-          "coherence": 0.4821,
-          "corroboration": 0.6,
-          "editorial_weight": 0.5294,
+          "coherence": 0.4837,
+          "corroboration": 0.5,
+          "editorial_weight": 0.3333,
           "freshness": 1.0,
           "geographic_relevance": 0.5,
           "impact": 1.0,
           "novelty": 1.0,
-          "prominence": 0.6923,
-          "source_reliability": 0.7714
+          "prominence": 0.5,
+          "source_reliability": 0.6
         },
-        "total": 0.7143,
+        "total": 0.643,
         "weights_version": "2026-08-20.4"
       },
       "subject_label": "crimea",
@@ -349,144 +218,188 @@
         "kiev",
         "putin",
         "rusia",
+        "russia",
         "ucrania",
         "ukraine"
       ],
-      "subject_newsroom_count": 13,
-      "summary": "Varios medios informan que Ucrania llevó a cabo un nuevo ataque contra el puente de Crimea (puente de Kerch) que une Crimea con Rusia, provocando la suspensión de la circulación; además se reporta una huelga o ataque en la región de Louhansk con víctimas mortales informadas por las autoridades rusas."
+      "subject_newsroom_count": 7,
+      "summary": "Varios medios coinciden en que Ucrania llevó a cabo un ataque contra el puente de Kerch, la infraestructura ferroviaria y viaria que conecta la península de Crimea, anexada por Rusia, con territorio ruso. Las fuentes citadas indican que el ataque dañó el puente y que las autoridades rusas informaron sobre el incidente; no se ofrecen en los artículos cifras exactas de víctimas ni detalles técnicos adicionales compartidos por todas las piezas."
     },
     {
-      "cluster_id": "subject-tiktok-a11a130715de",
-      "coherence": 0.5534405115269512,
+      "cluster_id": "subject-camara-f26aabeb9e03",
+      "coherence": 0.3903429801399483,
       "consequence": 3,
       "countries": [
-        "france",
-        "it",
-        "mx",
-        "sf",
-        "united-kingdom",
-        "united-states"
+        "ar",
+        "spain"
       ],
-      "country_count": 6,
-      "editorial_day": "2026-12-18",
+      "country_count": 2,
+      "editorial_day": "2026-12-19",
       "filled_from": "europe",
-      "headline": "La UE multa a TikTok con 2.000 millones de euros por diseño adictivo",
-      "independent_source_count": 12,
+      "headline": "Andy Burnham propone abolir la Cámara de los Lores y provoca controversia",
+      "independent_source_count": 6,
       "members": [
         {
-          "language": "fr",
-          "source": "la-croix.com",
-          "source_country": "france",
-          "url": "https://www.la-croix.com/economie/scrolling-pushs-tiktok-lourdement-sanctionne-par-l-ue-pour-son-caractere-addictif-20261217"
+          "language": "es",
+          "source": "elpais.com",
+          "source_country": "spain",
+          "url": "https://elpais.com/internacional/2026-12-18/tension-entre-la-corona-y-el-gobierno-britanico-por-el-plan-de-burnham-para-abolir-la-camara-de-los-lores.html"
+        },
+        {
+          "language": "es",
+          "source": "abc.es",
+          "source_country": "spain",
+          "url": "https://www.abc.es/internacional/oposicion-interna-laborismo-amenaza-planes-burnham-reformar-20261218154245-nt.html"
+        },
+        {
+          "language": "es",
+          "source": "eldiario.es",
+          "source_country": "spain",
+          "url": "https://www.eldiario.es/internacional/revolucion-britanica-plan-andy-burnham-abolir-camara-lores-despues-siete-siglos_1_13744904.html"
+        },
+        {
+          "language": "es",
+          "source": "elmundo.es",
+          "source_country": "spain",
+          "url": "https://www.elmundo.es/internacional/2026/12/19/6b257fa521efa0e90c8b45e1.html"
+        },
+        {
+          "language": "es",
+          "source": "infobae.com",
+          "source_country": "ar",
+          "url": "https://www.infobae.com/america/mundo/2026/12/18/andy-burnham-dio-detalles-de-su-plan-para-reformar-la-camara-de-los-lores-que-dijo-de-la-reaccion-del-rey-carlos-iii/"
+        },
+        {
+          "language": "es",
+          "source": "ambito.com",
+          "source_country": "ar",
+          "url": "https://www.ambito.com/mundo/el-plan-andy-burnham-eliminar-la-camara-los-lores-genero-polemica-y-una-inusual-reaccion-reino-unido-n6357378"
+        }
+      ],
+      "mentioned_countries": [
+        "united-kingdom"
+      ],
+      "origin_country": "ar",
+      "outbound_source": "eldiario.es",
+      "outbound_url": "https://www.eldiario.es/internacional/revolucion-britanica-plan-andy-burnham-abolir-camara-lores-despues-siete-siglos_1_13744904.html",
+      "rank": 4,
+      "reference_newsroom_count": 4,
+      "reference_newsrooms": [
+        "abc.es",
+        "eldiario.es",
+        "elmundo.es",
+        "elpais.com"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.3903,
+          "corroboration": 0.5,
+          "editorial_weight": 0.3333,
+          "freshness": 1.0,
+          "geographic_relevance": 0.5,
+          "impact": 1.0,
+          "novelty": 1.0,
+          "prominence": 0.6,
+          "source_reliability": 0.6667
+        },
+        "total": 0.6382,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "camara",
+      "subject_names": [
+        "andy burnham",
+        "burnham",
+        "camara",
+        "lores",
+        "royaume-uni"
+      ],
+      "subject_newsroom_count": 7,
+      "summary": "Andy Burnham presentó un plan para reemplazar o abolir la Cámara de los Lores tras siglos de existencia; la iniciativa ha generado fuerte polémica en Reino Unido, con rechazo o preocupación expresados desde la Corona, el Gobierno y sectores del propio Partido Laborista, y ha motivado un inusual enfrentamiento público entre Buckingham Palace y Downing Street."
+    },
+    {
+      "cluster_id": "subject-afd-76234e5689f4",
+      "coherence": 0.4544789859371461,
+      "consequence": 3,
+      "countries": [
+        "pk",
+        "spain",
+        "united-kingdom"
+      ],
+      "country_count": 3,
+      "editorial_day": "2026-12-19",
+      "filled_from": "europe",
+      "headline": "Los estados alemanes acuerdan crear un grupo para estudiar la posible prohibición del AfD",
+      "independent_source_count": 4,
+      "members": [
+        {
+          "language": "en",
+          "source": "theguardian.com",
+          "source_country": "united-kingdom",
+          "url": "https://www.theguardian.com/world/2026/dec/18/german-states-working-group-ban-the-afd"
         },
         {
           "language": "en",
           "source": "bbc.co.uk",
           "source_country": "united-kingdom",
-          "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss"
         },
         {
           "language": "en",
-          "source": "npr.org",
-          "source_country": "united-states",
-          "url": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok"
+          "source": "elpais.com",
+          "source_country": "spain",
+          "url": "https://english.elpais.com/international/2026-12-18/upper-house-of-german-parliament-approves-working-group-to-study-the-possibility-of-banning-afd.html"
         },
         {
           "language": "en",
-          "source": "pbs.org",
-          "source_country": "united-states",
-          "url": "https://www.pbs.org/newshour/world/eu-fines-tiktok-2-billion-as-regulators-target-features-that-keep-users-scrolling"
-        },
-        {
-          "language": "en",
-          "source": "wuwf.org",
-          "source_country": "united-states",
-          "url": "https://www.wuwf.org/2026-12-17/the-eu-fines-tiktok-2-billion-over-its-addictive-design"
-        },
-        {
-          "language": "en",
-          "source": "krwg.org",
-          "source_country": "united-states",
-          "url": "https://www.krwg.org/national-news/2026-12-17/the-eu-fines-tiktok-2-billion-over-its-addictive-design"
-        },
-        {
-          "language": "en",
-          "source": "kjzz.org",
-          "source_country": "united-states",
-          "url": "https://www.kjzz.org/npr-top-stories/2026-12-17/the-eu-fines-tiktok-2-billion-over-its-addictive-design"
-        },
-        {
-          "language": "en",
-          "source": "kvnf.org",
-          "source_country": "united-states",
-          "url": "https://www.kvnf.org/2026-12-17/eu-fines-tiktok-2-billion-for-addictive-design"
-        },
-        {
-          "language": "en",
-          "source": "southcarolinapublicradio.org",
-          "source_country": "united-states",
-          "url": "https://www.southcarolinapublicradio.org/news/2026-12-17/the-eu-fines-tiktok-2-billion-over-its-addictive-design"
-        },
-        {
-          "language": "en",
-          "source": "news24.com",
-          "source_country": "sf",
-          "url": "https://www.news24.com/business/tech/tiktok-gets-record-fine-over-addictive-design-with-eu-demanding-scrolling-changes-20261217/"
-        },
-        {
-          "language": "es",
-          "source": "lineadirectaportal.com",
-          "source_country": "mx",
-          "url": "https://lineadirectaportal.com/internacional/union-europea-impone-multa-de-2-mil-mdd-a-tiktok-por-diseno-adictivo-exige-eliminar-scroll-infinito-2026-12-17__1752884"
-        },
-        {
-          "language": "it",
-          "source": "ansa.it",
-          "source_country": "it",
-          "url": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/17/ansa-scroll-infinito-e-design-compulsivo-maxi-multa-ue-a-tiktok_63ea0fbc-93df-40b6-abc4-9aefe0a9a980.html"
+          "source": "tribune.com.pk",
+          "source_country": "pk",
+          "url": "https://tribune.com.pk/story/2646250/german-upper-house-supports-review-that-could-lead-to-afd-ban"
         }
       ],
       "mentioned_countries": [
-        "be"
+        "germany"
       ],
-      "origin_country": "france",
-      "outbound_source": "la-croix.com",
-      "outbound_url": "https://www.la-croix.com/economie/scrolling-pushs-tiktok-lourdement-sanctionne-par-l-ue-pour-son-caractere-addictif-20261217",
+      "origin_country": "pk",
+      "outbound_source": "theguardian.com",
+      "outbound_url": "https://www.theguardian.com/world/2026/dec/18/german-states-working-group-ban-the-afd",
       "rank": 5,
-      "reference_newsroom_count": 5,
+      "reference_newsroom_count": 3,
       "reference_newsrooms": [
-        "ansa.it",
         "bbc.co.uk",
-        "la-croix.com",
-        "npr.org",
-        "pbs.org"
+        "elpais.com",
+        "theguardian.com"
       ],
       "score": {
         "components": {
-          "coherence": 0.5534,
-          "corroboration": 0.75,
-          "editorial_weight": 0.3846,
+          "coherence": 0.4545,
+          "corroboration": 0.6,
+          "editorial_weight": 0.2727,
           "freshness": 1.0,
           "geographic_relevance": 0.5,
           "impact": 1.0,
           "novelty": 1.0,
-          "prominence": 0.75,
-          "source_reliability": 0.7838
+          "prominence": 0.5,
+          "source_reliability": 0.5789
         },
-        "total": 0.7054,
+        "total": 0.6339,
         "weights_version": "2026-08-20.4"
       },
-      "subject_label": "tiktok",
+      "subject_label": "afd",
       "subject_names": [
-        "tiktok"
+        "afd",
+        "alemania",
+        "camara",
+        "german",
+        "parlamento",
+        "sajonia-anhalt"
       ],
-      "subject_newsroom_count": 10,
-      "summary": "La Unión Europea impuso una multa de alrededor de 2.000 millones de euros a TikTok y le exigió dejar de usar funciones que fomentan el uso compulsivo, como el desplazamiento infinito y notificaciones diseñadas para mantener a los usuarios en la aplicación; las sanciones buscan obligar cambios en el diseño de la plataforma para reducir su carácter adictivo."
+      "subject_newsroom_count": 11,
+      "summary": "Los gobiernos de los estados alemanes y la cámara alta respaldaron la creación de un grupo de trabajo o comisión encargada de analizar la viabilidad legal y política de prohibir al partido de derecha alternativa AfD; las decisiones en distintos parlamentos estatales y en la cámara alta coinciden en iniciar ese examen formal."
     }
   ],
-  "discarded_ingested": 21,
+  "discarded_ingested": 11,
   "discarded_kept": 5,
-  "generated_at": "2026-12-18T11:31:17.688385+00:00",
+  "generated_at": "2026-12-19T10:55:42.617573+00:00",
   "language": "es",
   "period": "day",
   "schema_version": 2,

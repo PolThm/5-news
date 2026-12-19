@@ -1,55 +1,699 @@
 {
   "clusters": [
     {
-      "cluster_id": "subject-crimea-9e19fa54112a",
-      "coherence": 0.482137199585707,
+      "cluster_id": "subject-japon-76aefc41ea56",
+      "coherence": 0.5256470529920112,
+      "consequence": 3,
+      "countries": [
+        "co",
+        "it",
+        "mx",
+        "pe",
+        "spain",
+        "united-states",
+        "unknown",
+        "ve"
+      ],
+      "country_count": 8,
+      "editorial_day": "2026-12-19",
+      "headline": "Magnitude 7.2 earthquake strikes off northern Japan near Hokkaido",
+      "independent_source_count": 11,
+      "members": [
+        {
+          "language": "es",
+          "source": "lavanguardia.com",
+          "source_country": "spain",
+          "url": "https://www.lavanguardia.com/internacional/20261218/11712190/terremoto-magnitud-7-sacude-norte-japon.html"
+        },
+        {
+          "language": "es",
+          "source": "20minutos.es",
+          "source_country": "spain",
+          "url": "https://www.20minutos.es/internacional/un-terremoto-magnitud-7-2-sacude-norte-japon_7075402_0.html"
+        },
+        {
+          "language": "en",
+          "source": "euronews.com",
+          "source_country": "it",
+          "url": "https://www.euronews.com/2026/12/18/magnitude-72-earthquake-strikes-off-northern-japan"
+        },
+        {
+          "language": "es",
+          "source": "noticialdia.com",
+          "source_country": "unknown",
+          "url": "https://noticialdia.com/al-dia/terremoto-de-magnitud-72-sacudio-la-frontera-maritima-entre-japon-y-rusia-sin-alerta-mayor-de-tsunami/"
+        },
+        {
+          "language": "es",
+          "source": "pulzo.com",
+          "source_country": "co",
+          "url": "https://www.pulzo.com/mundo/sismo-de-magnitud-7-2-sacude-hokkaido-japon-sin-alerta-de-tsunami-ni-victimas-PP5383715A"
+        },
+        {
+          "language": "es",
+          "source": "eldictamen.mx",
+          "source_country": "mx",
+          "url": "https://www.eldictamen.mx/un-terremoto-de-magnitud-72-sacude-el-norte-de-japon/"
+        },
+        {
+          "language": "es",
+          "source": "sandiegored.com",
+          "source_country": "mx",
+          "url": "https://www.sandiegored.com/noticia/japon-se-estremece-con-un-fuerte-sismo-de-magnitud-7-1/"
+        },
+        {
+          "language": "es",
+          "source": "notisistema.com",
+          "source_country": "mx",
+          "url": "https://www.notisistema.com/noticias/terremoto-de-magnitud-7-2-sacude-japon/"
+        },
+        {
+          "language": "es",
+          "source": "listindiario.com",
+          "source_country": "united-states",
+          "url": "https://listindiario.com/las-mundiales/20261218/terremoto-magnitud-7-2-sacude-norte-japon_934233.html"
+        },
+        {
+          "language": "es",
+          "source": "ultimasnoticias.com.ve",
+          "source_country": "ve",
+          "url": "https://ultimasnoticias.com.ve/actualidad/potente-terremoto-de-7-2-grados-sacude-a-japon/"
+        },
+        {
+          "language": "es",
+          "source": "larepublica.pe",
+          "source_country": "pe",
+          "url": "https://larepublica.pe:443/mundo/2026/12/18/terremoto-de-magnitud-72-sacude-la-isla-de-hokkaido-en-el-norte-de-japon-segun-agencia-estatal-883314"
+        }
+      ],
+      "mentioned_countries": [
+        "japan"
+      ],
+      "origin_country": "co",
+      "outbound_source": "20minutos.es",
+      "outbound_url": "https://www.20minutos.es/internacional/un-terremoto-magnitud-7-2-sacude-norte-japon_7075402_0.html",
+      "rank": 1,
+      "reference_newsroom_count": 3,
+      "reference_newsrooms": [
+        "20minutos.es",
+        "euronews.com",
+        "lavanguardia.com"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.5256,
+          "corroboration": 0.8,
+          "editorial_weight": 0.2727,
+          "freshness": 1.0,
+          "geographic_relevance": 1.0,
+          "impact": 1.0,
+          "novelty": 1.0,
+          "prominence": 0.7333,
+          "source_reliability": 0.7576
+        },
+        "total": 0.7284,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "japon",
+      "subject_names": [
+        "japan",
+        "japon"
+      ],
+      "subject_newsroom_count": 9,
+      "summary": "A magnitude 7.2 earthquake occurred off the northern coast of Japan near Hokkaido, centered on the maritime border area with Russia. Authorities reported no major tsunami alert and initial accounts indicated no immediate reports of casualties."
+    },
+    {
+      "cluster_id": "subject-trump-972dd19a5450",
+      "coherence": 0.8650569407985897,
+      "consequence": 3,
+      "countries": [
+        "united-kingdom",
+        "united-states"
+      ],
+      "country_count": 2,
+      "editorial_day": "2026-12-19",
+      "headline": "Trump tells South Korea he will withdraw US troops unless trade deal reached",
+      "independent_source_count": 12,
+      "members": [
+        {
+          "language": "en",
+          "source": "theguardian.com",
+          "source_country": "united-kingdom",
+          "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced"
+        },
+        {
+          "language": "en",
+          "source": "pbs.org",
+          "source_country": "united-states",
+          "url": "https://www.pbs.org/newshour/politics/trump-threatens-to-pull-u-s-troops-from-south-korea-unless-deal-on-trade-is-reached"
+        },
+        {
+          "language": "en",
+          "source": "burnhamandhighbridgeweeklynews.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.burnhamandhighbridgeweeklynews.co.uk/news/national/26831907.trump-threatens-pull-troops-south-korea-unless-trade-deal-agreed/"
+        },
+        {
+          "language": "en",
+          "source": "cravenherald.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.cravenherald.co.uk/news/national/26831907.trump-threatens-pull-troops-south-korea-unless-trade-deal-agreed/"
+        },
+        {
+          "language": "en",
+          "source": "dorsetecho.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.dorsetecho.co.uk/news/national/26831907.trump-threatens-pull-troops-south-korea-unless-trade-deal-agreed/"
+        },
+        {
+          "language": "en",
+          "source": "eveshamjournal.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.eveshamjournal.co.uk/news/national/26831907.trump-threatens-pull-troops-south-korea-unless-trade-deal-agreed/"
+        },
+        {
+          "language": "en",
+          "source": "burytimes.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.burytimes.co.uk/news/national/26831907.trump-threatens-pull-troops-south-korea-unless-trade-deal-agreed/"
+        },
+        {
+          "language": "en",
+          "source": "oxfordmail.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.oxfordmail.co.uk/news/national/26831907.trump-threatens-pull-troops-south-korea-unless-trade-deal-agreed/"
+        },
+        {
+          "language": "en",
+          "source": "caledonianrecord.com",
+          "source_country": "united-states",
+          "url": "https://www.caledonianrecord.com/news/national/trump-threatens-to-pull-us-troops-from-south-korea-unless-the-two-countries-reach-a/article_69f6afa5-d64f-5e4a-82a9-37d829ebfd4f.html"
+        },
+        {
+          "language": "en",
+          "source": "darlingtonandstocktontimes.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.darlingtonandstocktontimes.co.uk/news/national/26831907.trump-threatens-pull-troops-south-korea-unless-trade-deal-agreed/"
+        },
+        {
+          "language": "en",
+          "source": "dunmowbroadcast.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.dunmowbroadcast.co.uk/news/national/26831907.trump-threatens-pull-troops-south-korea-unless-trade-deal-agreed/"
+        },
+        {
+          "language": "en",
+          "source": "thisisoxfordshire.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.thisisoxfordshire.co.uk/news/national/26831907.trump-threatens-pull-troops-south-korea-unless-trade-deal-agreed/"
+        }
+      ],
+      "mentioned_countries": [
+        "ks",
+        "kn"
+      ],
+      "origin_country": "united-kingdom",
+      "outbound_source": "pbs.org",
+      "outbound_url": "https://www.pbs.org/newshour/politics/trump-threatens-to-pull-u-s-troops-from-south-korea-unless-deal-on-trade-is-reached",
+      "rank": 2,
+      "reference_newsroom_count": 2,
+      "reference_newsrooms": [
+        "pbs.org",
+        "theguardian.com"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.8651,
+          "corroboration": 0.5,
+          "editorial_weight": 0.2,
+          "freshness": 1.0,
+          "geographic_relevance": 1.0,
+          "impact": 1.0,
+          "novelty": 1.0,
+          "prominence": 0.75,
+          "source_reliability": 0.7647
+        },
+        "total": 0.7225,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "trump",
+      "subject_names": [
+        "congress",
+        "donald trump",
+        "kim jong-un",
+        "trump",
+        "washington"
+      ],
+      "subject_newsroom_count": 23,
+      "summary": "President Donald Trump warned South Korea that he would pull US forces out of the country unless the two governments negotiate a trade deal to reduce the US trade deficit, making the troop presence conditional on reaching an agreement."
+    },
+    {
+      "cluster_id": "subject-cuba-d13f243dd559",
+      "coherence": 0.4521386580253727,
       "consequence": 3,
       "countries": [
         "france",
         "spain",
-        "united-kingdom"
+        "united-states"
       ],
       "country_count": 3,
-      "editorial_day": "2026-12-18",
-      "headline": "Ukraine launches new attack on Kerch (Crimean) bridge",
-      "independent_source_count": 9,
+      "editorial_day": "2026-12-19",
+      "headline": "United States prepares for a possible military operation in Cuba",
+      "independent_source_count": 6,
+      "members": [
+        {
+          "language": "fr",
+          "source": "lefigaro.fr",
+          "source_country": "france",
+          "url": "https://www.lefigaro.fr/international/l-armee-americaine-preparerait-une-operation-militaire-sur-cuba-selon-les-medias-americains-20261218"
+        },
+        {
+          "language": "es",
+          "source": "abc.es",
+          "source_country": "spain",
+          "url": "https://www.abc.es/internacional/eeuu-prepara-posible-operacion-militar-cuba-segun-20261219102542-nt.html"
+        },
+        {
+          "language": "es",
+          "source": "elmundo.es",
+          "source_country": "spain",
+          "url": "https://www.elmundo.es/internacional/2026/12/19/6b264102fdddff316f8b45be.html"
+        },
+        {
+          "language": "es",
+          "source": "20minutos.es",
+          "source_country": "spain",
+          "url": "https://www.20minutos.es/internacional/eeuu-organiza-su-ejercito-para-una-posible-operacion-militar-cuba-segun-cnn_7075604_0.html"
+        },
+        {
+          "language": "en",
+          "source": "politicalwire.com",
+          "source_country": "united-states",
+          "url": "https://politicalwire.com/2026/12/18/pentagon-weighs-military-operation-in-cuba/"
+        },
+        {
+          "language": "en",
+          "source": "haitisun.com",
+          "source_country": "united-states",
+          "url": "http://www.haitisun.com/news/279511622/us-weighs-potential-military-operation-in-cuba-amid-rising-pressure-on-havana-report"
+        }
+      ],
+      "mentioned_countries": [
+        "united-states",
+        "cu"
+      ],
+      "origin_country": "france",
+      "outbound_source": "lefigaro.fr",
+      "outbound_url": "https://www.lefigaro.fr/international/l-armee-americaine-preparerait-une-operation-militaire-sur-cuba-selon-les-medias-americains-20261218",
+      "rank": 3,
+      "reference_newsroom_count": 4,
+      "reference_newsrooms": [
+        "20minutos.es",
+        "abc.es",
+        "elmundo.es",
+        "lefigaro.fr"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.4521,
+          "corroboration": 0.6,
+          "editorial_weight": 0.3333,
+          "freshness": 1.0,
+          "geographic_relevance": 1.0,
+          "impact": 1.0,
+          "novelty": 1.0,
+          "prominence": 0.6,
+          "source_reliability": 0.6667
+        },
+        "total": 0.7056,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "cuba",
+      "subject_names": [
+        "america",
+        "cnn",
+        "cuba",
+        "eeuu",
+        "estados unidos"
+      ],
+      "subject_newsroom_count": 11,
+      "summary": "Multiple news outlets report that U.S. military and Pentagon officials are preparing and organizing forces for a potential military operation in Cuba amid heightened pressure on the Cuban government; the preparations are being discussed and weighed but no specific operation has been launched."
+    },
+    {
+      "cluster_id": "subject-luigi-mangione-d8199c691066",
+      "coherence": 0.5094334761594271,
+      "consequence": 1,
+      "countries": [
+        "brazil",
+        "france",
+        "it",
+        "mx",
+        "nl",
+        "pk",
+        "sn",
+        "spain",
+        "united-kingdom",
+        "united-states",
+        "unknown"
+      ],
+      "country_count": 11,
+      "editorial_day": "2026-12-19",
+      "headline": "Luigi Mangione sentenced to 35 years in prison for killing UnitedHealthcare CEO",
+      "independent_source_count": 39,
       "members": [
         {
           "language": "fr",
           "source": "lemonde.fr",
           "source_country": "france",
-          "url": "https://www.lemonde.fr/international/live/2026/12/18/en-direct-guerre-en-ukraine-l-armee-ukrainienne-a-de-nouveau-attaque-le-pont-de-crimee_6821338_3210.html"
+          "url": "https://www.lemonde.fr/international/article/2026/12/18/etats-unis-luigi-mangione-condamne-a-trente-cinq-ans-de-prison-dans-l-affaire-du-meurtre-du-patron-d-unitedhealthcare-a-new-york-en-2024_6822898_3210.html"
+        },
+        {
+          "language": "fr",
+          "source": "lefigaro.fr",
+          "source_country": "france",
+          "url": "https://www.lefigaro.fr/international/meurtre-du-patron-d-assurance-brian-thompson-a-new-york-luigi-mangione-fixe-sur-sa-peine-ce-vendredi-20261218"
         },
         {
           "language": "fr",
           "source": "liberation.fr",
           "source_country": "france",
-          "url": "https://www.liberation.fr/international/europe/lukraine-frappe-de-nouveau-le-pont-de-crimee-20261218_SN4VMOMWWFC2TKZT6DVO7FTYGY/"
+          "url": "https://www.liberation.fr/international/amerique/meurtre-dun-patron-dassurance-a-new-york-luigi-mangione-fixe-sur-sa-peine-vendredi-20261217_SDPGTZAF2ZHDZP4466FC3BCKNU/"
         },
         {
           "language": "fr",
-          "source": "la-croix.com",
+          "source": "mediapart.fr",
           "source_country": "france",
-          "url": "https://www.la-croix.com/international/ukraine-russie-jour-1759-point-conflit-ukrainien-poutine-aujourdhui-20261218"
+          "url": "https://www.mediapart.fr/journal/international/191226/luigi-mangione-condamne-35-ans-de-prison-pour-le-meurtre-d-un-dirigeant-d-assurance-sante"
+        },
+        {
+          "language": "fr",
+          "source": "francetvinfo.fr",
+          "source_country": "france",
+          "url": "https://www.franceinfo.fr/faits-divers/justice-proces/luigi-mangione-condamne-a-35-ans-de-prison-pour-le-meurtre-d-un-patron-d-assurance-sante-americain-en-pleine-rue-a-new-york-en-2024_8335845.html#xtor=RSS-3-[lestitres]"
+        },
+        {
+          "language": "fr",
+          "source": "francetvinfo.fr",
+          "source_country": "france",
+          "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/accuse-du-meurtre-d-un-patron-d-assurance-sante-luigi-mangione-divise-l-amerique_8335818.html#xtor=RSS-3-%5Bmonde%5D"
         },
         {
           "language": "fr",
           "source": "france24.com",
           "source_country": "france",
-          "url": "https://www.france24.com/fr/europe/20261218-guerre-ukraine-en-direct-kiev-attaque-pont-crimee-circulation-suspendue-declare-moscou-russie"
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-meurtre-du-patron-d-unitedhealthcare-luigi-mangione-condamn%C3%A9-%C3%A0-35-ans-de-prison"
+        },
+        {
+          "language": "fr",
+          "source": "france24.com",
+          "source_country": "france",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-meurtre-d-un-patron-d-assurance-am%C3%A9ricain-luigi-mangione-condamn%C3%A9-%C3%A0-plus-de-35-ans-de-prison"
+        },
+        {
+          "language": "fr",
+          "source": "france24.com",
+          "source_country": "france",
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261218-%C3%A9tats-unis-luigi-mangione-condamn%C3%A9-35-ans-prison-pour-meurtre-patron-assurance"
         },
         {
           "language": "fr",
           "source": "rfi.fr",
           "source_country": "france",
-          "url": "https://www.rfi.fr/fr/europe/20261218-ukraine-le-pont-de-crim%C3%A9e-de-nouveau-attaqu%C3%A9-une-frappe-fait-trois-morts-%C3%A0-lougansk-selon-moscou"
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261219-%C3%A9tats-unis-luigi-mangione-condamn%C3%A9-%C3%A0-35-ans-de-prison-pour-le-meurtre-du-patron-d-unitedhealthcare"
         },
         {
           "language": "fr",
-          "source": "lexpress.fr",
+          "source": "radiofrance.fr",
           "source_country": "france",
-          "url": "https://www.lexpress.fr/monde/europe/guerre-en-ukraine-le-pont-de-crimee-de-nouveau-frappe-par-kiev-DDQEZLAJCVA4JBVIV5PFOZAFPM/"
+          "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/verdict-proces-luigi-mangione-7652048"
         },
+        {
+          "language": "es",
+          "source": "elpais.com",
+          "source_country": "spain",
+          "url": "https://elpais.com/us/2026-12-18/luigi-mangione-es-sentenciado-a-35-anos-de-prision-por-la-muerte-del-ceo-de-unitedhealthcare.html"
+        },
+        {
+          "language": "es",
+          "source": "abc.es",
+          "source_country": "spain",
+          "url": "https://www.abc.es/internacional/sentencia-luigi-mangione-asesinato-ceo-aseguradora-sanitaria-20261218222703-nt.html"
+        },
+        {
+          "language": "es",
+          "source": "lavanguardia.com",
+          "source_country": "spain",
+          "url": "https://www.lavanguardia.com/internacional/20261218/11712252/luigi-mangione-condenado-35-anos-prision-asesinato-ejecutivo.html"
+        },
+        {
+          "language": "es",
+          "source": "lavanguardia.com",
+          "source_country": "spain",
+          "url": "https://www.lavanguardia.com/internacional/20261218/11711908/luigi-mangione-presunto-asesino-ceo-unitedhealth-espera-condena.html"
+        },
+        {
+          "language": "es",
+          "source": "eldiario.es",
+          "source_country": "spain",
+          "url": "https://www.eldiario.es/internacional/mangione-condenado-35-anos-caso-federal-asesinato-ceo-unitedhelathcare-brian-thompson-manhattan_1_13747270.html"
+        },
+        {
+          "language": "es",
+          "source": "elespanol.com",
+          "source_country": "spain",
+          "url": "https://www.elespanol.com/mundo/america/eeuu/20261218/condenado-luigi-mangione-anos-carcel-asesinato-brian-thompson-ceo-unitedhealthcare/1003744500379_0.html"
+        },
+        {
+          "language": "es",
+          "source": "20minutos.es",
+          "source_country": "spain",
+          "url": "https://www.20minutos.es/internacional/luigi-mangione-condenado-anos-prision-matar-ejecutivo-unitedhealthcare_7075587_0.html"
+        },
+        {
+          "language": "en",
+          "source": "bbc.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "language": "en",
+          "source": "euronews.com",
+          "source_country": "it",
+          "url": "https://www.euronews.com/2026/12/19/luigi-mangione-sentenced-to-35-years-in-prison-over-killing-of-us-healthcare-executive"
+        },
+        {
+          "language": "nl",
+          "source": "nos.nl",
+          "source_country": "nl",
+          "url": "https://nos.nl/l/2644574"
+        },
+        {
+          "language": "pt",
+          "source": "globo.com",
+          "source_country": "brazil",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/18/luigi-mangione-e-condenado-a-mais-de-35-anos-de-prisao-pelo-assassinato-do-ceo.ghtml"
+        },
+        {
+          "language": "en",
+          "source": "twitchy.com",
+          "source_country": "united-states",
+          "url": "https://twitchy.com/warren-squire/2026/12/19/luigi-mangione-sentence-crazy-woman-rant-n2435534"
+        },
+        {
+          "language": "en",
+          "source": "kctv5.com",
+          "source_country": "united-states",
+          "url": "https://www.kctv5.com/2026/12/18/luigi-mangione-be-sentenced-federal-charges-killing-unitedhealthcare-ceo/"
+        },
+        {
+          "language": "en",
+          "source": "elpais.com",
+          "source_country": "spain",
+          "url": "https://english.elpais.com/usa/2026-12-18/luigi-mangione-sentenced-to-35-years-for-the-death-of-unitedhealthcare-ceo.html"
+        },
+        {
+          "language": "en",
+          "source": "wgal.com",
+          "source_country": "united-states",
+          "url": "https://www.wgal.com/article/luigi-mangione-sentence-unitedhealthcare-ceo-killing/74741993"
+        },
+        {
+          "language": "en",
+          "source": "netscape.com",
+          "source_country": "united-states",
+          "url": "https://isp.netscape.com:443/news/story/0001/20261219/ee1e853f43af4cd3f3f21c3b84447299"
+        },
+        {
+          "language": "en",
+          "source": "iheart.com",
+          "source_country": "united-states",
+          "url": "https://talk1200boston.iheart.com/content/2026-12-18-luigi-mangione-sentenced-for-killing-unitedhealthcare-ceo-brian-thompson/"
+        },
+        {
+          "language": "en",
+          "source": "localnews8.com",
+          "source_country": "united-states",
+          "url": "https://localnews8.com/news/local-news/2026/12/18/luigi-mangione-sentenced-to-35-years-in-prison/"
+        },
+        {
+          "language": "en",
+          "source": "geo.tv",
+          "source_country": "pk",
+          "url": "https://www.geo.tv/latest/695646-luigi-mangione-sentenced-to-35-years-in-prison-for-killing-health-insurance-ceo"
+        },
+        {
+          "language": "en",
+          "source": "wkoa.com",
+          "source_country": "unknown",
+          "url": "https://wkoa.com/news/030030-luigi-mangione-gets-more-than-35-years-in-prison-in-the-killing-of-unitedhealthcares-brian-thompson/"
+        },
+        {
+          "language": "en",
+          "source": "therocket951.com",
+          "source_country": "unknown",
+          "url": "https://www.therocket951.com/archives/15152"
+        },
+        {
+          "language": "en",
+          "source": "straitstimes.com",
+          "source_country": "sn",
+          "url": "https://www.straitstimes.com/world/united-states/luigi-mangiones-lawyer-urges-judge-to-spare-him-life-sentence-for-insurance-ceo-killing"
+        },
+        {
+          "language": "pt",
+          "source": "em.com.br",
+          "source_country": "brazil",
+          "url": "https://www.em.com.br/internacional/2026/12/7557126-luigi-mangione-e-condenado-por-assassinato-de-ceo.html"
+        },
+        {
+          "language": "es",
+          "source": "lasillarota.com",
+          "source_country": "mx",
+          "url": "https://lasillarota.com/mundo/2026/12/18/luigi-mangione-condenado-a-35-anos-de-carcel-542372.html"
+        },
+        {
+          "language": "en",
+          "source": "cbs58.com",
+          "source_country": "united-states",
+          "url": "https://www.cbs58.com/news/YWCtQLmfSetUcaof"
+        },
+        {
+          "language": "en",
+          "source": "wokv.com",
+          "source_country": "united-states",
+          "url": "https://www.wokv.com/news/luigi-mangione-set/AYRL3HSSVY3ZLJN4Q7Y6GBT2AA/"
+        },
+        {
+          "language": "en",
+          "source": "channel3000.com",
+          "source_country": "united-states",
+          "url": "https://www.channel3000.com/news/national-and-world-news/luigi-mangione-arrives-for-sentencing-in-the-killing-of-unitedhealthcares-ceo/article_38026af8-89ba-5dfd-9ae2-417a5a038720.html"
+        },
+        {
+          "language": "en",
+          "source": "kten.com",
+          "source_country": "united-states",
+          "url": "https://www.kten.com/news/national/luigi-mangione-to-be-sentenced-for-federal-charges-related-to-killing-of-unitedhealthcare-ceo/article_8952b052-2306-5284-b0b8-01b729c08767.html"
+        },
+        {
+          "language": "en",
+          "source": "newschannel20.com",
+          "source_country": "united-states",
+          "url": "https://www.newschannel20.com/news/nation-world/luigi-mangione-set-to-be-sentenced-on-federal-charges-in-killing-of-unitedhealthcare-ceo/article_392fb5cc-d2a7-5100-a11c-57ad1fc00e85.html"
+        },
+        {
+          "language": "en",
+          "source": "1069thefox.com",
+          "source_country": "united-states",
+          "url": "https://1069thefox.com/news/030030-luigi-mangione-is-set-to-be-sentenced-in-the-killing-of-unitedhealthcares-ceo/"
+        },
+        {
+          "language": "en",
+          "source": "wctv.tv",
+          "source_country": "united-states",
+          "url": "https://www.wctv.tv/2026/12/18/luigi-mangione-be-sentenced-federal-charges-killing-unitedhealthcare-ceo/"
+        },
+        {
+          "language": "en",
+          "source": "1370wfea.com",
+          "source_country": "united-states",
+          "url": "https://1370wfea.com/news/030030-luigi-mangione-is-set-to-be-sentenced-in-the-killing-of-unitedhealthcares-ceo/"
+        },
+        {
+          "language": "it",
+          "source": "zazoom.it",
+          "source_country": "it",
+          "url": "https://www.zazoom.it/2026-12-18/luigi-mangione-attesa-la-sentenza-sullomicidio-del-ceo-di-unitedhealthcare-la-vedova-non-ha-mostrato-rimorso/20075397/"
+        }
+      ],
+      "mentioned_countries": [
+        "united-states"
+      ],
+      "origin_country": "brazil",
+      "outbound_source": "lefigaro.fr",
+      "outbound_url": "https://www.lefigaro.fr/international/meurtre-du-patron-d-assurance-brian-thompson-a-new-york-luigi-mangione-fixe-sur-sa-peine-ce-vendredi-20261218",
+      "rank": 4,
+      "reference_newsroom_count": 18,
+      "reference_newsrooms": [
+        "20minutos.es",
+        "abc.es",
+        "bbc.co.uk",
+        "eldiario.es",
+        "elespanol.com",
+        "elpais.com",
+        "euronews.com",
+        "france24.com",
+        "francetvinfo.fr",
+        "globo.com",
+        "lavanguardia.com",
+        "lefigaro.fr",
+        "lemonde.fr",
+        "liberation.fr",
+        "mediapart.fr",
+        "nos.nl",
+        "radiofrance.fr",
+        "rfi.fr"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.5094,
+          "corroboration": 0.8462,
+          "editorial_weight": 0.6923,
+          "freshness": 1.0,
+          "geographic_relevance": 1.0,
+          "impact": 0.3333,
+          "novelty": 1.0,
+          "prominence": 0.907,
+          "source_reliability": 0.9316
+        },
+        "total": 0.699,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "luigi mangione",
+      "subject_names": [
+        "brian thompson",
+        "ceo",
+        "etats-unis",
+        "luigi mangione",
+        "new york",
+        "unitedhealthcare"
+      ],
+      "subject_newsroom_count": 22,
+      "summary": "Luigi Mangione was sentenced to 35 years (about 425 months) in prison after being convicted in the 2024 killing of UnitedHealthcare CEO Brian Thompson in New York; the sentence and case have drawn wide U.S. media attention and public discussion."
+    },
+    {
+      "cluster_id": "subject-crimea-df887829f73c",
+      "coherence": 0.4837114590616185,
+      "consequence": 3,
+      "countries": [
+        "spain",
+        "united-kingdom"
+      ],
+      "country_count": 2,
+      "editorial_day": "2026-12-19",
+      "headline": "Ukraine attacks Kerch rail bridge linking Crimea to Russia",
+      "independent_source_count": 4,
+      "members": [
         {
           "language": "es",
           "source": "lavanguardia.com",
@@ -67,40 +711,41 @@
           "source": "theguardian.com",
           "source_country": "united-kingdom",
           "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia"
+        },
+        {
+          "language": "en",
+          "source": "bbc.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
         }
       ],
       "mentioned_countries": [
         "up"
       ],
-      "origin_country": "france",
-      "outbound_source": "france24.com",
-      "outbound_url": "https://www.france24.com/fr/europe/20261218-guerre-ukraine-en-direct-kiev-attaque-pont-crimee-circulation-suspendue-declare-moscou-russie",
-      "rank": 1,
-      "reference_newsroom_count": 9,
+      "origin_country": "spain",
+      "outbound_source": "lavanguardia.com",
+      "outbound_url": "https://www.lavanguardia.com/internacional/20261218/11711716/ucrania-vuelve-a-atacar-el-puente-de-crimea.html",
+      "rank": 5,
+      "reference_newsroom_count": 4,
       "reference_newsrooms": [
+        "bbc.co.uk",
         "eldiario.es",
-        "france24.com",
-        "la-croix.com",
         "lavanguardia.com",
-        "lemonde.fr",
-        "lexpress.fr",
-        "liberation.fr",
-        "rfi.fr",
         "theguardian.com"
       ],
       "score": {
         "components": {
-          "coherence": 0.4821,
-          "corroboration": 0.6,
-          "editorial_weight": 0.5294,
+          "coherence": 0.4837,
+          "corroboration": 0.5,
+          "editorial_weight": 0.3333,
           "freshness": 1.0,
           "geographic_relevance": 1.0,
           "impact": 1.0,
           "novelty": 1.0,
-          "prominence": 0.6923,
-          "source_reliability": 0.7714
+          "prominence": 0.5,
+          "source_reliability": 0.6
         },
-        "total": 0.7643,
+        "total": 0.693,
         "weights_version": "2026-08-20.4"
       },
       "subject_label": "crimea",
@@ -110,484 +755,17 @@
         "kiev",
         "putin",
         "rusia",
+        "russia",
         "ucrania",
         "ukraine"
       ],
-      "subject_newsroom_count": 13,
-      "summary": "Multiple outlets report that Ukrainian forces carried out a fresh strike on the Kerch bridge connecting Russia to annexed Crimea, prompting suspension of traffic; reports also say a separate strike hit the Luhansk area, with Moscow attributing three deaths to that attack."
-    },
-    {
-      "cluster_id": "subject-trump-8f5b3432ffb1",
-      "coherence": 0.501075573425604,
-      "consequence": 3,
-      "countries": [
-        "ca",
-        "france"
-      ],
-      "country_count": 2,
-      "editorial_day": "2026-12-18",
-      "headline": "U.S. Congress overrides Trump's veto to force more transparency in Epstein matter",
-      "independent_source_count": 11,
-      "members": [
-        {
-          "language": "fr",
-          "source": "lemonde.fr",
-          "source_country": "france",
-          "url": "https://www.lemonde.fr/international/article/2026/12/18/affaire-epstein-le-congres-inflige-une-humiliation-a-donald-trump-en-surmontant-son-veto-et-impose-plus-de-transparence_6822758_3210.html"
-        },
-        {
-          "language": "fr",
-          "source": "lefigaro.fr",
-          "source_country": "france",
-          "url": "https://www.lefigaro.fr/international/affaire-epstein-donald-trump-subit-un-revers-cinglant-face-au-congres-20261217"
-        },
-        {
-          "language": "fr",
-          "source": "liberation.fr",
-          "source_country": "france",
-          "url": "https://www.liberation.fr/international/amerique/affaire-epstein-donald-trump-bloque-in-extremis-une-loi-pour-plus-de-transparence-20261217_VJN5XAKQMRAV3IWCD2XGUUPXWA/"
-        },
-        {
-          "language": "fr",
-          "source": "la-croix.com",
-          "source_country": "france",
-          "url": "https://www.la-croix.com/international/affaire-epstein-le-congres-se-dresse-contre-donald-trump-20261217"
-        },
-        {
-          "language": "fr",
-          "source": "mediapart.fr",
-          "source_country": "france",
-          "url": "https://www.mediapart.fr/journal/international/181226/epstein-le-congres-reprend-son-pouvoir-et-inflige-un-cinglant-revers-donald-trump"
-        },
-        {
-          "language": "fr",
-          "source": "francetvinfo.fr",
-          "source_country": "france",
-          "url": "https://www.franceinfo.fr/monde/usa/affaire-jeffrey-epstein/le-congres-americain-contourne-a-la-quasi-unanimite-le-veto-de-donald-trump-qui-s-opposait-a-une-loi-visant-plus-de-transparence-dans-l-affaire-epstein_8334078.html#xtor=RSS-3-[lestitres]"
-        },
-        {
-          "language": "fr",
-          "source": "francetvinfo.fr",
-          "source_country": "france",
-          "url": "https://www.franceinfo.fr/monde/usa/affaire-jeffrey-epstein/affaire-epstein-camouflet-pour-trump-le-congres-contourne-son-veto-pour-obtenir-de-nouveaux-dossiers_8334594.html#xtor=RSS-3-%5Bmonde%5D"
-        },
-        {
-          "language": "fr",
-          "source": "francetvinfo.fr",
-          "source_country": "france",
-          "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/a-suivre-avec-loic-de-la-mornais/a-suivre-jean-christophe-galeazzi-donald-trump-humilie-par-le-congres-apres-son-veto-dans-l-affaire-epstein_8334591.html#xtor=RSS-3-%5Bmonde%5D"
-        },
-        {
-          "language": "fr",
-          "source": "france24.com",
-          "source_country": "france",
-          "url": "https://www.france24.com/fr/am%C3%A9riques/20261217-loi-de-transparence-epstein-le-congr%C3%A8s-am%C3%A9ricain-parvient-%C3%A0-outrepasser-le-veto-de-trump"
-        },
-        {
-          "language": "fr",
-          "source": "rfi.fr",
-          "source_country": "france",
-          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261217-affaire-epstein-le-congr%C3%A8s-contourne-officiellement-le-veto-de-trump-apr%C3%A8s-un-vote-au-s%C3%A9nat"
-        },
-        {
-          "language": "fr",
-          "source": "lexpress.fr",
-          "source_country": "france",
-          "url": "https://www.lexpress.fr/monde/amerique/affaire-epstein-trump-met-son-veto-a-un-texte-exigeant-la-publication-de-documents-lies-a-epstein-55L4ENF7EFFYJFZXC566IJYUGY/"
-        },
-        {
-          "language": "fr",
-          "source": "corsematin.com",
-          "source_country": "france",
-          "url": "https://www.corsematin.com/article/francemonde/14355861742072/affaire-epstein-les-deputes-americains-votent-largement-pour-contourner-le-veto-de-trump"
-        },
-        {
-          "language": "fr",
-          "source": "lactualite.com",
-          "source_country": "ca",
-          "url": "https://lactualite.com/actualites/la-chambre-des-representants-vote-pour-outrepasser-le-veto-de-trump-sur-epstein/"
-        }
-      ],
-      "mentioned_countries": [
-        "united-states"
-      ],
-      "origin_country": "ca",
-      "outbound_source": "france24.com",
-      "outbound_url": "https://www.france24.com/fr/am%C3%A9riques/20261217-loi-de-transparence-epstein-le-congr%C3%A8s-am%C3%A9ricain-parvient-%C3%A0-outrepasser-le-veto-de-trump",
-      "rank": 2,
-      "reference_newsroom_count": 9,
-      "reference_newsrooms": [
-        "france24.com",
-        "francetvinfo.fr",
-        "la-croix.com",
-        "lefigaro.fr",
-        "lemonde.fr",
-        "lexpress.fr",
-        "liberation.fr",
-        "mediapart.fr",
-        "rfi.fr"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.5011,
-          "corroboration": 0.5,
-          "editorial_weight": 0.5294,
-          "freshness": 1.0,
-          "geographic_relevance": 1.0,
-          "impact": 1.0,
-          "novelty": 1.0,
-          "prominence": 0.7333,
-          "source_reliability": 0.8222
-        },
-        "total": 0.7603,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "trump",
-      "subject_names": [
-        "affaire epstein",
-        "congres",
-        "congress",
-        "donald trump",
-        "eeuu",
-        "epstein",
-        "rubio",
-        "trump"
-      ],
-      "subject_newsroom_count": 30,
-      "summary": "Congress voted overwhelmingly to override President Donald Trump’s veto of legislation related to the Epstein case, securing measures intended to increase transparency and obtain additional documents; the move is described across outlets as a significant political rebuke to the president."
-    },
-    {
-      "cluster_id": "subject-tiktok-a11a130715de",
-      "coherence": 0.5534405115269512,
-      "consequence": 3,
-      "countries": [
-        "france",
-        "it",
-        "mx",
-        "sf",
-        "united-kingdom",
-        "united-states"
-      ],
-      "country_count": 6,
-      "editorial_day": "2026-12-18",
-      "headline": "EU fines TikTok €1.9bn for addictive design and orders changes",
-      "independent_source_count": 12,
-      "members": [
-        {
-          "language": "fr",
-          "source": "la-croix.com",
-          "source_country": "france",
-          "url": "https://www.la-croix.com/economie/scrolling-pushs-tiktok-lourdement-sanctionne-par-l-ue-pour-son-caractere-addictif-20261217"
-        },
-        {
-          "language": "en",
-          "source": "bbc.co.uk",
-          "source_country": "united-kingdom",
-          "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "language": "en",
-          "source": "npr.org",
-          "source_country": "united-states",
-          "url": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok"
-        },
-        {
-          "language": "en",
-          "source": "pbs.org",
-          "source_country": "united-states",
-          "url": "https://www.pbs.org/newshour/world/eu-fines-tiktok-2-billion-as-regulators-target-features-that-keep-users-scrolling"
-        },
-        {
-          "language": "en",
-          "source": "wuwf.org",
-          "source_country": "united-states",
-          "url": "https://www.wuwf.org/2026-12-17/the-eu-fines-tiktok-2-billion-over-its-addictive-design"
-        },
-        {
-          "language": "en",
-          "source": "krwg.org",
-          "source_country": "united-states",
-          "url": "https://www.krwg.org/national-news/2026-12-17/the-eu-fines-tiktok-2-billion-over-its-addictive-design"
-        },
-        {
-          "language": "en",
-          "source": "kjzz.org",
-          "source_country": "united-states",
-          "url": "https://www.kjzz.org/npr-top-stories/2026-12-17/the-eu-fines-tiktok-2-billion-over-its-addictive-design"
-        },
-        {
-          "language": "en",
-          "source": "kvnf.org",
-          "source_country": "united-states",
-          "url": "https://www.kvnf.org/2026-12-17/eu-fines-tiktok-2-billion-for-addictive-design"
-        },
-        {
-          "language": "en",
-          "source": "southcarolinapublicradio.org",
-          "source_country": "united-states",
-          "url": "https://www.southcarolinapublicradio.org/news/2026-12-17/the-eu-fines-tiktok-2-billion-over-its-addictive-design"
-        },
-        {
-          "language": "en",
-          "source": "news24.com",
-          "source_country": "sf",
-          "url": "https://www.news24.com/business/tech/tiktok-gets-record-fine-over-addictive-design-with-eu-demanding-scrolling-changes-20261217/"
-        },
-        {
-          "language": "es",
-          "source": "lineadirectaportal.com",
-          "source_country": "mx",
-          "url": "https://lineadirectaportal.com/internacional/union-europea-impone-multa-de-2-mil-mdd-a-tiktok-por-diseno-adictivo-exige-eliminar-scroll-infinito-2026-12-17__1752884"
-        },
-        {
-          "language": "it",
-          "source": "ansa.it",
-          "source_country": "it",
-          "url": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/17/ansa-scroll-infinito-e-design-compulsivo-maxi-multa-ue-a-tiktok_63ea0fbc-93df-40b6-abc4-9aefe0a9a980.html"
-        }
-      ],
-      "mentioned_countries": [
-        "be"
-      ],
-      "origin_country": "france",
-      "outbound_source": "la-croix.com",
-      "outbound_url": "https://www.la-croix.com/economie/scrolling-pushs-tiktok-lourdement-sanctionne-par-l-ue-pour-son-caractere-addictif-20261217",
-      "rank": 3,
-      "reference_newsroom_count": 5,
-      "reference_newsrooms": [
-        "ansa.it",
-        "bbc.co.uk",
-        "la-croix.com",
-        "npr.org",
-        "pbs.org"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.5534,
-          "corroboration": 0.75,
-          "editorial_weight": 0.3846,
-          "freshness": 1.0,
-          "geographic_relevance": 1.0,
-          "impact": 1.0,
-          "novelty": 1.0,
-          "prominence": 0.75,
-          "source_reliability": 0.7838
-        },
-        "total": 0.7554,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "tiktok",
-      "subject_names": [
-        "tiktok"
-      ],
-      "subject_newsroom_count": 10,
-      "summary": "The European Union has fined TikTok €1.9 billion (about $2 billion) for using design features judged to be addictive and ordered the company to remove or alter those features, including elements that encourage continuous scrolling and push notifications. The decision is a record penalty aimed at curbing product choices the EU says keep users engaged, and TikTok faces enforcement measures to ensure the changes are implemented."
-    },
-    {
-      "cluster_id": "subject-sara-duterte-37e0a5c5c6b1",
-      "coherence": 0.5041358564647316,
-      "consequence": 3,
-      "countries": [
-        "brazil",
-        "france",
-        "rp",
-        "spain",
-        "united-states"
-      ],
-      "country_count": 5,
-      "editorial_day": "2026-12-18",
-      "headline": "Philippine Senate removes Vice President Sara Duterte from office",
-      "independent_source_count": 8,
-      "members": [
-        {
-          "language": "fr",
-          "source": "lemonde.fr",
-          "source_country": "france",
-          "url": "https://www.lemonde.fr/international/article/2026/12/18/le-senat-philippin-destitue-et-rend-ineligible-la-vice-presidente-sara-duterte_6822789_3210.html"
-        },
-        {
-          "language": "es",
-          "source": "abc.es",
-          "source_country": "spain",
-          "url": "https://www.abc.es/internacional/senado-filipinas-destituye-vicepresidenta-sara-duterte-20261217105607-nt.html"
-        },
-        {
-          "language": "en",
-          "source": "npr.org",
-          "source_country": "united-states",
-          "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial"
-        },
-        {
-          "language": "en",
-          "source": "pbs.org",
-          "source_country": "united-states",
-          "url": "https://www.pbs.org/newshour/world/philippine-senators-remove-vice-president-sara-duterte-from-office-over-unexplained-wealth"
-        },
-        {
-          "language": "pt",
-          "source": "globo.com",
-          "source_country": "brazil",
-          "url": "https://g1.globo.com/mundo/noticia/2026/12/17/filipinas-aprova-impeachment-da-vice-presidente-sara-duterte.ghtml"
-        },
-        {
-          "language": "en",
-          "source": "democracynow.org",
-          "source_country": "united-states",
-          "url": "https://www.democracynow.org/2026/12/17/headlines/philippines_senate_votes_to_impeach_vice_president_sara_duterte"
-        },
-        {
-          "language": "en",
-          "source": "philippinetimes.com",
-          "source_country": "rp",
-          "url": "http://www.philippinetimes.com/news/279509803/philippine-senate-votes-to-oust-vice-president-sara-duterte"
-        },
-        {
-          "language": "en",
-          "source": "sentinelandenterprise.com",
-          "source_country": "united-states",
-          "url": "https://www.sentinelandenterprise.com/2026/12/16/philippine-senators-find-sara-duterte-guilty-of-having-unexplained-wealth-after-impeachment-trial/"
-        }
-      ],
-      "mentioned_countries": [
-        "rp"
-      ],
-      "origin_country": "brazil",
-      "outbound_source": "globo.com",
-      "outbound_url": "https://g1.globo.com/mundo/noticia/2026/12/17/filipinas-aprova-impeachment-da-vice-presidente-sara-duterte.ghtml",
-      "rank": 4,
-      "reference_newsroom_count": 5,
-      "reference_newsrooms": [
-        "abc.es",
-        "globo.com",
-        "lemonde.fr",
-        "npr.org",
-        "pbs.org"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.5041,
-          "corroboration": 0.7143,
-          "editorial_weight": 0.3846,
-          "freshness": 1.0,
-          "geographic_relevance": 1.0,
-          "impact": 1.0,
-          "novelty": 1.0,
-          "prominence": 0.6667,
-          "source_reliability": 0.7241
-        },
-        "total": 0.7404,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "sara duterte",
-      "subject_names": [
-        "camara",
-        "lores",
-        "sara duterte",
-        "senado"
-      ],
-      "subject_newsroom_count": 8,
-      "summary": "The Philippine Senate found Vice President Sara Duterte guilty in an impeachment trial over unexplained wealth and voted to remove and render her ineligible for office. The decision followed deliberation by senators who concluded she could not satisfactorily explain discrepancies in her declared assets."
-    },
-    {
-      "cluster_id": "subject-lampedusa-d3d89daf574d",
-      "coherence": 0.5093290829897753,
-      "consequence": 3,
-      "countries": [
-        "brazil",
-        "france",
-        "it",
-        "nl",
-        "spain"
-      ],
-      "country_count": 5,
-      "editorial_day": "2026-12-18",
-      "headline": "At least 14 migrants die after boat sinks off Lampedusa",
-      "independent_source_count": 5,
-      "members": [
-        {
-          "language": "fr",
-          "source": "liberation.fr",
-          "source_country": "france",
-          "url": "https://www.liberation.fr/international/europe/italie-au-moins-14-personnes-tuees-dans-le-naufrage-dune-embarcation-de-migrants-au-large-de-lampedusa-20261218_VAUFCBXCIBGAXD7NDKT62IGX34/"
-        },
-        {
-          "language": "es",
-          "source": "abc.es",
-          "source_country": "spain",
-          "url": "https://www.abc.es/internacional/mueren-ahogados-migrantes-naufragio-frente-isla-italiana-20261218112701-nt.html"
-        },
-        {
-          "language": "en",
-          "source": "ansa.it",
-          "source_country": "it",
-          "url": "https://www.ansa.it/english/news/general_news/2026/12/18/at-least-14-dead-including-6-children-in-migrant-boat-wreck-off-lampedusa_1485fd2a-7211-44c0-a795-d9dd2e91fb18.html"
-        },
-        {
-          "language": "en",
-          "source": "ansa.it",
-          "source_country": "it",
-          "url": "https://www.ansa.it/english/news/general_news/2026/12/18/at-least-14-dead-after-migrant-boat-crashes-into-rocks-off-lampedusa_e886a403-da43-4b0e-ba2b-8d26ac8f8e34.html"
-        },
-        {
-          "language": "en",
-          "source": "ansa.it",
-          "source_country": "it",
-          "url": "https://www.ansa.it/english/news/general_news/2026/12/18/four-dead-after-migrant-boat-crashes-into-rocks-off-lampedusa_c36db4d5-06cc-4593-a652-96a2871ce40b.html"
-        },
-        {
-          "language": "nl",
-          "source": "nos.nl",
-          "source_country": "nl",
-          "url": "https://nos.nl/l/2644488"
-        },
-        {
-          "language": "pt",
-          "source": "globo.com",
-          "source_country": "brazil",
-          "url": "https://g1.globo.com/mundo/noticia/2026/12/18/naufragio-lampedusa-mata-migrantes.ghtml"
-        }
-      ],
-      "mentioned_countries": [
-        "it"
-      ],
-      "origin_country": "brazil",
-      "outbound_source": "ansa.it",
-      "outbound_url": "https://www.ansa.it/english/news/general_news/2026/12/18/four-dead-after-migrant-boat-crashes-into-rocks-off-lampedusa_c36db4d5-06cc-4593-a652-96a2871ce40b.html",
-      "rank": 5,
-      "reference_newsroom_count": 5,
-      "reference_newsrooms": [
-        "abc.es",
-        "ansa.it",
-        "globo.com",
-        "liberation.fr",
-        "nos.nl"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.5093,
-          "corroboration": 0.7143,
-          "editorial_weight": 0.3846,
-          "freshness": 1.0,
-          "geographic_relevance": 1.0,
-          "impact": 1.0,
-          "novelty": 1.0,
-          "prominence": 0.5556,
-          "source_reliability": 0.7241
-        },
-        "total": 0.7377,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "lampedusa",
-      "subject_names": [
-        "lampedusa"
-      ],
-      "subject_newsroom_count": 5,
-      "summary": "A migrant boat sank or crashed off the Italian island of Lampedusa, killing at least 14 people; several sources say the dead include children and that the vessel struck rocks before sinking."
+      "subject_newsroom_count": 7,
+      "summary": "Ukrainian forces carried out an attack on the Kerch bridge that connects annexed Crimea with mainland Russia; Russian authorities reported the strike and say the bridge was targeted. The incident was described as an attack on the rail/road link between Russia and Crimea."
     }
   ],
-  "discarded_ingested": 238,
+  "discarded_ingested": 256,
   "discarded_kept": 5,
-  "generated_at": "2026-12-18T11:31:17.688385+00:00",
+  "generated_at": "2026-12-19T10:55:42.617573+00:00",
   "language": "en",
   "period": "day",
   "schema_version": 2,

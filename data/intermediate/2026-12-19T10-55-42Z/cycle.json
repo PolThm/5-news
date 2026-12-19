@@ -1,0 +1,32 @@
+{
+  "articles_collected": 7668,
+  "briefings_path": "data/briefings",
+  "clusters_after_grouping": 6604,
+  "clusters_selected": 11,
+  "completed": true,
+  "cycle_id": "2026-12-19T10-55-42Z",
+  "degraded": true,
+  "failures": [
+    {
+      "adapter": "rss",
+      "detail": "nouvelobs.com: HTTP 404"
+    },
+    {
+      "adapter": "rss",
+      "detail": "tagesschau.de: request failed: <urlopen error _ssl.c:1001: The handshake operation timed out>"
+    },
+    {
+      "adapter": "rss",
+      "detail": "euronews.com: HTTP 404"
+    },
+    {
+      "adapter": "gdelt",
+      "detail": "http://data.gdeltproject.org/gdeltv2/20261219103000.translation.gkg.csv.zip: HTTP 404"
+    }
+  ],
+  "groups_after_dedupe": 6711,
+  "phase": "published",
+  "published": true,
+  "started_at": "2026-12-19T10:55:42.617573+00:00",
+  "summarize_batches": {}
+}

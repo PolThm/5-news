@@ -1,145 +1,176 @@
 {
   "clusters": [
     {
-      "cluster_id": "subject-meurtre-8cab79f721e0",
-      "coherence": 0.5539334305338711,
+      "cluster_id": "subject-bhv-b1d2030393d8",
+      "coherence": 0.4906050824243159,
       "consequence": 2,
       "countries": [
-        "france"
+        "france",
+        "sz"
       ],
-      "country_count": 1,
-      "editorial_day": "2026-12-18",
-      "headline": "French justice confirms racist aggravating circumstance in Crépol murder",
-      "independent_source_count": 6,
+      "country_count": 2,
+      "editorial_day": "2026-12-19",
+      "headline": "After 170 years, Paris department store BHV is entering liquidation",
+      "independent_source_count": 5,
       "members": [
-        {
-          "language": "fr",
-          "source": "lemonde.fr",
-          "source_country": "france",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/18/meurtre-de-thomas-perotto-a-crepol-la-justice-confirme-que-la-circonstance-aggravante-de-racisme-est-retenue-contre-les-onze-accuses_6822812_3224.html"
-        },
-        {
-          "language": "fr",
-          "source": "lefigaro.fr",
-          "source_country": "france",
-          "url": "https://www.lefigaro.fr/faits-divers/meurtre-de-thomas-a-crepol-la-circonstance-aggravante-de-racisme-contre-la-race-blanche-et-la-nation-francaise-confirmee-par-la-justice-20261218"
-        },
-        {
-          "language": "fr",
-          "source": "liberation.fr",
-          "source_country": "france",
-          "url": "https://www.liberation.fr/societe/police-justice/meurtre-de-thomas-perotto-a-crepol-la-circonstance-aggravante-de-racisme-contre-la-race-blanche-et-la-nation-francaise-retenue-par-la-justice-20261218_36IUROV7RBBW7GXLPA3V77KALI/"
-        },
         {
           "language": "fr",
           "source": "la-croix.com",
           "source_country": "france",
-          "url": "https://www.la-croix.com/societe/meurtre-de-crepol-la-circonstance-aggravante-de-racisme-anti-blancs-validee-par-la-justice-20261218"
+          "url": "https://www.la-croix.com/economie/un-immense-gachis-le-bhv-en-route-vers-la-liquidation-judiciaire-20261219"
         },
         {
           "language": "fr",
           "source": "francetvinfo.fr",
           "source_country": "france",
-          "url": "https://www.franceinfo.fr/faits-divers/meurtre-de-thomas-a-crepol/meurtre-de-thomas-a-crepol-la-circonstance-aggravante-de-racisme-retenue-contre-les-accuses_8332077.html#xtor=RSS-3-[lestitres]"
+          "url": "https://www.franceinfo.fr/economie/commerce/un-gachis-abominable-apres-170-ans-le-bhv-se-dirige-vers-une-liquidation-judiciaire-les-salaries-desabuses_8336265.html#xtor=RSS-3-[lestitres]"
         },
         {
           "language": "fr",
-          "source": "ouest-france.fr",
+          "source": "estrepublicain.fr",
           "source_country": "france",
-          "url": "https://www.ouest-france.fr/societe/justice/meurtre-de-thomas-en-2023-a-crepol-la-chambre-de-linstruction-confirme-le-caractere-raciste-des-faits-35e04722-fabf-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+          "url": "https://www.estrepublicain.fr/economie/2026/12/18/apres-170-ans-d-existence-le-bhv-se-dirige-vers-une-liquidation-judiciaire"
+        },
+        {
+          "language": "fr",
+          "source": "lejsl.com",
+          "source_country": "france",
+          "url": "https://www.lejsl.com/economie/2026/12/18/apres-170-ans-d-existence-le-bhv-se-dirige-vers-une-liquidation-judiciaire"
+        },
+        {
+          "language": "fr",
+          "source": "tdg.ch",
+          "source_country": "sz",
+          "url": "https://www.tdg.ch/bhv-le-grand-magasin-parisien-vers-la-liquidation-judiciaire-490025773013"
         }
       ],
       "mentioned_countries": [
         "france"
       ],
       "origin_country": "france",
-      "outbound_source": "liberation.fr",
-      "outbound_url": "https://www.liberation.fr/societe/police-justice/meurtre-de-thomas-perotto-a-crepol-la-circonstance-aggravante-de-racisme-contre-la-race-blanche-et-la-nation-francaise-retenue-par-la-justice-20261218_36IUROV7RBBW7GXLPA3V77KALI/",
+      "outbound_source": "estrepublicain.fr",
+      "outbound_url": "https://www.estrepublicain.fr/economie/2026/12/18/apres-170-ans-d-existence-le-bhv-se-dirige-vers-une-liquidation-judiciaire",
       "rank": 1,
-      "reference_newsroom_count": 6,
+      "reference_newsroom_count": 2,
       "reference_newsrooms": [
         "francetvinfo.fr",
-        "la-croix.com",
-        "lefigaro.fr",
+        "la-croix.com"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.4906,
+          "corroboration": 0.5,
+          "editorial_weight": 0.2,
+          "freshness": 1.0,
+          "geographic_relevance": 1.0,
+          "impact": 0.6667,
+          "novelty": 1.0,
+          "prominence": 0.5556,
+          "source_reliability": 0.6
+        },
+        "total": 0.5902,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "bhv",
+      "subject_names": [
+        "bhv"
+      ],
+      "subject_newsroom_count": 4,
+      "summary": "The historic Paris department store Bazar de l'Hôtel de Ville (BHV), founded about 170 years ago, is heading into judicial liquidation. Multiple reports say the decision follows business difficulties and has left employees disillusioned, with coverage describing the outcome as a major waste and signalling the end of the store’s long-running operation."
+    },
+    {
+      "cluster_id": "subject-france-238f1c677767",
+      "coherence": 0.6358196887796124,
+      "consequence": 1,
+      "countries": [
+        "france"
+      ],
+      "country_count": 1,
+      "editorial_day": "2026-12-19",
+      "headline": "Air France Paris–Miami flight made emergency landing in Iceland after alarm",
+      "independent_source_count": 4,
+      "members": [
+        {
+          "language": "fr",
+          "source": "lemonde.fr",
+          "source_country": "france",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/19/un-avion-d-air-france-reliant-paris-a-miami-a-atterri-en-urgence-en-islande_6823402_3234.html"
+        },
+        {
+          "language": "fr",
+          "source": "liberation.fr",
+          "source_country": "france",
+          "url": "https://www.liberation.fr/economie/transports/un-avion-air-france-paris-miami-deroute-vers-lislande-apres-le-declenchement-dune-alarme-a-bord-20261219_CEIP76OJIZANJGCWKXQSFNLPOA/"
+        },
+        {
+          "language": "fr",
+          "source": "francetvinfo.fr",
+          "source_country": "france",
+          "url": "https://www.franceinfo.fr/economie/transports/un-vol-d-air-france-reliant-paris-a-miami-a-atterri-en-urgence-en-islande-a-la-suite-du-declenchement-d-une-alarme-en-soute_8336226.html#xtor=RSS-3-[lestitres]"
+        },
+        {
+          "language": "fr",
+          "source": "ouest-france.fr",
+          "source_country": "france",
+          "url": "https://www.ouest-france.fr/economie/aeronautique/un-avion-dair-france-entre-paris-et-miami-deroute-pour-raisons-techniques-atterrit-en-urgence-en-islande-ce-vendredi-soir-093a05bc-fb2a-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+        }
+      ],
+      "mentioned_countries": [
+        "ic",
+        "france"
+      ],
+      "origin_country": "france",
+      "outbound_source": "francetvinfo.fr",
+      "outbound_url": "https://www.franceinfo.fr/economie/transports/un-vol-d-air-france-reliant-paris-a-miami-a-atterri-en-urgence-en-islande-a-la-suite-du-declenchement-d-une-alarme-en-soute_8336226.html#xtor=RSS-3-[lestitres]",
+      "rank": 2,
+      "reference_newsroom_count": 4,
+      "reference_newsrooms": [
+        "francetvinfo.fr",
         "lemonde.fr",
         "liberation.fr",
         "ouest-france.fr"
       ],
       "score": {
         "components": {
-          "coherence": 0.5539,
+          "coherence": 0.6358,
           "corroboration": 0.3333,
-          "editorial_weight": 0.4286,
+          "editorial_weight": 0.3333,
           "freshness": 1.0,
           "geographic_relevance": 1.0,
-          "impact": 0.6667,
+          "impact": 0.3333,
           "novelty": 1.0,
-          "prominence": 0.6,
-          "source_reliability": 0.6923
+          "prominence": 0.5,
+          "source_reliability": 0.6
         },
-        "total": 0.6419,
+        "total": 0.548,
         "weights_version": "2026-08-20.4"
       },
-      "subject_label": "meurtre",
+      "subject_label": "france",
       "subject_names": [
-        "crepol",
-        "meurtre",
-        "thomas"
+        "air france",
+        "florida",
+        "france",
+        "francia",
+        "islande",
+        "miami"
       ],
-      "subject_newsroom_count": 6,
-      "summary": "French judges have ruled that the racist aggravating circumstance applies in the case of the murder of Thomas in Crépol, validating the decision to send the eleven accused to court with the charge specified as targeting \"the white race and the French nation.\" The justice confirmation means the defendants will face trial with the allegation that the killing was motivated by race."
+      "subject_newsroom_count": 17,
+      "summary": "An Air France flight from Paris to Miami diverted and made an emergency landing in Iceland after an alarm sounded in the aircraft’s baggage hold; authorities and the airline carried out the unscheduled stop and passengers disembarked safely according to the reports."
     },
     {
-      "cluster_id": "subject-crimea-9e19fa54112a",
-      "coherence": 0.482137199585707,
+      "cluster_id": "subject-crimea-df887829f73c",
+      "coherence": 0.4837114590616185,
       "consequence": 3,
       "countries": [
-        "france",
         "spain",
         "united-kingdom"
       ],
-      "country_count": 3,
-      "editorial_day": "2026-12-18",
+      "country_count": 2,
+      "editorial_day": "2026-12-19",
       "filled_from": "europe",
-      "headline": "Ukraine launches new attack on Kerch (Crimean) bridge",
-      "independent_source_count": 9,
+      "headline": "Ukraine attacks Kerch rail bridge linking Crimea to Russia",
+      "independent_source_count": 4,
       "members": [
-        {
-          "language": "fr",
-          "source": "lemonde.fr",
-          "source_country": "france",
-          "url": "https://www.lemonde.fr/international/live/2026/12/18/en-direct-guerre-en-ukraine-l-armee-ukrainienne-a-de-nouveau-attaque-le-pont-de-crimee_6821338_3210.html"
-        },
-        {
-          "language": "fr",
-          "source": "liberation.fr",
-          "source_country": "france",
-          "url": "https://www.liberation.fr/international/europe/lukraine-frappe-de-nouveau-le-pont-de-crimee-20261218_SN4VMOMWWFC2TKZT6DVO7FTYGY/"
-        },
-        {
-          "language": "fr",
-          "source": "la-croix.com",
-          "source_country": "france",
-          "url": "https://www.la-croix.com/international/ukraine-russie-jour-1759-point-conflit-ukrainien-poutine-aujourdhui-20261218"
-        },
-        {
-          "language": "fr",
-          "source": "france24.com",
-          "source_country": "france",
-          "url": "https://www.france24.com/fr/europe/20261218-guerre-ukraine-en-direct-kiev-attaque-pont-crimee-circulation-suspendue-declare-moscou-russie"
-        },
-        {
-          "language": "fr",
-          "source": "rfi.fr",
-          "source_country": "france",
-          "url": "https://www.rfi.fr/fr/europe/20261218-ukraine-le-pont-de-crim%C3%A9e-de-nouveau-attaqu%C3%A9-une-frappe-fait-trois-morts-%C3%A0-lougansk-selon-moscou"
-        },
-        {
-          "language": "fr",
-          "source": "lexpress.fr",
-          "source_country": "france",
-          "url": "https://www.lexpress.fr/monde/europe/guerre-en-ukraine-le-pont-de-crimee-de-nouveau-frappe-par-kiev-DDQEZLAJCVA4JBVIV5PFOZAFPM/"
-        },
         {
           "language": "es",
           "source": "lavanguardia.com",
@@ -157,40 +188,41 @@
           "source": "theguardian.com",
           "source_country": "united-kingdom",
           "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia"
+        },
+        {
+          "language": "en",
+          "source": "bbc.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
         }
       ],
       "mentioned_countries": [
         "up"
       ],
-      "origin_country": "france",
-      "outbound_source": "france24.com",
-      "outbound_url": "https://www.france24.com/fr/europe/20261218-guerre-ukraine-en-direct-kiev-attaque-pont-crimee-circulation-suspendue-declare-moscou-russie",
-      "rank": 2,
-      "reference_newsroom_count": 9,
+      "origin_country": "spain",
+      "outbound_source": "lavanguardia.com",
+      "outbound_url": "https://www.lavanguardia.com/internacional/20261218/11711716/ucrania-vuelve-a-atacar-el-puente-de-crimea.html",
+      "rank": 3,
+      "reference_newsroom_count": 4,
       "reference_newsrooms": [
+        "bbc.co.uk",
         "eldiario.es",
-        "france24.com",
-        "la-croix.com",
         "lavanguardia.com",
-        "lemonde.fr",
-        "lexpress.fr",
-        "liberation.fr",
-        "rfi.fr",
         "theguardian.com"
       ],
       "score": {
         "components": {
-          "coherence": 0.4821,
-          "corroboration": 0.6,
-          "editorial_weight": 0.5294,
+          "coherence": 0.4837,
+          "corroboration": 0.5,
+          "editorial_weight": 0.3333,
           "freshness": 1.0,
           "geographic_relevance": 0.5,
           "impact": 1.0,
           "novelty": 1.0,
-          "prominence": 0.6923,
-          "source_reliability": 0.7714
+          "prominence": 0.5,
+          "source_reliability": 0.6
         },
-        "total": 0.7143,
+        "total": 0.643,
         "weights_version": "2026-08-20.4"
       },
       "subject_label": "crimea",
@@ -200,348 +232,188 @@
         "kiev",
         "putin",
         "rusia",
+        "russia",
         "ucrania",
         "ukraine"
       ],
-      "subject_newsroom_count": 13,
-      "summary": "Multiple outlets report that Ukrainian forces carried out a fresh strike on the Kerch bridge connecting Russia to annexed Crimea, prompting suspension of traffic; reports also say a separate strike hit the Luhansk area, with Moscow attributing three deaths to that attack."
+      "subject_newsroom_count": 7,
+      "summary": "Ukrainian forces carried out an attack on the Kerch bridge that connects annexed Crimea with mainland Russia; Russian authorities reported the strike and say the bridge was targeted. The incident was described as an attack on the rail/road link between Russia and Crimea."
     },
     {
-      "cluster_id": "subject-tiktok-a11a130715de",
-      "coherence": 0.5534405115269512,
+      "cluster_id": "subject-camara-f26aabeb9e03",
+      "coherence": 0.3903429801399483,
       "consequence": 3,
       "countries": [
-        "france",
-        "it",
-        "mx",
-        "sf",
-        "united-kingdom",
-        "united-states"
-      ],
-      "country_count": 6,
-      "editorial_day": "2026-12-18",
-      "filled_from": "europe",
-      "headline": "EU fines TikTok €1.9bn for addictive design and orders changes",
-      "independent_source_count": 12,
-      "members": [
-        {
-          "language": "fr",
-          "source": "la-croix.com",
-          "source_country": "france",
-          "url": "https://www.la-croix.com/economie/scrolling-pushs-tiktok-lourdement-sanctionne-par-l-ue-pour-son-caractere-addictif-20261217"
-        },
-        {
-          "language": "en",
-          "source": "bbc.co.uk",
-          "source_country": "united-kingdom",
-          "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "language": "en",
-          "source": "npr.org",
-          "source_country": "united-states",
-          "url": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok"
-        },
-        {
-          "language": "en",
-          "source": "pbs.org",
-          "source_country": "united-states",
-          "url": "https://www.pbs.org/newshour/world/eu-fines-tiktok-2-billion-as-regulators-target-features-that-keep-users-scrolling"
-        },
-        {
-          "language": "en",
-          "source": "wuwf.org",
-          "source_country": "united-states",
-          "url": "https://www.wuwf.org/2026-12-17/the-eu-fines-tiktok-2-billion-over-its-addictive-design"
-        },
-        {
-          "language": "en",
-          "source": "krwg.org",
-          "source_country": "united-states",
-          "url": "https://www.krwg.org/national-news/2026-12-17/the-eu-fines-tiktok-2-billion-over-its-addictive-design"
-        },
-        {
-          "language": "en",
-          "source": "kjzz.org",
-          "source_country": "united-states",
-          "url": "https://www.kjzz.org/npr-top-stories/2026-12-17/the-eu-fines-tiktok-2-billion-over-its-addictive-design"
-        },
-        {
-          "language": "en",
-          "source": "kvnf.org",
-          "source_country": "united-states",
-          "url": "https://www.kvnf.org/2026-12-17/eu-fines-tiktok-2-billion-for-addictive-design"
-        },
-        {
-          "language": "en",
-          "source": "southcarolinapublicradio.org",
-          "source_country": "united-states",
-          "url": "https://www.southcarolinapublicradio.org/news/2026-12-17/the-eu-fines-tiktok-2-billion-over-its-addictive-design"
-        },
-        {
-          "language": "en",
-          "source": "news24.com",
-          "source_country": "sf",
-          "url": "https://www.news24.com/business/tech/tiktok-gets-record-fine-over-addictive-design-with-eu-demanding-scrolling-changes-20261217/"
-        },
-        {
-          "language": "es",
-          "source": "lineadirectaportal.com",
-          "source_country": "mx",
-          "url": "https://lineadirectaportal.com/internacional/union-europea-impone-multa-de-2-mil-mdd-a-tiktok-por-diseno-adictivo-exige-eliminar-scroll-infinito-2026-12-17__1752884"
-        },
-        {
-          "language": "it",
-          "source": "ansa.it",
-          "source_country": "it",
-          "url": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/17/ansa-scroll-infinito-e-design-compulsivo-maxi-multa-ue-a-tiktok_63ea0fbc-93df-40b6-abc4-9aefe0a9a980.html"
-        }
-      ],
-      "mentioned_countries": [
-        "be"
-      ],
-      "origin_country": "france",
-      "outbound_source": "la-croix.com",
-      "outbound_url": "https://www.la-croix.com/economie/scrolling-pushs-tiktok-lourdement-sanctionne-par-l-ue-pour-son-caractere-addictif-20261217",
-      "rank": 3,
-      "reference_newsroom_count": 5,
-      "reference_newsrooms": [
-        "ansa.it",
-        "bbc.co.uk",
-        "la-croix.com",
-        "npr.org",
-        "pbs.org"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.5534,
-          "corroboration": 0.75,
-          "editorial_weight": 0.3846,
-          "freshness": 1.0,
-          "geographic_relevance": 0.5,
-          "impact": 1.0,
-          "novelty": 1.0,
-          "prominence": 0.75,
-          "source_reliability": 0.7838
-        },
-        "total": 0.7054,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "tiktok",
-      "subject_names": [
-        "tiktok"
-      ],
-      "subject_newsroom_count": 10,
-      "summary": "The European Union has fined TikTok €1.9 billion (about $2 billion) for using design features judged to be addictive and ordered the company to remove or alter those features, including elements that encourage continuous scrolling and push notifications. The decision is a record penalty aimed at curbing product choices the EU says keep users engaged, and TikTok faces enforcement measures to ensure the changes are implemented."
-    },
-    {
-      "cluster_id": "subject-lampedusa-d3d89daf574d",
-      "coherence": 0.5093290829897753,
-      "consequence": 3,
-      "countries": [
-        "brazil",
-        "france",
-        "it",
-        "nl",
+        "ar",
         "spain"
       ],
-      "country_count": 5,
-      "editorial_day": "2026-12-18",
+      "country_count": 2,
+      "editorial_day": "2026-12-19",
       "filled_from": "europe",
-      "headline": "At least 14 migrants die after boat sinks off Lampedusa",
-      "independent_source_count": 5,
+      "headline": "Andy Burnham unveils plan to abolish the House of Lords",
+      "independent_source_count": 6,
       "members": [
         {
-          "language": "fr",
-          "source": "liberation.fr",
-          "source_country": "france",
-          "url": "https://www.liberation.fr/international/europe/italie-au-moins-14-personnes-tuees-dans-le-naufrage-dune-embarcation-de-migrants-au-large-de-lampedusa-20261218_VAUFCBXCIBGAXD7NDKT62IGX34/"
+          "language": "es",
+          "source": "elpais.com",
+          "source_country": "spain",
+          "url": "https://elpais.com/internacional/2026-12-18/tension-entre-la-corona-y-el-gobierno-britanico-por-el-plan-de-burnham-para-abolir-la-camara-de-los-lores.html"
         },
         {
           "language": "es",
           "source": "abc.es",
           "source_country": "spain",
-          "url": "https://www.abc.es/internacional/mueren-ahogados-migrantes-naufragio-frente-isla-italiana-20261218112701-nt.html"
+          "url": "https://www.abc.es/internacional/oposicion-interna-laborismo-amenaza-planes-burnham-reformar-20261218154245-nt.html"
         },
         {
-          "language": "en",
-          "source": "ansa.it",
-          "source_country": "it",
-          "url": "https://www.ansa.it/english/news/general_news/2026/12/18/at-least-14-dead-including-6-children-in-migrant-boat-wreck-off-lampedusa_1485fd2a-7211-44c0-a795-d9dd2e91fb18.html"
+          "language": "es",
+          "source": "eldiario.es",
+          "source_country": "spain",
+          "url": "https://www.eldiario.es/internacional/revolucion-britanica-plan-andy-burnham-abolir-camara-lores-despues-siete-siglos_1_13744904.html"
         },
         {
-          "language": "en",
-          "source": "ansa.it",
-          "source_country": "it",
-          "url": "https://www.ansa.it/english/news/general_news/2026/12/18/at-least-14-dead-after-migrant-boat-crashes-into-rocks-off-lampedusa_e886a403-da43-4b0e-ba2b-8d26ac8f8e34.html"
+          "language": "es",
+          "source": "elmundo.es",
+          "source_country": "spain",
+          "url": "https://www.elmundo.es/internacional/2026/12/19/6b257fa521efa0e90c8b45e1.html"
         },
         {
-          "language": "en",
-          "source": "ansa.it",
-          "source_country": "it",
-          "url": "https://www.ansa.it/english/news/general_news/2026/12/18/four-dead-after-migrant-boat-crashes-into-rocks-off-lampedusa_c36db4d5-06cc-4593-a652-96a2871ce40b.html"
+          "language": "es",
+          "source": "infobae.com",
+          "source_country": "ar",
+          "url": "https://www.infobae.com/america/mundo/2026/12/18/andy-burnham-dio-detalles-de-su-plan-para-reformar-la-camara-de-los-lores-que-dijo-de-la-reaccion-del-rey-carlos-iii/"
         },
         {
-          "language": "nl",
-          "source": "nos.nl",
-          "source_country": "nl",
-          "url": "https://nos.nl/l/2644488"
-        },
-        {
-          "language": "pt",
-          "source": "globo.com",
-          "source_country": "brazil",
-          "url": "https://g1.globo.com/mundo/noticia/2026/12/18/naufragio-lampedusa-mata-migrantes.ghtml"
+          "language": "es",
+          "source": "ambito.com",
+          "source_country": "ar",
+          "url": "https://www.ambito.com/mundo/el-plan-andy-burnham-eliminar-la-camara-los-lores-genero-polemica-y-una-inusual-reaccion-reino-unido-n6357378"
         }
       ],
       "mentioned_countries": [
-        "it"
+        "united-kingdom"
       ],
-      "origin_country": "brazil",
-      "outbound_source": "ansa.it",
-      "outbound_url": "https://www.ansa.it/english/news/general_news/2026/12/18/four-dead-after-migrant-boat-crashes-into-rocks-off-lampedusa_c36db4d5-06cc-4593-a652-96a2871ce40b.html",
+      "origin_country": "ar",
+      "outbound_source": "eldiario.es",
+      "outbound_url": "https://www.eldiario.es/internacional/revolucion-britanica-plan-andy-burnham-abolir-camara-lores-despues-siete-siglos_1_13744904.html",
       "rank": 4,
-      "reference_newsroom_count": 5,
+      "reference_newsroom_count": 4,
       "reference_newsrooms": [
         "abc.es",
-        "ansa.it",
-        "globo.com",
-        "liberation.fr",
-        "nos.nl"
+        "eldiario.es",
+        "elmundo.es",
+        "elpais.com"
       ],
       "score": {
         "components": {
-          "coherence": 0.5093,
-          "corroboration": 0.7143,
-          "editorial_weight": 0.3846,
+          "coherence": 0.3903,
+          "corroboration": 0.5,
+          "editorial_weight": 0.3333,
           "freshness": 1.0,
           "geographic_relevance": 0.5,
           "impact": 1.0,
           "novelty": 1.0,
-          "prominence": 0.5556,
-          "source_reliability": 0.7241
+          "prominence": 0.6,
+          "source_reliability": 0.6667
         },
-        "total": 0.6877,
+        "total": 0.6382,
         "weights_version": "2026-08-20.4"
       },
-      "subject_label": "lampedusa",
+      "subject_label": "camara",
       "subject_names": [
-        "lampedusa"
+        "andy burnham",
+        "burnham",
+        "camara",
+        "lores",
+        "royaume-uni"
       ],
-      "subject_newsroom_count": 5,
-      "summary": "A migrant boat sank or crashed off the Italian island of Lampedusa, killing at least 14 people; several sources say the dead include children and that the vessel struck rocks before sinking."
+      "subject_newsroom_count": 7,
+      "summary": "Greater Manchester Mayor Andy Burnham has presented a proposal to abolish the UK’s House of Lords, a plan that has provoked controversy across the British establishment, drawing criticism and an uncommon reaction from the monarchy, parts of the Labour Party, and Downing Street."
     },
     {
-      "cluster_id": "subject-william-sheller-610a55583207",
-      "coherence": 0.54245891751598,
-      "consequence": 0,
+      "cluster_id": "subject-afd-76234e5689f4",
+      "coherence": 0.4544789859371461,
+      "consequence": 3,
       "countries": [
-        "france"
+        "pk",
+        "spain",
+        "united-kingdom"
       ],
-      "country_count": 1,
-      "editorial_day": "2026-12-18",
-      "headline": "French singer and composer William Sheller dies at 80",
-      "independent_source_count": 8,
+      "country_count": 3,
+      "editorial_day": "2026-12-19",
+      "filled_from": "europe",
+      "headline": "German upper house and states approve working group to study AfD ban",
+      "independent_source_count": 4,
       "members": [
         {
-          "language": "fr",
-          "source": "lemonde.fr",
-          "source_country": "france",
-          "url": "https://www.lemonde.fr/disparitions/article/2026/12/18/william-sheller-chanteur-et-compositeur-a-l-electisme-raisonne-est-mort-a-l-age-de-80-ans_6822797_3382.html"
+          "language": "en",
+          "source": "theguardian.com",
+          "source_country": "united-kingdom",
+          "url": "https://www.theguardian.com/world/2026/dec/18/german-states-working-group-ban-the-afd"
         },
         {
-          "language": "fr",
-          "source": "lefigaro.fr",
-          "source_country": "france",
-          "url": "https://www.lefigaro.fr/musique/le-chanteur-william-sheller-interprete-d-un-homme-heureux-est-mort-a-l-age-de-80-ans-20261218"
+          "language": "en",
+          "source": "bbc.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "language": "fr",
-          "source": "liberation.fr",
-          "source_country": "france",
-          "url": "https://www.liberation.fr/culture/musique/mort-de-william-sheller-chanteur-en-solitaire-20261218_EKQ44VT6NZB7DIMQZSGGX37DEE/"
+          "language": "en",
+          "source": "elpais.com",
+          "source_country": "spain",
+          "url": "https://english.elpais.com/international/2026-12-18/upper-house-of-german-parliament-approves-working-group-to-study-the-possibility-of-banning-afd.html"
         },
         {
-          "language": "fr",
-          "source": "la-croix.com",
-          "source_country": "france",
-          "url": "https://www.la-croix.com/culture/mort-de-william-sheller-chanteur-et-interprete-d-un-homme-heureux-20261218"
-        },
-        {
-          "language": "fr",
-          "source": "francetvinfo.fr",
-          "source_country": "france",
-          "url": "https://www.franceinfo.fr/culture/musique/chanson-francaise/mort-de-william-sheller-six-chansons-inoubliables-de-l-orfevre-de-la-chanson-francaise_8334630.html#xtor=RSS-3-[lestitres]"
-        },
-        {
-          "language": "fr",
-          "source": "francetvinfo.fr",
-          "source_country": "france",
-          "url": "https://www.franceinfo.fr/culture/musique/chanson-francaise/le-chanteur-william-sheller-connu-notamment-pour-son-titre-un-homme-heureux-est-mort-a-l-age-de-80-ans_5638556.html#xtor=RSS-3-[lestitres]"
-        },
-        {
-          "language": "fr",
-          "source": "france24.com",
-          "source_country": "france",
-          "url": "https://www.france24.com/fr/culture/20261218-le-chanteur-et-compositeur-william-sheller-est-mort-%C3%A0-80-ans"
-        },
-        {
-          "language": "fr",
-          "source": "rfi.fr",
-          "source_country": "france",
-          "url": "https://www.rfi.fr/fr/musique/20261218-le-chanteur-et-compositeur-fran%C3%A7ais-william-sheller-est-mort-%C3%A0-l-%C3%A2ge-de-80-ans"
-        },
-        {
-          "language": "fr",
-          "source": "radiofrance.fr",
-          "source_country": "france",
-          "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/le-chanteur-et-compositeur-william-sheller-est-mort-a-80-ans-2745568"
+          "language": "en",
+          "source": "tribune.com.pk",
+          "source_country": "pk",
+          "url": "https://tribune.com.pk/story/2646250/german-upper-house-supports-review-that-could-lead-to-afd-ban"
         }
       ],
       "mentioned_countries": [
-        "france"
+        "germany"
       ],
-      "origin_country": "france",
-      "outbound_source": "liberation.fr",
-      "outbound_url": "https://www.liberation.fr/culture/musique/mort-de-william-sheller-chanteur-en-solitaire-20261218_EKQ44VT6NZB7DIMQZSGGX37DEE/",
+      "origin_country": "pk",
+      "outbound_source": "theguardian.com",
+      "outbound_url": "https://www.theguardian.com/world/2026/dec/18/german-states-working-group-ban-the-afd",
       "rank": 5,
-      "reference_newsroom_count": 8,
+      "reference_newsroom_count": 3,
       "reference_newsrooms": [
-        "france24.com",
-        "francetvinfo.fr",
-        "la-croix.com",
-        "lefigaro.fr",
-        "lemonde.fr",
-        "liberation.fr",
-        "radiofrance.fr",
-        "rfi.fr"
+        "bbc.co.uk",
+        "elpais.com",
+        "theguardian.com"
       ],
       "score": {
         "components": {
-          "coherence": 0.5425,
-          "corroboration": 0.3333,
-          "editorial_weight": 0.5,
+          "coherence": 0.4545,
+          "corroboration": 0.6,
+          "editorial_weight": 0.2727,
           "freshness": 1.0,
-          "geographic_relevance": 1.0,
-          "impact": 0.0,
+          "geographic_relevance": 0.5,
+          "impact": 1.0,
           "novelty": 1.0,
-          "prominence": 0.6667,
-          "source_reliability": 0.7714
+          "prominence": 0.5,
+          "source_reliability": 0.5789
         },
-        "total": 0.517,
+        "total": 0.6339,
         "weights_version": "2026-08-20.4"
       },
-      "subject_label": "william sheller",
+      "subject_label": "afd",
       "subject_names": [
-        "william sheller"
+        "afd",
+        "alemania",
+        "camara",
+        "german",
+        "parlamento",
+        "sajonia-anhalt"
       ],
-      "subject_newsroom_count": 8,
-      "summary": "French singer and composer William Sheller, known for the song \"Un homme heureux\" and celebrated for his eclectic and refined songwriting, has died at the age of 80. Multiple outlets report his passing and note his reputation as a singular figure in French song, highlighting several of his memorable songs."
+      "subject_newsroom_count": 11,
+      "summary": "Representatives in Germany’s upper parliamentary chamber and several state governments have approved creating a commission or working group to examine whether the far-right Alternative for Germany (AfD) should be banned; the review will assess legal and constitutional grounds for potential prohibition."
     }
   ],
-  "discarded_ingested": 23,
+  "discarded_ingested": 22,
   "discarded_kept": 5,
-  "generated_at": "2026-12-18T11:31:17.688385+00:00",
+  "generated_at": "2026-12-19T10:55:42.617573+00:00",
   "language": "en",
   "period": "day",
   "schema_version": 2,

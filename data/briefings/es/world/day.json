@@ -1,26 +1,420 @@
 {
   "clusters": [
     {
-      "cluster_id": "subject-new-york-195943b66e7b",
-      "coherence": 0.5355150141872946,
+      "cluster_id": "subject-ucrania-b407369cd3e6",
+      "coherence": 0.42671642257531406,
       "consequence": 3,
       "countries": [
-        "france",
-        "md",
+        "brazil",
         "spain",
-        "up"
+        "sz",
+        "united-states",
+        "unknown"
       ],
-      "country_count": 4,
-      "editorial_day": "2026-12-20",
-      "headline": "EE. UU. atribuye a los servicios rusos las explosiones en una fábrica serbia",
-      "independent_source_count": 14,
+      "country_count": 5,
+      "editorial_day": "2026-12-21",
+      "headline": "Ucrania atacó de nuevo el puente de Crimea con drones y misiles",
+      "independent_source_count": 9,
       "members": [
         {
-          "language": "fr",
-          "source": "lemonde.fr",
-          "source_country": "france",
-          "url": "https://www.lemonde.fr/international/article/2026/12/19/les-renseignements-americains-attribuent-aux-services-secrets-russes-les-explosions-meurtrieres-dans-une-usine-serbe-selon-le-new-york-times_6823446_3210.html"
+          "language": "es",
+          "source": "elpais.com",
+          "source_country": "spain",
+          "url": "https://elpais.com/internacional/2026-12-20/ucrania-ataca-el-puente-de-crimea-con-mas-de-200-drones-y-misiles.html"
         },
+        {
+          "language": "es",
+          "source": "abc.es",
+          "source_country": "spain",
+          "url": "https://www.abc.es/internacional/ucrania-vuelve-atacar-puente-crimea-200-drones-20261220082610-nt.html"
+        },
+        {
+          "language": "es",
+          "source": "lavanguardia.com",
+          "source_country": "spain",
+          "url": "https://www.lavanguardia.com/internacional/20261221/11713800/rusia-restablece-el-paso-de-trenes-por-el-puente-de-crimea-tras-el-ultimo-ataque-ucraniano.html"
+        },
+        {
+          "language": "es",
+          "source": "lavanguardia.com",
+          "source_country": "spain",
+          "url": "https://www.lavanguardia.com/internacional/20261220/11713267/ucrania-vuelve-atacar-puente-crimea-mas-200-drones-misiles.html"
+        },
+        {
+          "language": "es",
+          "source": "lavanguardia.com",
+          "source_country": "spain",
+          "url": "https://www.lavanguardia.com/internacional/20261218/11711716/ucrania-vuelve-a-atacar-el-puente-de-crimea.html"
+        },
+        {
+          "language": "es",
+          "source": "eldiario.es",
+          "source_country": "spain",
+          "url": "https://www.eldiario.es/internacional/ucrania-ataca-nuevo-puente-crimea-asegura-haber-inutilizado-via-ferrea_1_13749747.html"
+        },
+        {
+          "language": "es",
+          "source": "eldiario.es",
+          "source_country": "spain",
+          "url": "https://www.eldiario.es/internacional/ucrania-vuelve-atacar-puente-conecta-rusia-crimea_1_13745676.html"
+        },
+        {
+          "language": "es",
+          "source": "20minutos.es",
+          "source_country": "spain",
+          "url": "https://www.20minutos.es/internacional/ucrania-vuelve-atacar-puente-crimea-menos-48-horas-con-mas-200-drones-misiles_7075783_0.html"
+        },
+        {
+          "language": "pt",
+          "source": "globo.com",
+          "source_country": "brazil",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/20/ucrania-ataca-ponte-da-crimeia-de-novo-diz-autoridade-russa.ghtml"
+        },
+        {
+          "language": "es",
+          "source": "laopinion.co",
+          "source_country": "unknown",
+          "url": "https://laopinion.co:443/mundo/ucrania-intensifica-sus-ataques-contra-rusia-y-apunta-al-estrategico-puente-de-crimea"
+        },
+        {
+          "language": "it",
+          "source": "laregione.ch",
+          "source_country": "sz",
+          "url": "https://www.laregione.ch/estero/estero/1969719/attacco-ucraina-crimea-kiev-ponte-droni-nuovo-missili-tre"
+        },
+        {
+          "language": "pt",
+          "source": "euronews.com",
+          "source_country": "united-states",
+          "url": "https://pt.euronews.com/2026/12/20/ucrania-volta-a-atacar-ponte-da-crimeia-afirma-russia"
+        }
+      ],
+      "mentioned_countries": [
+        "up"
+      ],
+      "origin_country": "brazil",
+      "outbound_source": "lavanguardia.com",
+      "outbound_url": "https://www.lavanguardia.com/internacional/20261218/11711716/ucrania-vuelve-a-atacar-el-puente-de-crimea.html",
+      "rank": 1,
+      "reference_newsroom_count": 7,
+      "reference_newsrooms": [
+        "20minutos.es",
+        "abc.es",
+        "eldiario.es",
+        "elpais.com",
+        "euronews.com",
+        "globo.com",
+        "lavanguardia.com"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.4267,
+          "corroboration": 0.7143,
+          "editorial_weight": 0.4667,
+          "freshness": 1.0,
+          "geographic_relevance": 1.0,
+          "impact": 1.0,
+          "novelty": 1.0,
+          "prominence": 0.6923,
+          "source_reliability": 0.8095
+        },
+        "total": 0.7559,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "ucrania",
+      "subject_names": [
+        "crimea",
+        "crimee",
+        "kiev",
+        "kyiv",
+        "rusia",
+        "russia",
+        "ucrania",
+        "ukraine",
+        "zelenski"
+      ],
+      "subject_newsroom_count": 10,
+      "summary": "Varios medios coinciden en que Ucrania lanzó un nuevo ataque contra el puente de Crimea utilizando más de 200 drones y misiles; los informes indican daños que afectaron el paso ferroviario y que Rusia ha anunciado una restitución parcial del tráfico de trenes tras el ataque."
+    },
+    {
+      "cluster_id": "subject-hezbollah-2e5bfd096bec",
+      "coherence": 0.4762010567247328,
+      "consequence": 3,
+      "countries": [
+        "as",
+        "gh",
+        "is",
+        "it",
+        "united-kingdom",
+        "united-states"
+      ],
+      "country_count": 6,
+      "editorial_day": "2026-12-21",
+      "headline": "Hezbollah convoca masiva protesta antigubernamental en Beirut y hay al menos un muerto",
+      "independent_source_count": 11,
+      "members": [
+        {
+          "language": "en",
+          "source": "theguardian.com",
+          "source_country": "united-kingdom",
+          "url": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon"
+        },
+        {
+          "language": "en",
+          "source": "bbc.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "language": "en",
+          "source": "bbc.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "language": "en",
+          "source": "euronews.com",
+          "source_country": "it",
+          "url": "https://www.euronews.com/2026/12/20/two-killed-after-hezbollah-stages-huge-beirut-rally-over-disarmament-plans"
+        },
+        {
+          "language": "en",
+          "source": "euronews.com",
+          "source_country": "it",
+          "url": "https://www.euronews.com/video/2026/12/18/fire-breaks-out-near-lebanese-government-hq-as-hezbollah-supporters-protest-in-beirut"
+        },
+        {
+          "language": "en",
+          "source": "npr.org",
+          "source_country": "united-states",
+          "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest"
+        },
+        {
+          "language": "en",
+          "source": "pbs.org",
+          "source_country": "united-states",
+          "url": "https://www.pbs.org/newshour/world/hezbollah-supporters-stream-into-beirut-in-biggest-anti-government-protest-in-weeks"
+        },
+        {
+          "language": "en",
+          "source": "ghanamma.com",
+          "source_country": "gh",
+          "url": "https://www.ghanamma.com/2026/12/20/hezbollah-supporters-stream-into-beirut-for-anti-government-protest-14/"
+        },
+        {
+          "language": "en",
+          "source": "dailymail.com",
+          "source_country": "united-states",
+          "url": "https://www.dailymail.com/news/article-16383933/Thousands-supporters-militant-group-Hezbollah-streets-Beirut-massive-anti-government-protest.html"
+        },
+        {
+          "language": "en",
+          "source": "newsday.com",
+          "source_country": "united-states",
+          "url": "https://www.newsday.com/news/nation/hezbollah-lebanon-beirut-israel-v97856"
+        },
+        {
+          "language": "en",
+          "source": "al-monitor.com",
+          "source_country": "is",
+          "url": "https://www.al-monitor.com/originals/2026/12/one-killed-after-hezbollah-stages-largest-anti-government-rally-yet-beirut"
+        },
+        {
+          "language": "en",
+          "source": "bendigoadvertiser.com.au",
+          "source_country": "as",
+          "url": "https://www.bendigoadvertiser.com.au/story/9412563/one-killed-as-hezbollah-stages-beirut-anti-govt-rally/"
+        },
+        {
+          "language": "en",
+          "source": "bordermail.com.au",
+          "source_country": "as",
+          "url": "https://www.bordermail.com.au/story/9412563/one-killed-as-hezbollah-stages-beirut-anti-govt-rally/"
+        }
+      ],
+      "mentioned_countries": [
+        "le"
+      ],
+      "origin_country": "as",
+      "outbound_source": "euronews.com",
+      "outbound_url": "https://www.euronews.com/video/2026/12/18/fire-breaks-out-near-lebanese-government-hq-as-hezbollah-supporters-protest-in-beirut",
+      "rank": 2,
+      "reference_newsroom_count": 5,
+      "reference_newsrooms": [
+        "bbc.co.uk",
+        "euronews.com",
+        "npr.org",
+        "pbs.org",
+        "theguardian.com"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.4762,
+          "corroboration": 0.75,
+          "editorial_weight": 0.3846,
+          "freshness": 1.0,
+          "geographic_relevance": 1.0,
+          "impact": 1.0,
+          "novelty": 1.0,
+          "prominence": 0.7333,
+          "source_reliability": 0.8049
+        },
+        "total": 0.7467,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "hezbollah",
+      "subject_names": [
+        "beirut",
+        "beyrouth",
+        "hezbollah",
+        "liban",
+        "libano",
+        "macron"
+      ],
+      "subject_newsroom_count": 12,
+      "summary": "Miles de simpatizantes de Hezbolá se concentraron en el centro de Beirut en una de las mayores manifestaciones antigubernamentales en semanas, donde se registraron incendios cerca de la sede del gobierno y al menos una persona murió durante las protestas; el líder de Hezbolá advirtió que no pondrá límites en su respuesta mientras persiste el enfrentamiento con el Ejecutivo."
+    },
+    {
+      "cluster_id": "subject-nvidia-cfd980d5bb8d",
+      "coherence": 0.48970756528632586,
+      "consequence": 3,
+      "countries": [
+        "be",
+        "bg",
+        "brazil",
+        "ca",
+        "it",
+        "lu",
+        "united-kingdom",
+        "united-states",
+        "unknown"
+      ],
+      "country_count": 9,
+      "editorial_day": "2026-12-21",
+      "headline": "El Senado de EE. UU. aprueba endurecer controles de exportación de chips",
+      "independent_source_count": 12,
+      "members": [
+        {
+          "language": "en",
+          "source": "theguardian.com",
+          "source_country": "united-kingdom",
+          "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia"
+        },
+        {
+          "language": "en",
+          "source": "euronews.com",
+          "source_country": "it",
+          "url": "https://www.euronews.com/2026/12/20/us-senate-passes-bills-to-tighten-chip-exports-after-nvidia-scandal"
+        },
+        {
+          "language": "pt",
+          "source": "globo.com",
+          "source_country": "brazil",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/20/eua-restricoes-exportacao-chips.ghtml"
+        },
+        {
+          "language": "en",
+          "source": "gulfcoastnewsnow.com",
+          "source_country": "unknown",
+          "url": "https://www.gulfcoastnewsnow.com/article/congress-ai-export-controls-nvidia-lutnick/74754906"
+        },
+        {
+          "language": "en",
+          "source": "koco.com",
+          "source_country": "united-states",
+          "url": "https://www.koco.com/article/congress-ai-export-controls-nvidia-lutnick/74754906"
+        },
+        {
+          "language": "en",
+          "source": "bdnews24.com",
+          "source_country": "bg",
+          "url": "https://bdnews24.com/world/americas/g1q7i48vuj"
+        },
+        {
+          "language": "en",
+          "source": "ottumwacourier.com",
+          "source_country": "united-states",
+          "url": "https://www.ottumwacourier.com/news/business/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/article_7077c8bc-9f7d-5097-956d-f956c975db77.html"
+        },
+        {
+          "language": "en",
+          "source": "clickondetroit.com",
+          "source_country": "united-states",
+          "url": "https://www.clickondetroit.com/business/2026/12/20/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/"
+        },
+        {
+          "language": "en",
+          "source": "stcatharinesstandard.ca",
+          "source_country": "ca",
+          "url": "https://www.stcatharinesstandard.ca/business/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/article_9551d5e1-b4b1-56c9-b75e-382bb12cf0f2.html"
+        },
+        {
+          "language": "pt",
+          "source": "cartacapital.com.br",
+          "source_country": "brazil",
+          "url": "https://www.cartacapital.com.br/mundo/senado-dos-eua-aprova-mais-restricoes-a-exportacao-de-chips-apos-escandalo-da-nvidia/"
+        },
+        {
+          "language": "fr",
+          "source": "lalibre.be",
+          "source_country": "be",
+          "url": "https://www.lalibre.be/economie/entreprises-startup/2026/12/20/nvidia-le-senat-americain-adopte-des-restrictions-dexportations-de-puces-PIONQATRH5HE5JE36UU2K75JFA/"
+        },
+        {
+          "language": "fr",
+          "source": "lessentiel.lu",
+          "source_country": "lu",
+          "url": "https://www.lessentiel.lu/fr/story/scandale-nvidia-puces-des-restrictions-americaines-defient-pekin-et-trump-103689120"
+        }
+      ],
+      "mentioned_countries": [
+        "china",
+        "united-states"
+      ],
+      "origin_country": "be",
+      "outbound_source": "globo.com",
+      "outbound_url": "https://g1.globo.com/mundo/noticia/2026/12/20/eua-restricoes-exportacao-chips.ghtml",
+      "rank": 3,
+      "reference_newsroom_count": 3,
+      "reference_newsrooms": [
+        "euronews.com",
+        "globo.com",
+        "theguardian.com"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.4897,
+          "corroboration": 0.8182,
+          "editorial_weight": 0.2727,
+          "freshness": 1.0,
+          "geographic_relevance": 1.0,
+          "impact": 1.0,
+          "novelty": 1.0,
+          "prominence": 0.75,
+          "source_reliability": 0.7714
+        },
+        "total": 0.7271,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "nvidia",
+      "subject_names": [
+        "nvidia"
+      ],
+      "subject_newsroom_count": 7,
+      "summary": "El Senado de Estados Unidos aprobó legislación para reforzar las restricciones a la exportación de semiconductores y controles sobre tecnologías de inteligencia artificial en respuesta a un escándalo relacionado con Nvidia; el paquete busca cerrar lagunas y aumentar la supervisión de flujos de chips sensibles hacia el extranjero, y la medida avanzó en el Congreso mientras legisladores actúan con rapidez tras las investigaciones."
+    },
+    {
+      "cluster_id": "subject-russie-0cb7740ee882",
+      "coherence": 0.46005211050646866,
+      "consequence": 3,
+      "countries": [
+        "france"
+      ],
+      "country_count": 1,
+      "editorial_day": "2026-12-21",
+      "headline": "Inteligencia estadounidense atribuye a Rusia explosiones en fábrica de armas en Serbia",
+      "independent_source_count": 6,
+      "members": [
         {
           "language": "fr",
           "source": "lefigaro.fr",
@@ -41,491 +435,170 @@
         },
         {
           "language": "fr",
-          "source": "mediapart.fr",
-          "source_country": "france",
-          "url": "https://www.mediapart.fr/journal/international/201226/explosion-en-serbie-le-renseignement-etats-unien-pointe-la-russie-selon-le-new-york-times"
-        },
-        {
-          "language": "fr",
           "source": "francetvinfo.fr",
           "source_country": "france",
-          "url": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/explosion-dans-une-usine-en-serbie-le-renseignement-americain-pointe-la-russie-selon-le-new-york-times_8337198.html#xtor=RSS-3-[lestitres]"
+          "url": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/explosions-en-serbie-la-russie-pointee-du-doigt_8338359.html#xtor=RSS-3-%5Bmonde%5D"
         },
         {
           "language": "fr",
-          "source": "rfi.fr",
+          "source": "lexpress.fr",
           "source_country": "france",
-          "url": "https://www.rfi.fr/fr/europe/20261220-explosion-en-serbie-les-renseignements-am%C3%A9ricains-pointent-moscou-du-doigt-selon-le-new-york-times"
-        },
-        {
-          "language": "es",
-          "source": "lavanguardia.com",
-          "source_country": "spain",
-          "url": "https://www.lavanguardia.com/internacional/20261219/11712915/ee-uu-culpa-rusia-explosiones-fabrica-municiones-serbia-new-york-times.html"
+          "url": "https://www.lexpress.fr/monde/europe/la-russie-serait-a-lorigine-de-lexplosion-en-serbie-selon-les-renseignements-americains-B7EXZXDGLNHSPP3NM7FSTKYYJY/"
         },
         {
           "language": "fr",
-          "source": "ladepeche.fr",
+          "source": "lexpress.fr",
           "source_country": "france",
-          "url": "https://www.ladepeche.fr/2026/12/20/les-services-secrets-russes-a-lorigine-de-lexplosion-mortelle-dun-site-darmement-en-serbie-cest-la-piste-principale-des-renseignements-americains-13712944.php"
+          "url": "https://www.lexpress.fr/monde/europe/serbie-comment-lexplosion-dune-usine-aggrave-la-penurie-de-munitions-en-europe-Z5OXULP2MFBLVFLKKZA6LK4OAI/"
         },
         {
           "language": "fr",
-          "source": "lanouvellerepublique.fr",
+          "source": "radiofrance.fr",
           "source_country": "france",
-          "url": "https://www.lanouvellerepublique.fr/a-la-une/explosions-en-serbie-le-renseignement-americain-pointe-la-russie-du-doigt-selon-des-revelations-du-new-york-times-1797718980"
-        },
-        {
-          "language": "ukr",
-          "source": "unian.ua",
-          "source_country": "up",
-          "url": "https://www.unian.ua/world/vibuh-v-serbiji-vlashtuvalo-gru-the-new-york-times-13596834.html"
-        },
-        {
-          "language": "ru",
-          "source": "unian.net",
-          "source_country": "up",
-          "url": "https://www.unian.net/world/vzryv-v-serbii-ustroilo-gru-the-new-york-times-13596831.html"
-        },
-        {
-          "language": "ron",
-          "source": "news.yam.md",
-          "source_country": "md",
-          "url": "https://news.yam.md/ro/story/99282731"
-        },
-        {
-          "language": "ron",
-          "source": "moldpres.md",
-          "source_country": "md",
-          "url": "https://www.moldpres.md/rom/externe/the-new-york-times-serviciul-de-informatii-militare-al-rusiei-ar-fi-fost-implicat-in-exploziile-de-la-o-fabrica-de-explozibili-din-serbia"
+          "url": "https://www.radiofrance.fr/franceinter/podcasts/geopolitique/geopolitique-du-lundi-21-decembre-2026-1554952"
         }
       ],
       "mentioned_countries": [
-        "rs",
-        "ri"
+        "ri",
+        "rs"
       ],
       "origin_country": "france",
-      "outbound_source": "lavanguardia.com",
-      "outbound_url": "https://www.lavanguardia.com/internacional/20261219/11712915/ee-uu-culpa-rusia-explosiones-fabrica-municiones-serbia-new-york-times.html",
-      "rank": 1,
-      "reference_newsroom_count": 8,
+      "outbound_source": "lexpress.fr",
+      "outbound_url": "https://www.lexpress.fr/monde/europe/serbie-comment-lexplosion-dune-usine-aggrave-la-penurie-de-munitions-en-europe-Z5OXULP2MFBLVFLKKZA6LK4OAI/",
+      "rank": 4,
+      "reference_newsroom_count": 6,
       "reference_newsrooms": [
         "francetvinfo.fr",
         "la-croix.com",
-        "lavanguardia.com",
         "lefigaro.fr",
-        "lemonde.fr",
+        "lexpress.fr",
         "liberation.fr",
-        "mediapart.fr",
-        "rfi.fr"
+        "radiofrance.fr"
       ],
       "score": {
         "components": {
-          "coherence": 0.5355,
-          "corroboration": 0.6667,
-          "editorial_weight": 0.5,
-          "freshness": 1.0,
-          "geographic_relevance": 1.0,
-          "impact": 1.0,
-          "novelty": 1.0,
-          "prominence": 0.7778,
-          "source_reliability": 0.8182
-        },
-        "total": 0.7752,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "new york",
-      "subject_names": [
-        "eeuu",
-        "estados unidos",
-        "moscou",
-        "new york",
-        "rusia",
-        "russia",
-        "russie",
-        "serbie",
-        "times"
-      ],
-      "subject_newsroom_count": 9,
-      "summary": "Varios medios informan que los servicios de inteligencia de Estados Unidos señalan a Rusia como responsable de las explosiones en una fábrica de municiones en Serbia, un incidente que causó numerosas víctimas y daños; las informaciones citan investigaciones y evaluaciones de los servicios estadounidenses que sitúan a agentes rusos como actores implicados."
-    },
-    {
-      "cluster_id": "subject-ucrania-a51c919fe446",
-      "coherence": 0.5784878970299245,
-      "consequence": 3,
-      "countries": [
-        "it",
-        "spain"
-      ],
-      "country_count": 2,
-      "editorial_day": "2026-12-20",
-      "headline": "Ucrania atacó nuevamente el puente de Crimea con más de 200 drones y misiles",
-      "independent_source_count": 6,
-      "members": [
-        {
-          "language": "es",
-          "source": "abc.es",
-          "source_country": "spain",
-          "url": "https://www.abc.es/internacional/ucrania-vuelve-atacar-puente-crimea-200-drones-20261220082610-nt.html"
-        },
-        {
-          "language": "es",
-          "source": "lavanguardia.com",
-          "source_country": "spain",
-          "url": "https://www.lavanguardia.com/internacional/20261220/11713267/ucrania-vuelve-atacar-puente-crimea-mas-200-drones-misiles.html"
-        },
-        {
-          "language": "es",
-          "source": "lavanguardia.com",
-          "source_country": "spain",
-          "url": "https://www.lavanguardia.com/internacional/20261218/11711716/ucrania-vuelve-a-atacar-el-puente-de-crimea.html"
-        },
-        {
-          "language": "es",
-          "source": "eldiario.es",
-          "source_country": "spain",
-          "url": "https://www.eldiario.es/internacional/ucrania-vuelve-atacar-puente-conecta-rusia-crimea_1_13745676.html"
-        },
-        {
-          "language": "es",
-          "source": "elmundo.es",
-          "source_country": "spain",
-          "url": "https://www.elmundo.es/internacional/2026/12/20/6b277b4be9cf4aa82c8b4571.html"
-        },
-        {
-          "language": "es",
-          "source": "20minutos.es",
-          "source_country": "spain",
-          "url": "https://www.20minutos.es/internacional/ucrania-vuelve-atacar-puente-crimea-menos-48-horas-con-mas-200-drones-misiles_7075783_0.html"
-        },
-        {
-          "language": "it",
-          "source": "ilfattoquotidiano.it",
-          "source_country": "it",
-          "url": "https://www.ilfattoquotidiano.it/2026/12/20/guerra-ucraina-russia-ponte-crimea-oggi/8608434/"
-        }
-      ],
-      "mentioned_countries": [
-        "up"
-      ],
-      "origin_country": "it",
-      "outbound_source": "lavanguardia.com",
-      "outbound_url": "https://www.lavanguardia.com/internacional/20261218/11711716/ucrania-vuelve-a-atacar-el-puente-de-crimea.html",
-      "rank": 2,
-      "reference_newsroom_count": 5,
-      "reference_newsrooms": [
-        "20minutos.es",
-        "abc.es",
-        "eldiario.es",
-        "elmundo.es",
-        "lavanguardia.com"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.5785,
-          "corroboration": 0.5,
-          "editorial_weight": 0.3846,
+          "coherence": 0.4601,
+          "corroboration": 0.3333,
+          "editorial_weight": 0.4286,
           "freshness": 1.0,
           "geographic_relevance": 1.0,
           "impact": 1.0,
           "novelty": 1.0,
           "prominence": 0.6,
-          "source_reliability": 0.7143
+          "source_reliability": 0.7241
         },
-        "total": 0.7254,
+        "total": 0.7056,
         "weights_version": "2026-08-20.4"
       },
-      "subject_label": "ucrania",
+      "subject_label": "russie",
       "subject_names": [
-        "crimea",
-        "crimee",
-        "kiev",
-        "kyiv",
-        "ucrania",
-        "ukraine"
+        "baric",
+        "europa",
+        "europe",
+        "european",
+        "new york",
+        "russie",
+        "serbie",
+        "times"
       ],
-      "subject_newsroom_count": 6,
-      "summary": "Las noticias coinciden en que Ucrania lanzó otro ataque sobre el puente que conecta Crimea y Rusia empleando más de 200 drones y misiles; varias fuentes señalan que el ataque se produjo en menos de 48 horas desde un incidente previo y describen el uso conjunto de drones y misiles contra la infraestructura del puente."
+      "subject_newsroom_count": 9,
+      "summary": "Varios medios informan que los servicios de inteligencia de Estados Unidos atribuyen a Rusia la serie de explosiones en una fábrica de municiones en Serbia, incidente que causó víctimas y numerosos heridos; las informaciones también indican que el suceso agrava la escasez de municiones en Europa y es considerado un sabotaje sin precedentes en la región."
     },
     {
-      "cluster_id": "subject-israel-836f3677b2c1",
-      "coherence": 0.5259725286761642,
+      "cluster_id": "subject-congreso-828239a4a461",
+      "coherence": 0.47241284291884633,
       "consequence": 3,
       "countries": [
-        "as",
-        "brazil",
-        "india",
-        "is",
-        "it",
-        "united-kingdom",
-        "unknown"
+        "spain"
       ],
-      "country_count": 7,
-      "editorial_day": "2026-12-20",
-      "headline": "Administración Trump autoriza multimillonaria venta de armas a Israel",
-      "independent_source_count": 8,
+      "country_count": 1,
+      "editorial_day": "2026-12-21",
+      "headline": "El PP presidirá el Congreso y el Senado tras un acuerdo con Vox",
+      "independent_source_count": 6,
       "members": [
-        {
-          "language": "en",
-          "source": "theguardian.com",
-          "source_country": "united-kingdom",
-          "url": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons"
-        },
-        {
-          "language": "en",
-          "source": "euronews.com",
-          "source_country": "it",
-          "url": "https://www.euronews.com/2026/12/19/trump-administration-advances-nearly-7-billion-in-arms-sales-to-israel"
-        },
-        {
-          "language": "en",
-          "source": "rnz.co.nz",
-          "source_country": "unknown",
-          "url": "https://www.rnz.co.nz/news/world/3278932/trump-administration-moves-to-send-israel-nearly-14-billion-in-arms-officials-say"
-        },
-        {
-          "language": "en",
-          "source": "morungexpress.com",
-          "source_country": "india",
-          "url": "https://www.morungexpress.com/us-clears-6-billion-arms-sale-to-israel"
-        },
-        {
-          "language": "en",
-          "source": "standard.net.au",
-          "source_country": "as",
-          "url": "https://www.standard.net.au/story/9412293/trump-administration-to-send-israel-billions-in-arms/"
-        },
-        {
-          "language": "en",
-          "source": "perthnow.com.au",
-          "source_country": "as",
-          "url": "https://www.perthnow.com.au/news/conflict/trump-administration-to-send-israel-billions-in-arms-c-23322584"
-        },
-        {
-          "language": "en",
-          "source": "al-monitor.com",
-          "source_country": "is",
-          "url": "https://www.al-monitor.com/originals/2026/12/trump-administration-moves-send-israel-nearly-7-billion-arms-officials-say"
-        },
-        {
-          "language": "pt",
-          "source": "uol.com.br",
-          "source_country": "brazil",
-          "url": "https://operamundi.uol.com.br/israel-x-palestina/trump-autoriza-venda-de-us-6-bilhoes-em-armas-a-israel/"
-        }
-      ],
-      "mentioned_countries": [
-        "is"
-      ],
-      "origin_country": "as",
-      "outbound_source": "euronews.com",
-      "outbound_url": "https://www.euronews.com/2026/12/19/trump-administration-advances-nearly-7-billion-in-arms-sales-to-israel",
-      "rank": 3,
-      "reference_newsroom_count": 2,
-      "reference_newsrooms": [
-        "euronews.com",
-        "theguardian.com"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.526,
-          "corroboration": 0.7778,
-          "editorial_weight": 0.2,
-          "freshness": 1.0,
-          "geographic_relevance": 1.0,
-          "impact": 1.0,
-          "novelty": 1.0,
-          "prominence": 0.6667,
-          "source_reliability": 0.6923
-        },
-        "total": 0.7035,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "israel",
-      "subject_names": [
-        "cuba",
-        "eisenkot",
-        "g20",
-        "gaza",
-        "israel",
-        "kim jong-un",
-        "nvidia",
-        "rubio",
-        "trump"
-      ],
-      "subject_newsroom_count": 24,
-      "summary": "Varios informes coinciden en que la administración Trump ha avanzado o autorizado ventas de armamento a Israel por miles de millones de dólares, con montos citados alrededor de 6.000 a 7.000 millones de dólares en múltiples acciones administrativas para enviar armas al país."
-    },
-    {
-      "cluster_id": "subject-noire-9034e769b1f8",
-      "coherence": 0.42598408773567886,
-      "consequence": 3,
-      "countries": [
-        "france",
-        "pe",
-        "spain",
-        "sz"
-      ],
-      "country_count": 4,
-      "editorial_day": "2026-12-19",
-      "headline": "Rumanía acusa a Rusia de atacar con drones a tres buques en el mar Negro",
-      "independent_source_count": 7,
-      "members": [
-        {
-          "language": "fr",
-          "source": "lemonde.fr",
-          "source_country": "france",
-          "url": "https://www.lemonde.fr/international/article/2026/12/19/la-roumanie-accuse-la-russie-d-attaques-de-drones-en-mer-noire-l-ue-condamne-ces-actions-irresponsables_6823436_3210.html"
-        },
-        {
-          "language": "fr",
-          "source": "francetvinfo.fr",
-          "source_country": "france",
-          "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/attaques-de-navires-en-mer-noire-le-president-roumain-accuse-moscou_8336865.html#xtor=RSS-3-%5Bmonde%5D"
-        },
-        {
-          "language": "fr",
-          "source": "rfi.fr",
-          "source_country": "france",
-          "url": "https://www.rfi.fr/fr/europe/20261219-la-roumanie-accuse-la-russie-apr%C3%A8s-des-frappes-de-drones-contre-trois-navires-marchands-en-mer-noire"
-        },
         {
           "language": "es",
-          "source": "lavanguardia.com",
+          "source": "elpais.com",
           "source_country": "spain",
-          "url": "https://www.lavanguardia.com/internacional/20261219/11712865/rumania-senala-rusia-ataque-drones-tres-buques-mar-negro.html"
+          "url": "https://elpais.com/espana/2026-12-21/ultima-hora-de-la-actualidad-politica-en-directo.html"
         },
         {
           "language": "es",
-          "source": "20minutos.es",
+          "source": "abc.es",
           "source_country": "spain",
-          "url": "https://www.20minutos.es/internacional/rumania-ue-senalan-rusia-su-guerra-hibrida-tras-los-ataques-contra-buques-mar-negro-moscu-no-piensa-parar_7075747_0.html"
-        },
-        {
-          "language": "fr",
-          "source": "rtn.ch",
-          "source_country": "sz",
-          "url": "https://www.rtn.ch/rtn/Actualite/Monde/20261219-L-UE-condamne-les-attaques-russes-contre-des-navires-en-mer-Noire.html"
+          "url": "https://www.abc.es/espana/pp-presidira-congreso-senado-tras-llegar-acuerdo-20261221140642-nt.html"
         },
         {
           "language": "es",
-          "source": "larepublica.pe",
-          "source_country": "pe",
-          "url": "https://larepublica.pe:443/mundo/2026/12/19/rumania-denuncia-ataques-a-tres-buques-mercantes-en-el-mar-negro-por-parte-de-rusia-la-prueba-es-su-trayectoria-953002"
-        }
-      ],
-      "mentioned_countries": [
-        "ro",
-        "rs"
-      ],
-      "origin_country": "france",
-      "outbound_source": "rfi.fr",
-      "outbound_url": "https://www.rfi.fr/fr/europe/20261219-la-roumanie-accuse-la-russie-apr%C3%A8s-des-frappes-de-drones-contre-trois-navires-marchands-en-mer-noire",
-      "rank": 4,
-      "reference_newsroom_count": 5,
-      "reference_newsrooms": [
-        "20minutos.es",
-        "francetvinfo.fr",
-        "lavanguardia.com",
-        "lemonde.fr",
-        "rfi.fr"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.426,
-          "corroboration": 0.6667,
-          "editorial_weight": 0.3846,
-          "freshness": 0.7071,
-          "geographic_relevance": 1.0,
-          "impact": 1.0,
-          "novelty": 1.0,
-          "prominence": 0.6364,
-          "source_reliability": 0.7037
-        },
-        "total": 0.6892,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "noire",
-      "subject_names": [
-        "moscou",
-        "noire",
-        "rumania",
-        "rusia",
-        "russia",
-        "russie"
-      ],
-      "subject_newsroom_count": 8,
-      "summary": "Rumanía ha responsabilizado a Rusia de un ataque con drones que golpeó tres buques mercantes en el mar Negro; la Unión Europea y varias fuentes condenan las acciones y describen los sucesos como parte de una ofensiva o 'guerra híbrida' de Moscú, señalando como prueba las trayectorias de los drones y pidiendo el cese de estas agresiones."
-    },
-    {
-      "cluster_id": "subject-jordanie-9ddccebba880",
-      "coherence": 0.5579256068873594,
-      "consequence": 3,
-      "countries": [
-        "france",
-        "nl"
-      ],
-      "country_count": 2,
-      "editorial_day": "2026-12-20",
-      "headline": "Jordania ejecuta a nueve condenados por delitos relacionados con el terrorismo",
-      "independent_source_count": 3,
-      "members": [
-        {
-          "language": "fr",
-          "source": "lemonde.fr",
-          "source_country": "france",
-          "url": "https://www.lemonde.fr/international/article/2026/12/20/la-jordanie-execute-neuf-condamnes-a-mort-pour-terrorisme_6823714_3210.html"
+          "source": "eldiario.es",
+          "source_country": "spain",
+          "url": "https://www.eldiario.es/politica/pp-presidira-congreso-senado-llegar-primer-acuerdo-vox_1_13751086.html"
         },
         {
-          "language": "fr",
-          "source": "francetvinfo.fr",
-          "source_country": "france",
-          "url": "https://www.franceinfo.fr/monde/moyen-orient/neuf-personnes-executees-en-jordanie-dont-les-auteurs-de-l-attaque-d-une-eglise_8337201.html#xtor=RSS-3-[lestitres]"
+          "language": "es",
+          "source": "infolibre.es",
+          "source_country": "spain",
+          "url": "https://www.infolibre.es/politica/pp-ostentara-presidencias-congreso-senado-acordarlo-vox_1_2243063.html"
         },
         {
-          "language": "nl",
-          "source": "nos.nl",
-          "source_country": "nl",
-          "url": "https://nos.nl/l/2644723"
+          "language": "es",
+          "source": "elespanol.com",
+          "source_country": "spain",
+          "url": "https://www.elespanol.com/espana/politica/20261221/ultima-hora-politica-directo-gobierno-indulta-exfiscal-general-reproches-pp-condescendencia-delito-sanchez-enfermiza/1003744501733_10.html"
+        },
+        {
+          "language": "es",
+          "source": "elconfidencial.com",
+          "source_country": "spain",
+          "url": "https://www.elconfidencial.com/espana/2026-12-21/el-pp-cierra-un-primpresidira-el-congreso-y-el-senado-tras-cerrar-un-primer-acuerdo-con-vox_4489305/"
         }
       ],
       "mentioned_countries": [],
-      "origin_country": "france",
-      "outbound_source": "nos.nl",
-      "outbound_url": "https://nos.nl/l/2644723",
+      "origin_country": "spain",
+      "outbound_source": "elespanol.com",
+      "outbound_url": "https://www.elespanol.com/espana/politica/20261221/ultima-hora-politica-directo-gobierno-indulta-exfiscal-general-reproches-pp-condescendencia-delito-sanchez-enfermiza/1003744501733_10.html",
       "rank": 5,
-      "reference_newsroom_count": 3,
+      "reference_newsroom_count": 6,
       "reference_newsrooms": [
-        "francetvinfo.fr",
-        "lemonde.fr",
-        "nos.nl"
+        "abc.es",
+        "elconfidencial.com",
+        "eldiario.es",
+        "elespanol.com",
+        "elpais.com",
+        "infolibre.es"
       ],
       "score": {
         "components": {
-          "coherence": 0.5579,
-          "corroboration": 0.5,
-          "editorial_weight": 0.2727,
+          "coherence": 0.4724,
+          "corroboration": 0.3333,
+          "editorial_weight": 0.4286,
           "freshness": 1.0,
           "geographic_relevance": 1.0,
           "impact": 1.0,
           "novelty": 1.0,
-          "prominence": 0.4286,
-          "source_reliability": 0.5294
+          "prominence": 0.6,
+          "source_reliability": 0.6923
         },
-        "total": 0.6817,
+        "total": 0.7055,
         "weights_version": "2026-08-20.4"
       },
-      "subject_label": "jordanie",
+      "subject_label": "congreso",
       "subject_names": [
-        "jordanie"
+        "abascal",
+        "congreso",
+        "espana",
+        "psoe",
+        "rtve",
+        "senado",
+        "vox"
       ],
-      "subject_newsroom_count": 3,
-      "summary": "Las autoridades de Jordania llevaron a cabo la ejecución de nueve personas condenadas por delitos vinculados al terrorismo; entre los ejecutados se encuentran los responsables de un ataque contra una iglesia, según las informaciones publicadas por los medios que cubren el suceso."
+      "subject_newsroom_count": 11,
+      "summary": "Los partidos PP y Vox han cerrado un acuerdo por el que el Partido Popular ocupará las presidencias de ambas cámaras parlamentarias, el Congreso y el Senado, según coinciden las informaciones."
     }
   ],
-  "discarded_ingested": 207,
+  "discarded_ingested": 256,
   "discarded_kept": 5,
-  "generated_at": "2026-12-20T11:00:14.262070+00:00",
+  "generated_at": "2026-12-21T13:24:46.141656+00:00",
   "language": "es",
   "period": "day",
   "schema_version": 2,

@@ -1,100 +1,215 @@
 {
   "clusters": [
     {
-      "cluster_id": "subject-latina-47cbf7c54515",
-      "coherence": 0.5699883719952124,
-      "consequence": 1,
+      "cluster_id": "subject-spain-709ed4f31967",
+      "coherence": null,
+      "consequence": 2,
       "countries": [
-        "spain"
+        "it",
+        "united-kingdom"
       ],
-      "country_count": 1,
-      "editorial_day": "2026-12-20",
-      "headline": "Cinco heridos, uno de ellos grave por presunta arma de fuego, en una agresión en un bar en el distrito Latina",
-      "independent_source_count": 4,
+      "country_count": 2,
+      "editorial_day": "2026-12-21",
+      "headline": "La tempête Diane frappe l’Espagne avec des vagues et vents puissants",
+      "independent_source_count": 2,
       "members": [
         {
-          "language": "es",
-          "source": "elmundo.es",
-          "source_country": "spain",
-          "url": "https://www.elmundo.es/madrid/2026/12/20/6b276b87fdddffe1218b4571.html"
+          "language": "en",
+          "source": "theguardian.com",
+          "source_country": "united-kingdom",
+          "url": "https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods"
         },
         {
-          "language": "es",
-          "source": "elconfidencial.com",
-          "source_country": "spain",
-          "url": "https://www.elconfidencial.com/espana/madrid/2026-12-20/cinco-heridos-disparo-bar-latina-1tna-1tps_4488587/"
-        },
-        {
-          "language": "es",
-          "source": "europapress.es",
-          "source_country": "spain",
-          "url": "https://www.europapress.es/madrid/noticia-cinco-heridos-ellos-grave-presunta-arma-fuego-agresion-bar-distrito-latina-20261220025306.html"
-        },
-        {
-          "language": "es",
-          "source": "lavanguardia.com",
-          "source_country": "spain",
-          "url": "https://www.lavanguardia.com/local/madrid/20261220/11713275/cinco-heridos-grave-agresion-bar-distrito-latina-madrid.html"
+          "language": "en",
+          "source": "euronews.com",
+          "source_country": "it",
+          "url": "https://www.euronews.com/video/2026/12/21/storm-diane-batters-spain-with-huge-waves-and-powerful-winds"
         }
       ],
       "mentioned_countries": [
         "spain"
       ],
-      "origin_country": "spain",
-      "outbound_source": "europapress.es",
-      "outbound_url": "https://www.europapress.es/madrid/noticia-cinco-heridos-ellos-grave-presunta-arma-fuego-agresion-bar-distrito-latina-20261220025306.html",
+      "origin_country": "it",
+      "outbound_source": "theguardian.com",
+      "outbound_url": "https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods",
       "rank": 1,
-      "reference_newsroom_count": 4,
+      "reference_newsroom_count": 2,
       "reference_newsrooms": [
-        "elconfidencial.com",
-        "elmundo.es",
-        "europapress.es",
+        "euronews.com",
+        "theguardian.com"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.5,
+          "corroboration": 0.5,
+          "editorial_weight": 0.2,
+          "freshness": 1.0,
+          "geographic_relevance": 1.0,
+          "impact": 0.6667,
+          "novelty": 1.0,
+          "prominence": 0.3333,
+          "source_reliability": 0.4286
+        },
+        "total": 0.5761,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "spain",
+      "subject_names": [
+        "spain"
+      ],
+      "subject_newsroom_count": 3,
+      "summary": "La tempête Diane a touché les côtes espagnoles, apportant de très grandes vagues atteignant environ 20 mètres et des vents puissants qui ont ravivé des conditions maritimes dangereuses le long du littoral; les deux articles décrivent des impacts significatifs sur la mer et les côtes pendant l’événement."
+    },
+    {
+      "cluster_id": "subject-ucrania-b407369cd3e6",
+      "coherence": 0.42671642257531406,
+      "consequence": 3,
+      "countries": [
+        "brazil",
+        "spain",
+        "sz",
+        "united-states",
+        "unknown"
+      ],
+      "country_count": 5,
+      "editorial_day": "2026-12-21",
+      "filled_from": "europe",
+      "headline": "L'Ukraine attaque de nouveau le pont de Crimée avec plus de 200 drones et missiles",
+      "independent_source_count": 9,
+      "members": [
+        {
+          "language": "es",
+          "source": "elpais.com",
+          "source_country": "spain",
+          "url": "https://elpais.com/internacional/2026-12-20/ucrania-ataca-el-puente-de-crimea-con-mas-de-200-drones-y-misiles.html"
+        },
+        {
+          "language": "es",
+          "source": "abc.es",
+          "source_country": "spain",
+          "url": "https://www.abc.es/internacional/ucrania-vuelve-atacar-puente-crimea-200-drones-20261220082610-nt.html"
+        },
+        {
+          "language": "es",
+          "source": "lavanguardia.com",
+          "source_country": "spain",
+          "url": "https://www.lavanguardia.com/internacional/20261221/11713800/rusia-restablece-el-paso-de-trenes-por-el-puente-de-crimea-tras-el-ultimo-ataque-ucraniano.html"
+        },
+        {
+          "language": "es",
+          "source": "lavanguardia.com",
+          "source_country": "spain",
+          "url": "https://www.lavanguardia.com/internacional/20261220/11713267/ucrania-vuelve-atacar-puente-crimea-mas-200-drones-misiles.html"
+        },
+        {
+          "language": "es",
+          "source": "lavanguardia.com",
+          "source_country": "spain",
+          "url": "https://www.lavanguardia.com/internacional/20261218/11711716/ucrania-vuelve-a-atacar-el-puente-de-crimea.html"
+        },
+        {
+          "language": "es",
+          "source": "eldiario.es",
+          "source_country": "spain",
+          "url": "https://www.eldiario.es/internacional/ucrania-ataca-nuevo-puente-crimea-asegura-haber-inutilizado-via-ferrea_1_13749747.html"
+        },
+        {
+          "language": "es",
+          "source": "eldiario.es",
+          "source_country": "spain",
+          "url": "https://www.eldiario.es/internacional/ucrania-vuelve-atacar-puente-conecta-rusia-crimea_1_13745676.html"
+        },
+        {
+          "language": "es",
+          "source": "20minutos.es",
+          "source_country": "spain",
+          "url": "https://www.20minutos.es/internacional/ucrania-vuelve-atacar-puente-crimea-menos-48-horas-con-mas-200-drones-misiles_7075783_0.html"
+        },
+        {
+          "language": "pt",
+          "source": "globo.com",
+          "source_country": "brazil",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/20/ucrania-ataca-ponte-da-crimeia-de-novo-diz-autoridade-russa.ghtml"
+        },
+        {
+          "language": "es",
+          "source": "laopinion.co",
+          "source_country": "unknown",
+          "url": "https://laopinion.co:443/mundo/ucrania-intensifica-sus-ataques-contra-rusia-y-apunta-al-estrategico-puente-de-crimea"
+        },
+        {
+          "language": "it",
+          "source": "laregione.ch",
+          "source_country": "sz",
+          "url": "https://www.laregione.ch/estero/estero/1969719/attacco-ucraina-crimea-kiev-ponte-droni-nuovo-missili-tre"
+        },
+        {
+          "language": "pt",
+          "source": "euronews.com",
+          "source_country": "united-states",
+          "url": "https://pt.euronews.com/2026/12/20/ucrania-volta-a-atacar-ponte-da-crimeia-afirma-russia"
+        }
+      ],
+      "mentioned_countries": [
+        "up"
+      ],
+      "origin_country": "brazil",
+      "outbound_source": "lavanguardia.com",
+      "outbound_url": "https://www.lavanguardia.com/internacional/20261218/11711716/ucrania-vuelve-a-atacar-el-puente-de-crimea.html",
+      "rank": 2,
+      "reference_newsroom_count": 7,
+      "reference_newsrooms": [
+        "20minutos.es",
+        "abc.es",
+        "eldiario.es",
+        "elpais.com",
+        "euronews.com",
+        "globo.com",
         "lavanguardia.com"
       ],
       "score": {
         "components": {
-          "coherence": 0.57,
-          "corroboration": 0.3333,
-          "editorial_weight": 0.3333,
+          "coherence": 0.4267,
+          "corroboration": 0.7143,
+          "editorial_weight": 0.4667,
           "freshness": 1.0,
-          "geographic_relevance": 1.0,
-          "impact": 0.3333,
+          "geographic_relevance": 0.5,
+          "impact": 1.0,
           "novelty": 1.0,
-          "prominence": 0.5,
-          "source_reliability": 0.6
+          "prominence": 0.6923,
+          "source_reliability": 0.8095
         },
-        "total": 0.5401,
+        "total": 0.7059,
         "weights_version": "2026-08-20.4"
       },
-      "subject_label": "latina",
+      "subject_label": "ucrania",
       "subject_names": [
-        "latina"
+        "crimea",
+        "crimee",
+        "kiev",
+        "kyiv",
+        "rusia",
+        "russia",
+        "ucrania",
+        "ukraine",
+        "zelenski"
       ],
-      "subject_newsroom_count": 4,
-      "summary": "Cinco heridos, uno de ellos grave por presunta arma de fuego, en una agresión en un bar en el distrito Latina"
+      "subject_newsroom_count": 10,
+      "summary": "Des sources concordantes indiquent que l'Ukraine a mené une nouvelle offensive contre le pont de Crimée en employant plus de 200 drones et missiles; les attaques ont endommagé la voie ferrée, interrompu ou suspendu le trafic ferroviaire et contraint la Russie à rétablir partiellement le passage des trains après l'incident."
     },
     {
-      "cluster_id": "subject-new-york-195943b66e7b",
-      "coherence": 0.5355150141872946,
+      "cluster_id": "subject-russie-0cb7740ee882",
+      "coherence": 0.46005211050646866,
       "consequence": 3,
       "countries": [
-        "france",
-        "md",
-        "spain",
-        "up"
+        "france"
       ],
-      "country_count": 4,
-      "editorial_day": "2026-12-20",
+      "country_count": 1,
+      "editorial_day": "2026-12-21",
       "filled_from": "europe",
-      "headline": "Le renseignement américain accuse la Russie des explosions dans une usine serbe",
-      "independent_source_count": 14,
+      "headline": "Les services de renseignement américains accusent la Russie d’avoir provoqué une explosion dans une usine d’armement en Serbie",
+      "independent_source_count": 6,
       "members": [
-        {
-          "language": "fr",
-          "source": "lemonde.fr",
-          "source_country": "france",
-          "url": "https://www.lemonde.fr/international/article/2026/12/19/les-renseignements-americains-attribuent-aux-services-secrets-russes-les-explosions-meurtrieres-dans-une-usine-serbe-selon-le-new-york-times_6823446_3210.html"
-        },
         {
           "language": "fr",
           "source": "lefigaro.fr",
@@ -115,404 +230,231 @@
         },
         {
           "language": "fr",
-          "source": "mediapart.fr",
-          "source_country": "france",
-          "url": "https://www.mediapart.fr/journal/international/201226/explosion-en-serbie-le-renseignement-etats-unien-pointe-la-russie-selon-le-new-york-times"
-        },
-        {
-          "language": "fr",
           "source": "francetvinfo.fr",
           "source_country": "france",
-          "url": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/explosion-dans-une-usine-en-serbie-le-renseignement-americain-pointe-la-russie-selon-le-new-york-times_8337198.html#xtor=RSS-3-[lestitres]"
+          "url": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/explosions-en-serbie-la-russie-pointee-du-doigt_8338359.html#xtor=RSS-3-%5Bmonde%5D"
         },
         {
           "language": "fr",
-          "source": "rfi.fr",
+          "source": "lexpress.fr",
           "source_country": "france",
-          "url": "https://www.rfi.fr/fr/europe/20261220-explosion-en-serbie-les-renseignements-am%C3%A9ricains-pointent-moscou-du-doigt-selon-le-new-york-times"
-        },
-        {
-          "language": "es",
-          "source": "lavanguardia.com",
-          "source_country": "spain",
-          "url": "https://www.lavanguardia.com/internacional/20261219/11712915/ee-uu-culpa-rusia-explosiones-fabrica-municiones-serbia-new-york-times.html"
+          "url": "https://www.lexpress.fr/monde/europe/la-russie-serait-a-lorigine-de-lexplosion-en-serbie-selon-les-renseignements-americains-B7EXZXDGLNHSPP3NM7FSTKYYJY/"
         },
         {
           "language": "fr",
-          "source": "ladepeche.fr",
+          "source": "lexpress.fr",
           "source_country": "france",
-          "url": "https://www.ladepeche.fr/2026/12/20/les-services-secrets-russes-a-lorigine-de-lexplosion-mortelle-dun-site-darmement-en-serbie-cest-la-piste-principale-des-renseignements-americains-13712944.php"
+          "url": "https://www.lexpress.fr/monde/europe/serbie-comment-lexplosion-dune-usine-aggrave-la-penurie-de-munitions-en-europe-Z5OXULP2MFBLVFLKKZA6LK4OAI/"
         },
         {
           "language": "fr",
-          "source": "lanouvellerepublique.fr",
+          "source": "radiofrance.fr",
           "source_country": "france",
-          "url": "https://www.lanouvellerepublique.fr/a-la-une/explosions-en-serbie-le-renseignement-americain-pointe-la-russie-du-doigt-selon-des-revelations-du-new-york-times-1797718980"
-        },
-        {
-          "language": "ukr",
-          "source": "unian.ua",
-          "source_country": "up",
-          "url": "https://www.unian.ua/world/vibuh-v-serbiji-vlashtuvalo-gru-the-new-york-times-13596834.html"
-        },
-        {
-          "language": "ru",
-          "source": "unian.net",
-          "source_country": "up",
-          "url": "https://www.unian.net/world/vzryv-v-serbii-ustroilo-gru-the-new-york-times-13596831.html"
-        },
-        {
-          "language": "ron",
-          "source": "news.yam.md",
-          "source_country": "md",
-          "url": "https://news.yam.md/ro/story/99282731"
-        },
-        {
-          "language": "ron",
-          "source": "moldpres.md",
-          "source_country": "md",
-          "url": "https://www.moldpres.md/rom/externe/the-new-york-times-serviciul-de-informatii-militare-al-rusiei-ar-fi-fost-implicat-in-exploziile-de-la-o-fabrica-de-explozibili-din-serbia"
+          "url": "https://www.radiofrance.fr/franceinter/podcasts/geopolitique/geopolitique-du-lundi-21-decembre-2026-1554952"
         }
       ],
       "mentioned_countries": [
-        "rs",
-        "ri"
+        "ri",
+        "rs"
       ],
       "origin_country": "france",
-      "outbound_source": "lavanguardia.com",
-      "outbound_url": "https://www.lavanguardia.com/internacional/20261219/11712915/ee-uu-culpa-rusia-explosiones-fabrica-municiones-serbia-new-york-times.html",
-      "rank": 2,
-      "reference_newsroom_count": 8,
+      "outbound_source": "lexpress.fr",
+      "outbound_url": "https://www.lexpress.fr/monde/europe/serbie-comment-lexplosion-dune-usine-aggrave-la-penurie-de-munitions-en-europe-Z5OXULP2MFBLVFLKKZA6LK4OAI/",
+      "rank": 3,
+      "reference_newsroom_count": 6,
       "reference_newsrooms": [
         "francetvinfo.fr",
         "la-croix.com",
-        "lavanguardia.com",
         "lefigaro.fr",
-        "lemonde.fr",
+        "lexpress.fr",
         "liberation.fr",
-        "mediapart.fr",
-        "rfi.fr"
+        "radiofrance.fr"
       ],
       "score": {
         "components": {
-          "coherence": 0.5355,
-          "corroboration": 0.6667,
-          "editorial_weight": 0.5,
-          "freshness": 1.0,
-          "geographic_relevance": 0.5,
-          "impact": 1.0,
-          "novelty": 1.0,
-          "prominence": 0.7778,
-          "source_reliability": 0.8182
-        },
-        "total": 0.7252,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "new york",
-      "subject_names": [
-        "eeuu",
-        "estados unidos",
-        "moscou",
-        "new york",
-        "rusia",
-        "russia",
-        "russie",
-        "serbie",
-        "times"
-      ],
-      "subject_newsroom_count": 9,
-      "summary": "Les articles convergent pour dire que les services de renseignement des États-Unis attribuent à la Russie, et plus précisément à ses services secrets ou à son renseignement militaire, les explosions survenues dans une usine de munitions en Serbie qui ont causé des morts et de nombreux blessés, selon des informations reprises du New York Times."
-    },
-    {
-      "cluster_id": "subject-ucrania-a51c919fe446",
-      "coherence": 0.5784878970299245,
-      "consequence": 3,
-      "countries": [
-        "it",
-        "spain"
-      ],
-      "country_count": 2,
-      "editorial_day": "2026-12-20",
-      "filled_from": "europe",
-      "headline": "L'Ukraine attaque de nouveau le pont de Crimée avec plus de 200 drones et missiles",
-      "independent_source_count": 6,
-      "members": [
-        {
-          "language": "es",
-          "source": "abc.es",
-          "source_country": "spain",
-          "url": "https://www.abc.es/internacional/ucrania-vuelve-atacar-puente-crimea-200-drones-20261220082610-nt.html"
-        },
-        {
-          "language": "es",
-          "source": "lavanguardia.com",
-          "source_country": "spain",
-          "url": "https://www.lavanguardia.com/internacional/20261220/11713267/ucrania-vuelve-atacar-puente-crimea-mas-200-drones-misiles.html"
-        },
-        {
-          "language": "es",
-          "source": "lavanguardia.com",
-          "source_country": "spain",
-          "url": "https://www.lavanguardia.com/internacional/20261218/11711716/ucrania-vuelve-a-atacar-el-puente-de-crimea.html"
-        },
-        {
-          "language": "es",
-          "source": "eldiario.es",
-          "source_country": "spain",
-          "url": "https://www.eldiario.es/internacional/ucrania-vuelve-atacar-puente-conecta-rusia-crimea_1_13745676.html"
-        },
-        {
-          "language": "es",
-          "source": "elmundo.es",
-          "source_country": "spain",
-          "url": "https://www.elmundo.es/internacional/2026/12/20/6b277b4be9cf4aa82c8b4571.html"
-        },
-        {
-          "language": "es",
-          "source": "20minutos.es",
-          "source_country": "spain",
-          "url": "https://www.20minutos.es/internacional/ucrania-vuelve-atacar-puente-crimea-menos-48-horas-con-mas-200-drones-misiles_7075783_0.html"
-        },
-        {
-          "language": "it",
-          "source": "ilfattoquotidiano.it",
-          "source_country": "it",
-          "url": "https://www.ilfattoquotidiano.it/2026/12/20/guerra-ucraina-russia-ponte-crimea-oggi/8608434/"
-        }
-      ],
-      "mentioned_countries": [
-        "up"
-      ],
-      "origin_country": "it",
-      "outbound_source": "lavanguardia.com",
-      "outbound_url": "https://www.lavanguardia.com/internacional/20261218/11711716/ucrania-vuelve-a-atacar-el-puente-de-crimea.html",
-      "rank": 3,
-      "reference_newsroom_count": 5,
-      "reference_newsrooms": [
-        "20minutos.es",
-        "abc.es",
-        "eldiario.es",
-        "elmundo.es",
-        "lavanguardia.com"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.5785,
-          "corroboration": 0.5,
-          "editorial_weight": 0.3846,
+          "coherence": 0.4601,
+          "corroboration": 0.3333,
+          "editorial_weight": 0.4286,
           "freshness": 1.0,
           "geographic_relevance": 0.5,
           "impact": 1.0,
           "novelty": 1.0,
           "prominence": 0.6,
-          "source_reliability": 0.7143
+          "source_reliability": 0.7241
         },
-        "total": 0.6754,
+        "total": 0.6556,
         "weights_version": "2026-08-20.4"
       },
-      "subject_label": "ucrania",
+      "subject_label": "russie",
       "subject_names": [
-        "crimea",
-        "crimee",
-        "kiev",
-        "kyiv",
-        "ucrania",
-        "ukraine"
+        "baric",
+        "europa",
+        "europe",
+        "european",
+        "new york",
+        "russie",
+        "serbie",
+        "times"
       ],
-      "subject_newsroom_count": 6,
-      "summary": "Des médias indiquent qu'un nouvel assaut ukrainien a visé le pont reliant la Russie à la Crimée en mobilisant plus de 200 drones et missiles ; l'attaque intervient moins de 48 heures après un précédent raid selon plusieurs articles."
+      "subject_newsroom_count": 9,
+      "summary": "Les articles indiquent qu’une importante explosion dans une usine de munitions en Serbie a fait 16 morts et environ 1 700 blessés, et que les services de renseignement américains attribuent l’attaque à la Russie, qualifiant l’événement de sabotage majeur qui a des répercussions sur l’approvisionnement en munitions en Europe."
     },
     {
-      "cluster_id": "subject-noire-9034e769b1f8",
-      "coherence": 0.42598408773567886,
-      "consequence": 3,
+      "cluster_id": "subject-eurostar-b11ff909017e",
+      "coherence": 0.43787472603389177,
+      "consequence": 2,
       "countries": [
         "france",
-        "pe",
-        "spain",
-        "sz"
+        "lu",
+        "nl",
+        "po",
+        "united-kingdom"
       ],
-      "country_count": 4,
-      "editorial_day": "2026-12-19",
+      "country_count": 5,
+      "editorial_day": "2026-12-21",
       "filled_from": "europe",
-      "headline": "La Roumanie accuse la Russie d’avoir attaqué trois navires marchands en mer Noire",
-      "independent_source_count": 7,
+      "headline": "Eurostar victime d’une cyberattaque ayant pu compromettre des données de voyageurs",
+      "independent_source_count": 5,
       "members": [
-        {
-          "language": "fr",
-          "source": "lemonde.fr",
-          "source_country": "france",
-          "url": "https://www.lemonde.fr/international/article/2026/12/19/la-roumanie-accuse-la-russie-d-attaques-de-drones-en-mer-noire-l-ue-condamne-ces-actions-irresponsables_6823436_3210.html"
-        },
         {
           "language": "fr",
           "source": "francetvinfo.fr",
           "source_country": "france",
-          "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/attaques-de-navires-en-mer-noire-le-president-roumain-accuse-moscou_8336865.html#xtor=RSS-3-%5Bmonde%5D"
+          "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/la-compagnie-ferroviaire-eurostar-a-ete-ciblee-par-une-cyberattaque-via-l-application-d-un-fournisseurs_8338371.html#xtor=RSS-3-[lestitres]"
         },
-        {
-          "language": "fr",
-          "source": "rfi.fr",
-          "source_country": "france",
-          "url": "https://www.rfi.fr/fr/europe/20261219-la-roumanie-accuse-la-russie-apr%C3%A8s-des-frappes-de-drones-contre-trois-navires-marchands-en-mer-noire"
-        },
-        {
-          "language": "es",
-          "source": "lavanguardia.com",
-          "source_country": "spain",
-          "url": "https://www.lavanguardia.com/internacional/20261219/11712865/rumania-senala-rusia-ataque-drones-tres-buques-mar-negro.html"
-        },
-        {
-          "language": "es",
-          "source": "20minutos.es",
-          "source_country": "spain",
-          "url": "https://www.20minutos.es/internacional/rumania-ue-senalan-rusia-su-guerra-hibrida-tras-los-ataques-contra-buques-mar-negro-moscu-no-piensa-parar_7075747_0.html"
-        },
-        {
-          "language": "fr",
-          "source": "rtn.ch",
-          "source_country": "sz",
-          "url": "https://www.rtn.ch/rtn/Actualite/Monde/20261219-L-UE-condamne-les-attaques-russes-contre-des-navires-en-mer-Noire.html"
-        },
-        {
-          "language": "es",
-          "source": "larepublica.pe",
-          "source_country": "pe",
-          "url": "https://larepublica.pe:443/mundo/2026/12/19/rumania-denuncia-ataques-a-tres-buques-mercantes-en-el-mar-negro-por-parte-de-rusia-la-prueba-es-su-trayectoria-953002"
-        }
-      ],
-      "mentioned_countries": [
-        "ro",
-        "rs"
-      ],
-      "origin_country": "france",
-      "outbound_source": "rfi.fr",
-      "outbound_url": "https://www.rfi.fr/fr/europe/20261219-la-roumanie-accuse-la-russie-apr%C3%A8s-des-frappes-de-drones-contre-trois-navires-marchands-en-mer-noire",
-      "rank": 4,
-      "reference_newsroom_count": 5,
-      "reference_newsrooms": [
-        "20minutos.es",
-        "francetvinfo.fr",
-        "lavanguardia.com",
-        "lemonde.fr",
-        "rfi.fr"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.426,
-          "corroboration": 0.6667,
-          "editorial_weight": 0.3846,
-          "freshness": 0.7071,
-          "geographic_relevance": 0.5,
-          "impact": 1.0,
-          "novelty": 1.0,
-          "prominence": 0.6364,
-          "source_reliability": 0.7037
-        },
-        "total": 0.6392,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "noire",
-      "subject_names": [
-        "moscou",
-        "noire",
-        "rumania",
-        "rusia",
-        "russia",
-        "russie"
-      ],
-      "subject_newsroom_count": 8,
-      "summary": "Plusieurs médias rapportent que la Roumanie accuse la Russie d’avoir mené des frappes de drones contre trois navires marchands en mer Noire ; l’Union européenne a condamné ces attaques, qualifiées d’actions irresponsables et présentées par Bucarest comme une manifestation de la \"guerre hybride\" russe."
-    },
-    {
-      "cluster_id": "subject-ukraine-1aec152737be",
-      "coherence": 0.5718886358475812,
-      "consequence": 3,
-      "countries": [
-        "aj",
-        "united-kingdom",
-        "united-states",
-        "unknown"
-      ],
-      "country_count": 4,
-      "editorial_day": "2026-12-19",
-      "filled_from": "europe",
-      "headline": "L’Ukraine inculpe un suspect pour l’attentat à la voiture piégée à Kyiv",
-      "independent_source_count": 5,
-      "members": [
         {
           "language": "en",
           "source": "theguardian.com",
           "source_country": "united-kingdom",
-          "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander"
+          "url": "https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe"
         },
         {
-          "language": "en",
-          "source": "bbc.co.uk",
-          "source_country": "united-kingdom",
-          "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss"
+          "language": "nl",
+          "source": "nos.nl",
+          "source_country": "nl",
+          "url": "https://nos.nl/l/2644846"
         },
         {
-          "language": "en",
-          "source": "krcgtv.com",
-          "source_country": "united-states",
-          "url": "https://krcgtv.com/news/nation-world/ukraine-charges-suspect-in-kyiv-car-bomb-that-killed-a-military-commander"
+          "language": "pt",
+          "source": "24noticias.sapo.pt",
+          "source_country": "po",
+          "url": "https://24noticias.sapo.pt/tecnologia/artigos/eurostar-confirma-ciberataque-dados-pessoais-de-passageiros-podem-ter-sido-expostos"
         },
         {
-          "language": "en",
-          "source": "2news.com",
-          "source_country": "unknown",
-          "url": "https://www.2news.com/news/world/ukraine-charges-a-suspect-in-the-kyiv-car-bomb-that-killed-a-military-commander/article_fc6272aa-510f-5d90-92ff-495f99ffe23b.html"
-        },
-        {
-          "language": "en",
-          "source": "news.az",
-          "source_country": "aj",
-          "url": "https://news.az/news/ukraine-identifies-suspect-in-kyiv-car-bombing-that-killed-senior-general"
+          "language": "fr",
+          "source": "lessentiel.lu",
+          "source_country": "lu",
+          "url": "https://www.lessentiel.lu/fr/story/cyberattaque-eurostar-noms-trajets-et-reservations-possiblement-compromis-103689119"
         }
       ],
       "mentioned_countries": [
-        "up",
-        "rs"
+        "be"
       ],
-      "origin_country": "aj",
-      "outbound_source": "bbc.co.uk",
-      "outbound_url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
-      "rank": 5,
-      "reference_newsroom_count": 2,
+      "origin_country": "france",
+      "outbound_source": "24noticias.sapo.pt",
+      "outbound_url": "https://24noticias.sapo.pt/tecnologia/artigos/eurostar-confirma-ciberataque-dados-pessoais-de-passageiros-podem-ter-sido-expostos",
+      "rank": 4,
+      "reference_newsroom_count": 3,
       "reference_newsrooms": [
-        "bbc.co.uk",
+        "francetvinfo.fr",
+        "nos.nl",
         "theguardian.com"
       ],
       "score": {
         "components": {
-          "coherence": 0.5719,
-          "corroboration": 0.6667,
-          "editorial_weight": 0.2,
-          "freshness": 0.7071,
+          "coherence": 0.4379,
+          "corroboration": 0.7143,
+          "editorial_weight": 0.2727,
+          "freshness": 1.0,
           "geographic_relevance": 0.5,
-          "impact": 1.0,
+          "impact": 0.6667,
           "novelty": 1.0,
           "prominence": 0.5556,
-          "source_reliability": 0.6
+          "source_reliability": 0.619
         },
-        "total": 0.6048,
+        "total": 0.5737,
         "weights_version": "2026-08-20.4"
       },
-      "subject_label": "ukraine",
+      "subject_label": "eurostar",
       "subject_names": [
-        "crimee",
-        "kiev",
-        "kyiv",
-        "ukraine"
+        "eurostar"
       ],
-      "subject_newsroom_count": 15,
-      "summary": "Les autorités ukrainiennes ont identifié et inculpé un suspect lié à l’attentat à la voiture piégée à Kyiv qui a tué un commandant militaire de haut rang; les responsables affirment que l’enquête a permis de déterminer l’identité du présumé auteur et des charges ont été déposées."
+      "subject_newsroom_count": 3,
+      "summary": "La compagnie ferroviaire Eurostar a été la cible d’une cyberattaque liée à l’application d’un fournisseur externe; les incidents ont potentiellement exposé des données personnelles de clients, l’ampleur exacte de la fuite et les détails des informations affectées restant à confirmer."
+    },
+    {
+      "cluster_id": "subject-milos-vucevic-4a9bed3aaede",
+      "coherence": null,
+      "consequence": 2,
+      "countries": [
+        "france",
+        "germany",
+        "spain"
+      ],
+      "country_count": 3,
+      "editorial_day": "2026-12-21",
+      "filled_from": "europe",
+      "headline": "L’ex-Premier ministre serbe Miloš Vučević arrêté dans une enquête pour corruption",
+      "independent_source_count": 3,
+      "members": [
+        {
+          "language": "fr",
+          "source": "liberation.fr",
+          "source_country": "france",
+          "url": "https://www.liberation.fr/international/europe/en-serbie-lancien-premier-ministre-milos-vucevic-et-huit-autres-personnes-arretees-dans-une-affaire-de-corruption-20261221_QLY3XL5W3FB4NFGPGKAPZ3G53I/"
+        },
+        {
+          "language": "es",
+          "source": "elespanol.com",
+          "source_country": "spain",
+          "url": "https://www.elespanol.com/mundo/europa/20261221/fiscalia-serbia-detiene-ex-primer-ministro-milos-vucevic-sospechas-trafico-influencias-blanqueo-evasion/1003744502131_0.html"
+        },
+        {
+          "language": "de",
+          "source": "zeit.de",
+          "source_country": "germany",
+          "url": "https://www.zeit.de/politik/ausland/2026-12/milos-vucevic-korruption-festnahme-novi-sad-gxe"
+        }
+      ],
+      "mentioned_countries": [
+        "ri"
+      ],
+      "origin_country": "france",
+      "outbound_source": "zeit.de",
+      "outbound_url": "https://www.zeit.de/politik/ausland/2026-12/milos-vucevic-korruption-festnahme-novi-sad-gxe",
+      "rank": 5,
+      "reference_newsroom_count": 3,
+      "reference_newsrooms": [
+        "elespanol.com",
+        "liberation.fr",
+        "zeit.de"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.5,
+          "corroboration": 0.6,
+          "editorial_weight": 0.2727,
+          "freshness": 1.0,
+          "geographic_relevance": 0.5,
+          "impact": 0.6667,
+          "novelty": 1.0,
+          "prominence": 0.4286,
+          "source_reliability": 0.5294
+        },
+        "total": 0.5614,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "milos vucevic",
+      "subject_names": [
+        "milos vucevic"
+      ],
+      "subject_newsroom_count": 3,
+      "summary": "Miloš Vučević, ancien Premier ministre de Serbie, a été arrêté par la justice serbe dans le cadre d’une enquête pour corruption; au total neuf personnes ont été interpellées et les chefs d’accusation mentionnés incluent trafic d’influence, blanchiment et fraude fiscale selon les informations disponibles."
     }
   ],
   "discarded_ingested": 12,
   "discarded_kept": 5,
-  "generated_at": "2026-12-20T11:00:14.262070+00:00",
+  "generated_at": "2026-12-21T13:24:46.141656+00:00",
   "language": "fr",
   "period": "day",
   "schema_version": 2,

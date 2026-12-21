@@ -1,16 +1,92 @@
 {
   "clusters": [
     {
-      "cluster_id": "subject-arkea-0374919c9527",
-      "coherence": 0.6007692537431464,
+      "cluster_id": "subject-france-9b8c42afe9e7",
+      "coherence": 0.4809815010738332,
+      "consequence": 2,
+      "countries": [
+        "france"
+      ],
+      "country_count": 1,
+      "editorial_day": "2026-12-21",
+      "headline": "Deux adolescents mis en examen pour un projet terroriste visant plusieurs cibles",
+      "independent_source_count": 4,
+      "members": [
+        {
+          "language": "fr",
+          "source": "lefigaro.fr",
+          "source_country": "france",
+          "url": "https://www.lefigaro.fr/actualite-france/deux-jeunes-hommes-de-17-et-18-ans-mis-en-examen-pour-un-projet-terroriste-ciblant-des-personnalites-politiques-des-medias-siege-lfi-20261220"
+        },
+        {
+          "language": "fr",
+          "source": "liberation.fr",
+          "source_country": "france",
+          "url": "https://www.liberation.fr/societe/police-justice/deux-jeunes-hommes-mis-en-examen-pour-un-projet-dattentat-qui-visait-notamment-la-france-insoumise-20261220_EVY7G26E3FA3FJN6VFPDK552SE/"
+        },
+        {
+          "language": "fr",
+          "source": "la-croix.com",
+          "source_country": "france",
+          "url": "https://www.la-croix.com/deux-adolescents-mis-en-examen-pour-un-projet-terroriste-le-siege-de-lfi-parmi-les-cibles-envisagees-20261220"
+        },
+        {
+          "language": "fr",
+          "source": "mediapart.fr",
+          "source_country": "france",
+          "url": "https://www.mediapart.fr/journal/france/211226/deux-jeunes-hommes-ecroues-pour-un-projet-terroriste-le-siege-de-lfi-parmi-les-cibles-envisagees"
+        }
+      ],
+      "mentioned_countries": [
+        "france"
+      ],
+      "origin_country": "france",
+      "outbound_source": "la-croix.com",
+      "outbound_url": "https://www.la-croix.com/deux-adolescents-mis-en-examen-pour-un-projet-terroriste-le-siege-de-lfi-parmi-les-cibles-envisagees-20261220",
+      "rank": 1,
+      "reference_newsroom_count": 4,
+      "reference_newsrooms": [
+        "la-croix.com",
+        "lefigaro.fr",
+        "liberation.fr",
+        "mediapart.fr"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.481,
+          "corroboration": 0.3333,
+          "editorial_weight": 0.3333,
+          "freshness": 1.0,
+          "geographic_relevance": 1.0,
+          "impact": 0.6667,
+          "novelty": 1.0,
+          "prominence": 0.5,
+          "source_reliability": 0.6
+        },
+        "total": 0.6027,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "france",
+      "subject_names": [
+        "france",
+        "francia",
+        "lfi",
+        "paris"
+      ],
+      "subject_newsroom_count": 21,
+      "summary": "Deux jeunes hommes ont été mis en examen et incarcérés pour un projet qualifié de terroriste visant notamment des responsables politiques, le siège de La France insoumise, ainsi que des lieux de culte comme des mosquées et des synagogues ; l’enquête a conduit à leur placement en détention provisoire."
+    },
+    {
+      "cluster_id": "subject-arkea-c6654e949643",
+      "coherence": 0.5382002883805463,
       "consequence": 2,
       "countries": [
         "france",
-        "unknown"
+        "spain"
       ],
       "country_count": 2,
       "editorial_day": "2026-12-20",
-      "headline": "Cyberattaque contre Crédit Mutuel Arkéa : neuf personnes mises en examen",
+      "headline": "Cyberattaque contre Crédit Mutuel Arkéa entraînant 220 millions d’euros de pertes",
       "independent_source_count": 4,
       "members": [
         {
@@ -21,226 +97,21 @@
         },
         {
           "language": "fr",
-          "source": "francetvinfo.fr",
-          "source_country": "france",
-          "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/piratage-du-credit-mutuel-arkea-neuf-personnes-mises-en-examen-pour-association-de-malfaiteurs-et-blanchiment-aggrave_8336640.html#xtor=RSS-3-[lestitres]"
-        },
-        {
-          "language": "fr",
           "source": "challenges.fr",
           "source_country": "france",
           "url": "https://www.challenges.fr/entreprise/banque-et-assurance/cyberattaque-visant-credit-mutuel-arkea-neuf-mises-en-examen-et-le-prejudice-deux-fois-plus-important-quannonce-a-220-millions-deuros_647715"
         },
         {
-          "language": "fr",
-          "source": "tf1info.fr",
-          "source_country": "unknown",
-          "url": "https://www.tf1info.fr/justice-faits-divers/cyberattaque-contre-le-credit-mutuel-arkea-un-prejudice-revu-largement-a-la-hausse-a-220-millions-d-euros-2483724.html"
-        }
-      ],
-      "mentioned_countries": [
-        "france"
-      ],
-      "origin_country": "france",
-      "outbound_source": "francetvinfo.fr",
-      "outbound_url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/piratage-du-credit-mutuel-arkea-neuf-personnes-mises-en-examen-pour-association-de-malfaiteurs-et-blanchiment-aggrave_8336640.html#xtor=RSS-3-[lestitres]",
-      "rank": 1,
-      "reference_newsroom_count": 3,
-      "reference_newsrooms": [
-        "challenges.fr",
-        "francetvinfo.fr",
-        "la-croix.com"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.6008,
-          "corroboration": 0.5,
-          "editorial_weight": 0.2727,
-          "freshness": 1.0,
-          "geographic_relevance": 1.0,
-          "impact": 0.6667,
-          "novelty": 1.0,
-          "prominence": 0.5,
-          "source_reliability": 0.5789
-        },
-        "total": 0.6182,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "arkea",
-      "subject_names": [
-        "arkea",
-        "credit mutuel"
-      ],
-      "subject_newsroom_count": 3,
-      "summary": "Les articles indiquent qu’une cyberattaque visant Crédit Mutuel Arkéa a entraîné la mise en examen de neuf personnes pour des faits liés à l’affaire, et que le préjudice financier a été réévalué à 220 millions d’euros, soit un montant bien supérieur aux premières estimations."
-    },
-    {
-      "cluster_id": "subject-france-8545f417ad20",
-      "coherence": null,
-      "consequence": 2,
-      "countries": [
-        "spain"
-      ],
-      "country_count": 1,
-      "editorial_day": "2026-12-20",
-      "headline": "Des manifestations en France entraînent un important déploiement policier et des centaines d’arrestations",
-      "independent_source_count": 3,
-      "members": [
-        {
           "language": "es",
           "source": "elpais.com",
           "source_country": "spain",
-          "url": "https://elpais.com/internacional/2026-12-19/manifestaciones-dispersas-y-mas-de-600-detenidos-en-la-jornada-de-insurreccion-en-francia.html"
+          "url": "https://elpais.com/economia/2026-12-20/un-ciberataque-al-banco-frances-credit-mutuel-arkea-genera-perdidas-de-220-millones-de-euros.html"
         },
         {
           "language": "es",
-          "source": "abc.es",
+          "source": "20minutos.es",
           "source_country": "spain",
-          "url": "https://www.abc.es/internacional/350-detenidos-protestas-poco-multitudinarias-francia-20261219203231-nt.html"
-        },
-        {
-          "language": "es",
-          "source": "eldiario.es",
-          "source_country": "spain",
-          "url": "https://www.eldiario.es/internacional/francia-frena-nuevo-sabado-negro-600-detenidos-menor-movilizacion-calles_1_13749142.html"
-        }
-      ],
-      "mentioned_countries": [
-        "france"
-      ],
-      "origin_country": "spain",
-      "outbound_source": "abc.es",
-      "outbound_url": "https://www.abc.es/internacional/350-detenidos-protestas-poco-multitudinarias-francia-20261219203231-nt.html",
-      "rank": 2,
-      "reference_newsroom_count": 3,
-      "reference_newsrooms": [
-        "abc.es",
-        "eldiario.es",
-        "elpais.com"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.5,
-          "corroboration": 0.3333,
-          "editorial_weight": 0.2727,
-          "freshness": 1.0,
-          "geographic_relevance": 1.0,
-          "impact": 0.6667,
-          "novelty": 1.0,
-          "prominence": 0.4286,
-          "source_reliability": 0.5294
-        },
-        "total": 0.5848,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "france",
-      "subject_names": [
-        "france",
-        "francia",
-        "paris",
-        "safran"
-      ],
-      "subject_newsroom_count": 18,
-      "summary": "Des manifestations en France ont mobilisé moins de participants que prévu mais ont donné lieu à un déploiement policier massif et à de nombreuses interpellations : selon les articles, les arrestations se chiffrent à plus de 350 pour l’un et à plus de 600 pour d’autres, et les rassemblements ont été dispersés et de faible ampleur."
-    },
-    {
-      "cluster_id": "subject-france-04ff1143d000",
-      "coherence": null,
-      "consequence": 2,
-      "countries": [
-        "france"
-      ],
-      "country_count": 1,
-      "editorial_day": "2026-12-19",
-      "headline": "Le 19 décembre en France, des manifestations dispersées et fortement encadrées par la police",
-      "independent_source_count": 3,
-      "members": [
-        {
-          "language": "fr",
-          "source": "lemonde.fr",
-          "source_country": "france",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/20/mobilisations-du-19-decembre-partout-en-france-des-manifestations-empechees-et-eclatees-en-corteges-spontanes_6823480_823448.html"
-        },
-        {
-          "language": "fr",
-          "source": "francetvinfo.fr",
-          "source_country": "france",
-          "url": "https://www.franceinfo.fr/societe/manifestations/mobilisation-du-19-decembre-73-000-manifestants-en-france-selon-la-police-100-000-selon-un-syndicat-etudiant_8336841.html#xtor=RSS-3-[lestitres]"
-        },
-        {
-          "language": "fr",
-          "source": "rfi.fr",
-          "source_country": "france",
-          "url": "https://www.rfi.fr/fr/france/20261219-ri"
-        }
-      ],
-      "mentioned_countries": [
-        "france"
-      ],
-      "origin_country": "france",
-      "outbound_source": "rfi.fr",
-      "outbound_url": "https://www.rfi.fr/fr/france/20261219-ri",
-      "rank": 3,
-      "reference_newsroom_count": 3,
-      "reference_newsrooms": [
-        "francetvinfo.fr",
-        "lemonde.fr",
-        "rfi.fr"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.5,
-          "corroboration": 0.3333,
-          "editorial_weight": 0.2727,
-          "freshness": 0.7071,
-          "geographic_relevance": 1.0,
-          "impact": 0.6667,
-          "novelty": 1.0,
-          "prominence": 0.4286,
-          "source_reliability": 0.5294
-        },
-        "total": 0.5496,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "france",
-      "subject_names": [
-        "france",
-        "francia",
-        "paris",
-        "safran"
-      ],
-      "subject_newsroom_count": 18,
-      "summary": "Le 19 décembre en France, des manifestations ont rassemblé des dizaines de milliers de personnes selon les bilans disponibles (73 000 selon la police, 100 000 selon un syndicat étudiant) et ont été marquées par un important dispositif policier qui a empêché ou dispersé plusieurs rassemblements, donnant lieu à des cortèges spontanés et parfois volatils."
-    },
-    {
-      "cluster_id": "subject-france-efc1e6f01e51",
-      "coherence": null,
-      "consequence": 2,
-      "countries": [
-        "france"
-      ],
-      "country_count": 1,
-      "editorial_day": "2026-12-19",
-      "headline": "Incendie maîtrisé sur un site industriel Safran à Molsheim en Alsace",
-      "independent_source_count": 3,
-      "members": [
-        {
-          "language": "fr",
-          "source": "liberation.fr",
-          "source_country": "france",
-          "url": "https://www.liberation.fr/environnement/pollution/alsace-un-impressionnant-incendie-en-cours-sur-un-site-industriel-de-safran-classe-seveso-seuil-haut-20261219_BSCAHW7TQFCFRHSCNR2F6TVCBQ/"
-        },
-        {
-          "language": "fr",
-          "source": "la-croix.com",
-          "source_country": "france",
-          "url": "https://www.la-croix.com/societe/alsace-un-incendie-en-cours-sur-un-site-industriel-de-safran-les-riverains-appeles-a-se-confiner-20261219"
-        },
-        {
-          "language": "fr",
-          "source": "challenges.fr",
-          "source_country": "france",
-          "url": "https://www.challenges.fr/entreprise/defense/le-feu-dans-un-site-alsacien-de-safran-est-maitrise-mais-ravive-les-inquietudes-concernant-les-1-300-sites-industriels-a-risque-en-france_647712"
+          "url": "https://www.20minutos.es/internacional/ciberataque-banco-frances-credit-mutuel-arkea-provoca-perdidas-millones-euros_7075871_0.html"
         }
       ],
       "mentioned_countries": [
@@ -248,109 +119,387 @@
       ],
       "origin_country": "france",
       "outbound_source": "la-croix.com",
-      "outbound_url": "https://www.la-croix.com/societe/alsace-un-incendie-en-cours-sur-un-site-industriel-de-safran-les-riverains-appeles-a-se-confiner-20261219",
-      "rank": 4,
-      "reference_newsroom_count": 3,
+      "outbound_url": "https://www.la-croix.com/economie/cyberattaque-visant-credit-mutuel-arkea-neuf-mises-en-examen-le-prejudice-revu-a-220-millions-d-euros-20261220",
+      "rank": 2,
+      "reference_newsroom_count": 4,
       "reference_newsrooms": [
+        "20minutos.es",
         "challenges.fr",
-        "la-croix.com",
-        "liberation.fr"
+        "elpais.com",
+        "la-croix.com"
       ],
       "score": {
         "components": {
-          "coherence": 0.5,
-          "corroboration": 0.3333,
-          "editorial_weight": 0.2727,
+          "coherence": 0.5382,
+          "corroboration": 0.5,
+          "editorial_weight": 0.3333,
           "freshness": 0.7071,
           "geographic_relevance": 1.0,
           "impact": 0.6667,
           "novelty": 1.0,
-          "prominence": 0.4286,
-          "source_reliability": 0.5294
+          "prominence": 0.5,
+          "source_reliability": 0.6
         },
-        "total": 0.5496,
+        "total": 0.5911,
         "weights_version": "2026-08-20.4"
       },
-      "subject_label": "france",
+      "subject_label": "arkea",
       "subject_names": [
-        "france",
-        "francia",
-        "paris",
-        "safran"
+        "arkea",
+        "credit mutuel"
       ],
-      "subject_newsroom_count": 18,
-      "summary": "Un important incendie s'est déclenché sur un site industriel du groupe Safran à Molsheim (Alsace) et a été maîtrisé. Le site est classé Seveso, et l'événement a ravivé les inquiétudes sur les risques liés aux quelque 1 300 sites industriels à risque en France."
+      "subject_newsroom_count": 4,
+      "summary": "Une cyberattaque visant la banque française Crédit Mutuel Arkéa a été constatée, le préjudice financier lié à l’incident ayant été évalué à 220 millions d’euros ; neuf personnes ont été mises en examen dans le cadre de l’enquête."
     },
     {
-      "cluster_id": "subject-toulouse-961c66ab5894",
-      "coherence": null,
-      "consequence": 0,
+      "cluster_id": "subject-liban-7b78495c8bee",
+      "coherence": 0.48904733016239654,
+      "consequence": 1,
       "countries": [
-        "france"
+        "france",
+        "nl"
       ],
-      "country_count": 1,
-      "editorial_day": "2026-12-20",
-      "headline": "Tanginoa Halaifonua hospitalisé après un KO violent contre Toulouse",
-      "independent_source_count": 3,
+      "country_count": 2,
+      "editorial_day": "2026-12-21",
+      "headline": "Emmanuel Macron se rend au Liban pour célébrer Noël avec les Casques bleus français",
+      "independent_source_count": 6,
       "members": [
         {
           "language": "fr",
-          "source": "lefigaro.fr",
+          "source": "la-croix.com",
           "source_country": "france",
-          "url": "https://www.lefigaro.fr/sports/rugby/top-14/top-14-nouvelles-rassurantes-pour-le-parisien-tanginoa-halaifonua-apres-son-violent-ko-20261220"
+          "url": "https://www.la-croix.com/international/liban-pour-noel-emmanuel-macron-en-voyage-d-adieu-a-beyrouth-et-a-la-finul-20261220"
         },
         {
           "language": "fr",
           "source": "francetvinfo.fr",
           "source_country": "france",
-          "url": "https://www.franceinfo.fr/sports/rugby/stade-francais/le-joueur-du-stade-francais-tanginoa-halaifonua-touche-aux-cervicales-lors-du-choc-face-a-toulouse-et-parti-directement-en-chirurgie_8337354.html#xtor=RSS-3-[lestitres]"
+          "url": "https://www.franceinfo.fr/monde/proche-orient/liban/pourquoi-emmanuel-macron-se-rend-il-au-liban-a-la-rencontre-des-soldats-francais-de-la-finul_8338254.html#xtor=RSS-3-[lestitres]"
+        },
+        {
+          "language": "fr",
+          "source": "francetvinfo.fr",
+          "source_country": "france",
+          "url": "https://www.franceinfo.fr/politique/emmanuel-macron/direct-emmanuel-macron-est-arrive-au-liban-pour-feter-noel-avec-les-casques-bleus-francais-de-la-finul_8338544.html#xtor=RSS-3-[lestitres]"
+        },
+        {
+          "language": "fr",
+          "source": "francetvinfo.fr",
+          "source_country": "france",
+          "url": "https://www.franceinfo.fr/politique/emmanuel-macron/direct-emmanuel-macron-est-arrive-au-liban-pour-feter-noel-avec-les-casques-bleus-francais-de-la-finul_8338544.html#xtor=RSS-3-%5Bmonde%5D"
+        },
+        {
+          "language": "fr",
+          "source": "france24.com",
+          "source_country": "france",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261221-macron-attendu-au-liban-pour-f%C3%AAter-no%C3%ABl-aux-c%C3%B4t%C3%A9s-des-casques-bleus-fran%C3%A7ais"
+        },
+        {
+          "language": "fr",
+          "source": "rfi.fr",
+          "source_country": "france",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261220-emmanuel-macron-attendu-au-liban-aupr%C3%A8s-des-troupes-fran%C3%A7aises-de-la-finul"
         },
         {
           "language": "fr",
           "source": "ouest-france.fr",
           "source_country": "france",
-          "url": "https://www.ouest-france.fr/sport/rugby/stade-francais-paris/stade-francais-tanginoa-halaifonua-toujours-hospitalise-apres-sa-sortie-sur-civiere-contre-toulouse-mais-les-nouvelles-sont-rassurantes-7d7440d6-fc61-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+          "url": "https://www.ouest-france.fr/monde/liban/liban-emmanuel-macron-attendu-lundi-aupres-des-troupes-francaises-de-la-finul-avant-leur-retrait-en-2027-f2e96742-fc9d-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+        },
+        {
+          "language": "nl",
+          "source": "nieuws.nl",
+          "source_country": "nl",
+          "url": "https://nieuws.nl/buitenland/macron-viert-maandag-al-kerst-met-franse-militairen-in-libanon"
         }
       ],
       "mentioned_countries": [
+        "le",
         "france"
       ],
       "origin_country": "france",
-      "outbound_source": "francetvinfo.fr",
-      "outbound_url": "https://www.franceinfo.fr/sports/rugby/stade-francais/le-joueur-du-stade-francais-tanginoa-halaifonua-touche-aux-cervicales-lors-du-choc-face-a-toulouse-et-parti-directement-en-chirurgie_8337354.html#xtor=RSS-3-[lestitres]",
-      "rank": 5,
-      "reference_newsroom_count": 3,
+      "outbound_source": "la-croix.com",
+      "outbound_url": "https://www.la-croix.com/international/liban-pour-noel-emmanuel-macron-en-voyage-d-adieu-a-beyrouth-et-a-la-finul-20261220",
+      "rank": 3,
+      "reference_newsroom_count": 5,
       "reference_newsrooms": [
+        "france24.com",
         "francetvinfo.fr",
-        "lefigaro.fr",
-        "ouest-france.fr"
+        "la-croix.com",
+        "ouest-france.fr",
+        "rfi.fr"
       ],
       "score": {
         "components": {
-          "coherence": 0.5,
-          "corroboration": 0.3333,
-          "editorial_weight": 0.2727,
+          "coherence": 0.489,
+          "corroboration": 0.5,
+          "editorial_weight": 0.3846,
           "freshness": 1.0,
           "geographic_relevance": 1.0,
-          "impact": 0.0,
+          "impact": 0.3333,
           "novelty": 1.0,
-          "prominence": 0.4286,
-          "source_reliability": 0.5294
+          "prominence": 0.6,
+          "source_reliability": 0.7419
         },
-        "total": 0.4381,
+        "total": 0.5694,
         "weights_version": "2026-08-20.4"
       },
-      "subject_label": "toulouse",
+      "subject_label": "liban",
       "subject_names": [
-        "toulouse"
+        "beyrouth",
+        "emmanuel macron",
+        "finul",
+        "liban",
+        "libano",
+        "macron",
+        "noel"
       ],
-      "subject_newsroom_count": 3,
-      "summary": "Le joueur du Stade Français Tanginoa Halaifonua a subi un violent KO lors du match contre Toulouse, a été touché aux cervicales et a quitté le terrain sur une civière avant d’être transporté directement en chirurgie ; il reste hospitalisé mais les nouvelles concernant son état sont rassurantes."
+      "subject_newsroom_count": 12,
+      "summary": "Emmanuel Macron est arrivé au Liban pour passer Noël auprès des soldats français de la FINUL stationnés dans le pays ; la visite, présentée comme un déplacement d’adieu avant le retrait annoncé des forces françaises prévu en 2027, vise à rencontrer les troupes et à marquer leur engagement sur le terrain."
+    },
+    {
+      "cluster_id": "subject-ucrania-b407369cd3e6",
+      "coherence": 0.42671642257531406,
+      "consequence": 3,
+      "countries": [
+        "brazil",
+        "spain",
+        "sz",
+        "united-states",
+        "unknown"
+      ],
+      "country_count": 5,
+      "editorial_day": "2026-12-21",
+      "filled_from": "europe",
+      "headline": "L'Ukraine attaque de nouveau le pont de Crimée avec plus de 200 drones et missiles",
+      "independent_source_count": 9,
+      "members": [
+        {
+          "language": "es",
+          "source": "elpais.com",
+          "source_country": "spain",
+          "url": "https://elpais.com/internacional/2026-12-20/ucrania-ataca-el-puente-de-crimea-con-mas-de-200-drones-y-misiles.html"
+        },
+        {
+          "language": "es",
+          "source": "abc.es",
+          "source_country": "spain",
+          "url": "https://www.abc.es/internacional/ucrania-vuelve-atacar-puente-crimea-200-drones-20261220082610-nt.html"
+        },
+        {
+          "language": "es",
+          "source": "lavanguardia.com",
+          "source_country": "spain",
+          "url": "https://www.lavanguardia.com/internacional/20261221/11713800/rusia-restablece-el-paso-de-trenes-por-el-puente-de-crimea-tras-el-ultimo-ataque-ucraniano.html"
+        },
+        {
+          "language": "es",
+          "source": "lavanguardia.com",
+          "source_country": "spain",
+          "url": "https://www.lavanguardia.com/internacional/20261220/11713267/ucrania-vuelve-atacar-puente-crimea-mas-200-drones-misiles.html"
+        },
+        {
+          "language": "es",
+          "source": "lavanguardia.com",
+          "source_country": "spain",
+          "url": "https://www.lavanguardia.com/internacional/20261218/11711716/ucrania-vuelve-a-atacar-el-puente-de-crimea.html"
+        },
+        {
+          "language": "es",
+          "source": "eldiario.es",
+          "source_country": "spain",
+          "url": "https://www.eldiario.es/internacional/ucrania-ataca-nuevo-puente-crimea-asegura-haber-inutilizado-via-ferrea_1_13749747.html"
+        },
+        {
+          "language": "es",
+          "source": "eldiario.es",
+          "source_country": "spain",
+          "url": "https://www.eldiario.es/internacional/ucrania-vuelve-atacar-puente-conecta-rusia-crimea_1_13745676.html"
+        },
+        {
+          "language": "es",
+          "source": "20minutos.es",
+          "source_country": "spain",
+          "url": "https://www.20minutos.es/internacional/ucrania-vuelve-atacar-puente-crimea-menos-48-horas-con-mas-200-drones-misiles_7075783_0.html"
+        },
+        {
+          "language": "pt",
+          "source": "globo.com",
+          "source_country": "brazil",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/20/ucrania-ataca-ponte-da-crimeia-de-novo-diz-autoridade-russa.ghtml"
+        },
+        {
+          "language": "es",
+          "source": "laopinion.co",
+          "source_country": "unknown",
+          "url": "https://laopinion.co:443/mundo/ucrania-intensifica-sus-ataques-contra-rusia-y-apunta-al-estrategico-puente-de-crimea"
+        },
+        {
+          "language": "it",
+          "source": "laregione.ch",
+          "source_country": "sz",
+          "url": "https://www.laregione.ch/estero/estero/1969719/attacco-ucraina-crimea-kiev-ponte-droni-nuovo-missili-tre"
+        },
+        {
+          "language": "pt",
+          "source": "euronews.com",
+          "source_country": "united-states",
+          "url": "https://pt.euronews.com/2026/12/20/ucrania-volta-a-atacar-ponte-da-crimeia-afirma-russia"
+        }
+      ],
+      "mentioned_countries": [
+        "up"
+      ],
+      "origin_country": "brazil",
+      "outbound_source": "lavanguardia.com",
+      "outbound_url": "https://www.lavanguardia.com/internacional/20261218/11711716/ucrania-vuelve-a-atacar-el-puente-de-crimea.html",
+      "rank": 4,
+      "reference_newsroom_count": 7,
+      "reference_newsrooms": [
+        "20minutos.es",
+        "abc.es",
+        "eldiario.es",
+        "elpais.com",
+        "euronews.com",
+        "globo.com",
+        "lavanguardia.com"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.4267,
+          "corroboration": 0.7143,
+          "editorial_weight": 0.4667,
+          "freshness": 1.0,
+          "geographic_relevance": 0.5,
+          "impact": 1.0,
+          "novelty": 1.0,
+          "prominence": 0.6923,
+          "source_reliability": 0.8095
+        },
+        "total": 0.7059,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "ucrania",
+      "subject_names": [
+        "crimea",
+        "crimee",
+        "kiev",
+        "kyiv",
+        "rusia",
+        "russia",
+        "ucrania",
+        "ukraine",
+        "zelenski"
+      ],
+      "subject_newsroom_count": 10,
+      "summary": "Des sources concordantes indiquent que l'Ukraine a mené une nouvelle offensive contre le pont de Crimée en employant plus de 200 drones et missiles; les attaques ont endommagé la voie ferrée, interrompu ou suspendu le trafic ferroviaire et contraint la Russie à rétablir partiellement le passage des trains après l'incident."
+    },
+    {
+      "cluster_id": "subject-russie-0cb7740ee882",
+      "coherence": 0.46005211050646866,
+      "consequence": 3,
+      "countries": [
+        "france"
+      ],
+      "country_count": 1,
+      "editorial_day": "2026-12-21",
+      "filled_from": "europe",
+      "headline": "Les services de renseignement américains accusent la Russie d’avoir provoqué une explosion dans une usine d’armement en Serbie",
+      "independent_source_count": 6,
+      "members": [
+        {
+          "language": "fr",
+          "source": "lefigaro.fr",
+          "source_country": "france",
+          "url": "https://www.lefigaro.fr/international/les-renseignements-americains-attribuent-a-la-russie-les-explosions-dans-une-usine-d-armement-en-serbie-qui-ont-fait-16-morts-et-1700-blesses-20261219"
+        },
+        {
+          "language": "fr",
+          "source": "liberation.fr",
+          "source_country": "france",
+          "url": "https://www.liberation.fr/international/europe/explosion-en-serbie-le-renseignement-americain-pointe-du-doigt-la-russie-selon-le-new-york-times-20261220_3BPVPGYJCFG2VJAJFHCVVKSVCM/"
+        },
+        {
+          "language": "fr",
+          "source": "la-croix.com",
+          "source_country": "france",
+          "url": "https://www.la-croix.com/international/explosion-en-serbie-le-renseignement-americain-pointe-la-russie-selon-le-new-york-times-20261220"
+        },
+        {
+          "language": "fr",
+          "source": "francetvinfo.fr",
+          "source_country": "france",
+          "url": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/explosions-en-serbie-la-russie-pointee-du-doigt_8338359.html#xtor=RSS-3-%5Bmonde%5D"
+        },
+        {
+          "language": "fr",
+          "source": "lexpress.fr",
+          "source_country": "france",
+          "url": "https://www.lexpress.fr/monde/europe/la-russie-serait-a-lorigine-de-lexplosion-en-serbie-selon-les-renseignements-americains-B7EXZXDGLNHSPP3NM7FSTKYYJY/"
+        },
+        {
+          "language": "fr",
+          "source": "lexpress.fr",
+          "source_country": "france",
+          "url": "https://www.lexpress.fr/monde/europe/serbie-comment-lexplosion-dune-usine-aggrave-la-penurie-de-munitions-en-europe-Z5OXULP2MFBLVFLKKZA6LK4OAI/"
+        },
+        {
+          "language": "fr",
+          "source": "radiofrance.fr",
+          "source_country": "france",
+          "url": "https://www.radiofrance.fr/franceinter/podcasts/geopolitique/geopolitique-du-lundi-21-decembre-2026-1554952"
+        }
+      ],
+      "mentioned_countries": [
+        "ri",
+        "rs"
+      ],
+      "origin_country": "france",
+      "outbound_source": "lexpress.fr",
+      "outbound_url": "https://www.lexpress.fr/monde/europe/serbie-comment-lexplosion-dune-usine-aggrave-la-penurie-de-munitions-en-europe-Z5OXULP2MFBLVFLKKZA6LK4OAI/",
+      "rank": 5,
+      "reference_newsroom_count": 6,
+      "reference_newsrooms": [
+        "francetvinfo.fr",
+        "la-croix.com",
+        "lefigaro.fr",
+        "lexpress.fr",
+        "liberation.fr",
+        "radiofrance.fr"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.4601,
+          "corroboration": 0.3333,
+          "editorial_weight": 0.4286,
+          "freshness": 1.0,
+          "geographic_relevance": 0.5,
+          "impact": 1.0,
+          "novelty": 1.0,
+          "prominence": 0.6,
+          "source_reliability": 0.7241
+        },
+        "total": 0.6556,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "russie",
+      "subject_names": [
+        "baric",
+        "europa",
+        "europe",
+        "european",
+        "new york",
+        "russie",
+        "serbie",
+        "times"
+      ],
+      "subject_newsroom_count": 9,
+      "summary": "Les articles indiquent qu’une importante explosion dans une usine de munitions en Serbie a fait 16 morts et environ 1 700 blessés, et que les services de renseignement américains attribuent l’attaque à la Russie, qualifiant l’événement de sabotage majeur qui a des répercussions sur l’approvisionnement en munitions en Europe."
     }
   ],
-  "discarded_ingested": 18,
+  "discarded_ingested": 24,
   "discarded_kept": 5,
-  "generated_at": "2026-12-20T11:00:14.262070+00:00",
+  "generated_at": "2026-12-21T13:24:46.141656+00:00",
   "language": "fr",
   "period": "day",
   "schema_version": 2,

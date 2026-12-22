@@ -1,59 +1,121 @@
 {
   "clusters": [
     {
-      "cluster_id": "subject-france-9b8c42afe9e7",
-      "coherence": 0.4809815010738332,
+      "cluster_id": "subject-gaza-95016c483526",
+      "coherence": null,
+      "consequence": 3,
+      "countries": [
+        "it",
+        "united-kingdom"
+      ],
+      "country_count": 2,
+      "editorial_day": "2026-12-21",
+      "headline": "La ministre française des Affaires étrangères entre brièvement à Gaza pour acheminer de l’aide",
+      "independent_source_count": 2,
+      "members": [
+        {
+          "language": "en",
+          "source": "theguardian.com",
+          "source_country": "united-kingdom",
+          "url": "https://www.theguardian.com/world/2026/dec/21/gaza-french-foreign-minister-baby-girl-hypothermia"
+        },
+        {
+          "language": "en",
+          "source": "euronews.com",
+          "source_country": "it",
+          "url": "https://www.euronews.com/2026/12/21/french-foreign-minister-briefly-enters-gaza-to-help-deliver-aid"
+        }
+      ],
+      "mentioned_countries": [
+        "france",
+        "gz"
+      ],
+      "origin_country": "it",
+      "outbound_source": "theguardian.com",
+      "outbound_url": "https://www.theguardian.com/world/2026/dec/21/gaza-french-foreign-minister-baby-girl-hypothermia",
+      "rank": 1,
+      "reference_newsroom_count": 2,
+      "reference_newsrooms": [
+        "euronews.com",
+        "theguardian.com"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.5,
+          "corroboration": 0.5,
+          "editorial_weight": 0.2,
+          "freshness": 0.7071,
+          "geographic_relevance": 1.0,
+          "impact": 1.0,
+          "novelty": 1.0,
+          "prominence": 0.3333,
+          "source_reliability": 0.4286
+        },
+        "total": 0.6143,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "gaza",
+      "subject_names": [
+        "gaza",
+        "jean-noel barrot"
+      ],
+      "subject_newsroom_count": 16,
+      "summary": "La ministre française des Affaires étrangères s’est brièvement rendue dans la bande de Gaza pour contribuer à la livraison d’aide humanitaire; sa visite intervient alors qu’une fillette de 38 jours est morte d’hypothermie, un événement mentionné dans les articles."
+    },
+    {
+      "cluster_id": "subject-jean-luc-melenchon-048a6013eac4",
+      "coherence": 0.4820134125990093,
       "consequence": 2,
       "countries": [
         "france"
       ],
       "country_count": 1,
-      "editorial_day": "2026-12-21",
-      "headline": "Deux adolescents mis en examen pour un projet terroriste visant plusieurs cibles",
+      "editorial_day": "2026-12-22",
+      "headline": "Amine Kessaci quitte le parti Les Écologistes après l’accord avec LFI",
       "independent_source_count": 4,
       "members": [
         {
           "language": "fr",
-          "source": "lefigaro.fr",
+          "source": "lemonde.fr",
           "source_country": "france",
-          "url": "https://www.lefigaro.fr/actualite-france/deux-jeunes-hommes-de-17-et-18-ans-mis-en-examen-pour-un-projet-terroriste-ciblant-des-personnalites-politiques-des-medias-siege-lfi-20261220"
+          "url": "https://www.lemonde.fr/politique/article/2026/12/22/amine-kessaci-quitte-les-ecologistes-a-marseille-refusant-l-alliance-avec-la-france-insoumise-et-jean-luc-melenchon_6824485_823448.html"
         },
         {
           "language": "fr",
-          "source": "liberation.fr",
+          "source": "lefigaro.fr",
           "source_country": "france",
-          "url": "https://www.liberation.fr/societe/police-justice/deux-jeunes-hommes-mis-en-examen-pour-un-projet-dattentat-qui-visait-notamment-la-france-insoumise-20261220_EVY7G26E3FA3FJN6VFPDK552SE/"
+          "url": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-edouard-philippe-sondage-david-lisnard-raphael-glucksmann-amine-kessaci-20261222"
         },
         {
           "language": "fr",
           "source": "la-croix.com",
           "source_country": "france",
-          "url": "https://www.la-croix.com/deux-adolescents-mis-en-examen-pour-un-projet-terroriste-le-siege-de-lfi-parmi-les-cibles-envisagees-20261220"
+          "url": "https://www.la-croix.com/politique/presidentielle-2027-jour-117-candidats-programmes-propositions-election-aujourdhui-20261222"
         },
         {
           "language": "fr",
-          "source": "mediapart.fr",
+          "source": "francetvinfo.fr",
           "source_country": "france",
-          "url": "https://www.mediapart.fr/journal/france/211226/deux-jeunes-hommes-ecroues-pour-un-projet-terroriste-le-siege-de-lfi-parmi-les-cibles-envisagees"
+          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-amine-kessaci-quitte-le-parti-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8339774.html#xtor=RSS-3-[lestitres]"
         }
       ],
       "mentioned_countries": [
         "france"
       ],
       "origin_country": "france",
-      "outbound_source": "la-croix.com",
-      "outbound_url": "https://www.la-croix.com/deux-adolescents-mis-en-examen-pour-un-projet-terroriste-le-siege-de-lfi-parmi-les-cibles-envisagees-20261220",
-      "rank": 1,
+      "outbound_source": "francetvinfo.fr",
+      "outbound_url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-amine-kessaci-quitte-le-parti-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8339774.html#xtor=RSS-3-[lestitres]",
+      "rank": 2,
       "reference_newsroom_count": 4,
       "reference_newsrooms": [
+        "francetvinfo.fr",
         "la-croix.com",
         "lefigaro.fr",
-        "liberation.fr",
-        "mediapart.fr"
+        "lemonde.fr"
       ],
       "score": {
         "components": {
-          "coherence": 0.481,
+          "coherence": 0.482,
           "corroboration": 0.3333,
           "editorial_weight": 0.3333,
           "freshness": 1.0,
@@ -63,229 +125,229 @@
           "prominence": 0.5,
           "source_reliability": 0.6
         },
-        "total": 0.6027,
+        "total": 0.6028,
         "weights_version": "2026-08-20.4"
       },
-      "subject_label": "france",
+      "subject_label": "jean-luc melenchon",
       "subject_names": [
+        "amine kessaci",
+        "david lisnard",
         "france",
         "francia",
+        "jean-luc melenchon",
         "lfi",
-        "paris"
+        "melenchon",
+        "paris",
+        "pen"
       ],
-      "subject_newsroom_count": 21,
-      "summary": "Deux jeunes hommes ont été mis en examen et incarcérés pour un projet qualifié de terroriste visant notamment des responsables politiques, le siège de La France insoumise, ainsi que des lieux de culte comme des mosquées et des synagogues ; l’enquête a conduit à leur placement en détention provisoire."
+      "subject_newsroom_count": 11,
+      "summary": "Les articles indiquent qu’Amine Kessaci, militant connu pour son action contre le narcotrafic à Marseille, a annoncé son départ du parti Les Écologistes parce qu’il refuse l’alliance conclue avec La France insoumise et Jean‑Luc Mélenchon; plusieurs titres précisent qu’il juge incompatible pour lui de militer pour LFI et présentent sa démission comme liée à cet accord en vue de la présidentielle 2027."
     },
     {
-      "cluster_id": "subject-arkea-c6654e949643",
-      "coherence": 0.5382002883805463,
-      "consequence": 2,
+      "cluster_id": "subject-jenni-hermoso-d9a3e6e90c32",
+      "coherence": 0.5035496329237984,
+      "consequence": 3,
       "countries": [
         "france",
         "spain"
       ],
       "country_count": 2,
-      "editorial_day": "2026-12-20",
-      "headline": "Cyberattaque contre Crédit Mutuel Arkéa entraînant 220 millions d’euros de pertes",
-      "independent_source_count": 4,
+      "editorial_day": "2026-12-22",
+      "filled_from": "europe",
+      "headline": "La Cour suprême confirme la condamnation de Luis Rubiales pour le baiser non consenti",
+      "independent_source_count": 9,
       "members": [
         {
           "language": "fr",
-          "source": "la-croix.com",
+          "source": "lefigaro.fr",
           "source_country": "france",
-          "url": "https://www.la-croix.com/economie/cyberattaque-visant-credit-mutuel-arkea-neuf-mises-en-examen-le-prejudice-revu-a-220-millions-d-euros-20261220"
+          "url": "https://www.lefigaro.fr/espagne-la-cour-supreme-confirme-la-condamnation-de-luis-rubiales-pour-le-baiser-force-a-jenni-hermoso-20261222"
         },
         {
           "language": "fr",
-          "source": "challenges.fr",
+          "source": "liberation.fr",
           "source_country": "france",
-          "url": "https://www.challenges.fr/entreprise/banque-et-assurance/cyberattaque-visant-credit-mutuel-arkea-neuf-mises-en-examen-et-le-prejudice-deux-fois-plus-important-quannonce-a-220-millions-deuros_647715"
-        },
-        {
-          "language": "es",
-          "source": "elpais.com",
-          "source_country": "spain",
-          "url": "https://elpais.com/economia/2026-12-20/un-ciberataque-al-banco-frances-credit-mutuel-arkea-genera-perdidas-de-220-millones-de-euros.html"
-        },
-        {
-          "language": "es",
-          "source": "20minutos.es",
-          "source_country": "spain",
-          "url": "https://www.20minutos.es/internacional/ciberataque-banco-frances-credit-mutuel-arkea-provoca-perdidas-millones-euros_7075871_0.html"
-        }
-      ],
-      "mentioned_countries": [
-        "france"
-      ],
-      "origin_country": "france",
-      "outbound_source": "la-croix.com",
-      "outbound_url": "https://www.la-croix.com/economie/cyberattaque-visant-credit-mutuel-arkea-neuf-mises-en-examen-le-prejudice-revu-a-220-millions-d-euros-20261220",
-      "rank": 2,
-      "reference_newsroom_count": 4,
-      "reference_newsrooms": [
-        "20minutos.es",
-        "challenges.fr",
-        "elpais.com",
-        "la-croix.com"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.5382,
-          "corroboration": 0.5,
-          "editorial_weight": 0.3333,
-          "freshness": 0.7071,
-          "geographic_relevance": 1.0,
-          "impact": 0.6667,
-          "novelty": 1.0,
-          "prominence": 0.5,
-          "source_reliability": 0.6
-        },
-        "total": 0.5911,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "arkea",
-      "subject_names": [
-        "arkea",
-        "credit mutuel"
-      ],
-      "subject_newsroom_count": 4,
-      "summary": "Une cyberattaque visant la banque française Crédit Mutuel Arkéa a été constatée, le préjudice financier lié à l’incident ayant été évalué à 220 millions d’euros ; neuf personnes ont été mises en examen dans le cadre de l’enquête."
-    },
-    {
-      "cluster_id": "subject-liban-7b78495c8bee",
-      "coherence": 0.48904733016239654,
-      "consequence": 1,
-      "countries": [
-        "france",
-        "nl"
-      ],
-      "country_count": 2,
-      "editorial_day": "2026-12-21",
-      "headline": "Emmanuel Macron se rend au Liban pour célébrer Noël avec les Casques bleus français",
-      "independent_source_count": 6,
-      "members": [
-        {
-          "language": "fr",
-          "source": "la-croix.com",
-          "source_country": "france",
-          "url": "https://www.la-croix.com/international/liban-pour-noel-emmanuel-macron-en-voyage-d-adieu-a-beyrouth-et-a-la-finul-20261220"
-        },
-        {
-          "language": "fr",
-          "source": "francetvinfo.fr",
-          "source_country": "france",
-          "url": "https://www.franceinfo.fr/monde/proche-orient/liban/pourquoi-emmanuel-macron-se-rend-il-au-liban-a-la-rencontre-des-soldats-francais-de-la-finul_8338254.html#xtor=RSS-3-[lestitres]"
-        },
-        {
-          "language": "fr",
-          "source": "francetvinfo.fr",
-          "source_country": "france",
-          "url": "https://www.franceinfo.fr/politique/emmanuel-macron/direct-emmanuel-macron-est-arrive-au-liban-pour-feter-noel-avec-les-casques-bleus-francais-de-la-finul_8338544.html#xtor=RSS-3-[lestitres]"
-        },
-        {
-          "language": "fr",
-          "source": "francetvinfo.fr",
-          "source_country": "france",
-          "url": "https://www.franceinfo.fr/politique/emmanuel-macron/direct-emmanuel-macron-est-arrive-au-liban-pour-feter-noel-avec-les-casques-bleus-francais-de-la-finul_8338544.html#xtor=RSS-3-%5Bmonde%5D"
-        },
-        {
-          "language": "fr",
-          "source": "france24.com",
-          "source_country": "france",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261221-macron-attendu-au-liban-pour-f%C3%AAter-no%C3%ABl-aux-c%C3%B4t%C3%A9s-des-casques-bleus-fran%C3%A7ais"
-        },
-        {
-          "language": "fr",
-          "source": "rfi.fr",
-          "source_country": "france",
-          "url": "https://www.rfi.fr/fr/moyen-orient/20261220-emmanuel-macron-attendu-au-liban-aupr%C3%A8s-des-troupes-fran%C3%A7aises-de-la-finul"
+          "url": "https://www.liberation.fr/international/europe/espagne-la-cour-supreme-confirme-la-condamnation-de-lex-president-de-la-federation-de-foot-luis-rubiales-pour-agression-sexuelle-20261222_ZMTPXG2X6VDDREBBIWGB6LWMZA/"
         },
         {
           "language": "fr",
           "source": "ouest-france.fr",
           "source_country": "france",
-          "url": "https://www.ouest-france.fr/monde/liban/liban-emmanuel-macron-attendu-lundi-aupres-des-troupes-francaises-de-la-finul-avant-leur-retrait-en-2027-f2e96742-fc9d-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+          "url": "https://www.ouest-france.fr/sport/football/equipe-espagne/football-la-cour-supreme-espagnole-confirme-la-condamnation-de-lex-president-de-la-federation-de-foot-luis-rubiales-pour-un-baiser-force-08b9b4a2-fdff-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
         },
-        {
-          "language": "nl",
-          "source": "nieuws.nl",
-          "source_country": "nl",
-          "url": "https://nieuws.nl/buitenland/macron-viert-maandag-al-kerst-met-franse-militairen-in-libanon"
-        }
-      ],
-      "mentioned_countries": [
-        "le",
-        "france"
-      ],
-      "origin_country": "france",
-      "outbound_source": "la-croix.com",
-      "outbound_url": "https://www.la-croix.com/international/liban-pour-noel-emmanuel-macron-en-voyage-d-adieu-a-beyrouth-et-a-la-finul-20261220",
-      "rank": 3,
-      "reference_newsroom_count": 5,
-      "reference_newsrooms": [
-        "france24.com",
-        "francetvinfo.fr",
-        "la-croix.com",
-        "ouest-france.fr",
-        "rfi.fr"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.489,
-          "corroboration": 0.5,
-          "editorial_weight": 0.3846,
-          "freshness": 1.0,
-          "geographic_relevance": 1.0,
-          "impact": 0.3333,
-          "novelty": 1.0,
-          "prominence": 0.6,
-          "source_reliability": 0.7419
-        },
-        "total": 0.5694,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "liban",
-      "subject_names": [
-        "beyrouth",
-        "emmanuel macron",
-        "finul",
-        "liban",
-        "libano",
-        "macron",
-        "noel"
-      ],
-      "subject_newsroom_count": 12,
-      "summary": "Emmanuel Macron est arrivé au Liban pour passer Noël auprès des soldats français de la FINUL stationnés dans le pays ; la visite, présentée comme un déplacement d’adieu avant le retrait annoncé des forces françaises prévu en 2027, vise à rencontrer les troupes et à marquer leur engagement sur le terrain."
-    },
-    {
-      "cluster_id": "subject-ucrania-b407369cd3e6",
-      "coherence": 0.42671642257531406,
-      "consequence": 3,
-      "countries": [
-        "brazil",
-        "spain",
-        "sz",
-        "united-states",
-        "unknown"
-      ],
-      "country_count": 5,
-      "editorial_day": "2026-12-21",
-      "filled_from": "europe",
-      "headline": "L'Ukraine attaque de nouveau le pont de Crimée avec plus de 200 drones et missiles",
-      "independent_source_count": 9,
-      "members": [
         {
           "language": "es",
           "source": "elpais.com",
           "source_country": "spain",
-          "url": "https://elpais.com/internacional/2026-12-20/ucrania-ataca-el-puente-de-crimea-con-mas-de-200-drones-y-misiles.html"
+          "url": "https://elpais.com/deportes/2026-12-22/el-supremo-confirma-la-condena-a-luis-rubiales-por-el-beso-no-consentido-a-jenni-hermoso.html"
         },
         {
           "language": "es",
           "source": "abc.es",
           "source_country": "spain",
-          "url": "https://www.abc.es/internacional/ucrania-vuelve-atacar-puente-crimea-200-drones-20261220082610-nt.html"
+          "url": "https://www.abc.es/deportes/supremo-ratifica-condena-luis-rubiales-beso-jenni-20261222123430-nt.html"
         },
+        {
+          "language": "es",
+          "source": "eldiario.es",
+          "source_country": "spain",
+          "url": "https://www.eldiario.es/politica/supremo-confirma-beso-rubiales-impuso-jenni-hermoso-agresion-sexual_1_13735920.html"
+        },
+        {
+          "language": "es",
+          "source": "infolibre.es",
+          "source_country": "spain",
+          "url": "https://www.infolibre.es/justicia/supremo-confirma-condena-rubiales-beso-no-consentido-jenni-hermoso_1_2243119.html"
+        },
+        {
+          "language": "es",
+          "source": "elespanol.com",
+          "source_country": "spain",
+          "url": "https://www.elespanol.com/espana/tribunales/20261222/supremo-confirma-condena-rubiales-beso-boca-no-consentido-jenni-hermoso-agresion-sexual/1003744503327_0.html"
+        },
+        {
+          "language": "es",
+          "source": "elmundo.es",
+          "source_country": "spain",
+          "url": "https://www.elmundo.es/deportes/2026/12/22/6b2a62b921efa0da5d8b45b3.html"
+        }
+      ],
+      "mentioned_countries": [
+        "spain"
+      ],
+      "origin_country": "france",
+      "outbound_source": "elespanol.com",
+      "outbound_url": "https://www.elespanol.com/espana/tribunales/20261222/supremo-confirma-condena-rubiales-beso-boca-no-consentido-jenni-hermoso-agresion-sexual/1003744503327_0.html",
+      "rank": 3,
+      "reference_newsroom_count": 9,
+      "reference_newsrooms": [
+        "abc.es",
+        "eldiario.es",
+        "elespanol.com",
+        "elmundo.es",
+        "elpais.com",
+        "infolibre.es",
+        "lefigaro.fr",
+        "liberation.fr",
+        "ouest-france.fr"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.5035,
+          "corroboration": 0.5,
+          "editorial_weight": 0.5294,
+          "freshness": 1.0,
+          "geographic_relevance": 0.5,
+          "impact": 1.0,
+          "novelty": 1.0,
+          "prominence": 0.6923,
+          "source_reliability": 0.7714
+        },
+        "total": 0.7068,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "jenni hermoso",
+      "subject_names": [
+        "espagne",
+        "federation",
+        "jenni hermoso",
+        "luis rubiales",
+        "rubiales"
+      ],
+      "subject_newsroom_count": 9,
+      "summary": "La Cour suprême d’Espagne a confirmé la condamnation de l’ex‑président de la Fédération espagnole de football, Luis Rubiales, jugeant que le baiser imposé à la joueuse Jenni Hermoso lors de la finale de la Coupe du Monde constituait une agression sexuelle ; les décisions des juridictions précédentes sont ainsi ratifiées."
+    },
+    {
+      "cluster_id": "subject-guardia-civil-7476f9a8bc82",
+      "coherence": 0.642076965739543,
+      "consequence": 3,
+      "countries": [
+        "spain"
+      ],
+      "country_count": 1,
+      "editorial_day": "2026-12-22",
+      "filled_from": "europe",
+      "headline": "La juge cite la directrice de la Guardia Civil et le chef de cabinet de Sánchez comme témoins",
+      "independent_source_count": 4,
+      "members": [
+        {
+          "language": "es",
+          "source": "elpais.com",
+          "source_country": "spain",
+          "url": "https://elpais.com/espana/2026-12-22/la-juez-que-investiga-la-entrada-masiva-en-ceuta-cita-como-testigos-a-la-directora-de-la-guardia-civil-y-al-jefe-de-gabinete-de-sanchez.html"
+        },
+        {
+          "language": "es",
+          "source": "abc.es",
+          "source_country": "spain",
+          "url": "https://www.abc.es/espana/ultima-hora-sobre-actualidad-politica-directo-negociaciones-pp-vox-20261221112606-di.html"
+        },
+        {
+          "language": "es",
+          "source": "elmundo.es",
+          "source_country": "spain",
+          "url": "https://www.elmundo.es/espana/2026/12/22/6b2a6f00fc6c83ad358b45a0.html"
+        },
+        {
+          "language": "es",
+          "source": "elespanol.com",
+          "source_country": "spain",
+          "url": "https://www.elespanol.com/espana/politica/20261222/ultima-hora-politica-directo-gobierno-pp-vox-citan-nuevo-traspaso-poderes-reproches-cruzados-documentacion/1003744503123_10.html"
+        }
+      ],
+      "mentioned_countries": [
+        "spain"
+      ],
+      "origin_country": "spain",
+      "outbound_source": "elespanol.com",
+      "outbound_url": "https://www.elespanol.com/espana/politica/20261222/ultima-hora-politica-directo-gobierno-pp-vox-citan-nuevo-traspaso-poderes-reproches-cruzados-documentacion/1003744503123_10.html",
+      "rank": 4,
+      "reference_newsroom_count": 4,
+      "reference_newsrooms": [
+        "abc.es",
+        "elespanol.com",
+        "elmundo.es",
+        "elpais.com"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.6421,
+          "corroboration": 0.3333,
+          "editorial_weight": 0.3333,
+          "freshness": 1.0,
+          "geographic_relevance": 0.5,
+          "impact": 1.0,
+          "novelty": 1.0,
+          "prominence": 0.5,
+          "source_reliability": 0.6
+        },
+        "total": 0.6454,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "guardia civil",
+      "subject_names": [
+        "ayuso",
+        "ceuta",
+        "guardia civil",
+        "sanchez"
+      ],
+      "subject_newsroom_count": 5,
+      "summary": "Une juge enquêtant sur l’entrée massive à Ceuta a convoqué pour témoigner la directrice de la Guardia Civil et le chef de cabinet du président Sánchez dans le cadre de l’instruction sur cet épisode migratoire."
+    },
+    {
+      "cluster_id": "subject-ucrania-d55de6f95cdf",
+      "coherence": 0.3865889061794643,
+      "consequence": 3,
+      "countries": [
+        "brazil",
+        "spain"
+      ],
+      "country_count": 2,
+      "editorial_day": "2026-12-22",
+      "filled_from": "europe",
+      "headline": "L’Ukraine attaque de nouveau le pont de Crimée et endommage la voie ferrée",
+      "independent_source_count": 4,
+      "members": [
         {
           "language": "es",
           "source": "lavanguardia.com",
@@ -312,39 +374,15 @@
         },
         {
           "language": "es",
-          "source": "eldiario.es",
-          "source_country": "spain",
-          "url": "https://www.eldiario.es/internacional/ucrania-vuelve-atacar-puente-conecta-rusia-crimea_1_13745676.html"
-        },
-        {
-          "language": "es",
           "source": "20minutos.es",
           "source_country": "spain",
-          "url": "https://www.20minutos.es/internacional/ucrania-vuelve-atacar-puente-crimea-menos-48-horas-con-mas-200-drones-misiles_7075783_0.html"
+          "url": "https://www.20minutos.es/internacional/ucrania-ataca-puente-que-une-crimea-con-jerson-region-anexionada-por-rusia_7076656_0.html"
         },
         {
           "language": "pt",
           "source": "globo.com",
           "source_country": "brazil",
           "url": "https://g1.globo.com/mundo/noticia/2026/12/20/ucrania-ataca-ponte-da-crimeia-de-novo-diz-autoridade-russa.ghtml"
-        },
-        {
-          "language": "es",
-          "source": "laopinion.co",
-          "source_country": "unknown",
-          "url": "https://laopinion.co:443/mundo/ucrania-intensifica-sus-ataques-contra-rusia-y-apunta-al-estrategico-puente-de-crimea"
-        },
-        {
-          "language": "it",
-          "source": "laregione.ch",
-          "source_country": "sz",
-          "url": "https://www.laregione.ch/estero/estero/1969719/attacco-ucraina-crimea-kiev-ponte-droni-nuovo-missili-tre"
-        },
-        {
-          "language": "pt",
-          "source": "euronews.com",
-          "source_country": "united-states",
-          "url": "https://pt.euronews.com/2026/12/20/ucrania-volta-a-atacar-ponte-da-crimeia-afirma-russia"
         }
       ],
       "mentioned_countries": [
@@ -353,153 +391,46 @@
       "origin_country": "brazil",
       "outbound_source": "lavanguardia.com",
       "outbound_url": "https://www.lavanguardia.com/internacional/20261218/11711716/ucrania-vuelve-a-atacar-el-puente-de-crimea.html",
-      "rank": 4,
-      "reference_newsroom_count": 7,
+      "rank": 5,
+      "reference_newsroom_count": 4,
       "reference_newsrooms": [
         "20minutos.es",
-        "abc.es",
         "eldiario.es",
-        "elpais.com",
-        "euronews.com",
         "globo.com",
         "lavanguardia.com"
       ],
       "score": {
         "components": {
-          "coherence": 0.4267,
-          "corroboration": 0.7143,
-          "editorial_weight": 0.4667,
+          "coherence": 0.3866,
+          "corroboration": 0.5,
+          "editorial_weight": 0.3333,
           "freshness": 1.0,
           "geographic_relevance": 0.5,
           "impact": 1.0,
           "novelty": 1.0,
-          "prominence": 0.6923,
-          "source_reliability": 0.8095
+          "prominence": 0.5,
+          "source_reliability": 0.6923
         },
-        "total": 0.7059,
+        "total": 0.636,
         "weights_version": "2026-08-20.4"
       },
       "subject_label": "ucrania",
       "subject_names": [
         "crimea",
-        "crimee",
         "kiev",
-        "kyiv",
         "rusia",
-        "russia",
+        "russie",
         "ucrania",
         "ukraine",
         "zelenski"
       ],
-      "subject_newsroom_count": 10,
-      "summary": "Des sources concordantes indiquent que l'Ukraine a mené une nouvelle offensive contre le pont de Crimée en employant plus de 200 drones et missiles; les attaques ont endommagé la voie ferrée, interrompu ou suspendu le trafic ferroviaire et contraint la Russie à rétablir partiellement le passage des trains après l'incident."
-    },
-    {
-      "cluster_id": "subject-russie-0cb7740ee882",
-      "coherence": 0.46005211050646866,
-      "consequence": 3,
-      "countries": [
-        "france"
-      ],
-      "country_count": 1,
-      "editorial_day": "2026-12-21",
-      "filled_from": "europe",
-      "headline": "Les services de renseignement américains accusent la Russie d’avoir provoqué une explosion dans une usine d’armement en Serbie",
-      "independent_source_count": 6,
-      "members": [
-        {
-          "language": "fr",
-          "source": "lefigaro.fr",
-          "source_country": "france",
-          "url": "https://www.lefigaro.fr/international/les-renseignements-americains-attribuent-a-la-russie-les-explosions-dans-une-usine-d-armement-en-serbie-qui-ont-fait-16-morts-et-1700-blesses-20261219"
-        },
-        {
-          "language": "fr",
-          "source": "liberation.fr",
-          "source_country": "france",
-          "url": "https://www.liberation.fr/international/europe/explosion-en-serbie-le-renseignement-americain-pointe-du-doigt-la-russie-selon-le-new-york-times-20261220_3BPVPGYJCFG2VJAJFHCVVKSVCM/"
-        },
-        {
-          "language": "fr",
-          "source": "la-croix.com",
-          "source_country": "france",
-          "url": "https://www.la-croix.com/international/explosion-en-serbie-le-renseignement-americain-pointe-la-russie-selon-le-new-york-times-20261220"
-        },
-        {
-          "language": "fr",
-          "source": "francetvinfo.fr",
-          "source_country": "france",
-          "url": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/explosions-en-serbie-la-russie-pointee-du-doigt_8338359.html#xtor=RSS-3-%5Bmonde%5D"
-        },
-        {
-          "language": "fr",
-          "source": "lexpress.fr",
-          "source_country": "france",
-          "url": "https://www.lexpress.fr/monde/europe/la-russie-serait-a-lorigine-de-lexplosion-en-serbie-selon-les-renseignements-americains-B7EXZXDGLNHSPP3NM7FSTKYYJY/"
-        },
-        {
-          "language": "fr",
-          "source": "lexpress.fr",
-          "source_country": "france",
-          "url": "https://www.lexpress.fr/monde/europe/serbie-comment-lexplosion-dune-usine-aggrave-la-penurie-de-munitions-en-europe-Z5OXULP2MFBLVFLKKZA6LK4OAI/"
-        },
-        {
-          "language": "fr",
-          "source": "radiofrance.fr",
-          "source_country": "france",
-          "url": "https://www.radiofrance.fr/franceinter/podcasts/geopolitique/geopolitique-du-lundi-21-decembre-2026-1554952"
-        }
-      ],
-      "mentioned_countries": [
-        "ri",
-        "rs"
-      ],
-      "origin_country": "france",
-      "outbound_source": "lexpress.fr",
-      "outbound_url": "https://www.lexpress.fr/monde/europe/serbie-comment-lexplosion-dune-usine-aggrave-la-penurie-de-munitions-en-europe-Z5OXULP2MFBLVFLKKZA6LK4OAI/",
-      "rank": 5,
-      "reference_newsroom_count": 6,
-      "reference_newsrooms": [
-        "francetvinfo.fr",
-        "la-croix.com",
-        "lefigaro.fr",
-        "lexpress.fr",
-        "liberation.fr",
-        "radiofrance.fr"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.4601,
-          "corroboration": 0.3333,
-          "editorial_weight": 0.4286,
-          "freshness": 1.0,
-          "geographic_relevance": 0.5,
-          "impact": 1.0,
-          "novelty": 1.0,
-          "prominence": 0.6,
-          "source_reliability": 0.7241
-        },
-        "total": 0.6556,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "russie",
-      "subject_names": [
-        "baric",
-        "europa",
-        "europe",
-        "european",
-        "new york",
-        "russie",
-        "serbie",
-        "times"
-      ],
-      "subject_newsroom_count": 9,
-      "summary": "Les articles indiquent qu’une importante explosion dans une usine de munitions en Serbie a fait 16 morts et environ 1 700 blessés, et que les services de renseignement américains attribuent l’attaque à la Russie, qualifiant l’événement de sabotage majeur qui a des répercussions sur l’approvisionnement en munitions en Europe."
+      "subject_newsroom_count": 8,
+      "summary": "Des autorités ukrainiennes ont mené une nouvelle attaque contre le pont reliant la Crimée, que la Russie contrôle, et disent avoir rendu la voie ferrée inutilisable ; la Russie indique toutefois avoir partiellement rétabli le trafic ferroviaire après l’incident."
     }
   ],
-  "discarded_ingested": 24,
+  "discarded_ingested": 8,
   "discarded_kept": 5,
-  "generated_at": "2026-12-21T13:24:46.141656+00:00",
+  "generated_at": "2026-12-22T12:53:53.954006+00:00",
   "language": "fr",
   "period": "day",
   "schema_version": 2,

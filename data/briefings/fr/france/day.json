@@ -1,168 +1,20 @@
 {
   "clusters": [
     {
-      "cluster_id": "subject-france-a69a13868ed6",
-      "coherence": null,
+      "cluster_id": "subject-ucrania-5c390ebb9668",
+      "coherence": 0.4279963977929919,
       "consequence": 3,
       "countries": [
-        "bu",
-        "france"
+        "brazil",
+        "co",
+        "mx",
+        "spain"
       ],
-      "country_count": 2,
-      "editorial_day": "2026-12-22",
-      "headline": "La France empruntera 340 milliards d’euros sur les marchés en 2027",
-      "independent_source_count": 3,
-      "members": [
-        {
-          "language": "fr",
-          "source": "liberation.fr",
-          "source_country": "france",
-          "url": "https://www.liberation.fr/economie/dette-la-france-empruntera-340-milliards-deuros-en-2027-un-record-20261222_C33TRDYHM5EZVOSVLDSEPMEG6M/"
-        },
-        {
-          "language": "fr",
-          "source": "la-croix.com",
-          "source_country": "france",
-          "url": "https://www.la-croix.com/economie/dette-la-france-empruntera-340-milliards-d-euros-sur-les-marches-en-2027-un-nouveau-record-20261222"
-        },
-        {
-          "language": "en",
-          "source": "bgnes.com",
-          "source_country": "bu",
-          "url": "http://www.bgnes.com/economy/france-to-borrow-record-340-billion-in-2027-amid-rising-budget-deficit"
-        }
-      ],
-      "mentioned_countries": [
-        "france"
-      ],
-      "origin_country": "bu",
-      "outbound_source": "la-croix.com",
-      "outbound_url": "https://www.la-croix.com/economie/dette-la-france-empruntera-340-milliards-d-euros-sur-les-marches-en-2027-un-nouveau-record-20261222",
-      "rank": 1,
-      "reference_newsroom_count": 2,
-      "reference_newsrooms": [
-        "la-croix.com",
-        "liberation.fr"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.5,
-          "corroboration": 0.5,
-          "editorial_weight": 0.2,
-          "freshness": 0.7071,
-          "geographic_relevance": 1.0,
-          "impact": 1.0,
-          "novelty": 1.0,
-          "prominence": 0.4286,
-          "source_reliability": 0.5
-        },
-        "total": 0.6207,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "france",
-      "subject_names": [
-        "dette",
-        "france",
-        "francia",
-        "paris"
-      ],
-      "subject_newsroom_count": 14,
-      "summary": "Les articles indiquent que la France prévoit d’émettre 340 milliards d’euros de dette sur les marchés en 2027, un niveau présenté comme un record, motivé par un creusement du déficit budgétaire."
-    },
-    {
-      "cluster_id": "subject-serbie-f14e3b7678b9",
-      "coherence": 0.5801906977720296,
-      "consequence": 3,
-      "countries": [
-        "france",
-        "lu"
-      ],
-      "country_count": 2,
-      "editorial_day": "2026-12-23",
+      "country_count": 4,
+      "editorial_day": "2026-12-24",
       "filled_from": "europe",
-      "headline": "Explosion dans une usine en Serbie fait 20 morts",
-      "independent_source_count": 4,
-      "members": [
-        {
-          "language": "fr",
-          "source": "lemonde.fr",
-          "source_country": "france",
-          "url": "https://www.lemonde.fr/international/article/2026/12/22/le-bilan-de-l-explosion-d-une-usine-de-produits-explosifs-en-serbie-passe-a-20-morts_6824511_3210.html"
-        },
-        {
-          "language": "fr",
-          "source": "liberation.fr",
-          "source_country": "france",
-          "url": "https://www.liberation.fr/international/europe/explosions-en-serbie-le-bilan-passe-a-20-morts-20261223_3CM6GDUS2RHMTNMGQ3GJ7C6P64/"
-        },
-        {
-          "language": "fr",
-          "source": "france24.com",
-          "source_country": "france",
-          "url": "https://www.france24.com/fr/europe/20261222-explosion-en-serbie-le-bilan-passe-%C3%A0-20-morts-la-russie-d%C3%A9ment-toute-implication"
-        },
-        {
-          "language": "fr",
-          "source": "lessentiel.lu",
-          "source_country": "lu",
-          "url": "https://www.lessentiel.lu/fr/story/explosion-en-serbie-le-bilan-passe-a-20-morts-la-russie-nie-toute-implication-103690615"
-        }
-      ],
-      "mentioned_countries": [
-        "ri",
-        "rs"
-      ],
-      "origin_country": "france",
-      "outbound_source": "lemonde.fr",
-      "outbound_url": "https://www.lemonde.fr/international/article/2026/12/22/le-bilan-de-l-explosion-d-une-usine-de-produits-explosifs-en-serbie-passe-a-20-morts_6824511_3210.html",
-      "rank": 2,
-      "reference_newsroom_count": 3,
-      "reference_newsrooms": [
-        "france24.com",
-        "lemonde.fr",
-        "liberation.fr"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.5802,
-          "corroboration": 0.5,
-          "editorial_weight": 0.2727,
-          "freshness": 1.0,
-          "geographic_relevance": 0.5,
-          "impact": 1.0,
-          "novelty": 1.0,
-          "prominence": 0.5,
-          "source_reliability": 0.5789
-        },
-        "total": 0.639,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "serbie",
-      "subject_names": [
-        "kiev",
-        "moscou",
-        "new york",
-        "russian",
-        "russie",
-        "serbie",
-        "ukraine"
-      ],
-      "subject_newsroom_count": 10,
-      "summary": "Une explosion survenue dans une usine en Serbie a fait 20 morts, selon les bilans publiés. Les articles indiquent également que la Russie dément toute implication dans l'incident."
-    },
-    {
-      "cluster_id": "subject-navidad-f9dfae2d2d10",
-      "coherence": 0.4354176805005363,
-      "consequence": 3,
-      "countries": [
-        "spain",
-        "united-kingdom"
-      ],
-      "country_count": 2,
-      "editorial_day": "2026-12-23",
-      "filled_from": "europe",
-      "headline": "Des frappes russes tuent au moins dix personnes en Ukraine avant la trêve de Noël",
-      "independent_source_count": 4,
+      "headline": "La Russie bombarde l’Ukraine et fait des victimes avant la trêve de Noël",
+      "independent_source_count": 8,
       "members": [
         {
           "language": "es",
@@ -172,82 +24,113 @@
         },
         {
           "language": "es",
+          "source": "abc.es",
+          "source_country": "spain",
+          "url": "https://www.abc.es/internacional/rusia-mata-personas-ucrania-horas-comienzo-tregua-20261223101408-nt.html"
+        },
+        {
+          "language": "es",
           "source": "lavanguardia.com",
           "source_country": "spain",
           "url": "https://www.lavanguardia.com/internacional/20261223/11715541/al-menos-nueve-muertos-en-ucrania-horas-antes-de-la-tregua-de-navidad.html"
         },
         {
-          "language": "en",
-          "source": "theguardian.com",
-          "source_country": "united-kingdom",
-          "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
+          "language": "es",
+          "source": "20minutos.es",
+          "source_country": "spain",
+          "url": "https://www.20minutos.es/internacional/rusia-ucrania-cruzan-ofensivas-antes-tregua-navidena-nueve-muertos-ataques-rusos-mas-600-drones-contra-moscu_7077061_0.html"
         },
         {
-          "language": "en",
-          "source": "bbc.co.uk",
-          "source_country": "united-kingdom",
-          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+          "language": "pt",
+          "source": "globo.com",
+          "source_country": "brazil",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/23/russia-ataca-kiev-com-misseis-poucas-horas-antes-do-inicio-de-tregua-de-natal.ghtml"
+        },
+        {
+          "language": "es",
+          "source": "mundiario.com",
+          "source_country": "spain",
+          "url": "https://www.mundiario.com/internacional/rusia-intensifica-bombardeos-ucrania-antes-tregua-navidena/20261224031331460272.html"
+        },
+        {
+          "language": "es",
+          "source": "proceso.com.mx",
+          "source_country": "mx",
+          "url": "https://www.proceso.com.mx/internacional/2026/12/23/bombardeos-rusos-matan-a-17-personas-en-ucrania-en-vispera-de-tregua-navidena-385965.html"
+        },
+        {
+          "language": "es",
+          "source": "eltiempo.com",
+          "source_country": "co",
+          "url": "https://www.eltiempo.com/mundo/europa/rusia-y-ucrania-se-lanzan-ataques-mutuos-horas-antes-del-inicio-de-la-tregua-de-navidad-misiles-rusos-dejan-decenas-de-muertos-y-heridos-3611473"
         }
       ],
       "mentioned_countries": [
-        "up"
+        "up",
+        "rs"
       ],
-      "origin_country": "spain",
-      "outbound_source": "elpais.com",
-      "outbound_url": "https://elpais.com/internacional/2026-12-23/rusia-bombardea-ucrania-y-mata-al-menos-a-12-personas-en-visperas-de-la-tregua-de-navidad.html",
-      "rank": 3,
-      "reference_newsroom_count": 4,
+      "origin_country": "brazil",
+      "outbound_source": "abc.es",
+      "outbound_url": "https://www.abc.es/internacional/rusia-mata-personas-ucrania-horas-comienzo-tregua-20261223101408-nt.html",
+      "rank": 1,
+      "reference_newsroom_count": 5,
       "reference_newsrooms": [
-        "bbc.co.uk",
+        "20minutos.es",
+        "abc.es",
         "elpais.com",
-        "lavanguardia.com",
-        "theguardian.com"
+        "globo.com",
+        "lavanguardia.com"
       ],
       "score": {
         "components": {
-          "coherence": 0.4354,
-          "corroboration": 0.5,
-          "editorial_weight": 0.3333,
+          "coherence": 0.428,
+          "corroboration": 0.6667,
+          "editorial_weight": 0.3846,
           "freshness": 1.0,
           "geographic_relevance": 0.5,
           "impact": 1.0,
           "novelty": 1.0,
-          "prominence": 0.5,
-          "source_reliability": 0.6
+          "prominence": 0.6667,
+          "source_reliability": 0.7241
         },
-        "total": 0.6373,
+        "total": 0.6765,
         "weights_version": "2026-08-20.4"
       },
-      "subject_label": "navidad",
+      "subject_label": "ucrania",
       "subject_names": [
         "christmas",
-        "crimea",
-        "gordo",
+        "christmas eve",
         "kiev",
+        "kremlin",
+        "kyiv",
+        "moscou",
         "navidad",
         "noel",
+        "putin",
         "rusia",
+        "russia",
         "russian",
         "russie",
         "ucrania",
         "ukraine"
       ],
       "subject_newsroom_count": 15,
-      "summary": "Des attaques russes en Ukraine, survenues quelques heures avant l’entrée en vigueur d’une trêve prévue pour Noël, ont fait au moins dix morts selon les bilans publiés; les frappes ont touché des zones civiles et ont été rapportées par plusieurs médias internationaux."
+      "summary": "À la veille du début annoncé de la trêve de Noël, la Russie a mené des frappes contre l’Ukraine qui ont fait plusieurs morts et blessés; les attaques ont touché différentes régions, et les deux camps ont échangé des offensives dans les heures précédant la suspension des combats."
     },
     {
-      "cluster_id": "subject-vucic-58871b4504eb",
-      "coherence": null,
+      "cluster_id": "subject-serbie-a3fd90fe4624",
+      "coherence": 0.43990895123118834,
       "consequence": 3,
       "countries": [
         "france",
-        "germany"
+        "germany",
+        "spain"
       ],
-      "country_count": 2,
-      "editorial_day": "2026-12-23",
+      "country_count": 3,
+      "editorial_day": "2026-12-24",
       "filled_from": "europe",
-      "headline": "Des étudiants serbes choisissent Dejan Šoškić comme futur Premier ministre",
-      "independent_source_count": 3,
+      "headline": "Les étudiants serbes choisissent Dejan Soskic comme candidat au poste de Premier ministre",
+      "independent_source_count": 5,
       "members": [
         {
           "language": "fr",
@@ -256,16 +139,28 @@
           "url": "https://www.lemonde.fr/international/article/2026/12/23/en-serbie-les-etudiants-choisissent-le-pro-europeen-dejan-soskic-comme-premier-ministre-sur-fond-de-soupcons-de-sabotage-russe_6824847_3210.html"
         },
         {
+          "language": "fr",
+          "source": "liberation.fr",
+          "source_country": "france",
+          "url": "https://www.liberation.fr/international/europe/qui-est-dejan-soskic-professeur-deconomie-designe-par-les-etudiants-pour-devenir-le-nouveau-premier-ministre-de-la-serbie-20261223_TYJKGO266JFZPDUUIKTICLLHBU/"
+        },
+        {
+          "language": "fr",
+          "source": "mediapart.fr",
+          "source_country": "france",
+          "url": "https://www.mediapart.fr/journal/international/241226/en-serbie-la-liste-etudiante-choisit-son-premier-ministre-mais-pas-encore-son-cap"
+        },
+        {
+          "language": "es",
+          "source": "lavanguardia.com",
+          "source_country": "spain",
+          "url": "https://www.lavanguardia.com/internacional/20261223/11715786/lista-estudiantil-serbia-propone-economista-dejan-soskic-cargo-primer-ministro.html"
+        },
+        {
           "language": "de",
           "source": "tagesschau.de",
           "source_country": "germany",
           "url": "https://www.tagesschau.de/ausland/europa/serbien-ministerpraesident-100.html"
-        },
-        {
-          "language": "de",
-          "source": "zeit.de",
-          "source_country": "germany",
-          "url": "https://www.zeit.de/politik/ausland/2026-12/serbische-studentenbewegung-dejan-soskic-parlamentswahl-gxe"
         }
       ],
       "mentioned_countries": [
@@ -274,17 +169,87 @@
       "origin_country": "france",
       "outbound_source": "lemonde.fr",
       "outbound_url": "https://www.lemonde.fr/international/article/2026/12/23/en-serbie-les-etudiants-choisissent-le-pro-europeen-dejan-soskic-comme-premier-ministre-sur-fond-de-soupcons-de-sabotage-russe_6824847_3210.html",
-      "rank": 4,
+      "rank": 2,
+      "reference_newsroom_count": 5,
+      "reference_newsrooms": [
+        "lavanguardia.com",
+        "lemonde.fr",
+        "liberation.fr",
+        "mediapart.fr",
+        "tagesschau.de"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.4399,
+          "corroboration": 0.6,
+          "editorial_weight": 0.3846,
+          "freshness": 1.0,
+          "geographic_relevance": 0.5,
+          "impact": 1.0,
+          "novelty": 1.0,
+          "prominence": 0.5556,
+          "source_reliability": 0.6522
+        },
+        "total": 0.6644,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "serbie",
+      "subject_names": [
+        "dejan soskic",
+        "serbie"
+      ],
+      "subject_newsroom_count": 9,
+      "summary": "La Liste étudiante de Serbie a proposé Dejan Soskic, un professeur d’économie, comme candidat au poste de Premier ministre. Les articles indiquent que la nomination émane du mouvement étudiant, qui n’a pas encore précisé de programme clair, et évoquent des soupçons de tentatives d’ingérence ou de sabotage liées à la Russie sans en établir de conclusion définitive."
+    },
+    {
+      "cluster_id": "subject-noel-7b3cccf06f0b",
+      "coherence": null,
+      "consequence": 3,
+      "countries": [
+        "france"
+      ],
+      "country_count": 1,
+      "editorial_day": "2026-12-24",
+      "filled_from": "europe",
+      "headline": "Une trêve de Noël fragile est observée en Ukraine pour faciliter des évacuations",
+      "independent_source_count": 3,
+      "members": [
+        {
+          "language": "fr",
+          "source": "la-croix.com",
+          "source_country": "france",
+          "url": "https://www.la-croix.com/international/guerre-en-ukraine-l-espoir-fragile-que-la-treve-de-noel-soit-prolongee-20261223"
+        },
+        {
+          "language": "fr",
+          "source": "francetvinfo.fr",
+          "source_country": "france",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/peut-etre-que-ce-sera-plus-calme-que-d-habitude-une-treve-de-noel-fragile-en-ukraine_8342672.html#xtor=RSS-3-%5Bmonde%5D"
+        },
+        {
+          "language": "fr",
+          "source": "rfi.fr",
+          "source_country": "france",
+          "url": "https://www.rfi.fr/fr/europe/20261224-guerre-en-ukraine-dans-le-donbass-une-tr%C3%AAve-de-no%C3%ABl-pour-%C3%A9vacuer-les-civils-sous-la-menace-russe"
+        }
+      ],
+      "mentioned_countries": [
+        "up"
+      ],
+      "origin_country": "france",
+      "outbound_source": "la-croix.com",
+      "outbound_url": "https://www.la-croix.com/international/guerre-en-ukraine-l-espoir-fragile-que-la-treve-de-noel-soit-prolongee-20261223",
+      "rank": 3,
       "reference_newsroom_count": 3,
       "reference_newsrooms": [
-        "lemonde.fr",
-        "tagesschau.de",
-        "zeit.de"
+        "francetvinfo.fr",
+        "la-croix.com",
+        "rfi.fr"
       ],
       "score": {
         "components": {
           "coherence": 0.5,
-          "corroboration": 0.5,
+          "corroboration": 0.3333,
           "editorial_weight": 0.2727,
           "freshness": 1.0,
           "geographic_relevance": 0.5,
@@ -293,107 +258,236 @@
           "prominence": 0.4286,
           "source_reliability": 0.5294
         },
-        "total": 0.6248,
+        "total": 0.6081,
         "weights_version": "2026-08-20.4"
       },
-      "subject_label": "vucic",
+      "subject_label": "noel",
       "subject_names": [
-        "dejan soskic",
-        "vucic"
+        "kiev",
+        "noel",
+        "russia",
+        "russian",
+        "ukraine"
       ],
-      "subject_newsroom_count": 6,
-      "summary": "Des listes étudiantes en Serbie ont nommé Dejan Šoškić, ancien banquier et pro-européen, comme candidat au poste de Premier ministre; les articles indiquent que sa désignation émane du mouvement étudiant et évoquent également des allusions à des tentatives de sabotage liées à la Russie, sans fournir de détails supplémentaires."
+      "subject_newsroom_count": 14,
+      "summary": "Les belligérants ont observé une trêve de Noël limitée et précaire en Ukraine, permettant notamment l’organisation d’évacuations de civils dans le Donbass; malgré cet arrêt temporaire des combats, les autorités et les populations restent inquiètes de sa tenue et de la menace russe qui pèse sur les opérations humanitaires."
     },
     {
-      "cluster_id": "subject-supremo-77d5f0defcac",
-      "coherence": 0.4252796490537858,
+      "cluster_id": "subject-ukraine-56dc9cbb4dbd",
+      "coherence": null,
       "consequence": 3,
       "countries": [
-        "france",
-        "mx",
-        "spain",
-        "united-kingdom"
+        "united-kingdom",
+        "united-states"
       ],
-      "country_count": 4,
-      "editorial_day": "2026-12-22",
+      "country_count": 2,
+      "editorial_day": "2026-12-24",
       "filled_from": "europe",
-      "headline": "La Cour suprême espagnole confirme la condamnation de Luis Rubiales",
-      "independent_source_count": 5,
+      "headline": "Zelensky demande une trêve de Noël pour la durée des fêtes et son extension possible",
+      "independent_source_count": 3,
       "members": [
-        {
-          "language": "fr",
-          "source": "lemonde.fr",
-          "source_country": "france",
-          "url": "https://www.lemonde.fr/sport/article/2026/12/22/affaire-du-baiser-force-la-cour-supreme-espagnole-confirme-la-condamnation-de-luis-rubiales-pour-agression-sexuelle-sur-jenni-hermoso_6824506_3242.html"
-        },
-        {
-          "language": "es",
-          "source": "elpais.com",
-          "source_country": "spain",
-          "url": "https://elpais.com/deportes/2026-12-22/el-supremo-confirma-la-condena-a-luis-rubiales-por-el-beso-no-consentido-a-jenni-hermoso.html"
-        },
         {
           "language": "en",
           "source": "theguardian.com",
           "source_country": "united-kingdom",
-          "url": "https://www.theguardian.com/football/2026/dec/22/luis-rubiales-loses-appeal-against-sexual-assault-conviction-for-kissing-jennifer-hermoso"
+          "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia"
         },
         {
           "language": "en",
           "source": "bbc.co.uk",
           "source_country": "united-kingdom",
-          "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
         },
         {
-          "language": "es",
-          "source": "eleconomista.com.mx",
-          "source_country": "mx",
-          "url": "https://www.eleconomista.com.mx/deportes/supremo-espanol-confirma-condena-luis-rubiales-beso-consentido-jenni-hermoso-20261222-850263.html"
+          "language": "en",
+          "source": "wn.com",
+          "source_country": "united-states",
+          "url": "https://article.wn.com/view/2026/12/24/Zelenskyy_proposes_extending_Ukraine_holiday_ceasefire_beyon/"
         }
       ],
       "mentioned_countries": [
-        "spain"
+        "up"
       ],
-      "origin_country": "france",
-      "outbound_source": "lemonde.fr",
-      "outbound_url": "https://www.lemonde.fr/sport/article/2026/12/22/affaire-du-baiser-force-la-cour-supreme-espagnole-confirme-la-condamnation-de-luis-rubiales-pour-agression-sexuelle-sur-jenni-hermoso_6824506_3242.html",
-      "rank": 5,
-      "reference_newsroom_count": 4,
+      "origin_country": "united-kingdom",
+      "outbound_source": "theguardian.com",
+      "outbound_url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+      "rank": 4,
+      "reference_newsroom_count": 2,
       "reference_newsrooms": [
         "bbc.co.uk",
-        "elpais.com",
-        "lemonde.fr",
         "theguardian.com"
       ],
       "score": {
         "components": {
-          "coherence": 0.4253,
-          "corroboration": 0.6667,
-          "editorial_weight": 0.3333,
-          "freshness": 0.7071,
+          "coherence": 0.5,
+          "corroboration": 0.5,
+          "editorial_weight": 0.2,
+          "freshness": 1.0,
           "geographic_relevance": 0.5,
           "impact": 1.0,
           "novelty": 1.0,
-          "prominence": 0.5556,
-          "source_reliability": 0.6364
+          "prominence": 0.4286,
+          "source_reliability": 0.5
         },
-        "total": 0.621,
+        "total": 0.6059,
         "weights_version": "2026-08-20.4"
       },
-      "subject_label": "supremo",
+      "subject_label": "ukraine",
       "subject_names": [
-        "fiscalia europea",
-        "garcia ortiz",
-        "luis rubiales",
-        "supremo"
+        "christmas",
+        "christmas eve",
+        "kiev",
+        "navidad",
+        "russia",
+        "russian",
+        "ukraine"
       ],
-      "subject_newsroom_count": 11,
-      "summary": "La Cour suprême d’Espagne a rejeté le recours de Luis Rubiales et confirmé sa condamnation pour agression sexuelle liée au baiser non consenti porté à la joue de la joueuse Jennifer (Jenni) Hermoso lors de la cérémonie de la Coupe du Monde féminine; les tribunaux supérieurs des articles indiquent que la décision maintient la condamnation prononcée précédemment."
+      "subject_newsroom_count": 23,
+      "summary": "Les articles indiquent que le président ukrainien Volodymyr Zelensky a proposé un cesse‑z‑le‑feu couvrant la période de Noël, demandant initialement une trêve d’environ deux semaines autour des fêtes et appelant à prolonger cette pause au‑delà du 8 janvier; des alliés européens soutiennent l’idée d’une trêve d’au moins 48 heures et d’un prolongement pendant la période des fêtes."
+    },
+    {
+      "cluster_id": "subject-spacex-9f9468d90219",
+      "coherence": 0.46801708468920755,
+      "consequence": 2,
+      "countries": [
+        "au",
+        "gr",
+        "nl",
+        "ro",
+        "sn",
+        "united-kingdom",
+        "united-states",
+        "unknown",
+        "vm"
+      ],
+      "country_count": 9,
+      "editorial_day": "2026-12-24",
+      "filled_from": "europe",
+      "headline": "SpaceX a ralenti Starlink en Ukraine en raison d'utilisations de drones",
+      "independent_source_count": 12,
+      "members": [
+        {
+          "language": "en",
+          "source": "bbc.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "language": "nl",
+          "source": "nos.nl",
+          "source_country": "nl",
+          "url": "https://nos.nl/l/2645191"
+        },
+        {
+          "language": "en",
+          "source": "hawaiitribune-herald.com",
+          "source_country": "united-states",
+          "url": "https://www.hawaiitribune-herald.com/2026/12/24/nation-world-news/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use/"
+        },
+        {
+          "language": "en",
+          "source": "asiaone.com",
+          "source_country": "sn",
+          "url": "https://www.asiaone.com/world/spacex-says-satellite-speed-restrictions-ukraine-are-tied-drone-warfare-use"
+        },
+        {
+          "language": "en",
+          "source": "wjcl.com",
+          "source_country": "united-states",
+          "url": "https://www.wjcl.com/article/spacex-starlink-restrictions-ukraine-drone-warfare/74788753"
+        },
+        {
+          "language": "en",
+          "source": "nbcconnecticut.com",
+          "source_country": "united-states",
+          "url": "https://www.nbcconnecticut.com/news/national-international/spacex-ukraine-satellite-speed-restrictions-tied-to-drone-warfare-use/3808487/"
+        },
+        {
+          "language": "vie",
+          "source": "baotintuc.vn",
+          "source_country": "vm",
+          "url": "https://baotintuc.vn/spacex-han-che-starlink-tai-ukraine-vi-uav-su-dung-trai-phep-post1413608.html"
+        },
+        {
+          "language": "en",
+          "source": "theguardian.com",
+          "source_country": "united-kingdom",
+          "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use"
+        },
+        {
+          "language": "en",
+          "source": "sputnikglobe.com",
+          "source_country": "unknown",
+          "url": "https://sputnikglobe.com/20261223/spacex-reports-large-scale-unauthorized-use-of-starlink-in-ukraine-1125300201.html"
+        },
+        {
+          "language": "ron",
+          "source": "digi24.ro",
+          "source_country": "ro",
+          "url": "https://www.digi24.ro/stiri/externe/spacex-acuza-ucraina-ca-a-utilizat-neautorizat-reteaua-starlink-pentru-operatiuni-militare-cu-drone-4093023"
+        },
+        {
+          "language": "de",
+          "source": "sn.at",
+          "source_country": "au",
+          "url": "https://www.sn.at/politik/weltpolitik/ukrainische-drohnen-nutzen-starlink-laut-spacex-unerlaubt-art-691017"
+        },
+        {
+          "language": "ell",
+          "source": "iefimerida.gr",
+          "source_country": "gr",
+          "url": "https://www.iefimerida.gr/kosmos/spacex-starlink-hrisimopoiithike-apo-mi-exoysiodotimena-drones-stin-oykrania"
+        }
+      ],
+      "mentioned_countries": [
+        "up"
+      ],
+      "origin_country": "au",
+      "outbound_source": "sputnikglobe.com",
+      "outbound_url": "https://sputnikglobe.com/20261223/spacex-reports-large-scale-unauthorized-use-of-starlink-in-ukraine-1125300201.html",
+      "rank": 5,
+      "reference_newsroom_count": 3,
+      "reference_newsrooms": [
+        "bbc.co.uk",
+        "nos.nl",
+        "theguardian.com"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.468,
+          "corroboration": 0.8182,
+          "editorial_weight": 0.2727,
+          "freshness": 1.0,
+          "geographic_relevance": 0.5,
+          "impact": 0.6667,
+          "novelty": 1.0,
+          "prominence": 0.75,
+          "source_reliability": 0.7714
+        },
+        "total": 0.6012,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "spacex",
+      "subject_names": [
+        "kiev",
+        "kremlin",
+        "kyiv",
+        "rusia",
+        "russia",
+        "russian",
+        "spacex",
+        "starlink",
+        "starship",
+        "ucrania",
+        "ukraine"
+      ],
+      "subject_newsroom_count": 10,
+      "summary": "SpaceX a limité la vitesse ou les capacités de ses services Starlink en Ukraine après avoir constaté une utilisation non autorisée de la constellation par des drones pour des opérations militaires; l'entreprise relie ces restrictions spécifiques à l'emploi de véhicules aériens sans pilote et indique qu'elles visaient à contrer cet usage détecté."
     }
   ],
-  "discarded_ingested": 12,
+  "discarded_ingested": 3,
   "discarded_kept": 5,
-  "generated_at": "2026-12-23T12:34:39.498546+00:00",
+  "generated_at": "2026-12-24T12:42:56.211921+00:00",
   "language": "fr",
   "period": "day",
   "schema_version": 2,

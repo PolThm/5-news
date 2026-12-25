@@ -1,0 +1,32 @@
+{
+  "articles_collected": 5522,
+  "briefings_path": "data/briefings",
+  "clusters_after_grouping": 4712,
+  "clusters_selected": 10,
+  "completed": true,
+  "cycle_id": "2026-12-25T12-29-29Z",
+  "degraded": true,
+  "failures": [
+    {
+      "adapter": "rss",
+      "detail": "nouvelobs.com: HTTP 404"
+    },
+    {
+      "adapter": "rss",
+      "detail": "euronews.com: HTTP 404"
+    },
+    {
+      "adapter": "gdelt",
+      "detail": "http://data.gdeltproject.org/gdeltv2/20261225120000.gkg.csv.zip: HTTP 404"
+    },
+    {
+      "adapter": "gdelt",
+      "detail": "http://data.gdeltproject.org/gdeltv2/20261225120000.translation.gkg.csv.zip: HTTP 404"
+    }
+  ],
+  "groups_after_dedupe": 4820,
+  "phase": "published",
+  "published": true,
+  "started_at": "2026-12-25T12:29:29.402350+00:00",
+  "summarize_batches": {}
+}

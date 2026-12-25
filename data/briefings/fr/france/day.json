@@ -1,187 +1,430 @@
 {
   "clusters": [
     {
-      "cluster_id": "subject-ucrania-5c390ebb9668",
-      "coherence": 0.4279963977929919,
+      "cluster_id": "subject-france-581d60548dfc",
+      "coherence": 0.42106467984891804,
       "consequence": 3,
       "countries": [
-        "brazil",
-        "co",
-        "mx",
-        "spain"
+        "ei",
+        "france",
+        "gh"
       ],
-      "country_count": 4,
+      "country_count": 3,
+      "editorial_day": "2026-12-25",
+      "headline": "Macron demande à l'Iran de cesser ses actions hostiles envers la France",
+      "independent_source_count": 5,
+      "members": [
+        {
+          "language": "fr",
+          "source": "la-croix.com",
+          "source_country": "france",
+          "url": "https://www.la-croix.com/macron-dit-avoir-demande-au-president-iranien-de-faire-cesser-les-actions-hostiles-contre-la-france-20261224"
+        },
+        {
+          "language": "fr",
+          "source": "france24.com",
+          "source_country": "france",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-cyberattaque-macron-presse-l-iran-de-cesser-les-actions-hostiles-contre-la-france"
+        },
+        {
+          "language": "en",
+          "source": "ghanamma.com",
+          "source_country": "gh",
+          "url": "https://www.ghanamma.com/2026/12/25/macron-condemns-tehrans-hostile-actions-against-france-in-call-with-iranian-president-23/"
+        },
+        {
+          "language": "en",
+          "source": "thejournal.ie",
+          "source_country": "ei",
+          "url": "https://www.thejournal.ie/macron-iran-hostile-actions-france-7268889-Dec2026/"
+        },
+        {
+          "language": "fr",
+          "source": "centrepresseaveyron.fr",
+          "source_country": "france",
+          "url": "https://www.centrepresseaveyron.fr/2026/12/24/serie-de-cyberattaques-en-france-emmanuel-macron-demande-a-liran-de-faire-cesser-ses-actions-hostiles-teheran-dement-etre-implique-13719136.php"
+        }
+      ],
+      "mentioned_countries": [
+        "ir",
+        "france"
+      ],
+      "origin_country": "ei",
+      "outbound_source": "la-croix.com",
+      "outbound_url": "https://www.la-croix.com/macron-dit-avoir-demande-au-president-iranien-de-faire-cesser-les-actions-hostiles-contre-la-france-20261224",
+      "rank": 1,
+      "reference_newsroom_count": 2,
+      "reference_newsrooms": [
+        "france24.com",
+        "la-croix.com"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.4211,
+          "corroboration": 0.6,
+          "editorial_weight": 0.2,
+          "freshness": 1.0,
+          "geographic_relevance": 1.0,
+          "impact": 1.0,
+          "novelty": 1.0,
+          "prominence": 0.5556,
+          "source_reliability": 0.6
+        },
+        "total": 0.6652,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "france",
+      "subject_names": [
+        "emmanuel macron",
+        "etats-unis",
+        "france",
+        "macron",
+        "melenchon",
+        "paris"
+      ],
+      "subject_newsroom_count": 16,
+      "summary": "Lors d’un échange téléphonique avec le président iranien, Emmanuel Macron a demandé à Téhéran de faire cesser les « actions hostiles » dirigées contre la France, à la suite d’une série de cyberattaques ; les autorités iraniennes ont nié leur implication."
+    },
+    {
+      "cluster_id": "subject-france-50a648b0b1ef",
+      "coherence": 0.5400185122168843,
+      "consequence": 2,
+      "countries": [
+        "france"
+      ],
+      "country_count": 1,
+      "editorial_day": "2026-12-25",
+      "headline": "La filière laitière française accuse les États-Unis de menacer les appellations de fromages",
+      "independent_source_count": 3,
+      "members": [
+        {
+          "language": "fr",
+          "source": "lefigaro.fr",
+          "source_country": "france",
+          "url": "https://www.lefigaro.fr/conso/face-aux-etats-unis-accuses-de-voler-la-france-aux-mille-fromages-un-appel-a-surtaxer-les-produits-americains-20261225"
+        },
+        {
+          "language": "fr",
+          "source": "liberation.fr",
+          "source_country": "france",
+          "url": "https://www.liberation.fr/environnement/agriculture/appellations-dorigine-protegees-les-etats-unis-accuses-de-voler-la-france-aux-mille-fromages-20261225_IRLAND5K3JHWBGYPJUFHVWDD5E/"
+        },
+        {
+          "language": "fr",
+          "source": "francetvinfo.fr",
+          "source_country": "france",
+          "url": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/ils-sont-en-train-d-essayer-de-voler-notre-gastronomie-la-federation-francaise-des-producteurs-de-lait-accuse-les-etats-unis-de-vouloir-rayer-la-france-aux-mille-fromages_8344208.html#xtor=RSS-3-[lestitres]"
+        }
+      ],
+      "mentioned_countries": [
+        "united-states",
+        "france"
+      ],
+      "origin_country": "france",
+      "outbound_source": "lefigaro.fr",
+      "outbound_url": "https://www.lefigaro.fr/conso/face-aux-etats-unis-accuses-de-voler-la-france-aux-mille-fromages-un-appel-a-surtaxer-les-produits-americains-20261225",
+      "rank": 2,
+      "reference_newsroom_count": 3,
+      "reference_newsrooms": [
+        "francetvinfo.fr",
+        "lefigaro.fr",
+        "liberation.fr"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.54,
+          "corroboration": 0.3333,
+          "editorial_weight": 0.2727,
+          "freshness": 1.0,
+          "geographic_relevance": 1.0,
+          "impact": 0.6667,
+          "novelty": 1.0,
+          "prominence": 0.4286,
+          "source_reliability": 0.5294
+        },
+        "total": 0.5896,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "france",
+      "subject_names": [
+        "etats-unis",
+        "france",
+        "melenchon",
+        "paris"
+      ],
+      "subject_newsroom_count": 16,
+      "summary": "Des organisations françaises de producteurs de lait et fromagers estiment que les États-Unis cherchent à affaiblir ou concurrencer les appellations d’origine protégée françaises pour les fromages; elles dénoncent un « vol » de la gastronomie française et appellent à des mesures de riposte, dont la surtaxation éventuelle des produits américains."
+    },
+    {
+      "cluster_id": "subject-macron-f4e24e0de259",
+      "coherence": null,
+      "consequence": 2,
+      "countries": [
+        "france"
+      ],
+      "country_count": 1,
       "editorial_day": "2026-12-24",
+      "headline": "Emmanuel Macron annonce un accord pour l’arrivée du Rasonque en France",
+      "independent_source_count": 3,
+      "members": [
+        {
+          "language": "fr",
+          "source": "liberation.fr",
+          "source_country": "france",
+          "url": "https://www.liberation.fr/societe/sante/cancer-du-pancreas-apres-la-plainte-de-valerie-paecht-lexecutif-accentue-sa-pression-sur-le-laboratoire-du-rasonque-20261224_ILXMGW2II5A5FK4TSI5NTQ2LMU/"
+        },
+        {
+          "language": "fr",
+          "source": "la-croix.com",
+          "source_country": "france",
+          "url": "https://www.la-croix.com/medicament-contre-le-cancer-du-pancreas-sous-pression-le-laboratoire-s-engage-a-accelerer-un-acces-espere-des-janvier-20261224"
+        },
+        {
+          "language": "fr",
+          "source": "francetvinfo.fr",
+          "source_country": "france",
+          "url": "https://www.franceinfo.fr/sante/cancer/emmanuel-macron-annonce-que-le-rasonque-nouveau-traitement-contre-le-cancer-du-pancreas-pourrait-etre-disponible-des-janvier-apres-l-engagement-du-laboratoire-pour-un-acces-accelere_8343161.html#xtor=RSS-3-[lestitres]"
+        }
+      ],
+      "mentioned_countries": [
+        "france"
+      ],
+      "origin_country": "france",
+      "outbound_source": "francetvinfo.fr",
+      "outbound_url": "https://www.franceinfo.fr/sante/cancer/emmanuel-macron-annonce-que-le-rasonque-nouveau-traitement-contre-le-cancer-du-pancreas-pourrait-etre-disponible-des-janvier-apres-l-engagement-du-laboratoire-pour-un-acces-accelere_8343161.html#xtor=RSS-3-[lestitres]",
+      "rank": 3,
+      "reference_newsroom_count": 3,
+      "reference_newsrooms": [
+        "francetvinfo.fr",
+        "la-croix.com",
+        "liberation.fr"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.5,
+          "corroboration": 0.3333,
+          "editorial_weight": 0.2727,
+          "freshness": 0.7071,
+          "geographic_relevance": 1.0,
+          "impact": 0.6667,
+          "novelty": 1.0,
+          "prominence": 0.4286,
+          "source_reliability": 0.5294
+        },
+        "total": 0.5496,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "macron",
+      "subject_names": [
+        "bethleem",
+        "christmas",
+        "emmanuel macron",
+        "etats-unis",
+        "france",
+        "macron",
+        "melenchon",
+        "nochebuena",
+        "noel",
+        "paris"
+      ],
+      "subject_newsroom_count": 6,
+      "summary": "Le président Emmanuel Macron a annoncé qu’un accord a été conclu avec le laboratoire du Rasonque pour permettre l’arrivée prochaine de ce nouveau traitement contre le cancer du pancréas en France, évoquant une disponibilité possible dès janvier, après la plainte de la patiente Valérie Paecht qui avait attiré l’attention sur l’accès au médicament."
+    },
+    {
+      "cluster_id": "subject-meta-bb14cfca101e",
+      "coherence": 0.488292562627183,
+      "consequence": 3,
+      "countries": [
+        "france",
+        "gh",
+        "mx",
+        "no",
+        "po",
+        "spain",
+        "united-kingdom",
+        "united-states"
+      ],
+      "country_count": 8,
+      "editorial_day": "2026-12-25",
       "filled_from": "europe",
-      "headline": "La Russie bombarde l’Ukraine et fait des victimes avant la trêve de Noël",
-      "independent_source_count": 8,
+      "headline": "Les Pays-Bas interdisent la vente des lunettes connectées de Meta",
+      "independent_source_count": 12,
       "members": [
         {
           "language": "es",
-          "source": "elpais.com",
+          "source": "eldiario.es",
           "source_country": "spain",
-          "url": "https://elpais.com/internacional/2026-12-23/rusia-bombardea-ucrania-y-mata-al-menos-a-12-personas-en-visperas-de-la-tregua-de-navidad.html"
-        },
-        {
-          "language": "es",
-          "source": "abc.es",
-          "source_country": "spain",
-          "url": "https://www.abc.es/internacional/rusia-mata-personas-ucrania-horas-comienzo-tregua-20261223101408-nt.html"
-        },
-        {
-          "language": "es",
-          "source": "lavanguardia.com",
-          "source_country": "spain",
-          "url": "https://www.lavanguardia.com/internacional/20261223/11715541/al-menos-nueve-muertos-en-ucrania-horas-antes-de-la-tregua-de-navidad.html"
+          "url": "https://www.eldiario.es/tecnologia/paises-bajos-prohibe-venta-gafas-inteligentes-meta-ray-ban-vulnerar-privacidad_1_13758220.html"
         },
         {
           "language": "es",
           "source": "20minutos.es",
           "source_country": "spain",
-          "url": "https://www.20minutos.es/internacional/rusia-ucrania-cruzan-ofensivas-antes-tregua-navidena-nueve-muertos-ataques-rusos-mas-600-drones-contra-moscu_7077061_0.html"
+          "url": "https://www.20minutos.es/internacional/paises-bajos-prohibe-las-gafas-meta-por-vulnerar-privacidad-ya-no-nos-podemos-comportar-con-espontaneidad-antes_7077583_0.html"
+        },
+        {
+          "language": "en",
+          "source": "theguardian.com",
+          "source_country": "united-kingdom",
+          "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns"
+        },
+        {
+          "language": "en",
+          "source": "bbc.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "language": "en",
+          "source": "pbs.org",
+          "source_country": "united-states",
+          "url": "https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns"
+        },
+        {
+          "language": "en",
+          "source": "ghanamma.com",
+          "source_country": "gh",
+          "url": "https://www.ghanamma.com/2026/12/25/sale-of-meta-smart-glasses-banned-in-netherlands/"
+        },
+        {
+          "language": "es",
+          "source": "diariodecadiz.es",
+          "source_country": "spain",
+          "url": "https://www.diariodecadiz.es/tecnologia/paises-bajos-prohibe-venta-gafas-meta_0_2008813976.html"
+        },
+        {
+          "language": "es",
+          "source": "granadahoy.com",
+          "source_country": "spain",
+          "url": "https://www.granadahoy.com/tecnologia/paises-bajos-prohibe-venta-gafas-meta_0_2008813982.html"
+        },
+        {
+          "language": "es",
+          "source": "lajornadasanluis.com.mx",
+          "source_country": "mx",
+          "url": "https://lajornadasanluis.com.mx/tribunal-de-paises-bajos-prohibe-a-meta-la-venta-de-sus-lentes-inteligentes-de-lo-contrario-impondria-multa-de-hasta-10-mde/"
+        },
+        {
+          "language": "fr",
+          "source": "sudouest.fr",
+          "source_country": "france",
+          "url": "https://www.sudouest.fr/sciences-et-technologie/intelligence-artificielle/la-justice-neerlandaise-interdit-la-vente-des-lunettes-connectees-de-meta-au-nom-du-respect-de-la-vie-privee-32026490.php"
+        },
+        {
+          "language": "nor",
+          "source": "tv2.no",
+          "source_country": "no",
+          "url": "https://www.tv2.no/direkte/jpybz/siste-nytt/6b2d333bd1073db3a05add6f/meta-ma-stanse-salget-av-smartbriller-i-nederland"
         },
         {
           "language": "pt",
-          "source": "globo.com",
-          "source_country": "brazil",
-          "url": "https://g1.globo.com/mundo/noticia/2026/12/23/russia-ataca-kiev-com-misseis-poucas-horas-antes-do-inicio-de-tregua-de-natal.ghtml"
-        },
-        {
-          "language": "es",
-          "source": "mundiario.com",
-          "source_country": "spain",
-          "url": "https://www.mundiario.com/internacional/rusia-intensifica-bombardeos-ucrania-antes-tregua-navidena/20261224031331460272.html"
-        },
-        {
-          "language": "es",
-          "source": "proceso.com.mx",
-          "source_country": "mx",
-          "url": "https://www.proceso.com.mx/internacional/2026/12/23/bombardeos-rusos-matan-a-17-personas-en-ucrania-en-vispera-de-tregua-navidena-385965.html"
-        },
-        {
-          "language": "es",
-          "source": "eltiempo.com",
-          "source_country": "co",
-          "url": "https://www.eltiempo.com/mundo/europa/rusia-y-ucrania-se-lanzan-ataques-mutuos-horas-antes-del-inicio-de-la-tregua-de-navidad-misiles-rusos-dejan-decenas-de-muertos-y-heridos-3611473"
+          "source": "sapo.pt",
+          "source_country": "po",
+          "url": "https://sapo.pt/artigo/tribunal-neerlandes-proibe-venda-de-oculos-inteligentes-da-meta-por-riscos-para-a-privacidade-6b2d73354ecad1b7e55ae3ab"
         }
       ],
       "mentioned_countries": [
-        "up",
-        "rs"
+        "nl"
       ],
-      "origin_country": "brazil",
-      "outbound_source": "abc.es",
-      "outbound_url": "https://www.abc.es/internacional/rusia-mata-personas-ucrania-horas-comienzo-tregua-20261223101408-nt.html",
-      "rank": 1,
+      "origin_country": "france",
+      "outbound_source": "eldiario.es",
+      "outbound_url": "https://www.eldiario.es/tecnologia/paises-bajos-prohibe-venta-gafas-inteligentes-meta-ray-ban-vulnerar-privacidad_1_13758220.html",
+      "rank": 4,
       "reference_newsroom_count": 5,
       "reference_newsrooms": [
         "20minutos.es",
-        "abc.es",
-        "elpais.com",
-        "globo.com",
-        "lavanguardia.com"
+        "bbc.co.uk",
+        "eldiario.es",
+        "pbs.org",
+        "theguardian.com"
       ],
       "score": {
         "components": {
-          "coherence": 0.428,
-          "corroboration": 0.6667,
+          "coherence": 0.4883,
+          "corroboration": 0.8,
           "editorial_weight": 0.3846,
           "freshness": 1.0,
           "geographic_relevance": 0.5,
           "impact": 1.0,
           "novelty": 1.0,
-          "prominence": 0.6667,
-          "source_reliability": 0.7241
+          "prominence": 0.75,
+          "source_reliability": 0.7838
         },
-        "total": 0.6765,
+        "total": 0.7026,
         "weights_version": "2026-08-20.4"
       },
-      "subject_label": "ucrania",
+      "subject_label": "meta",
       "subject_names": [
-        "christmas",
-        "christmas eve",
-        "kiev",
-        "kremlin",
-        "kyiv",
-        "moscou",
-        "navidad",
-        "noel",
-        "putin",
-        "rusia",
-        "russia",
-        "russian",
-        "russie",
-        "ucrania",
-        "ukraine"
+        "meta"
       ],
-      "subject_newsroom_count": 15,
-      "summary": "À la veille du début annoncé de la trêve de Noël, la Russie a mené des frappes contre l’Ukraine qui ont fait plusieurs morts et blessés; les attaques ont touché différentes régions, et les deux camps ont échangé des offensives dans les heures précédant la suspension des combats."
+      "subject_newsroom_count": 6,
+      "summary": "Un tribunal néerlandais a ordonné l'interdiction immédiate de la vente des lunettes intelligentes de Meta (Ray-Ban) aux Pays-Bas pour des motifs liés à la protection de la vie privée; la décision évoque un risque de violation de données personnelles et prévoit des sanctions financières en cas de non-respect."
     },
     {
-      "cluster_id": "subject-serbie-a3fd90fe4624",
-      "coherence": 0.43990895123118834,
+      "cluster_id": "subject-finlande-eada4ce8212a",
+      "coherence": 0.5307828390561202,
       "consequence": 3,
       "countries": [
         "france",
-        "germany",
         "spain"
       ],
-      "country_count": 3,
-      "editorial_day": "2026-12-24",
+      "country_count": 2,
+      "editorial_day": "2026-12-25",
       "filled_from": "europe",
-      "headline": "Les étudiants serbes choisissent Dejan Soskic comme candidat au poste de Premier ministre",
+      "headline": "La Finlande a abattu un engin identifié comme très probablement un missile russe transportant des explosifs",
       "independent_source_count": 5,
       "members": [
         {
           "language": "fr",
           "source": "lemonde.fr",
           "source_country": "france",
-          "url": "https://www.lemonde.fr/international/article/2026/12/23/en-serbie-les-etudiants-choisissent-le-pro-europeen-dejan-soskic-comme-premier-ministre-sur-fond-de-soupcons-de-sabotage-russe_6824847_3210.html"
+          "url": "https://www.lemonde.fr/international/article/2026/12/25/finlande-l-engin-volant-abattu-mercredi-etait-probablement-un-missile-russe-transportant-des-explosifs_6825255_3210.html"
         },
         {
           "language": "fr",
-          "source": "liberation.fr",
+          "source": "lefigaro.fr",
           "source_country": "france",
-          "url": "https://www.liberation.fr/international/europe/qui-est-dejan-soskic-professeur-deconomie-designe-par-les-etudiants-pour-devenir-le-nouveau-premier-ministre-de-la-serbie-20261223_TYJKGO266JFZPDUUIKTICLLHBU/"
+          "url": "https://www.lefigaro.fr/international/finlande-l-engin-volant-abattu-mercredi-etait-probablement-un-missile-russe-transportant-des-explosifs-20261225"
         },
         {
           "language": "fr",
           "source": "mediapart.fr",
           "source_country": "france",
-          "url": "https://www.mediapart.fr/journal/international/241226/en-serbie-la-liste-etudiante-choisit-son-premier-ministre-mais-pas-encore-son-cap"
+          "url": "https://www.mediapart.fr/journal/international/251226/finlande-l-engin-volant-abattu-mercredi-etait-tres-probablement-un-missile-russe"
+        },
+        {
+          "language": "fr",
+          "source": "ouest-france.fr",
+          "source_country": "france",
+          "url": "https://www.ouest-france.fr/europe/finlande/lengin-volant-abattu-en-finlande-etait-probablement-un-missile-russe-transportant-des-explosifs-lotan-et-lue-apportent-leur-soutien-7a6fea56-0059-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
         },
         {
           "language": "es",
-          "source": "lavanguardia.com",
+          "source": "elmundo.es",
           "source_country": "spain",
-          "url": "https://www.lavanguardia.com/internacional/20261223/11715786/lista-estudiantil-serbia-propone-economista-dejan-soskic-cargo-primer-ministro.html"
-        },
-        {
-          "language": "de",
-          "source": "tagesschau.de",
-          "source_country": "germany",
-          "url": "https://www.tagesschau.de/ausland/europa/serbien-ministerpraesident-100.html"
+          "url": "https://www.elmundo.es/internacional/2026/12/25/6b2e5d69fc6c83bf7d8b457c.html"
         }
       ],
       "mentioned_countries": [
-        "ri"
+        "fi",
+        "rs"
       ],
       "origin_country": "france",
-      "outbound_source": "lemonde.fr",
-      "outbound_url": "https://www.lemonde.fr/international/article/2026/12/23/en-serbie-les-etudiants-choisissent-le-pro-europeen-dejan-soskic-comme-premier-ministre-sur-fond-de-soupcons-de-sabotage-russe_6824847_3210.html",
-      "rank": 2,
+      "outbound_source": "lefigaro.fr",
+      "outbound_url": "https://www.lefigaro.fr/international/finlande-l-engin-volant-abattu-mercredi-etait-probablement-un-missile-russe-transportant-des-explosifs-20261225",
+      "rank": 5,
       "reference_newsroom_count": 5,
       "reference_newsrooms": [
-        "lavanguardia.com",
+        "elmundo.es",
+        "lefigaro.fr",
         "lemonde.fr",
-        "liberation.fr",
         "mediapart.fr",
-        "tagesschau.de"
+        "ouest-france.fr"
       ],
       "score": {
         "components": {
-          "coherence": 0.4399,
-          "corroboration": 0.6,
+          "coherence": 0.5308,
+          "corroboration": 0.5,
           "editorial_weight": 0.3846,
           "freshness": 1.0,
           "geographic_relevance": 0.5,
@@ -190,304 +433,21 @@
           "prominence": 0.5556,
           "source_reliability": 0.6522
         },
-        "total": 0.6644,
+        "total": 0.6653,
         "weights_version": "2026-08-20.4"
       },
-      "subject_label": "serbie",
+      "subject_label": "finlande",
       "subject_names": [
-        "dejan soskic",
-        "serbie"
+        "finlande",
+        "finlandia"
       ],
-      "subject_newsroom_count": 9,
-      "summary": "La Liste étudiante de Serbie a proposé Dejan Soskic, un professeur d’économie, comme candidat au poste de Premier ministre. Les articles indiquent que la nomination émane du mouvement étudiant, qui n’a pas encore précisé de programme clair, et évoquent des soupçons de tentatives d’ingérence ou de sabotage liées à la Russie sans en établir de conclusion définitive."
-    },
-    {
-      "cluster_id": "subject-noel-7b3cccf06f0b",
-      "coherence": null,
-      "consequence": 3,
-      "countries": [
-        "france"
-      ],
-      "country_count": 1,
-      "editorial_day": "2026-12-24",
-      "filled_from": "europe",
-      "headline": "Une trêve de Noël fragile est observée en Ukraine pour faciliter des évacuations",
-      "independent_source_count": 3,
-      "members": [
-        {
-          "language": "fr",
-          "source": "la-croix.com",
-          "source_country": "france",
-          "url": "https://www.la-croix.com/international/guerre-en-ukraine-l-espoir-fragile-que-la-treve-de-noel-soit-prolongee-20261223"
-        },
-        {
-          "language": "fr",
-          "source": "francetvinfo.fr",
-          "source_country": "france",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/peut-etre-que-ce-sera-plus-calme-que-d-habitude-une-treve-de-noel-fragile-en-ukraine_8342672.html#xtor=RSS-3-%5Bmonde%5D"
-        },
-        {
-          "language": "fr",
-          "source": "rfi.fr",
-          "source_country": "france",
-          "url": "https://www.rfi.fr/fr/europe/20261224-guerre-en-ukraine-dans-le-donbass-une-tr%C3%AAve-de-no%C3%ABl-pour-%C3%A9vacuer-les-civils-sous-la-menace-russe"
-        }
-      ],
-      "mentioned_countries": [
-        "up"
-      ],
-      "origin_country": "france",
-      "outbound_source": "la-croix.com",
-      "outbound_url": "https://www.la-croix.com/international/guerre-en-ukraine-l-espoir-fragile-que-la-treve-de-noel-soit-prolongee-20261223",
-      "rank": 3,
-      "reference_newsroom_count": 3,
-      "reference_newsrooms": [
-        "francetvinfo.fr",
-        "la-croix.com",
-        "rfi.fr"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.5,
-          "corroboration": 0.3333,
-          "editorial_weight": 0.2727,
-          "freshness": 1.0,
-          "geographic_relevance": 0.5,
-          "impact": 1.0,
-          "novelty": 1.0,
-          "prominence": 0.4286,
-          "source_reliability": 0.5294
-        },
-        "total": 0.6081,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "noel",
-      "subject_names": [
-        "kiev",
-        "noel",
-        "russia",
-        "russian",
-        "ukraine"
-      ],
-      "subject_newsroom_count": 14,
-      "summary": "Les belligérants ont observé une trêve de Noël limitée et précaire en Ukraine, permettant notamment l’organisation d’évacuations de civils dans le Donbass; malgré cet arrêt temporaire des combats, les autorités et les populations restent inquiètes de sa tenue et de la menace russe qui pèse sur les opérations humanitaires."
-    },
-    {
-      "cluster_id": "subject-ukraine-56dc9cbb4dbd",
-      "coherence": null,
-      "consequence": 3,
-      "countries": [
-        "united-kingdom",
-        "united-states"
-      ],
-      "country_count": 2,
-      "editorial_day": "2026-12-24",
-      "filled_from": "europe",
-      "headline": "Zelensky demande une trêve de Noël pour la durée des fêtes et son extension possible",
-      "independent_source_count": 3,
-      "members": [
-        {
-          "language": "en",
-          "source": "theguardian.com",
-          "source_country": "united-kingdom",
-          "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia"
-        },
-        {
-          "language": "en",
-          "source": "bbc.co.uk",
-          "source_country": "united-kingdom",
-          "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "language": "en",
-          "source": "wn.com",
-          "source_country": "united-states",
-          "url": "https://article.wn.com/view/2026/12/24/Zelenskyy_proposes_extending_Ukraine_holiday_ceasefire_beyon/"
-        }
-      ],
-      "mentioned_countries": [
-        "up"
-      ],
-      "origin_country": "united-kingdom",
-      "outbound_source": "theguardian.com",
-      "outbound_url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
-      "rank": 4,
-      "reference_newsroom_count": 2,
-      "reference_newsrooms": [
-        "bbc.co.uk",
-        "theguardian.com"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.5,
-          "corroboration": 0.5,
-          "editorial_weight": 0.2,
-          "freshness": 1.0,
-          "geographic_relevance": 0.5,
-          "impact": 1.0,
-          "novelty": 1.0,
-          "prominence": 0.4286,
-          "source_reliability": 0.5
-        },
-        "total": 0.6059,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "ukraine",
-      "subject_names": [
-        "christmas",
-        "christmas eve",
-        "kiev",
-        "navidad",
-        "russia",
-        "russian",
-        "ukraine"
-      ],
-      "subject_newsroom_count": 23,
-      "summary": "Les articles indiquent que le président ukrainien Volodymyr Zelensky a proposé un cesse‑z‑le‑feu couvrant la période de Noël, demandant initialement une trêve d’environ deux semaines autour des fêtes et appelant à prolonger cette pause au‑delà du 8 janvier; des alliés européens soutiennent l’idée d’une trêve d’au moins 48 heures et d’un prolongement pendant la période des fêtes."
-    },
-    {
-      "cluster_id": "subject-spacex-9f9468d90219",
-      "coherence": 0.46801708468920755,
-      "consequence": 2,
-      "countries": [
-        "au",
-        "gr",
-        "nl",
-        "ro",
-        "sn",
-        "united-kingdom",
-        "united-states",
-        "unknown",
-        "vm"
-      ],
-      "country_count": 9,
-      "editorial_day": "2026-12-24",
-      "filled_from": "europe",
-      "headline": "SpaceX a ralenti Starlink en Ukraine en raison d'utilisations de drones",
-      "independent_source_count": 12,
-      "members": [
-        {
-          "language": "en",
-          "source": "bbc.co.uk",
-          "source_country": "united-kingdom",
-          "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "language": "nl",
-          "source": "nos.nl",
-          "source_country": "nl",
-          "url": "https://nos.nl/l/2645191"
-        },
-        {
-          "language": "en",
-          "source": "hawaiitribune-herald.com",
-          "source_country": "united-states",
-          "url": "https://www.hawaiitribune-herald.com/2026/12/24/nation-world-news/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use/"
-        },
-        {
-          "language": "en",
-          "source": "asiaone.com",
-          "source_country": "sn",
-          "url": "https://www.asiaone.com/world/spacex-says-satellite-speed-restrictions-ukraine-are-tied-drone-warfare-use"
-        },
-        {
-          "language": "en",
-          "source": "wjcl.com",
-          "source_country": "united-states",
-          "url": "https://www.wjcl.com/article/spacex-starlink-restrictions-ukraine-drone-warfare/74788753"
-        },
-        {
-          "language": "en",
-          "source": "nbcconnecticut.com",
-          "source_country": "united-states",
-          "url": "https://www.nbcconnecticut.com/news/national-international/spacex-ukraine-satellite-speed-restrictions-tied-to-drone-warfare-use/3808487/"
-        },
-        {
-          "language": "vie",
-          "source": "baotintuc.vn",
-          "source_country": "vm",
-          "url": "https://baotintuc.vn/spacex-han-che-starlink-tai-ukraine-vi-uav-su-dung-trai-phep-post1413608.html"
-        },
-        {
-          "language": "en",
-          "source": "theguardian.com",
-          "source_country": "united-kingdom",
-          "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use"
-        },
-        {
-          "language": "en",
-          "source": "sputnikglobe.com",
-          "source_country": "unknown",
-          "url": "https://sputnikglobe.com/20261223/spacex-reports-large-scale-unauthorized-use-of-starlink-in-ukraine-1125300201.html"
-        },
-        {
-          "language": "ron",
-          "source": "digi24.ro",
-          "source_country": "ro",
-          "url": "https://www.digi24.ro/stiri/externe/spacex-acuza-ucraina-ca-a-utilizat-neautorizat-reteaua-starlink-pentru-operatiuni-militare-cu-drone-4093023"
-        },
-        {
-          "language": "de",
-          "source": "sn.at",
-          "source_country": "au",
-          "url": "https://www.sn.at/politik/weltpolitik/ukrainische-drohnen-nutzen-starlink-laut-spacex-unerlaubt-art-691017"
-        },
-        {
-          "language": "ell",
-          "source": "iefimerida.gr",
-          "source_country": "gr",
-          "url": "https://www.iefimerida.gr/kosmos/spacex-starlink-hrisimopoiithike-apo-mi-exoysiodotimena-drones-stin-oykrania"
-        }
-      ],
-      "mentioned_countries": [
-        "up"
-      ],
-      "origin_country": "au",
-      "outbound_source": "sputnikglobe.com",
-      "outbound_url": "https://sputnikglobe.com/20261223/spacex-reports-large-scale-unauthorized-use-of-starlink-in-ukraine-1125300201.html",
-      "rank": 5,
-      "reference_newsroom_count": 3,
-      "reference_newsrooms": [
-        "bbc.co.uk",
-        "nos.nl",
-        "theguardian.com"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.468,
-          "corroboration": 0.8182,
-          "editorial_weight": 0.2727,
-          "freshness": 1.0,
-          "geographic_relevance": 0.5,
-          "impact": 0.6667,
-          "novelty": 1.0,
-          "prominence": 0.75,
-          "source_reliability": 0.7714
-        },
-        "total": 0.6012,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "spacex",
-      "subject_names": [
-        "kiev",
-        "kremlin",
-        "kyiv",
-        "rusia",
-        "russia",
-        "russian",
-        "spacex",
-        "starlink",
-        "starship",
-        "ucrania",
-        "ukraine"
-      ],
-      "subject_newsroom_count": 10,
-      "summary": "SpaceX a limité la vitesse ou les capacités de ses services Starlink en Ukraine après avoir constaté une utilisation non autorisée de la constellation par des drones pour des opérations militaires; l'entreprise relie ces restrictions spécifiques à l'emploi de véhicules aériens sans pilote et indique qu'elles visaient à contrer cet usage détecté."
+      "subject_newsroom_count": 8,
+      "summary": "Les articles indiquent qu’un objet volant pénétrant l’espace aérien finlandais mercredi a été abattu et est considéré par les autorités comme « probablement » ou « très probablement » un missile russe contenant des explosifs ; les réactions européennes et de l’OTAN apportent leur soutien à la Finlande."
     }
   ],
-  "discarded_ingested": 3,
+  "discarded_ingested": 14,
   "discarded_kept": 5,
-  "generated_at": "2026-12-24T12:42:56.211921+00:00",
+  "generated_at": "2026-12-25T12:29:29.402350+00:00",
   "language": "fr",
   "period": "day",
   "schema_version": 2,

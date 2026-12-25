@@ -1,333 +1,200 @@
 {
   "clusters": [
     {
-      "cluster_id": "subject-espana-02527b8d9026",
-      "coherence": null,
-      "consequence": 1,
-      "countries": [
-        "spain"
-      ],
-      "country_count": 1,
-      "editorial_day": "2026-12-24",
-      "headline": "Spanish Prime Minister bids farewell to overseas troops in Christmas message",
-      "independent_source_count": 3,
-      "members": [
-        {
-          "language": "es",
-          "source": "elpais.com",
-          "source_country": "spain",
-          "url": "https://elpais.com/espana/2026-12-24/sanchez-se-despide-de-las-tropas-en-el-exterior-gracias-por-contribuir-a-que-espana-sea-un-pais-respetado-en-todo-el-mundo.html"
-        },
-        {
-          "language": "es",
-          "source": "elmundo.es",
-          "source_country": "spain",
-          "url": "https://www.elmundo.es/espana/2026/12/24/6b2cde10fc6c83a11b8b45f7.html"
-        },
-        {
-          "language": "es",
-          "source": "europapress.es",
-          "source_country": "spain",
-          "url": "https://www.europapress.es/seguridad-y-defensa/noticia-sanchez-despide-tropas-militares-extranjero-ultimo-mensaje-navideno-sido-inmenso-honor-20261224101731.html"
-        }
-      ],
-      "mentioned_countries": [
-        "spain"
-      ],
-      "origin_country": "spain",
-      "outbound_source": "elmundo.es",
-      "outbound_url": "https://www.elmundo.es/espana/2026/12/24/6b2cde10fc6c83a11b8b45f7.html",
-      "rank": 1,
-      "reference_newsroom_count": 3,
-      "reference_newsrooms": [
-        "elmundo.es",
-        "elpais.com",
-        "europapress.es"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.5,
-          "corroboration": 0.3333,
-          "editorial_weight": 0.2727,
-          "freshness": 1.0,
-          "geographic_relevance": 1.0,
-          "impact": 0.3333,
-          "novelty": 1.0,
-          "prominence": 0.4286,
-          "source_reliability": 0.5294
-        },
-        "total": 0.5114,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "espana",
-      "subject_names": [
-        "espana",
-        "madrid",
-        "sanchez"
-      ],
-      "subject_newsroom_count": 9,
-      "summary": "Prime Minister Pedro Sánchez visited Spanish military personnel stationed abroad to deliver his final Christmas message, thanking them for their service and saying it had been “an immense honor.” He expressed gratitude for their role in ensuring Spain is respected internationally and conveyed his appreciation to the troops for their contribution."
-    },
-    {
-      "cluster_id": "subject-congreso-669d2adf4ea8",
-      "coherence": 0.4322337874450526,
-      "consequence": 1,
-      "countries": [
-        "ec",
-        "spain"
-      ],
-      "country_count": 2,
-      "editorial_day": "2026-12-24",
-      "headline": "Cayetana Álvarez de Toledo elected president of Spain’s Congress of Deputies",
-      "independent_source_count": 4,
-      "members": [
-        {
-          "language": "es",
-          "source": "elpais.com",
-          "source_country": "spain",
-          "url": "https://elpais.com/opinion/2026-12-24/el-congreso-de-cayetana-alvarez-de-toledo.html"
-        },
-        {
-          "language": "es",
-          "source": "elmundo.es",
-          "source_country": "spain",
-          "url": "https://www.elmundo.es/espana/2026/12/22/6b2a64b021efa0b8098b4573.html"
-        },
-        {
-          "language": "es",
-          "source": "eluniverso.com",
-          "source_country": "ec",
-          "url": "https://www.eluniverso.com/internacional/europa/la-aristocrata-cayetana-alvarez-de-toledo-asume-la-presidencia-del-congreso-espanol-nota/"
-        },
-        {
-          "language": "es",
-          "source": "mundiario.com",
-          "source_country": "spain",
-          "url": "https://www.mundiario.com/opiniones/cayetana-alvarez-toledo-debuta-congreso-devolverle-papel-contrapoder/20261224014441460262.html"
-        }
-      ],
-      "mentioned_countries": [
-        "spain"
-      ],
-      "origin_country": "ec",
-      "outbound_source": "elmundo.es",
-      "outbound_url": "https://www.elmundo.es/espana/2026/12/22/6b2a64b021efa0b8098b4573.html",
-      "rank": 2,
-      "reference_newsroom_count": 2,
-      "reference_newsrooms": [
-        "elmundo.es",
-        "elpais.com"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.4322,
-          "corroboration": 0.5,
-          "editorial_weight": 0.2,
-          "freshness": 1.0,
-          "geographic_relevance": 1.0,
-          "impact": 0.3333,
-          "novelty": 1.0,
-          "prominence": 0.5,
-          "source_reliability": 0.5556
-        },
-        "total": 0.506,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "congreso",
-      "subject_names": [
-        "alvarez",
-        "camara",
-        "cayetana alvarez",
-        "congreso",
-        "parlamento",
-        "senado",
-        "toledo"
-      ],
-      "subject_newsroom_count": 11,
-      "summary": "Cayetana Álvarez de Toledo, a conservative politician and aristocrat, has been elected president of the Spanish Congress of Deputies; her appointment marks her debut in the role as legislative sessions resume, while Pedro Rollán will continue as president of the Senate."
-    },
-    {
-      "cluster_id": "subject-ucrania-5c390ebb9668",
-      "coherence": 0.4279963977929919,
+      "cluster_id": "subject-meta-bb14cfca101e",
+      "coherence": 0.488292562627183,
       "consequence": 3,
       "countries": [
-        "brazil",
-        "co",
+        "france",
+        "gh",
         "mx",
-        "spain"
+        "no",
+        "po",
+        "spain",
+        "united-kingdom",
+        "united-states"
       ],
-      "country_count": 4,
-      "editorial_day": "2026-12-24",
+      "country_count": 8,
+      "editorial_day": "2026-12-25",
       "filled_from": "europe",
-      "headline": "Russian strikes kill civilians in Ukraine hours before Christmas truce",
-      "independent_source_count": 8,
+      "headline": "Dutch court bans sale of Meta smart glasses over privacy concerns",
+      "independent_source_count": 12,
       "members": [
         {
           "language": "es",
-          "source": "elpais.com",
+          "source": "eldiario.es",
           "source_country": "spain",
-          "url": "https://elpais.com/internacional/2026-12-23/rusia-bombardea-ucrania-y-mata-al-menos-a-12-personas-en-visperas-de-la-tregua-de-navidad.html"
-        },
-        {
-          "language": "es",
-          "source": "abc.es",
-          "source_country": "spain",
-          "url": "https://www.abc.es/internacional/rusia-mata-personas-ucrania-horas-comienzo-tregua-20261223101408-nt.html"
-        },
-        {
-          "language": "es",
-          "source": "lavanguardia.com",
-          "source_country": "spain",
-          "url": "https://www.lavanguardia.com/internacional/20261223/11715541/al-menos-nueve-muertos-en-ucrania-horas-antes-de-la-tregua-de-navidad.html"
+          "url": "https://www.eldiario.es/tecnologia/paises-bajos-prohibe-venta-gafas-inteligentes-meta-ray-ban-vulnerar-privacidad_1_13758220.html"
         },
         {
           "language": "es",
           "source": "20minutos.es",
           "source_country": "spain",
-          "url": "https://www.20minutos.es/internacional/rusia-ucrania-cruzan-ofensivas-antes-tregua-navidena-nueve-muertos-ataques-rusos-mas-600-drones-contra-moscu_7077061_0.html"
+          "url": "https://www.20minutos.es/internacional/paises-bajos-prohibe-las-gafas-meta-por-vulnerar-privacidad-ya-no-nos-podemos-comportar-con-espontaneidad-antes_7077583_0.html"
+        },
+        {
+          "language": "en",
+          "source": "theguardian.com",
+          "source_country": "united-kingdom",
+          "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns"
+        },
+        {
+          "language": "en",
+          "source": "bbc.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "language": "en",
+          "source": "pbs.org",
+          "source_country": "united-states",
+          "url": "https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns"
+        },
+        {
+          "language": "en",
+          "source": "ghanamma.com",
+          "source_country": "gh",
+          "url": "https://www.ghanamma.com/2026/12/25/sale-of-meta-smart-glasses-banned-in-netherlands/"
+        },
+        {
+          "language": "es",
+          "source": "diariodecadiz.es",
+          "source_country": "spain",
+          "url": "https://www.diariodecadiz.es/tecnologia/paises-bajos-prohibe-venta-gafas-meta_0_2008813976.html"
+        },
+        {
+          "language": "es",
+          "source": "granadahoy.com",
+          "source_country": "spain",
+          "url": "https://www.granadahoy.com/tecnologia/paises-bajos-prohibe-venta-gafas-meta_0_2008813982.html"
+        },
+        {
+          "language": "es",
+          "source": "lajornadasanluis.com.mx",
+          "source_country": "mx",
+          "url": "https://lajornadasanluis.com.mx/tribunal-de-paises-bajos-prohibe-a-meta-la-venta-de-sus-lentes-inteligentes-de-lo-contrario-impondria-multa-de-hasta-10-mde/"
+        },
+        {
+          "language": "fr",
+          "source": "sudouest.fr",
+          "source_country": "france",
+          "url": "https://www.sudouest.fr/sciences-et-technologie/intelligence-artificielle/la-justice-neerlandaise-interdit-la-vente-des-lunettes-connectees-de-meta-au-nom-du-respect-de-la-vie-privee-32026490.php"
+        },
+        {
+          "language": "nor",
+          "source": "tv2.no",
+          "source_country": "no",
+          "url": "https://www.tv2.no/direkte/jpybz/siste-nytt/6b2d333bd1073db3a05add6f/meta-ma-stanse-salget-av-smartbriller-i-nederland"
         },
         {
           "language": "pt",
-          "source": "globo.com",
-          "source_country": "brazil",
-          "url": "https://g1.globo.com/mundo/noticia/2026/12/23/russia-ataca-kiev-com-misseis-poucas-horas-antes-do-inicio-de-tregua-de-natal.ghtml"
-        },
-        {
-          "language": "es",
-          "source": "mundiario.com",
-          "source_country": "spain",
-          "url": "https://www.mundiario.com/internacional/rusia-intensifica-bombardeos-ucrania-antes-tregua-navidena/20261224031331460272.html"
-        },
-        {
-          "language": "es",
-          "source": "proceso.com.mx",
-          "source_country": "mx",
-          "url": "https://www.proceso.com.mx/internacional/2026/12/23/bombardeos-rusos-matan-a-17-personas-en-ucrania-en-vispera-de-tregua-navidena-385965.html"
-        },
-        {
-          "language": "es",
-          "source": "eltiempo.com",
-          "source_country": "co",
-          "url": "https://www.eltiempo.com/mundo/europa/rusia-y-ucrania-se-lanzan-ataques-mutuos-horas-antes-del-inicio-de-la-tregua-de-navidad-misiles-rusos-dejan-decenas-de-muertos-y-heridos-3611473"
+          "source": "sapo.pt",
+          "source_country": "po",
+          "url": "https://sapo.pt/artigo/tribunal-neerlandes-proibe-venda-de-oculos-inteligentes-da-meta-por-riscos-para-a-privacidade-6b2d73354ecad1b7e55ae3ab"
         }
       ],
       "mentioned_countries": [
-        "up",
-        "rs"
+        "nl"
       ],
-      "origin_country": "brazil",
-      "outbound_source": "abc.es",
-      "outbound_url": "https://www.abc.es/internacional/rusia-mata-personas-ucrania-horas-comienzo-tregua-20261223101408-nt.html",
-      "rank": 3,
+      "origin_country": "france",
+      "outbound_source": "eldiario.es",
+      "outbound_url": "https://www.eldiario.es/tecnologia/paises-bajos-prohibe-venta-gafas-inteligentes-meta-ray-ban-vulnerar-privacidad_1_13758220.html",
+      "rank": 1,
       "reference_newsroom_count": 5,
       "reference_newsrooms": [
         "20minutos.es",
-        "abc.es",
-        "elpais.com",
-        "globo.com",
-        "lavanguardia.com"
+        "bbc.co.uk",
+        "eldiario.es",
+        "pbs.org",
+        "theguardian.com"
       ],
       "score": {
         "components": {
-          "coherence": 0.428,
-          "corroboration": 0.6667,
+          "coherence": 0.4883,
+          "corroboration": 0.8,
           "editorial_weight": 0.3846,
           "freshness": 1.0,
           "geographic_relevance": 0.5,
           "impact": 1.0,
           "novelty": 1.0,
-          "prominence": 0.6667,
-          "source_reliability": 0.7241
+          "prominence": 0.75,
+          "source_reliability": 0.7838
         },
-        "total": 0.6765,
+        "total": 0.7026,
         "weights_version": "2026-08-20.4"
       },
-      "subject_label": "ucrania",
+      "subject_label": "meta",
       "subject_names": [
-        "christmas",
-        "christmas eve",
-        "kiev",
-        "kremlin",
-        "kyiv",
-        "moscou",
-        "navidad",
-        "noel",
-        "putin",
-        "rusia",
-        "russia",
-        "russian",
-        "russie",
-        "ucrania",
-        "ukraine"
+        "meta"
       ],
-      "subject_newsroom_count": 15,
-      "summary": "In the hours before a planned Christmas truce, Russian forces carried out strikes across Ukraine that killed multiple civilians and caused dozens of casualties; the attacks came amid reciprocal offensives between Russia and Ukraine and were accompanied by large-scale drone and missile activity targeting Kyiv and other areas."
+      "subject_newsroom_count": 6,
+      "summary": "A court in the Netherlands has ordered an immediate ban on the sale of Meta’s smart glasses in the country, finding they violate personal privacy. The ruling stops retail sales and authorities said the device’s features could undermine people’s ability to behave spontaneously and protect their privacy; the decision includes the threat of significant fines if the ban is not respected."
     },
     {
-      "cluster_id": "subject-serbie-a3fd90fe4624",
-      "coherence": 0.43990895123118834,
+      "cluster_id": "subject-finlande-eada4ce8212a",
+      "coherence": 0.5307828390561202,
       "consequence": 3,
       "countries": [
         "france",
-        "germany",
         "spain"
       ],
-      "country_count": 3,
-      "editorial_day": "2026-12-24",
+      "country_count": 2,
+      "editorial_day": "2026-12-25",
       "filled_from": "europe",
-      "headline": "Students in Serbia nominate economist Dejan Soskic as prime minister",
+      "headline": "Finland says flying object shot down was likely a Russian missile carrying explosives",
       "independent_source_count": 5,
       "members": [
         {
           "language": "fr",
           "source": "lemonde.fr",
           "source_country": "france",
-          "url": "https://www.lemonde.fr/international/article/2026/12/23/en-serbie-les-etudiants-choisissent-le-pro-europeen-dejan-soskic-comme-premier-ministre-sur-fond-de-soupcons-de-sabotage-russe_6824847_3210.html"
+          "url": "https://www.lemonde.fr/international/article/2026/12/25/finlande-l-engin-volant-abattu-mercredi-etait-probablement-un-missile-russe-transportant-des-explosifs_6825255_3210.html"
         },
         {
           "language": "fr",
-          "source": "liberation.fr",
+          "source": "lefigaro.fr",
           "source_country": "france",
-          "url": "https://www.liberation.fr/international/europe/qui-est-dejan-soskic-professeur-deconomie-designe-par-les-etudiants-pour-devenir-le-nouveau-premier-ministre-de-la-serbie-20261223_TYJKGO266JFZPDUUIKTICLLHBU/"
+          "url": "https://www.lefigaro.fr/international/finlande-l-engin-volant-abattu-mercredi-etait-probablement-un-missile-russe-transportant-des-explosifs-20261225"
         },
         {
           "language": "fr",
           "source": "mediapart.fr",
           "source_country": "france",
-          "url": "https://www.mediapart.fr/journal/international/241226/en-serbie-la-liste-etudiante-choisit-son-premier-ministre-mais-pas-encore-son-cap"
+          "url": "https://www.mediapart.fr/journal/international/251226/finlande-l-engin-volant-abattu-mercredi-etait-tres-probablement-un-missile-russe"
+        },
+        {
+          "language": "fr",
+          "source": "ouest-france.fr",
+          "source_country": "france",
+          "url": "https://www.ouest-france.fr/europe/finlande/lengin-volant-abattu-en-finlande-etait-probablement-un-missile-russe-transportant-des-explosifs-lotan-et-lue-apportent-leur-soutien-7a6fea56-0059-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
         },
         {
           "language": "es",
-          "source": "lavanguardia.com",
+          "source": "elmundo.es",
           "source_country": "spain",
-          "url": "https://www.lavanguardia.com/internacional/20261223/11715786/lista-estudiantil-serbia-propone-economista-dejan-soskic-cargo-primer-ministro.html"
-        },
-        {
-          "language": "de",
-          "source": "tagesschau.de",
-          "source_country": "germany",
-          "url": "https://www.tagesschau.de/ausland/europa/serbien-ministerpraesident-100.html"
+          "url": "https://www.elmundo.es/internacional/2026/12/25/6b2e5d69fc6c83bf7d8b457c.html"
         }
       ],
       "mentioned_countries": [
-        "ri"
+        "fi",
+        "rs"
       ],
       "origin_country": "france",
-      "outbound_source": "lemonde.fr",
-      "outbound_url": "https://www.lemonde.fr/international/article/2026/12/23/en-serbie-les-etudiants-choisissent-le-pro-europeen-dejan-soskic-comme-premier-ministre-sur-fond-de-soupcons-de-sabotage-russe_6824847_3210.html",
-      "rank": 4,
+      "outbound_source": "lefigaro.fr",
+      "outbound_url": "https://www.lefigaro.fr/international/finlande-l-engin-volant-abattu-mercredi-etait-probablement-un-missile-russe-transportant-des-explosifs-20261225",
+      "rank": 2,
       "reference_newsroom_count": 5,
       "reference_newsrooms": [
-        "lavanguardia.com",
+        "elmundo.es",
+        "lefigaro.fr",
         "lemonde.fr",
-        "liberation.fr",
         "mediapart.fr",
-        "tagesschau.de"
+        "ouest-france.fr"
       ],
       "score": {
         "components": {
-          "coherence": 0.4399,
-          "corroboration": 0.6,
+          "coherence": 0.5308,
+          "corroboration": 0.5,
           "editorial_weight": 0.3846,
           "freshness": 1.0,
           "geographic_relevance": 0.5,
@@ -336,89 +203,310 @@
           "prominence": 0.5556,
           "source_reliability": 0.6522
         },
-        "total": 0.6644,
+        "total": 0.6653,
         "weights_version": "2026-08-20.4"
       },
-      "subject_label": "serbie",
+      "subject_label": "finlande",
       "subject_names": [
-        "dejan soskic",
-        "serbie"
+        "finlande",
+        "finlandia"
       ],
-      "subject_newsroom_count": 9,
-      "summary": "A student-led group in Serbia has chosen economist and university professor Dejan Soskic as their nominee for prime minister. The decision comes from the student list’s internal selection process; while Soskic is presented as the students’ candidate, the group has not yet articulated a full governing programme. Some articles note concerns and allegations of outside interference, including suggestions of possible Russian sabotage, reported in the context of the nomination."
+      "subject_newsroom_count": 8,
+      "summary": "Finnish authorities have said the flying object shot down after entering Finland’s airspace was very likely or probably a Russian missile carrying explosives; NATO and the EU voiced support following the incident."
     },
     {
-      "cluster_id": "subject-christmas-8a253fad2b8f",
-      "coherence": null,
-      "consequence": 0,
+      "cluster_id": "subject-spacex-9ece53ceb45c",
+      "coherence": 0.41994084215750893,
+      "consequence": 3,
       "countries": [
-        "germany",
+        "france",
         "spain"
       ],
       "country_count": 2,
-      "editorial_day": "2026-12-24",
-      "headline": "Spain awards millions in prizes in its annual El Gordo Christmas lottery",
-      "independent_source_count": 2,
+      "editorial_day": "2026-12-25",
+      "filled_from": "europe",
+      "headline": "SpaceX acknowledges it restricted Starlink service in Ukraine",
+      "independent_source_count": 4,
       "members": [
         {
-          "language": "en",
-          "source": "dw.com",
-          "source_country": "germany",
-          "url": "https://www.dw.com/en/christmas-comes-early-for-spain-s-el-gordo-lottery-winners/a-80281974?maca=en-rss-en-world-4025-rdf"
+          "language": "fr",
+          "source": "lemonde.fr",
+          "source_country": "france",
+          "url": "https://www.lemonde.fr/international/article/2026/12/25/guerre-en-ukraine-spacex-reconnait-avoir-bride-starlink-privant-kiev-d-une-partie-de-ses-capacites-offensives-et-defensives_6825252_3210.html"
         },
         {
-          "language": "en",
-          "source": "elpais.com",
-          "source_country": "spain",
-          "url": "https://english.elpais.com/spain/2026-12-22/spains-christmas-lottery-showers-winners-with-millions-in-prizes.html"
+          "language": "fr",
+          "source": "liberation.fr",
+          "source_country": "france",
+          "url": "https://www.liberation.fr/international/spacex-reconnait-avoir-limite-les-capacites-de-starlink-en-ukraine-et-mis-en-danger-les-civils-face-aux-attaques-russes-20261224_OLYFSYSFYJHC5EGQIWHV7KZC6I/"
         },
         {
-          "language": "en",
-          "source": "elpais.com",
+          "language": "es",
+          "source": "lavanguardia.com",
           "source_country": "spain",
-          "url": "https://english.elpais.com/elpais/2016/12/19/inenglish/1482159703_839096.html"
+          "url": "https://www.lavanguardia.com/internacional/20261224/11716274/spacex-admite-limito-starlink-ucrania-debilito-defensas-aereas-ataques-rusos.html"
+        },
+        {
+          "language": "es",
+          "source": "eldiario.es",
+          "source_country": "spain",
+          "url": "https://www.eldiario.es/internacional/spacex-confirma-ralentizo-sistema-internet-satelite-starlink-ucrania_1_13757642.html"
         }
       ],
       "mentioned_countries": [
-        "spain"
+        "up"
       ],
-      "origin_country": "germany",
-      "outbound_source": "dw.com",
-      "outbound_url": "https://www.dw.com/en/christmas-comes-early-for-spain-s-el-gordo-lottery-winners/a-80281974?maca=en-rss-en-world-4025-rdf",
-      "rank": 5,
-      "reference_newsroom_count": 2,
+      "origin_country": "france",
+      "outbound_source": "lavanguardia.com",
+      "outbound_url": "https://www.lavanguardia.com/internacional/20261224/11716274/spacex-admite-limito-starlink-ucrania-debilito-defensas-aereas-ataques-rusos.html",
+      "rank": 3,
+      "reference_newsroom_count": 4,
       "reference_newsrooms": [
-        "dw.com",
-        "elpais.com"
+        "eldiario.es",
+        "lavanguardia.com",
+        "lemonde.fr",
+        "liberation.fr"
       ],
       "score": {
         "components": {
-          "coherence": 0.5,
+          "coherence": 0.4199,
           "corroboration": 0.5,
-          "editorial_weight": 0.2,
+          "editorial_weight": 0.3333,
           "freshness": 1.0,
-          "geographic_relevance": 1.0,
-          "impact": 0.0,
+          "geographic_relevance": 0.5,
+          "impact": 1.0,
           "novelty": 1.0,
-          "prominence": 0.3333,
-          "source_reliability": 0.5294
+          "prominence": 0.5,
+          "source_reliability": 0.6
         },
-        "total": 0.4345,
+        "total": 0.6354,
         "weights_version": "2026-08-20.4"
       },
-      "subject_label": "christmas",
+      "subject_label": "spacex",
       "subject_names": [
-        "christmas",
-        "christmas eve",
-        "navidad"
+        "kyiv",
+        "rusia",
+        "russia",
+        "russian",
+        "russie",
+        "spacex",
+        "starlink",
+        "starship",
+        "ucrania",
+        "ukraine"
       ],
-      "subject_newsroom_count": 15,
-      "summary": "Spain held its annual El Gordo Christmas lottery, distributing millions of euros in prizes to many winners; the draw is a longstanding national tradition with historical origins linked to fundraising during the Napoleonic era when tickets were sold to finance resistance efforts."
+      "subject_newsroom_count": 9,
+      "summary": "SpaceX has confirmed that it intentionally limited the capabilities or slowed the Starlink satellite internet system in Ukraine; the companies and outlets reporting on the disclosures say those restrictions reduced Ukraine’s use of Starlink for some offensive and defensive operations and that the limitations affected civilian safety amid Russian attacks."
+    },
+    {
+      "cluster_id": "subject-france-581d60548dfc",
+      "coherence": 0.42106467984891804,
+      "consequence": 3,
+      "countries": [
+        "ei",
+        "france",
+        "gh"
+      ],
+      "country_count": 3,
+      "editorial_day": "2026-12-25",
+      "filled_from": "europe",
+      "headline": "Macron urges Iran to stop hostile actions against France",
+      "independent_source_count": 5,
+      "members": [
+        {
+          "language": "fr",
+          "source": "la-croix.com",
+          "source_country": "france",
+          "url": "https://www.la-croix.com/macron-dit-avoir-demande-au-president-iranien-de-faire-cesser-les-actions-hostiles-contre-la-france-20261224"
+        },
+        {
+          "language": "fr",
+          "source": "france24.com",
+          "source_country": "france",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-cyberattaque-macron-presse-l-iran-de-cesser-les-actions-hostiles-contre-la-france"
+        },
+        {
+          "language": "en",
+          "source": "ghanamma.com",
+          "source_country": "gh",
+          "url": "https://www.ghanamma.com/2026/12/25/macron-condemns-tehrans-hostile-actions-against-france-in-call-with-iranian-president-23/"
+        },
+        {
+          "language": "en",
+          "source": "thejournal.ie",
+          "source_country": "ei",
+          "url": "https://www.thejournal.ie/macron-iran-hostile-actions-france-7268889-Dec2026/"
+        },
+        {
+          "language": "fr",
+          "source": "centrepresseaveyron.fr",
+          "source_country": "france",
+          "url": "https://www.centrepresseaveyron.fr/2026/12/24/serie-de-cyberattaques-en-france-emmanuel-macron-demande-a-liran-de-faire-cesser-ses-actions-hostiles-teheran-dement-etre-implique-13719136.php"
+        }
+      ],
+      "mentioned_countries": [
+        "ir",
+        "france"
+      ],
+      "origin_country": "ei",
+      "outbound_source": "la-croix.com",
+      "outbound_url": "https://www.la-croix.com/macron-dit-avoir-demande-au-president-iranien-de-faire-cesser-les-actions-hostiles-contre-la-france-20261224",
+      "rank": 4,
+      "reference_newsroom_count": 2,
+      "reference_newsrooms": [
+        "france24.com",
+        "la-croix.com"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.4211,
+          "corroboration": 0.6,
+          "editorial_weight": 0.2,
+          "freshness": 1.0,
+          "geographic_relevance": 0.5,
+          "impact": 1.0,
+          "novelty": 1.0,
+          "prominence": 0.5556,
+          "source_reliability": 0.6
+        },
+        "total": 0.6152,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "france",
+      "subject_names": [
+        "emmanuel macron",
+        "etats-unis",
+        "france",
+        "macron",
+        "melenchon",
+        "paris"
+      ],
+      "subject_newsroom_count": 16,
+      "summary": "French President Emmanuel Macron told Iran’s president in a phone call that Tehran must cease what he described as 'hostile actions' against France following a series of cyberattacks; Iran has denied involvement."
+    },
+    {
+      "cluster_id": "subject-noel-a88e8a8f1b1e",
+      "coherence": 0.4423311647841517,
+      "consequence": 2,
+      "countries": [
+        "france"
+      ],
+      "country_count": 1,
+      "editorial_day": "2026-12-25",
+      "filled_from": "europe",
+      "headline": "Ukraine and Russia observe a fragile Christmas truce amid mutual violations",
+      "independent_source_count": 6,
+      "members": [
+        {
+          "language": "fr",
+          "source": "liberation.fr",
+          "source_country": "france",
+          "url": "https://www.liberation.fr/international/europe/lukraine-et-la-russie-denoncent-des-violations-a-lapproche-de-la-fin-de-la-treve-de-noel-20261225_ENORLMV5GVGDRFUEG4I4CFRNUU/"
+        },
+        {
+          "language": "fr",
+          "source": "liberation.fr",
+          "source_country": "france",
+          "url": "https://www.liberation.fr/international/europe/debut-de-la-treve-de-noel-entre-la-russie-et-lukraine-apres-une-journee-de-frappes-russes-massives-20261224_MWPUINECAVA27JENYCY3CQD6T4/"
+        },
+        {
+          "language": "fr",
+          "source": "la-croix.com",
+          "source_country": "france",
+          "url": "https://www.la-croix.com/international/ukraine-russie-jour-1766-point-conflit-ukrainien-poutine-aujourdhui-20261225"
+        },
+        {
+          "language": "fr",
+          "source": "francetvinfo.fr",
+          "source_country": "france",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-dernieres-heures-de-treve-pour-noel-avec-la-russie_8344076.html#xtor=RSS-3-[lestitres]"
+        },
+        {
+          "language": "fr",
+          "source": "francetvinfo.fr",
+          "source_country": "france",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-la-treve-de-noel-menacee_8344100.html#xtor=RSS-3-%5Bmonde%5D"
+        },
+        {
+          "language": "fr",
+          "source": "francetvinfo.fr",
+          "source_country": "france",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-dernieres-heures-de-treve-pour-noel-avec-la-russie_8344076.html#xtor=RSS-3-%5Bmonde%5D"
+        },
+        {
+          "language": "fr",
+          "source": "rfi.fr",
+          "source_country": "france",
+          "url": "https://www.rfi.fr/fr/europe/20261225-en-direct-guerre-en-ukraine-second-jour-de-la-tr%C3%AAve-de-no%C3%ABl-globalement-respect%C3%A9-par-kiev-et-moscou"
+        },
+        {
+          "language": "fr",
+          "source": "lexpress.fr",
+          "source_country": "france",
+          "url": "https://www.lexpress.fr/monde/europe/guerre-en-ukraine-kiev-et-moscou-observent-un-fragile-cessez-le-feu-pour-noel-LERIEQXR5VDKBIPJIF3VAYA66Q/"
+        },
+        {
+          "language": "fr",
+          "source": "radiofrance.fr",
+          "source_country": "france",
+          "url": "https://www.radiofrance.fr/franceinter/podcasts/geopolitique/geopolitique-du-vendredi-25-decembre-2026-4263150"
+        }
+      ],
+      "mentioned_countries": [
+        "up",
+        "rs"
+      ],
+      "origin_country": "france",
+      "outbound_source": "lexpress.fr",
+      "outbound_url": "https://www.lexpress.fr/monde/europe/guerre-en-ukraine-kiev-et-moscou-observent-un-fragile-cessez-le-feu-pour-noel-LERIEQXR5VDKBIPJIF3VAYA66Q/",
+      "rank": 5,
+      "reference_newsroom_count": 6,
+      "reference_newsrooms": [
+        "francetvinfo.fr",
+        "la-croix.com",
+        "lexpress.fr",
+        "liberation.fr",
+        "radiofrance.fr",
+        "rfi.fr"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.4423,
+          "corroboration": 0.3333,
+          "editorial_weight": 0.4286,
+          "freshness": 1.0,
+          "geographic_relevance": 0.5,
+          "impact": 0.6667,
+          "novelty": 1.0,
+          "prominence": 0.6,
+          "source_reliability": 0.7714
+        },
+        "total": 0.5825,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "noel",
+      "subject_names": [
+        "bethleem",
+        "christmas",
+        "kiev",
+        "kyiv",
+        "moscou",
+        "nochebuena",
+        "noel",
+        "rusia",
+        "russia",
+        "russian",
+        "russie",
+        "ucrania",
+        "ukraine"
+      ],
+      "subject_newsroom_count": 26,
+      "summary": "Ukraine and Russia declared a temporary Christmas ceasefire that both sides say has been breached; Moscow reported thousands of alleged violations while Ukrainian and international reports described the truce as fragile with incidents noted on both sides as the pause approached its end."
     }
   ],
-  "discarded_ingested": 13,
+  "discarded_ingested": 4,
   "discarded_kept": 5,
-  "generated_at": "2026-12-24T12:42:56.211921+00:00",
+  "generated_at": "2026-12-25T12:29:29.402350+00:00",
   "language": "en",
   "period": "day",
   "schema_version": 2,

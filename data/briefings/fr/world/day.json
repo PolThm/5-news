@@ -1,33 +1,153 @@
 {
   "clusters": [
     {
-      "cluster_id": "subject-kinshasa-49b1d1022a1d",
-      "coherence": 0.5582089771247856,
+      "cluster_id": "subject-boko-haram-bad7677bffaf",
+      "coherence": 0.4995861270477998,
       "consequence": 3,
       "countries": [
-        "ar",
-        "ca",
+        "brazil",
         "france",
         "germany",
-        "nl",
+        "spain",
+        "united-kingdom",
         "united-states"
       ],
       "country_count": 6,
-      "editorial_day": "2026-12-25",
-      "headline": "Kinshasa enregistre au moins 115 morts après de fortes pluies et inondations",
-      "independent_source_count": 17,
+      "editorial_day": "2026-12-26",
+      "headline": "Boko Haram tue 56 soldats tchadiens lors d’une attaque à la frontière avec le Niger",
+      "independent_source_count": 11,
       "members": [
         {
           "language": "fr",
           "source": "lemonde.fr",
           "source_country": "france",
-          "url": "https://www.lemonde.fr/afrique/article/2026/12/25/rdc-au-moins-115-morts-et-12-disparus-a-kinshasa-a-la-suite-des-pluies-diluviennes_6825246_3212.html"
+          "url": "https://www.lemonde.fr/afrique/article/2026/12/26/tchad-plusieurs-militaires-tues-lors-d-une-attaque-de-boko-haram-emmanuel-macron-denonce-un-nouvel-acte-de-terrorisme_6825361_3212.html"
         },
         {
           "language": "fr",
-          "source": "lemonde.fr",
+          "source": "liberation.fr",
           "source_country": "france",
-          "url": "https://www.lemonde.fr/afrique/article/2026/12/25/a-kinshasa-au-moins-115-morts-dans-des-inondations-provoquees-par-de-fortes-pluies_6825235_3212.html"
+          "url": "https://www.liberation.fr/international/afrique/au-tchad-56-militaires-tues-dans-des-combats-avec-boko-haram-20261226_UEKKJCZ6PFHVJIHEYHUBS3VYUY/"
+        },
+        {
+          "language": "fr",
+          "source": "mediapart.fr",
+          "source_country": "france",
+          "url": "https://www.mediapart.fr/journal/international/261226/tchad-56-militaires-tues-dans-des-combats-avec-boko-haram-selon-l-armee"
+        },
+        {
+          "language": "fr",
+          "source": "francetvinfo.fr",
+          "source_country": "france",
+          "url": "https://www.franceinfo.fr/monde/afrique/tchad/au-tchad-56-militaires-tues-dans-des-combats-avec-boko-haram-selon-l-armee_8345003.html#xtor=RSS-3-[lestitres]"
+        },
+        {
+          "language": "fr",
+          "source": "france24.com",
+          "source_country": "france",
+          "url": "https://www.france24.com/fr/afrique/20261226-tchad-56-militaires-morts-et-145-bless%C3%A9s-lors-d-une-attaque-de-boko-haram"
+        },
+        {
+          "language": "es",
+          "source": "lavanguardia.com",
+          "source_country": "spain",
+          "url": "https://www.lavanguardia.com/internacional/20261226/11717105/boko-haram-mata-soldados-chad.html"
+        },
+        {
+          "language": "en",
+          "source": "theguardian.com",
+          "source_country": "united-kingdom",
+          "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military"
+        },
+        {
+          "language": "en",
+          "source": "bbc.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "language": "de",
+          "source": "zeit.de",
+          "source_country": "germany",
+          "url": "https://www.zeit.de/politik/ausland/2026-12/boko-haram-angriff-militaer-tschadsee-tschad-niger-iswap-gxe"
+        },
+        {
+          "language": "en",
+          "source": "npr.org",
+          "source_country": "united-states",
+          "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers"
+        },
+        {
+          "language": "pt",
+          "source": "globo.com",
+          "source_country": "brazil",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/26/ataque-boko-haram-no-chade.ghtml"
+        }
+      ],
+      "mentioned_countries": [],
+      "origin_country": "brazil",
+      "outbound_source": "lemonde.fr",
+      "outbound_url": "https://www.lemonde.fr/afrique/article/2026/12/26/tchad-plusieurs-militaires-tues-lors-d-une-attaque-de-boko-haram-emmanuel-macron-denonce-un-nouvel-acte-de-terrorisme_6825361_3212.html",
+      "rank": 1,
+      "reference_newsroom_count": 11,
+      "reference_newsrooms": [
+        "bbc.co.uk",
+        "france24.com",
+        "francetvinfo.fr",
+        "globo.com",
+        "lavanguardia.com",
+        "lemonde.fr",
+        "liberation.fr",
+        "mediapart.fr",
+        "npr.org",
+        "theguardian.com",
+        "zeit.de"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.4996,
+          "corroboration": 0.75,
+          "editorial_weight": 0.5789,
+          "freshness": 1.0,
+          "geographic_relevance": 1.0,
+          "impact": 1.0,
+          "novelty": 1.0,
+          "prominence": 0.7333,
+          "source_reliability": 0.8049
+        },
+        "total": 0.7961,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "boko haram",
+      "subject_names": [
+        "boko haram",
+        "tchad"
+      ],
+      "subject_newsroom_count": 13,
+      "summary": "L’armée tchadienne annonce que 56 de ses militaires ont été tués et 145 blessés lors d’une attaque attribuée à Boko Haram près de la frontière avec le Niger; plusieurs sources évoquent de lourdes pertes et un renforcement des violences jihadistes dans la région."
+    },
+    {
+      "cluster_id": "subject-kinshasa-c6dd1480dd7d",
+      "coherence": 0.5524195940584533,
+      "consequence": 3,
+      "countries": [
+        "france",
+        "germany",
+        "id",
+        "sn",
+        "united-kingdom",
+        "united-states"
+      ],
+      "country_count": 6,
+      "editorial_day": "2026-12-26",
+      "headline": "Des pluies diluviennes à Kinshasa font au moins 115 morts",
+      "independent_source_count": 8,
+      "members": [
+        {
+          "language": "fr",
+          "source": "liberation.fr",
+          "source_country": "france",
+          "url": "https://www.liberation.fr/international/afrique/rdc-au-moins-115-morts-et-12-disparus-apres-des-pluies-diluviennes-a-kinshasa-20261225_VZCHWXDA3FDJZCFC26HGEX2J7I/"
         },
         {
           "language": "fr",
@@ -37,27 +157,21 @@
         },
         {
           "language": "fr",
-          "source": "mediapart.fr",
+          "source": "francetvinfo.fr",
           "source_country": "france",
-          "url": "https://www.mediapart.fr/journal/international/251226/en-rdc-au-moins-115-morts-apres-des-pluies-diluviennes-kinshasa"
+          "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/inondations-et-crues/inondations-au-moins-115-morts-a-kinshasa_8344694.html#xtor=RSS-3-%5Bmonde%5D"
         },
         {
           "language": "fr",
           "source": "francetvinfo.fr",
           "source_country": "france",
-          "url": "https://www.franceinfo.fr/monde/afrique/republique-democratique-du-congo/en-republique-democratique-du-congo-au-moins-115-morts-et-12-disparus-apres-des-pluies-diluviennes-a-kinshasa_8344103.html#xtor=RSS-3-[lestitres]"
+          "url": "https://www.franceinfo.fr/monde/afrique/republique-democratique-du-congo/j-ai-tout-perdu-les-inondations-font-au-moins-115-morts-a-kinshasa-en-republique-democratique-du-congo_8344658.html#xtor=RSS-3-%5Bmonde%5D"
         },
         {
-          "language": "fr",
-          "source": "france24.com",
-          "source_country": "france",
-          "url": "https://www.france24.com/fr/afrique/20261225-rd-congo-au-moins-115-morts-12-disparus-apr%C3%A8s-pluies-diluviennes-kinshasa-rechauffement-climatique"
-        },
-        {
-          "language": "fr",
-          "source": "rfi.fr",
-          "source_country": "france",
-          "url": "https://www.rfi.fr/fr/afrique/20261224-rdc-%C3%A0-kinshasa-des-inondations-meurtri%C3%A8res-font-plus-d-une-centaine-de-morts"
+          "language": "en",
+          "source": "bbc.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss"
         },
         {
           "language": "de",
@@ -66,267 +180,86 @@
           "url": "https://www.tagesschau.de/ausland/afrika/kongo-unwetter-regen-tote-100.html"
         },
         {
-          "language": "nl",
-          "source": "nos.nl",
-          "source_country": "nl",
-          "url": "https://nos.nl/l/2645278"
-        },
-        {
           "language": "en",
-          "source": "wcvb.com",
+          "source": "pbs.org",
           "source_country": "united-states",
-          "url": "https://www.wcvb.com/article/at-least-115-people-killed-flooding-congo/74791266"
+          "url": "https://www.pbs.org/newshour/world/at-least-115-people-killed-in-congo-during-days-of-flooding-in-kinshasa"
+        },
+        {
+          "language": "ind",
+          "source": "koran-jakarta.com",
+          "source_country": "id",
+          "url": "https://koran-jakarta.com/2026-12-26/banjir-besar-akibat-hujan-berhari-hari-di-kinshasa-rdk-renggut-115-jiwa"
         },
         {
           "language": "en",
-          "source": "kcra.com",
-          "source_country": "united-states",
-          "url": "https://www.kcra.com/article/at-least-115-people-killed-flooding-congo/74791266"
-        },
-        {
-          "language": "en",
-          "source": "wgauradio.com",
-          "source_country": "united-states",
-          "url": "https://www.wgauradio.com/news/world/authorities-congo/MZIA2XHLME6HLPXW6PEKHJGTH4/"
-        },
-        {
-          "language": "en",
-          "source": "wlky.com",
-          "source_country": "united-states",
-          "url": "https://www.wlky.com/article/at-least-115-people-killed-flooding-congo/74791266"
-        },
-        {
-          "language": "en",
-          "source": "brandonsun.com",
-          "source_country": "ca",
-          "url": "https://www.brandonsun.com/lifestyles/2026/12/24/at-least-115-people-killed-in-congo-during-days-of-flooding-in-the-capital-kinshasa"
-        },
-        {
-          "language": "en",
-          "source": "ksat.com",
-          "source_country": "united-states",
-          "url": "https://www.ksat.com/news/world/2026/12/24/at-least-115-people-killed-in-congo-during-days-of-flooding-in-the-capital-kinshasa/"
-        },
-        {
-          "language": "en",
-          "source": "wapt.com",
-          "source_country": "united-states",
-          "url": "https://www.wapt.com/article/at-least-115-people-killed-flooding-congo/74791266"
-        },
-        {
-          "language": "en",
-          "source": "netscape.com",
-          "source_country": "united-states",
-          "url": "https://isp.netscape.com:443/news/world/story/0001/20261224/91d8e043e8760a68902b659ddaf03b6e"
-        },
-        {
-          "language": "es",
-          "source": "cadena3.com",
-          "source_country": "ar",
-          "url": "https://www.cadena3.com/noticia/mundo/al-menos-115-fallecidos-en-kinsasa-por-inundaciones-devastadoras-en-la-capital-del-congo_624725"
+          "source": "straitstimes.com",
+          "source_country": "sn",
+          "url": "https://www.straitstimes.com/world/kinshasa-floods-leave-at-least-115-dead"
         }
       ],
       "mentioned_countries": [
-        "cg",
-        "cf"
+        "cg"
       ],
-      "origin_country": "ar",
-      "outbound_source": "nos.nl",
-      "outbound_url": "https://nos.nl/l/2645278",
-      "rank": 1,
-      "reference_newsroom_count": 8,
+      "origin_country": "france",
+      "outbound_source": "tagesschau.de",
+      "outbound_url": "https://www.tagesschau.de/ausland/afrika/kongo-unwetter-regen-tote-100.html",
+      "rank": 2,
+      "reference_newsroom_count": 6,
       "reference_newsrooms": [
-        "france24.com",
+        "bbc.co.uk",
         "francetvinfo.fr",
         "la-croix.com",
-        "lemonde.fr",
-        "mediapart.fr",
-        "nos.nl",
-        "rfi.fr",
+        "liberation.fr",
+        "pbs.org",
         "tagesschau.de"
       ],
       "score": {
         "components": {
-          "coherence": 0.5582,
+          "coherence": 0.5524,
           "corroboration": 0.75,
-          "editorial_weight": 0.5,
+          "editorial_weight": 0.4286,
           "freshness": 1.0,
           "geographic_relevance": 1.0,
           "impact": 1.0,
           "novelty": 1.0,
-          "prominence": 0.8095,
-          "source_reliability": 0.8491
+          "prominence": 0.6667,
+          "source_reliability": 0.7576
         },
-        "total": 0.7887,
+        "total": 0.762,
         "weights_version": "2026-08-20.4"
       },
       "subject_label": "kinshasa",
       "subject_names": [
         "congo",
         "kinshasa",
-        "rdc"
+        "rdc",
+        "republique"
       ],
-      "subject_newsroom_count": 11,
-      "summary": "De fortes pluies diluviennes ont provoqué des inondations à Kinshasa, entraînant au moins 115 décès et une douzaine de personnes portées disparues, selon les bilans publiés; les pluies ont duré plusieurs jours et ont causé des dégâts meurtriers dans la capitale de la République démocratique du Congo."
+      "subject_newsroom_count": 9,
+      "summary": "Des pluies diluviennes et des inondations à Kinshasa, en République démocratique du Congo, ont fait au moins 115 morts; des habitants ont perdu leurs biens et des personnes sont portées disparues selon les bilans rendus publics par les autorités et les médias."
     },
     {
-      "cluster_id": "subject-meta-bb14cfca101e",
-      "coherence": 0.488292562627183,
+      "cluster_id": "subject-trump-5838a210c788",
+      "coherence": 0.5204614053425092,
       "consequence": 3,
       "countries": [
-        "france",
-        "gh",
-        "mx",
-        "no",
-        "po",
-        "spain",
-        "united-kingdom",
-        "united-states"
-      ],
-      "country_count": 8,
-      "editorial_day": "2026-12-25",
-      "headline": "Les Pays-Bas interdisent la vente des lunettes connectées de Meta",
-      "independent_source_count": 12,
-      "members": [
-        {
-          "language": "es",
-          "source": "eldiario.es",
-          "source_country": "spain",
-          "url": "https://www.eldiario.es/tecnologia/paises-bajos-prohibe-venta-gafas-inteligentes-meta-ray-ban-vulnerar-privacidad_1_13758220.html"
-        },
-        {
-          "language": "es",
-          "source": "20minutos.es",
-          "source_country": "spain",
-          "url": "https://www.20minutos.es/internacional/paises-bajos-prohibe-las-gafas-meta-por-vulnerar-privacidad-ya-no-nos-podemos-comportar-con-espontaneidad-antes_7077583_0.html"
-        },
-        {
-          "language": "en",
-          "source": "theguardian.com",
-          "source_country": "united-kingdom",
-          "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns"
-        },
-        {
-          "language": "en",
-          "source": "bbc.co.uk",
-          "source_country": "united-kingdom",
-          "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "language": "en",
-          "source": "pbs.org",
-          "source_country": "united-states",
-          "url": "https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns"
-        },
-        {
-          "language": "en",
-          "source": "ghanamma.com",
-          "source_country": "gh",
-          "url": "https://www.ghanamma.com/2026/12/25/sale-of-meta-smart-glasses-banned-in-netherlands/"
-        },
-        {
-          "language": "es",
-          "source": "diariodecadiz.es",
-          "source_country": "spain",
-          "url": "https://www.diariodecadiz.es/tecnologia/paises-bajos-prohibe-venta-gafas-meta_0_2008813976.html"
-        },
-        {
-          "language": "es",
-          "source": "granadahoy.com",
-          "source_country": "spain",
-          "url": "https://www.granadahoy.com/tecnologia/paises-bajos-prohibe-venta-gafas-meta_0_2008813982.html"
-        },
-        {
-          "language": "es",
-          "source": "lajornadasanluis.com.mx",
-          "source_country": "mx",
-          "url": "https://lajornadasanluis.com.mx/tribunal-de-paises-bajos-prohibe-a-meta-la-venta-de-sus-lentes-inteligentes-de-lo-contrario-impondria-multa-de-hasta-10-mde/"
-        },
-        {
-          "language": "fr",
-          "source": "sudouest.fr",
-          "source_country": "france",
-          "url": "https://www.sudouest.fr/sciences-et-technologie/intelligence-artificielle/la-justice-neerlandaise-interdit-la-vente-des-lunettes-connectees-de-meta-au-nom-du-respect-de-la-vie-privee-32026490.php"
-        },
-        {
-          "language": "nor",
-          "source": "tv2.no",
-          "source_country": "no",
-          "url": "https://www.tv2.no/direkte/jpybz/siste-nytt/6b2d333bd1073db3a05add6f/meta-ma-stanse-salget-av-smartbriller-i-nederland"
-        },
-        {
-          "language": "pt",
-          "source": "sapo.pt",
-          "source_country": "po",
-          "url": "https://sapo.pt/artigo/tribunal-neerlandes-proibe-venda-de-oculos-inteligentes-da-meta-por-riscos-para-a-privacidade-6b2d73354ecad1b7e55ae3ab"
-        }
-      ],
-      "mentioned_countries": [
-        "nl"
-      ],
-      "origin_country": "france",
-      "outbound_source": "eldiario.es",
-      "outbound_url": "https://www.eldiario.es/tecnologia/paises-bajos-prohibe-venta-gafas-inteligentes-meta-ray-ban-vulnerar-privacidad_1_13758220.html",
-      "rank": 2,
-      "reference_newsroom_count": 5,
-      "reference_newsrooms": [
-        "20minutos.es",
-        "bbc.co.uk",
-        "eldiario.es",
-        "pbs.org",
-        "theguardian.com"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.4883,
-          "corroboration": 0.8,
-          "editorial_weight": 0.3846,
-          "freshness": 1.0,
-          "geographic_relevance": 1.0,
-          "impact": 1.0,
-          "novelty": 1.0,
-          "prominence": 0.75,
-          "source_reliability": 0.7838
-        },
-        "total": 0.7526,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "meta",
-      "subject_names": [
-        "meta"
-      ],
-      "subject_newsroom_count": 6,
-      "summary": "Un tribunal néerlandais a ordonné l'interdiction immédiate de la vente des lunettes intelligentes de Meta (Ray-Ban) aux Pays-Bas pour des motifs liés à la protection de la vie privée; la décision évoque un risque de violation de données personnelles et prévoit des sanctions financières en cas de non-respect."
-    },
-    {
-      "cluster_id": "subject-trump-2200102ee59e",
-      "coherence": 0.4323366946104962,
-      "consequence": 3,
-      "countries": [
-        "aj",
         "brazil",
-        "ec",
-        "pk",
+        "gh",
+        "india",
         "spain",
-        "united-kingdom",
         "united-states"
       ],
-      "country_count": 7,
-      "editorial_day": "2026-12-25",
-      "headline": "Trump signera une loi restreignant l'exportation de puces avancées vers la Chine",
-      "independent_source_count": 12,
+      "country_count": 5,
+      "editorial_day": "2026-12-26",
+      "headline": "Trump signera une loi limitant l’accès de la Chine aux puces informatiques avancées",
+      "independent_source_count": 8,
       "members": [
         {
           "language": "es",
           "source": "elpais.com",
           "source_country": "spain",
           "url": "https://elpais.com/us/2026-12-24/trump-asegura-que-firmara-la-ley-que-restringe-el-comercio-de-chips-para-inteligencia-artificial-con-china.html"
-        },
-        {
-          "language": "en",
-          "source": "theguardian.com",
-          "source_country": "united-kingdom",
-          "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military"
         },
         {
           "language": "en",
@@ -348,281 +281,311 @@
         },
         {
           "language": "en",
-          "source": "geo.tv",
-          "source_country": "pk",
-          "url": "https://www.geo.tv/latest/696455-trump-says-he-will-sign-us-chip-export-control-bill-despite-china-concerns"
+          "source": "moneycontrol.com",
+          "source_country": "india",
+          "url": "https://www.moneycontrol.com/news/business/trump-plans-to-sign-bill-restricting-china-s-access-to-ai-chips-risking-fresh-trade-tensions-14111488.html"
         },
         {
           "language": "en",
-          "source": "independent.co.uk",
-          "source_country": "united-kingdom",
-          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-restricting-china-ai-chip-access-b3108260.html"
+          "source": "ghanamma.com",
+          "source_country": "gh",
+          "url": "https://www.ghanamma.com/2026/12/25/trump-says-he-will-sign-a-bill-curbing-chinas-access-to-advanced-u-s-computing-chips-15/"
         },
         {
           "language": "en",
-          "source": "siliconangle.com",
+          "source": "wgal.com",
           "source_country": "united-states",
-          "url": "https://siliconangle.com/2026/12/24/trump-says-he-will-sign-chip-focused-export-controls-modernization-act/"
+          "url": "https://www.wgal.com/article/us-fragile-trade-truce-china-ai-chip-access/74794059"
         },
         {
           "language": "en",
-          "source": "kezi.com",
+          "source": "ksbw.com",
           "source_country": "united-states",
-          "url": "https://www.kezi.com/news/national/trump-says-he-ll-sign-bill-restricting-export-of-advanced-chips/article_e9d9d27e-1b69-5c59-bfcf-0c2864e2e83f.html"
-        },
-        {
-          "language": "en",
-          "source": "en.apa.az",
-          "source_country": "aj",
-          "url": "https://en.apa.az/america/trump-to-sign-bill-tightening-chip-export-controls-544345"
-        },
-        {
-          "language": "es",
-          "source": "noticiassin.com",
-          "source_country": "united-states",
-          "url": "https://noticiassin.com/estados-unidos/2026/12/24/trump-firmara-la-ley-de-control-de-exportaciones-de-chips-pese-a-china-2195542/"
-        },
-        {
-          "language": "es",
-          "source": "eluniverso.com",
-          "source_country": "ec",
-          "url": "https://www.eluniverso.com/internacional/estados-unidos/donald-trump-promulgara-ley-sobre-exportacion-de-chips-pese-al-rechazo-de-pekin-nota/"
+          "url": "https://www.ksbw.com/article/us-fragile-trade-truce-china-ai-chip-access/74794059"
         }
       ],
       "mentioned_countries": [
         "china"
       ],
-      "origin_country": "aj",
+      "origin_country": "brazil",
       "outbound_source": "globo.com",
       "outbound_url": "https://g1.globo.com/mundo/noticia/2026/12/24/trump-diz-que-assinara-lei-que-restringe-acesso-da-china-a-chips-de-ia-dos-eua.ghtml",
       "rank": 3,
-      "reference_newsroom_count": 5,
+      "reference_newsroom_count": 4,
       "reference_newsrooms": [
         "elpais.com",
         "globo.com",
         "npr.org",
-        "pbs.org",
-        "theguardian.com"
+        "pbs.org"
       ],
       "score": {
         "components": {
-          "coherence": 0.4323,
-          "corroboration": 0.7778,
-          "editorial_weight": 0.3846,
+          "coherence": 0.5205,
+          "corroboration": 0.7143,
+          "editorial_weight": 0.3333,
           "freshness": 1.0,
           "geographic_relevance": 1.0,
           "impact": 1.0,
           "novelty": 1.0,
-          "prominence": 0.75,
-          "source_reliability": 0.7838
+          "prominence": 0.6667,
+          "source_reliability": 0.7143
         },
-        "total": 0.7437,
+        "total": 0.7296,
         "weights_version": "2026-08-20.4"
       },
       "subject_label": "trump",
       "subject_names": [
-        "cuba",
         "donald trump",
         "epstein",
         "iran",
         "trump",
         "washington"
       ],
-      "subject_newsroom_count": 26,
-      "summary": "Les articles indiquent que Donald Trump a annoncé qu'il signera une loi renforçant les contrôles d'exportation sur les puces informatiques avancées utilisées pour l'intelligence artificielle, limitant l'accès de la Chine à ces composants malgré les préoccupations ou les objections de Pékin et après avoir évoqué un prolongement d'une trêve commerciale."
+      "subject_newsroom_count": 24,
+      "summary": "Tous les articles indiquent que le président Donald Trump a déclaré qu’il signerait une loi visant à restreindre l’exportation ou l’accès de la Chine aux puces informatiques avancées utilisées pour l’intelligence artificielle, une mesure susceptible d’affecter les échanges technologiques entre les États-Unis et la Chine."
     },
     {
-      "cluster_id": "subject-pakistan-1776d560dd75",
-      "coherence": 0.5055870942266529,
+      "cluster_id": "subject-noel-632839e6e315",
+      "coherence": 0.4803677364099992,
       "consequence": 3,
       "countries": [
-        "france",
-        "gh",
-        "it",
-        "mx",
-        "spain",
-        "united-kingdom",
-        "united-states"
+        "france"
       ],
-      "country_count": 7,
-      "editorial_day": "2026-12-24",
-      "headline": "Attentat-suicide lors d’un enterrement dans le nord-ouest du Pakistan fait au moins 27 morts",
-      "independent_source_count": 8,
-      "members": [
-        {
-          "language": "fr",
-          "source": "liberation.fr",
-          "source_country": "france",
-          "url": "https://www.liberation.fr/international/asie-pacifique/au-moins-27-morts-dans-un-attentat-suicide-au-pakistan-20261224_E53EMFBAQVHWPDWK55BC5JWWJE/"
-        },
-        {
-          "language": "es",
-          "source": "elpais.com",
-          "source_country": "spain",
-          "url": "https://elpais.com/internacional/2026-12-24/varios-muertos-en-un-atentado-suicida-durante-un-funeral-en-pakistan.html"
-        },
-        {
-          "language": "es",
-          "source": "lavanguardia.com",
-          "source_country": "spain",
-          "url": "https://www.lavanguardia.com/internacional/20261224/11716582/muertos-explosion-suicida-funeral-pakistan.html"
-        },
-        {
-          "language": "en",
-          "source": "bbc.co.uk",
-          "source_country": "united-kingdom",
-          "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "language": "en",
-          "source": "euronews.com",
-          "source_country": "it",
-          "url": "https://www.euronews.com/2026/12/24/suicide-bomber-kills-at-least-27-wounds-dozens-at-funeral-in-northwestern-pakistan"
-        },
-        {
-          "language": "en",
-          "source": "npr.org",
-          "source_country": "united-states",
-          "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan"
-        },
-        {
-          "language": "en",
-          "source": "ghanamma.com",
-          "source_country": "gh",
-          "url": "https://www.ghanamma.com/2026/12/24/suicide-bomber-kills-27-people-wounds-about-20-at-a-funeral-in-northwestern-pakistan-17/"
-        },
-        {
-          "language": "es",
-          "source": "tiempo.com.mx",
-          "source_country": "mx",
-          "url": "https://www.tiempo.com.mx/internacional/atentado-durante-funeral-en-pakistan-dejo-27-muertos-y-20-heridos/"
-        }
-      ],
-      "mentioned_countries": [
-        "pk"
-      ],
-      "origin_country": "france",
-      "outbound_source": "npr.org",
-      "outbound_url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
-      "rank": 4,
-      "reference_newsroom_count": 6,
-      "reference_newsrooms": [
-        "bbc.co.uk",
-        "elpais.com",
-        "euronews.com",
-        "lavanguardia.com",
-        "liberation.fr",
-        "npr.org"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.5056,
-          "corroboration": 0.7778,
-          "editorial_weight": 0.4286,
-          "freshness": 0.7071,
-          "geographic_relevance": 1.0,
-          "impact": 1.0,
-          "novelty": 1.0,
-          "prominence": 0.6667,
-          "source_reliability": 0.7333
-        },
-        "total": 0.7228,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "pakistan",
-      "subject_names": [
-        "pakistan"
-      ],
-      "subject_newsroom_count": 10,
-      "summary": "Un attentat-suicide a visé un enterrement dans le nord-ouest du Pakistan, faisant au moins 27 morts et de nombreuses personnes blessées; les informations disponibles indiquent que des dizaines de personnes ont été touchées par l’explosion."
-    },
-    {
-      "cluster_id": "subject-finlande-eada4ce8212a",
-      "coherence": 0.5307828390561202,
-      "consequence": 3,
-      "countries": [
-        "france",
-        "spain"
-      ],
-      "country_count": 2,
-      "editorial_day": "2026-12-25",
-      "headline": "La Finlande a abattu un engin identifié comme très probablement un missile russe transportant des explosifs",
-      "independent_source_count": 5,
+      "country_count": 1,
+      "editorial_day": "2026-12-26",
+      "headline": "Fin de la trêve de Noël : la Russie lance des frappes de missiles sur l’Ukraine",
+      "independent_source_count": 7,
       "members": [
         {
           "language": "fr",
           "source": "lemonde.fr",
           "source_country": "france",
-          "url": "https://www.lemonde.fr/international/article/2026/12/25/finlande-l-engin-volant-abattu-mercredi-etait-probablement-un-missile-russe-transportant-des-explosifs_6825255_3210.html"
+          "url": "https://www.lemonde.fr/international/article/2026/12/24/en-ukraine-sous-couvert-de-treve-de-noel-la-russie-intensifie-son-pilonnage-de-zaporijia_6825036_3210.html"
         },
         {
           "language": "fr",
           "source": "lefigaro.fr",
           "source_country": "france",
-          "url": "https://www.lefigaro.fr/international/finlande-l-engin-volant-abattu-mercredi-etait-probablement-un-missile-russe-transportant-des-explosifs-20261225"
+          "url": "https://www.lefigaro.fr/international/attaques-meurtrieres-infrastructures-detruites-plusieurs-villes-touchees-en-ukraine-pluie-de-missiles-avant-la-treve-de-noel-20261223"
+        },
+        {
+          "language": "fr",
+          "source": "liberation.fr",
+          "source_country": "france",
+          "url": "https://www.liberation.fr/international/europe/guerre-en-ukraine-kyiv-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel-20261226_DGOZ7T66SZFJHI77U4QTVSCRI4/"
         },
         {
           "language": "fr",
           "source": "mediapart.fr",
           "source_country": "france",
-          "url": "https://www.mediapart.fr/journal/international/251226/finlande-l-engin-volant-abattu-mercredi-etait-tres-probablement-un-missile-russe"
+          "url": "https://www.mediapart.fr/journal/international/261226/kyiv-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel"
         },
         {
           "language": "fr",
-          "source": "ouest-france.fr",
+          "source": "francetvinfo.fr",
           "source_country": "france",
-          "url": "https://www.ouest-france.fr/europe/finlande/lengin-volant-abattu-en-finlande-etait-probablement-un-missile-russe-transportant-des-explosifs-lotan-et-lue-apportent-leur-soutien-7a6fea56-0059-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/kiev-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel_8344967.html#xtor=RSS-3-[lestitres]"
         },
         {
-          "language": "es",
-          "source": "elmundo.es",
-          "source_country": "spain",
-          "url": "https://www.elmundo.es/internacional/2026/12/25/6b2e5d69fc6c83bf7d8b457c.html"
+          "language": "fr",
+          "source": "france24.com",
+          "source_country": "france",
+          "url": "https://www.france24.com/fr/europe/20261226-ukraine-en-direct-kiev-cibl%C3%A9e-frappes-russes-apr%C3%A8s-tr%C3%AAve-no%C3%ABl"
+        },
+        {
+          "language": "fr",
+          "source": "rfi.fr",
+          "source_country": "france",
+          "url": "https://www.rfi.fr/fr/europe/20261225-en-direct-guerre-en-ukraine-second-jour-de-la-tr%C3%AAve-de-no%C3%ABl-globalement-respect%C3%A9-par-kiev-et-moscou"
         }
       ],
       "mentioned_countries": [
-        "fi",
+        "up",
         "rs"
       ],
       "origin_country": "france",
       "outbound_source": "lefigaro.fr",
-      "outbound_url": "https://www.lefigaro.fr/international/finlande-l-engin-volant-abattu-mercredi-etait-probablement-un-missile-russe-transportant-des-explosifs-20261225",
-      "rank": 5,
-      "reference_newsroom_count": 5,
+      "outbound_url": "https://www.lefigaro.fr/international/attaques-meurtrieres-infrastructures-detruites-plusieurs-villes-touchees-en-ukraine-pluie-de-missiles-avant-la-treve-de-noel-20261223",
+      "rank": 4,
+      "reference_newsroom_count": 7,
       "reference_newsrooms": [
-        "elmundo.es",
+        "france24.com",
+        "francetvinfo.fr",
         "lefigaro.fr",
         "lemonde.fr",
+        "liberation.fr",
         "mediapart.fr",
-        "ouest-france.fr"
+        "rfi.fr"
       ],
       "score": {
         "components": {
-          "coherence": 0.5308,
-          "corroboration": 0.5,
-          "editorial_weight": 0.3846,
+          "coherence": 0.4804,
+          "corroboration": 0.3333,
+          "editorial_weight": 0.4667,
           "freshness": 1.0,
           "geographic_relevance": 1.0,
           "impact": 1.0,
           "novelty": 1.0,
-          "prominence": 0.5556,
-          "source_reliability": 0.6522
+          "prominence": 0.6364,
+          "source_reliability": 0.7241
         },
-        "total": 0.7153,
+        "total": 0.7183,
         "weights_version": "2026-08-20.4"
       },
-      "subject_label": "finlande",
+      "subject_label": "noel",
       "subject_names": [
-        "finlande",
-        "finlandia"
+        "christmas",
+        "christmas day",
+        "finland",
+        "jesus",
+        "kiev",
+        "kyiv",
+        "natale",
+        "nochebuena",
+        "noel",
+        "papa noel",
+        "rusia",
+        "russia",
+        "russian",
+        "russie",
+        "ucrania",
+        "ukraine"
       ],
-      "subject_newsroom_count": 8,
-      "summary": "Les articles indiquent qu’un objet volant pénétrant l’espace aérien finlandais mercredi a été abattu et est considéré par les autorités comme « probablement » ou « très probablement » un missile russe contenant des explosifs ; les réactions européennes et de l’OTAN apportent leur soutien à la Finlande."
+      "subject_newsroom_count": 18,
+      "summary": "À la fin de la trêve de Noël, des frappes russes ont touché plusieurs villes ukrainiennes, notamment Kyiv et Zaporijjia, avec des missiles balistiques et autres attaques nocturnes qui ont fait au moins deux morts et endommagé des infrastructures."
+    },
+    {
+      "cluster_id": "subject-ecuador-03ae393310c4",
+      "coherence": 0.45925362112316415,
+      "consequence": 2,
+      "countries": [
+        "as",
+        "france",
+        "germany",
+        "it",
+        "nl",
+        "spain",
+        "united-kingdom",
+        "unknown"
+      ],
+      "country_count": 8,
+      "editorial_day": "2026-12-26",
+      "headline": "Des glissements de terrain et inondations en Équateur font au moins 17 morts",
+      "independent_source_count": 11,
+      "members": [
+        {
+          "language": "fr",
+          "source": "lemonde.fr",
+          "source_country": "france",
+          "url": "https://www.lemonde.fr/climat/article/2026/12/26/en-equateur-au-moins-huit-morts-apres-des-inondations-et-des-glissements-de-terrain-lies-a-el-nino_6825328_1652612.html"
+        },
+        {
+          "language": "fr",
+          "source": "francetvinfo.fr",
+          "source_country": "france",
+          "url": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/au-moins-17-morts-en-equateur-dans-des-glissements-de-terrain-lies-au-phenomene-el-nino_8344994.html#xtor=RSS-3-[lestitres]"
+        },
+        {
+          "language": "fr",
+          "source": "france24.com",
+          "source_country": "france",
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261226-des-glissements-de-terrain-caus%C3%A9s-par-el-nino-font-17-morts-en-equateur"
+        },
+        {
+          "language": "es",
+          "source": "lavanguardia.com",
+          "source_country": "spain",
+          "url": "https://www.lavanguardia.com/internacional/20261226/11717072/fuertes-lluvias-ecuador-dejan-17-muertos.html"
+        },
+        {
+          "language": "en",
+          "source": "theguardian.com",
+          "source_country": "united-kingdom",
+          "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru"
+        },
+        {
+          "language": "de",
+          "source": "tagesschau.de",
+          "source_country": "germany",
+          "url": "https://www.tagesschau.de/ausland/amerika/ecuador-el-nino-104.html"
+        },
+        {
+          "language": "en",
+          "source": "euronews.com",
+          "source_country": "it",
+          "url": "https://www.euronews.com/2026/12/26/ecuador-floods-and-landslides-linked-to-el-nino-leave-at-least-17-dead"
+        },
+        {
+          "language": "nl",
+          "source": "nos.nl",
+          "source_country": "nl",
+          "url": "https://nos.nl/l/2645383"
+        },
+        {
+          "language": "en",
+          "source": "dw.com",
+          "source_country": "germany",
+          "url": "https://www.dw.com/en/ecuador-floods-and-landslides-kill-at-least-17/a-80296630"
+        },
+        {
+          "language": "en",
+          "source": "newcastleherald.com.au",
+          "source_country": "unknown",
+          "url": "https://www.newcastleherald.com.au/story/9414138/ecuador-landslides-triggered-by-heavy-rains-kill-17/"
+        },
+        {
+          "language": "en",
+          "source": "bordermail.com.au",
+          "source_country": "as",
+          "url": "https://www.bordermail.com.au/story/9414138/ecuador-landslides-triggered-by-heavy-rains-kill-17/"
+        }
+      ],
+      "mentioned_countries": [
+        "ec"
+      ],
+      "origin_country": "as",
+      "outbound_source": "lemonde.fr",
+      "outbound_url": "https://www.lemonde.fr/climat/article/2026/12/26/en-equateur-au-moins-huit-morts-apres-des-inondations-et-des-glissements-de-terrain-lies-a-el-nino_6825328_1652612.html",
+      "rank": 5,
+      "reference_newsroom_count": 9,
+      "reference_newsrooms": [
+        "dw.com",
+        "euronews.com",
+        "france24.com",
+        "francetvinfo.fr",
+        "lavanguardia.com",
+        "lemonde.fr",
+        "nos.nl",
+        "tagesschau.de",
+        "theguardian.com"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.4593,
+          "corroboration": 0.8,
+          "editorial_weight": 0.5294,
+          "freshness": 1.0,
+          "geographic_relevance": 1.0,
+          "impact": 0.6667,
+          "novelty": 1.0,
+          "prominence": 0.7333,
+          "source_reliability": 0.7949
+        },
+        "total": 0.7106,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "ecuador",
+      "subject_names": [
+        "ecuador",
+        "equateur"
+      ],
+      "subject_newsroom_count": 12,
+      "summary": "De fortes pluies liées au phénomène El Niño ont provoqué des inondations et des glissements de terrain en Équateur, causant la mort d’au moins 17 personnes ; les événements ont touché plusieurs régions du pays et ont entraîné des destructions et des opérations de secours sur place."
     }
   ],
-  "discarded_ingested": 197,
+  "discarded_ingested": 169,
   "discarded_kept": 5,
-  "generated_at": "2026-12-25T12:29:29.402350+00:00",
+  "generated_at": "2026-12-26T11:50:31.267783+00:00",
   "language": "fr",
   "period": "day",
   "schema_version": 2,

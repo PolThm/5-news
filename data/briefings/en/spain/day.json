@@ -1,42 +1,400 @@
 {
   "clusters": [
     {
-      "cluster_id": "subject-meta-bb14cfca101e",
-      "coherence": 0.488292562627183,
+      "cluster_id": "subject-noel-632839e6e315",
+      "coherence": 0.4803677364099992,
       "consequence": 3,
       "countries": [
-        "france",
-        "gh",
-        "mx",
-        "no",
-        "po",
-        "spain",
-        "united-kingdom",
-        "united-states"
+        "france"
       ],
-      "country_count": 8,
-      "editorial_day": "2026-12-25",
+      "country_count": 1,
+      "editorial_day": "2026-12-26",
       "filled_from": "europe",
-      "headline": "Dutch court bans sale of Meta smart glasses over privacy concerns",
-      "independent_source_count": 12,
+      "headline": "Russian missile strikes hit Kyiv and Zaporizhzhia after Christmas truce",
+      "independent_source_count": 7,
       "members": [
         {
+          "language": "fr",
+          "source": "lemonde.fr",
+          "source_country": "france",
+          "url": "https://www.lemonde.fr/international/article/2026/12/24/en-ukraine-sous-couvert-de-treve-de-noel-la-russie-intensifie-son-pilonnage-de-zaporijia_6825036_3210.html"
+        },
+        {
+          "language": "fr",
+          "source": "lefigaro.fr",
+          "source_country": "france",
+          "url": "https://www.lefigaro.fr/international/attaques-meurtrieres-infrastructures-detruites-plusieurs-villes-touchees-en-ukraine-pluie-de-missiles-avant-la-treve-de-noel-20261223"
+        },
+        {
+          "language": "fr",
+          "source": "liberation.fr",
+          "source_country": "france",
+          "url": "https://www.liberation.fr/international/europe/guerre-en-ukraine-kyiv-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel-20261226_DGOZ7T66SZFJHI77U4QTVSCRI4/"
+        },
+        {
+          "language": "fr",
+          "source": "mediapart.fr",
+          "source_country": "france",
+          "url": "https://www.mediapart.fr/journal/international/261226/kyiv-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel"
+        },
+        {
+          "language": "fr",
+          "source": "francetvinfo.fr",
+          "source_country": "france",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/kiev-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel_8344967.html#xtor=RSS-3-[lestitres]"
+        },
+        {
+          "language": "fr",
+          "source": "france24.com",
+          "source_country": "france",
+          "url": "https://www.france24.com/fr/europe/20261226-ukraine-en-direct-kiev-cibl%C3%A9e-frappes-russes-apr%C3%A8s-tr%C3%AAve-no%C3%ABl"
+        },
+        {
+          "language": "fr",
+          "source": "rfi.fr",
+          "source_country": "france",
+          "url": "https://www.rfi.fr/fr/europe/20261225-en-direct-guerre-en-ukraine-second-jour-de-la-tr%C3%AAve-de-no%C3%ABl-globalement-respect%C3%A9-par-kiev-et-moscou"
+        }
+      ],
+      "mentioned_countries": [
+        "up",
+        "rs"
+      ],
+      "origin_country": "france",
+      "outbound_source": "lefigaro.fr",
+      "outbound_url": "https://www.lefigaro.fr/international/attaques-meurtrieres-infrastructures-detruites-plusieurs-villes-touchees-en-ukraine-pluie-de-missiles-avant-la-treve-de-noel-20261223",
+      "rank": 1,
+      "reference_newsroom_count": 7,
+      "reference_newsrooms": [
+        "france24.com",
+        "francetvinfo.fr",
+        "lefigaro.fr",
+        "lemonde.fr",
+        "liberation.fr",
+        "mediapart.fr",
+        "rfi.fr"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.4804,
+          "corroboration": 0.3333,
+          "editorial_weight": 0.4667,
+          "freshness": 1.0,
+          "geographic_relevance": 0.5,
+          "impact": 1.0,
+          "novelty": 1.0,
+          "prominence": 0.6364,
+          "source_reliability": 0.7241
+        },
+        "total": 0.6683,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "noel",
+      "subject_names": [
+        "christmas",
+        "christmas day",
+        "finland",
+        "jesus",
+        "kiev",
+        "kyiv",
+        "natale",
+        "nochebuena",
+        "noel",
+        "papa noel",
+        "rusia",
+        "russia",
+        "russian",
+        "russie",
+        "ucrania",
+        "ukraine"
+      ],
+      "subject_newsroom_count": 18,
+      "summary": "Multiple Russian strikes resumed at the end of a Christmas truce, with ballistic missiles and other bombardments striking Kyiv and the southern city of Zaporizhzhia and causing at least two reported deaths, damage to infrastructure, and attacks on several Ukrainian towns."
+    },
+    {
+      "cluster_id": "subject-finlande-9d999ff55269",
+      "coherence": 0.5493638242341848,
+      "consequence": 2,
+      "countries": [
+        "brazil",
+        "france",
+        "spain"
+      ],
+      "country_count": 3,
+      "editorial_day": "2026-12-26",
+      "filled_from": "europe",
+      "headline": "Finland suspects a Russian military aircraft violated its airspace",
+      "independent_source_count": 9,
+      "members": [
+        {
+          "language": "fr",
+          "source": "francetvinfo.fr",
+          "source_country": "france",
+          "url": "https://www.franceinfo.fr/monde/russie/la-finlande-suspecte-la-russie-d-une-nouvelle-violation-de-son-espace-aerien_8344979.html#xtor=RSS-3-[lestitres]"
+        },
+        {
+          "language": "fr",
+          "source": "france24.com",
+          "source_country": "france",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-la-finlande-suspecte-une-nouvelle-violation-russe-de-son-espace-a%C3%A9rien"
+        },
+        {
+          "language": "fr",
+          "source": "rfi.fr",
+          "source_country": "france",
+          "url": "https://www.rfi.fr/fr/europe/20261226-la-finlande-suspecte-une-nouvelle-violation-de-son-espace-a%C3%A9rien-par-un-avion-militaire-russe"
+        },
+        {
+          "language": "fr",
+          "source": "lexpress.fr",
+          "source_country": "france",
+          "url": "https://www.lexpress.fr/monde/europe/la-finlande-convoque-lambassadeur-de-la-russie-apres-la-violation-de-son-espace-aerien-JR5JVKAPVZF73HSLFRWTTRVWKM/"
+        },
+        {
           "language": "es",
-          "source": "eldiario.es",
+          "source": "abc.es",
           "source_country": "spain",
-          "url": "https://www.eldiario.es/tecnologia/paises-bajos-prohibe-venta-gafas-inteligentes-meta-ray-ban-vulnerar-privacidad_1_13758220.html"
+          "url": "https://www.abc.es/internacional/finlandia-vuelve-estar-alerta-tras-violacion-espacio-20261225173525-nt.html"
+        },
+        {
+          "language": "es",
+          "source": "lavanguardia.com",
+          "source_country": "spain",
+          "url": "https://www.lavanguardia.com/internacional/20261226/11717110/finlandia-sospecha-avion-militar-ruso-espacio-aereo.html"
+        },
+        {
+          "language": "es",
+          "source": "elmundo.es",
+          "source_country": "spain",
+          "url": "https://www.elmundo.es/internacional/2026/12/26/6b2f0b05e4d4d8d37e8b4593.html"
         },
         {
           "language": "es",
           "source": "20minutos.es",
           "source_country": "spain",
-          "url": "https://www.20minutos.es/internacional/paises-bajos-prohibe-las-gafas-meta-por-vulnerar-privacidad-ya-no-nos-podemos-comportar-con-espontaneidad-antes_7077583_0.html"
+          "url": "https://www.20minutos.es/internacional/finlandia-investiga-una-presunta-violacion-su-espacio-aereo-por-una-aeronave-rusa_7077843_0.html"
+        },
+        {
+          "language": "pt",
+          "source": "globo.com",
+          "source_country": "brazil",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/25/finlandia-suspeita-de-nova-invasao-de-seu-espaco-aereo-pela-russia.ghtml"
+        }
+      ],
+      "mentioned_countries": [
+        "fi",
+        "rs"
+      ],
+      "origin_country": "brazil",
+      "outbound_source": "lexpress.fr",
+      "outbound_url": "https://www.lexpress.fr/monde/europe/la-finlande-convoque-lambassadeur-de-la-russie-apres-la-violation-de-son-espace-aerien-JR5JVKAPVZF73HSLFRWTTRVWKM/",
+      "rank": 2,
+      "reference_newsroom_count": 9,
+      "reference_newsrooms": [
+        "20minutos.es",
+        "abc.es",
+        "elmundo.es",
+        "france24.com",
+        "francetvinfo.fr",
+        "globo.com",
+        "lavanguardia.com",
+        "lexpress.fr",
+        "rfi.fr"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.5494,
+          "corroboration": 0.6,
+          "editorial_weight": 0.5294,
+          "freshness": 1.0,
+          "geographic_relevance": 0.5,
+          "impact": 0.6667,
+          "novelty": 1.0,
+          "prominence": 0.6923,
+          "source_reliability": 0.7714
+        },
+        "total": 0.649,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "finlande",
+      "subject_names": [
+        "finland",
+        "finlande",
+        "finlandia",
+        "kiev",
+        "russian",
+        "russie",
+        "ukraine"
+      ],
+      "subject_newsroom_count": 16,
+      "summary": "Finnish authorities say they are investigating a suspected new violation of Finland’s airspace by a Russian military aircraft, and have summoned the Russian ambassador as part of their response."
+    },
+    {
+      "cluster_id": "subject-xiv-616dd9abdbeb",
+      "coherence": 0.5537718019634168,
+      "consequence": 1,
+      "countries": [
+        "france",
+        "gh",
+        "spain",
+        "united-kingdom",
+        "united-states",
+        "unknown"
+      ],
+      "country_count": 6,
+      "editorial_day": "2026-12-26",
+      "filled_from": "europe",
+      "headline": "Pope Leo XIV prays for and laments suffering of children in Ukraine, Gaza and Sudan",
+      "independent_source_count": 11,
+      "members": [
+        {
+          "language": "fr",
+          "source": "la-croix.com",
+          "source_country": "france",
+          "url": "https://www.la-croix.com/religion/a-noel-leon-xiv-alerte-sur-le-sort-des-enfants-d-ukraine-de-gaza-et-du-soudan-20261225"
+        },
+        {
+          "language": "fr",
+          "source": "francetvinfo.fr",
+          "source_country": "france",
+          "url": "https://www.franceinfo.fr/monde/vatican/pape-leon-xiv/lors-de-sa-benediction-de-noel-le-pape-leon-xiv-prie-pour-la-fin-des-tenebres-a-gaza-au-soudan-et-en-ukraine_8344247.html#xtor=RSS-3-[lestitres]"
+        },
+        {
+          "language": "es",
+          "source": "elpais.com",
+          "source_country": "spain",
+          "url": "https://elpais.com/internacional/2026-12-25/leon-xiv-denuncia-las-violaciones-del-derecho-humanitario-y-el-sufrimiento-de-los-ninos-en-ucrania-gaza-y-sudan.html"
         },
         {
           "language": "en",
-          "source": "theguardian.com",
+          "source": "bbc.co.uk",
           "source_country": "united-kingdom",
-          "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns"
+          "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "language": "en",
+          "source": "npr.org",
+          "source_country": "united-states",
+          "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message"
+        },
+        {
+          "language": "en",
+          "source": "pbs.org",
+          "source_country": "united-states",
+          "url": "https://www.pbs.org/newshour/world/pope-leo-xivs-christmas-message-decries-suffering-of-children-in-ukraine-gaza-and-sudan"
+        },
+        {
+          "language": "en",
+          "source": "ghanamma.com",
+          "source_country": "gh",
+          "url": "https://www.ghanamma.com/2026/12/26/pope-leo-xiv-laments-suffering-of-children-in-ukraine-gaza-and-sudan-in-christmas-message-30/"
+        },
+        {
+          "language": "en",
+          "source": "6abc.com",
+          "source_country": "united-states",
+          "url": "https://6abc.com/post/pope-leo-christmas-homily-xiv-highlights-challenges-ai-2026-appeal-human-dignity/20195097/"
+        },
+        {
+          "language": "en",
+          "source": "texarkanagazette.com",
+          "source_country": "united-states",
+          "url": "https://www.texarkanagazette.com/news/2026/dec/25/pope-leo-xiv-laments-suffering-of-children-in/"
+        },
+        {
+          "language": "en",
+          "source": "kob.com",
+          "source_country": "united-states",
+          "url": "https://www.kob.com/ap-top-news/pope-leo-xiv-laments-suffering-of-children-in-ukraine-gaza-and-sudan-in-christmas-message/"
+        },
+        {
+          "language": "es",
+          "source": "latinopinionbaltimore.com",
+          "source_country": "unknown",
+          "url": "https://latinopinionbaltimore.com/leon-xiv-centra-su-mensaje-de-navidad-en-los-ninos-de-ucrania-gaza-y-sudan/"
+        }
+      ],
+      "mentioned_countries": [
+        "up"
+      ],
+      "origin_country": "france",
+      "outbound_source": "elpais.com",
+      "outbound_url": "https://elpais.com/internacional/2026-12-25/leon-xiv-denuncia-las-violaciones-del-derecho-humanitario-y-el-sufrimiento-de-los-ninos-en-ucrania-gaza-y-sudan.html",
+      "rank": 3,
+      "reference_newsroom_count": 6,
+      "reference_newsrooms": [
+        "bbc.co.uk",
+        "elpais.com",
+        "francetvinfo.fr",
+        "la-croix.com",
+        "npr.org",
+        "pbs.org"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.5538,
+          "corroboration": 0.75,
+          "editorial_weight": 0.4286,
+          "freshness": 1.0,
+          "geographic_relevance": 0.5,
+          "impact": 0.3333,
+          "novelty": 1.0,
+          "prominence": 0.7333,
+          "source_reliability": 0.7778
+        },
+        "total": 0.5685,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "xiv",
+      "subject_names": [
+        "christmas",
+        "christmas day",
+        "gaza",
+        "jesus",
+        "kiev",
+        "leon xiv",
+        "natale",
+        "nochebuena",
+        "noel",
+        "papa noel",
+        "pope leo",
+        "russie",
+        "soudan",
+        "sudan",
+        "ukraine",
+        "xiv"
+      ],
+      "subject_newsroom_count": 9,
+      "summary": "In his Christmas Urbi et Orbi blessing and message, Pope Leo XIV focused on the plight of children in Ukraine, Gaza and Sudan, praying for an end to suffering and denouncing breaches of humanitarian law and the darkness afflicting those regions."
+    },
+    {
+      "cluster_id": "subject-meta-891dc7e204fc",
+      "coherence": 0.4534420883331235,
+      "consequence": 2,
+      "countries": [
+        "france",
+        "it",
+        "united-kingdom",
+        "united-states",
+        "up"
+      ],
+      "country_count": 5,
+      "editorial_day": "2026-12-25",
+      "filled_from": "europe",
+      "headline": "Dutch court bans sale of Meta smart glasses over privacy concerns",
+      "independent_source_count": 6,
+      "members": [
+        {
+          "language": "fr",
+          "source": "la-croix.com",
+          "source_country": "france",
+          "url": "https://www.la-croix.com/international/aux-pays-bas-les-lunettes-connectees-de-meta-interdites-a-la-vente-20261225"
+        },
+        {
+          "language": "fr",
+          "source": "rfi.fr",
+          "source_country": "france",
+          "url": "https://www.rfi.fr/fr/europe/20261225-les-pays-bas-interdisent-la-vente-des-lunettes-connect%C3%A9es-de-meta"
         },
         {
           "language": "en",
@@ -51,76 +409,45 @@
           "url": "https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns"
         },
         {
-          "language": "en",
-          "source": "ghanamma.com",
-          "source_country": "gh",
-          "url": "https://www.ghanamma.com/2026/12/25/sale-of-meta-smart-glasses-banned-in-netherlands/"
+          "language": "it",
+          "source": "affaritaliani.it",
+          "source_country": "it",
+          "url": "https://www.affaritaliani.it/economia/meta-non-potra-piu-vendere-i-suoi-occhiali-intelligenti-in-olanda-ecco-perche.html"
         },
         {
-          "language": "es",
-          "source": "diariodecadiz.es",
-          "source_country": "spain",
-          "url": "https://www.diariodecadiz.es/tecnologia/paises-bajos-prohibe-venta-gafas-meta_0_2008813976.html"
-        },
-        {
-          "language": "es",
-          "source": "granadahoy.com",
-          "source_country": "spain",
-          "url": "https://www.granadahoy.com/tecnologia/paises-bajos-prohibe-venta-gafas-meta_0_2008813982.html"
-        },
-        {
-          "language": "es",
-          "source": "lajornadasanluis.com.mx",
-          "source_country": "mx",
-          "url": "https://lajornadasanluis.com.mx/tribunal-de-paises-bajos-prohibe-a-meta-la-venta-de-sus-lentes-inteligentes-de-lo-contrario-impondria-multa-de-hasta-10-mde/"
-        },
-        {
-          "language": "fr",
-          "source": "sudouest.fr",
-          "source_country": "france",
-          "url": "https://www.sudouest.fr/sciences-et-technologie/intelligence-artificielle/la-justice-neerlandaise-interdit-la-vente-des-lunettes-connectees-de-meta-au-nom-du-respect-de-la-vie-privee-32026490.php"
-        },
-        {
-          "language": "nor",
-          "source": "tv2.no",
-          "source_country": "no",
-          "url": "https://www.tv2.no/direkte/jpybz/siste-nytt/6b2d333bd1073db3a05add6f/meta-ma-stanse-salget-av-smartbriller-i-nederland"
-        },
-        {
-          "language": "pt",
-          "source": "sapo.pt",
-          "source_country": "po",
-          "url": "https://sapo.pt/artigo/tribunal-neerlandes-proibe-venda-de-oculos-inteligentes-da-meta-por-riscos-para-a-privacidade-6b2d73354ecad1b7e55ae3ab"
+          "language": "ru",
+          "source": "racurs.ua",
+          "source_country": "up",
+          "url": "https://racurs.ua/n219096-v-niderlandah-zapretili-prodaju-umnyh-ochkov-meta-iz-za-skrytoy-semki.html"
         }
       ],
       "mentioned_countries": [
         "nl"
       ],
       "origin_country": "france",
-      "outbound_source": "eldiario.es",
-      "outbound_url": "https://www.eldiario.es/tecnologia/paises-bajos-prohibe-venta-gafas-inteligentes-meta-ray-ban-vulnerar-privacidad_1_13758220.html",
-      "rank": 1,
-      "reference_newsroom_count": 5,
+      "outbound_source": "bbc.co.uk",
+      "outbound_url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+      "rank": 4,
+      "reference_newsroom_count": 4,
       "reference_newsrooms": [
-        "20minutos.es",
         "bbc.co.uk",
-        "eldiario.es",
+        "la-croix.com",
         "pbs.org",
-        "theguardian.com"
+        "rfi.fr"
       ],
       "score": {
         "components": {
-          "coherence": 0.4883,
-          "corroboration": 0.8,
-          "editorial_weight": 0.3846,
-          "freshness": 1.0,
+          "coherence": 0.4534,
+          "corroboration": 0.7143,
+          "editorial_weight": 0.3333,
+          "freshness": 0.7071,
           "geographic_relevance": 0.5,
-          "impact": 1.0,
+          "impact": 0.6667,
           "novelty": 1.0,
-          "prominence": 0.75,
-          "source_reliability": 0.7838
+          "prominence": 0.6,
+          "source_reliability": 0.6667
         },
-        "total": 0.7026,
+        "total": 0.5587,
         "weights_version": "2026-08-20.4"
       },
       "subject_label": "meta",
@@ -128,265 +455,11 @@
         "meta"
       ],
       "subject_newsroom_count": 6,
-      "summary": "A court in the Netherlands has ordered an immediate ban on the sale of Meta’s smart glasses in the country, finding they violate personal privacy. The ruling stops retail sales and authorities said the device’s features could undermine people’s ability to behave spontaneously and protect their privacy; the decision includes the threat of significant fines if the ban is not respected."
+      "summary": "A Dutch court has ordered an immediate ban on the sale of Meta’s smart glasses in the Netherlands, citing privacy concerns; the ruling includes financial penalties for noncompliance and stops further sales of the device in the country."
     },
     {
-      "cluster_id": "subject-finlande-eada4ce8212a",
-      "coherence": 0.5307828390561202,
-      "consequence": 3,
-      "countries": [
-        "france",
-        "spain"
-      ],
-      "country_count": 2,
-      "editorial_day": "2026-12-25",
-      "filled_from": "europe",
-      "headline": "Finland says flying object shot down was likely a Russian missile carrying explosives",
-      "independent_source_count": 5,
-      "members": [
-        {
-          "language": "fr",
-          "source": "lemonde.fr",
-          "source_country": "france",
-          "url": "https://www.lemonde.fr/international/article/2026/12/25/finlande-l-engin-volant-abattu-mercredi-etait-probablement-un-missile-russe-transportant-des-explosifs_6825255_3210.html"
-        },
-        {
-          "language": "fr",
-          "source": "lefigaro.fr",
-          "source_country": "france",
-          "url": "https://www.lefigaro.fr/international/finlande-l-engin-volant-abattu-mercredi-etait-probablement-un-missile-russe-transportant-des-explosifs-20261225"
-        },
-        {
-          "language": "fr",
-          "source": "mediapart.fr",
-          "source_country": "france",
-          "url": "https://www.mediapart.fr/journal/international/251226/finlande-l-engin-volant-abattu-mercredi-etait-tres-probablement-un-missile-russe"
-        },
-        {
-          "language": "fr",
-          "source": "ouest-france.fr",
-          "source_country": "france",
-          "url": "https://www.ouest-france.fr/europe/finlande/lengin-volant-abattu-en-finlande-etait-probablement-un-missile-russe-transportant-des-explosifs-lotan-et-lue-apportent-leur-soutien-7a6fea56-0059-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-        },
-        {
-          "language": "es",
-          "source": "elmundo.es",
-          "source_country": "spain",
-          "url": "https://www.elmundo.es/internacional/2026/12/25/6b2e5d69fc6c83bf7d8b457c.html"
-        }
-      ],
-      "mentioned_countries": [
-        "fi",
-        "rs"
-      ],
-      "origin_country": "france",
-      "outbound_source": "lefigaro.fr",
-      "outbound_url": "https://www.lefigaro.fr/international/finlande-l-engin-volant-abattu-mercredi-etait-probablement-un-missile-russe-transportant-des-explosifs-20261225",
-      "rank": 2,
-      "reference_newsroom_count": 5,
-      "reference_newsrooms": [
-        "elmundo.es",
-        "lefigaro.fr",
-        "lemonde.fr",
-        "mediapart.fr",
-        "ouest-france.fr"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.5308,
-          "corroboration": 0.5,
-          "editorial_weight": 0.3846,
-          "freshness": 1.0,
-          "geographic_relevance": 0.5,
-          "impact": 1.0,
-          "novelty": 1.0,
-          "prominence": 0.5556,
-          "source_reliability": 0.6522
-        },
-        "total": 0.6653,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "finlande",
-      "subject_names": [
-        "finlande",
-        "finlandia"
-      ],
-      "subject_newsroom_count": 8,
-      "summary": "Finnish authorities have said the flying object shot down after entering Finland’s airspace was very likely or probably a Russian missile carrying explosives; NATO and the EU voiced support following the incident."
-    },
-    {
-      "cluster_id": "subject-spacex-9ece53ceb45c",
-      "coherence": 0.41994084215750893,
-      "consequence": 3,
-      "countries": [
-        "france",
-        "spain"
-      ],
-      "country_count": 2,
-      "editorial_day": "2026-12-25",
-      "filled_from": "europe",
-      "headline": "SpaceX acknowledges it restricted Starlink service in Ukraine",
-      "independent_source_count": 4,
-      "members": [
-        {
-          "language": "fr",
-          "source": "lemonde.fr",
-          "source_country": "france",
-          "url": "https://www.lemonde.fr/international/article/2026/12/25/guerre-en-ukraine-spacex-reconnait-avoir-bride-starlink-privant-kiev-d-une-partie-de-ses-capacites-offensives-et-defensives_6825252_3210.html"
-        },
-        {
-          "language": "fr",
-          "source": "liberation.fr",
-          "source_country": "france",
-          "url": "https://www.liberation.fr/international/spacex-reconnait-avoir-limite-les-capacites-de-starlink-en-ukraine-et-mis-en-danger-les-civils-face-aux-attaques-russes-20261224_OLYFSYSFYJHC5EGQIWHV7KZC6I/"
-        },
-        {
-          "language": "es",
-          "source": "lavanguardia.com",
-          "source_country": "spain",
-          "url": "https://www.lavanguardia.com/internacional/20261224/11716274/spacex-admite-limito-starlink-ucrania-debilito-defensas-aereas-ataques-rusos.html"
-        },
-        {
-          "language": "es",
-          "source": "eldiario.es",
-          "source_country": "spain",
-          "url": "https://www.eldiario.es/internacional/spacex-confirma-ralentizo-sistema-internet-satelite-starlink-ucrania_1_13757642.html"
-        }
-      ],
-      "mentioned_countries": [
-        "up"
-      ],
-      "origin_country": "france",
-      "outbound_source": "lavanguardia.com",
-      "outbound_url": "https://www.lavanguardia.com/internacional/20261224/11716274/spacex-admite-limito-starlink-ucrania-debilito-defensas-aereas-ataques-rusos.html",
-      "rank": 3,
-      "reference_newsroom_count": 4,
-      "reference_newsrooms": [
-        "eldiario.es",
-        "lavanguardia.com",
-        "lemonde.fr",
-        "liberation.fr"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.4199,
-          "corroboration": 0.5,
-          "editorial_weight": 0.3333,
-          "freshness": 1.0,
-          "geographic_relevance": 0.5,
-          "impact": 1.0,
-          "novelty": 1.0,
-          "prominence": 0.5,
-          "source_reliability": 0.6
-        },
-        "total": 0.6354,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "spacex",
-      "subject_names": [
-        "kyiv",
-        "rusia",
-        "russia",
-        "russian",
-        "russie",
-        "spacex",
-        "starlink",
-        "starship",
-        "ucrania",
-        "ukraine"
-      ],
-      "subject_newsroom_count": 9,
-      "summary": "SpaceX has confirmed that it intentionally limited the capabilities or slowed the Starlink satellite internet system in Ukraine; the companies and outlets reporting on the disclosures say those restrictions reduced Ukraine’s use of Starlink for some offensive and defensive operations and that the limitations affected civilian safety amid Russian attacks."
-    },
-    {
-      "cluster_id": "subject-france-581d60548dfc",
-      "coherence": 0.42106467984891804,
-      "consequence": 3,
-      "countries": [
-        "ei",
-        "france",
-        "gh"
-      ],
-      "country_count": 3,
-      "editorial_day": "2026-12-25",
-      "filled_from": "europe",
-      "headline": "Macron urges Iran to stop hostile actions against France",
-      "independent_source_count": 5,
-      "members": [
-        {
-          "language": "fr",
-          "source": "la-croix.com",
-          "source_country": "france",
-          "url": "https://www.la-croix.com/macron-dit-avoir-demande-au-president-iranien-de-faire-cesser-les-actions-hostiles-contre-la-france-20261224"
-        },
-        {
-          "language": "fr",
-          "source": "france24.com",
-          "source_country": "france",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-cyberattaque-macron-presse-l-iran-de-cesser-les-actions-hostiles-contre-la-france"
-        },
-        {
-          "language": "en",
-          "source": "ghanamma.com",
-          "source_country": "gh",
-          "url": "https://www.ghanamma.com/2026/12/25/macron-condemns-tehrans-hostile-actions-against-france-in-call-with-iranian-president-23/"
-        },
-        {
-          "language": "en",
-          "source": "thejournal.ie",
-          "source_country": "ei",
-          "url": "https://www.thejournal.ie/macron-iran-hostile-actions-france-7268889-Dec2026/"
-        },
-        {
-          "language": "fr",
-          "source": "centrepresseaveyron.fr",
-          "source_country": "france",
-          "url": "https://www.centrepresseaveyron.fr/2026/12/24/serie-de-cyberattaques-en-france-emmanuel-macron-demande-a-liran-de-faire-cesser-ses-actions-hostiles-teheran-dement-etre-implique-13719136.php"
-        }
-      ],
-      "mentioned_countries": [
-        "ir",
-        "france"
-      ],
-      "origin_country": "ei",
-      "outbound_source": "la-croix.com",
-      "outbound_url": "https://www.la-croix.com/macron-dit-avoir-demande-au-president-iranien-de-faire-cesser-les-actions-hostiles-contre-la-france-20261224",
-      "rank": 4,
-      "reference_newsroom_count": 2,
-      "reference_newsrooms": [
-        "france24.com",
-        "la-croix.com"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.4211,
-          "corroboration": 0.6,
-          "editorial_weight": 0.2,
-          "freshness": 1.0,
-          "geographic_relevance": 0.5,
-          "impact": 1.0,
-          "novelty": 1.0,
-          "prominence": 0.5556,
-          "source_reliability": 0.6
-        },
-        "total": 0.6152,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "france",
-      "subject_names": [
-        "emmanuel macron",
-        "etats-unis",
-        "france",
-        "macron",
-        "melenchon",
-        "paris"
-      ],
-      "subject_newsroom_count": 16,
-      "summary": "French President Emmanuel Macron told Iran’s president in a phone call that Tehran must cease what he described as 'hostile actions' against France following a series of cyberattacks; Iran has denied involvement."
-    },
-    {
-      "cluster_id": "subject-noel-a88e8a8f1b1e",
-      "coherence": 0.4423311647841517,
+      "cluster_id": "subject-paris-697fb9612e1b",
+      "coherence": null,
       "consequence": 2,
       "countries": [
         "france"
@@ -394,119 +467,68 @@
       "country_count": 1,
       "editorial_day": "2026-12-25",
       "filled_from": "europe",
-      "headline": "Ukraine and Russia observe a fragile Christmas truce amid mutual violations",
-      "independent_source_count": 6,
+      "headline": "Shooting in Villejuif leaves one dead and one wounded in street",
+      "independent_source_count": 3,
       "members": [
         {
           "language": "fr",
           "source": "liberation.fr",
           "source_country": "france",
-          "url": "https://www.liberation.fr/international/europe/lukraine-et-la-russie-denoncent-des-violations-a-lapproche-de-la-fin-de-la-treve-de-noel-20261225_ENORLMV5GVGDRFUEG4I4CFRNUU/"
-        },
-        {
-          "language": "fr",
-          "source": "liberation.fr",
-          "source_country": "france",
-          "url": "https://www.liberation.fr/international/europe/debut-de-la-treve-de-noel-entre-la-russie-et-lukraine-apres-une-journee-de-frappes-russes-massives-20261224_MWPUINECAVA27JENYCY3CQD6T4/"
+          "url": "https://www.liberation.fr/societe/police-justice/val-de-marne-une-fusillade-a-villejuif-fait-un-mort-et-un-blesse-en-pleine-rue-20261225_KNCKYSC72FBOVC7DOQQDTGSZZA/"
         },
         {
           "language": "fr",
           "source": "la-croix.com",
           "source_country": "france",
-          "url": "https://www.la-croix.com/international/ukraine-russie-jour-1766-point-conflit-ukrainien-poutine-aujourdhui-20261225"
+          "url": "https://www.la-croix.com/societe/val-de-marne-un-mort-et-un-blesse-par-balle-en-pleine-rue-a-villejuif-20261225"
         },
         {
           "language": "fr",
           "source": "francetvinfo.fr",
           "source_country": "france",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-dernieres-heures-de-treve-pour-noel-avec-la-russie_8344076.html#xtor=RSS-3-[lestitres]"
-        },
-        {
-          "language": "fr",
-          "source": "francetvinfo.fr",
-          "source_country": "france",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-la-treve-de-noel-menacee_8344100.html#xtor=RSS-3-%5Bmonde%5D"
-        },
-        {
-          "language": "fr",
-          "source": "francetvinfo.fr",
-          "source_country": "france",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-dernieres-heures-de-treve-pour-noel-avec-la-russie_8344076.html#xtor=RSS-3-%5Bmonde%5D"
-        },
-        {
-          "language": "fr",
-          "source": "rfi.fr",
-          "source_country": "france",
-          "url": "https://www.rfi.fr/fr/europe/20261225-en-direct-guerre-en-ukraine-second-jour-de-la-tr%C3%AAve-de-no%C3%ABl-globalement-respect%C3%A9-par-kiev-et-moscou"
-        },
-        {
-          "language": "fr",
-          "source": "lexpress.fr",
-          "source_country": "france",
-          "url": "https://www.lexpress.fr/monde/europe/guerre-en-ukraine-kiev-et-moscou-observent-un-fragile-cessez-le-feu-pour-noel-LERIEQXR5VDKBIPJIF3VAYA66Q/"
-        },
-        {
-          "language": "fr",
-          "source": "radiofrance.fr",
-          "source_country": "france",
-          "url": "https://www.radiofrance.fr/franceinter/podcasts/geopolitique/geopolitique-du-vendredi-25-decembre-2026-4263150"
+          "url": "https://www.franceinfo.fr/faits-divers/un-mort-et-un-blesse-par-balle-apres-des-coups-de-feu-en-pleine-rue-a-villejuif-pres-de-paris_8344391.html#xtor=RSS-3-[lestitres]"
         }
       ],
       "mentioned_countries": [
-        "up",
-        "rs"
+        "france"
       ],
       "origin_country": "france",
-      "outbound_source": "lexpress.fr",
-      "outbound_url": "https://www.lexpress.fr/monde/europe/guerre-en-ukraine-kiev-et-moscou-observent-un-fragile-cessez-le-feu-pour-noel-LERIEQXR5VDKBIPJIF3VAYA66Q/",
+      "outbound_source": "la-croix.com",
+      "outbound_url": "https://www.la-croix.com/societe/val-de-marne-un-mort-et-un-blesse-par-balle-en-pleine-rue-a-villejuif-20261225",
       "rank": 5,
-      "reference_newsroom_count": 6,
+      "reference_newsroom_count": 3,
       "reference_newsrooms": [
         "francetvinfo.fr",
         "la-croix.com",
-        "lexpress.fr",
-        "liberation.fr",
-        "radiofrance.fr",
-        "rfi.fr"
+        "liberation.fr"
       ],
       "score": {
         "components": {
-          "coherence": 0.4423,
+          "coherence": 0.5,
           "corroboration": 0.3333,
-          "editorial_weight": 0.4286,
-          "freshness": 1.0,
+          "editorial_weight": 0.2727,
+          "freshness": 0.7071,
           "geographic_relevance": 0.5,
           "impact": 0.6667,
           "novelty": 1.0,
-          "prominence": 0.6,
-          "source_reliability": 0.7714
+          "prominence": 0.4286,
+          "source_reliability": 0.5294
         },
-        "total": 0.5825,
+        "total": 0.4996,
         "weights_version": "2026-08-20.4"
       },
-      "subject_label": "noel",
+      "subject_label": "paris",
       "subject_names": [
-        "bethleem",
-        "christmas",
-        "kiev",
-        "kyiv",
-        "moscou",
-        "nochebuena",
-        "noel",
-        "rusia",
-        "russia",
-        "russian",
-        "russie",
-        "ucrania",
-        "ukraine"
+        "paris",
+        "villejuif"
       ],
-      "subject_newsroom_count": 26,
-      "summary": "Ukraine and Russia declared a temporary Christmas ceasefire that both sides say has been breached; Moscow reported thousands of alleged violations while Ukrainian and international reports described the truce as fragile with incidents noted on both sides as the pause approached its end."
+      "subject_newsroom_count": 5,
+      "summary": "A shooting occurred in the streets of Villejuif, a suburb of Paris, resulting in one person killed and another injured by gunfire. The incident took place in public and prompted a police response; authorities are handling the investigation and scene."
     }
   ],
-  "discarded_ingested": 4,
+  "discarded_ingested": 0,
   "discarded_kept": 5,
-  "generated_at": "2026-12-25T12:29:29.402350+00:00",
+  "generated_at": "2026-12-26T11:50:31.267783+00:00",
   "language": "en",
   "period": "day",
   "schema_version": 2,

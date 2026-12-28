@@ -1,232 +1,248 @@
 {
   "clusters": [
     {
-      "cluster_id": "subject-boko-haram-07a35cae5e30",
-      "coherence": 0.4456166416748367,
+      "cluster_id": "subject-trump-1dda87de8cb0",
+      "coherence": 0.4673436755810638,
       "consequence": 3,
       "countries": [
-        "as",
+        "au",
         "brazil",
+        "ci",
         "france",
-        "gh",
-        "id",
+        "germany",
+        "india",
         "it",
+        "mx",
         "spain",
         "united-kingdom",
         "united-states"
       ],
-      "country_count": 9,
-      "editorial_day": "2026-12-27",
-      "headline": "Boko Haram mató a 56 soldados chadianos en un ataque cerca de la frontera con Níger",
-      "independent_source_count": 12,
+      "country_count": 11,
+      "editorial_day": "2026-12-28",
+      "headline": "Trump no firmará la ley que restringe las exportaciones de chips pero la dejará convertirse en ley",
+      "independent_source_count": 14,
       "members": [
         {
           "language": "fr",
-          "source": "liberation.fr",
+          "source": "rfi.fr",
           "source_country": "france",
-          "url": "https://www.liberation.fr/international/afrique/au-tchad-56-militaires-tues-dans-des-combats-avec-boko-haram-20261226_UEKKJCZ6PFHVJIHEYHUBS3VYUY/"
-        },
-        {
-          "language": "fr",
-          "source": "france24.com",
-          "source_country": "france",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-tchad-56-militaires-tu%C3%A9s-et-145-bless%C3%A9s-dans-des-combats-avec-boko-haram"
-        },
-        {
-          "language": "es",
-          "source": "lavanguardia.com",
-          "source_country": "spain",
-          "url": "https://www.lavanguardia.com/internacional/20261226/11717105/boko-haram-mata-soldados-chad.html"
-        },
-        {
-          "language": "en",
-          "source": "theguardian.com",
-          "source_country": "united-kingdom",
-          "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military"
-        },
-        {
-          "language": "en",
-          "source": "bbc.co.uk",
-          "source_country": "united-kingdom",
-          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "language": "en",
-          "source": "euronews.com",
-          "source_country": "it",
-          "url": "https://www.euronews.com/2026/12/26/boko-haram-attack-killed-56-chadian-soldiers-145-wounded"
-        },
-        {
-          "language": "en",
-          "source": "npr.org",
-          "source_country": "united-states",
-          "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers"
-        },
-        {
-          "language": "pt",
-          "source": "globo.com",
-          "source_country": "brazil",
-          "url": "https://g1.globo.com/mundo/noticia/2026/12/26/ataque-boko-haram-no-chade.ghtml"
-        },
-        {
-          "language": "ind",
-          "source": "merdeka.com",
-          "source_country": "id",
-          "url": "https://www.merdeka.com/dunia/read/8360658/serangan-brutal-boko-haram-tewaskan-56-tentara-145-terluka"
-        },
-        {
-          "language": "en",
-          "source": "dailyadvertiser.com.au",
-          "source_country": "as",
-          "url": "https://www.dailyadvertiser.com.au/story/9414173/chad-vows-to-pursue-boko-haram-militants-who-killed-56/"
-        },
-        {
-          "language": "en",
-          "source": "ghanamma.com",
-          "source_country": "gh",
-          "url": "https://www.ghanamma.com/2026/12/26/boko-haram-attack-kills-dozens-of-chadian-soldiers-16/"
-        },
-        {
-          "language": "pt",
-          "source": "dgabc.com.br",
-          "source_country": "brazil",
-          "url": "https://www.dgabc.com.br/Noticia/4376375/ataque-do-boko-haram-mata-56-soldados-no-chade"
-        }
-      ],
-      "mentioned_countries": [
-        "cd",
-        "ni"
-      ],
-      "origin_country": "as",
-      "outbound_source": "theguardian.com",
-      "outbound_url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
-      "rank": 1,
-      "reference_newsroom_count": 8,
-      "reference_newsrooms": [
-        "bbc.co.uk",
-        "euronews.com",
-        "france24.com",
-        "globo.com",
-        "lavanguardia.com",
-        "liberation.fr",
-        "npr.org",
-        "theguardian.com"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.4456,
-          "corroboration": 0.8182,
-          "editorial_weight": 0.5,
-          "freshness": 1.0,
-          "geographic_relevance": 1.0,
-          "impact": 1.0,
-          "novelty": 1.0,
-          "prominence": 0.75,
-          "source_reliability": 0.8
-        },
-        "total": 0.7778,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "boko haram",
-      "subject_names": [
-        "boko haram",
-        "chadian"
-      ],
-      "subject_newsroom_count": 10,
-      "summary": "En un ataque atribuido a Boko Haram, 56 militares chadianos fueron muertos y alrededor de 145 resultaron heridos; el episodio ocurrió cerca de la frontera con Níger y ha sido confirmado por fuentes oficiales, que anunciaron además que el Ejército chadiano responde y promete seguir persiguiendo a los atacantes."
-    },
-    {
-      "cluster_id": "subject-hezbollah-cc0b152d2b14",
-      "coherence": 0.47799001239122363,
-      "consequence": 3,
-      "countries": [
-        "brazil",
-        "france",
-        "spain"
-      ],
-      "country_count": 3,
-      "editorial_day": "2026-12-27",
-      "headline": "Hezbolá confirma la muerte de su jefe militar en un bombardeo israelí en el sur de Beirut",
-      "independent_source_count": 9,
-      "members": [
-        {
-          "language": "fr",
-          "source": "lemonde.fr",
-          "source_country": "france",
-          "url": "https://www.lemonde.fr/international/article/2026/12/27/liban-le-hezbollah-confirme-la-mort-de-son-chef-militaire-dans-une-frappe-d-israel-au-sud-de-beyrouth_6825664_3210.html"
-        },
-        {
-          "language": "fr",
-          "source": "lefigaro.fr",
-          "source_country": "france",
-          "url": "https://www.lefigaro.fr/international/le-hezbollah-confirme-la-mort-de-son-chef-militaire-dans-une-frappe-israelienne-au-sud-de-beyrouth-20261227"
-        },
-        {
-          "language": "fr",
-          "source": "mediapart.fr",
-          "source_country": "france",
-          "url": "https://www.mediapart.fr/journal/international/271226/le-hezbollah-confirme-la-mort-de-son-chef-militaire-tue-par-israel-au-sud-de-beyrouth"
-        },
-        {
-          "language": "fr",
-          "source": "francetvinfo.fr",
-          "source_country": "france",
-          "url": "https://www.franceinfo.fr/monde/proche-orient/liban/le-hezbollah-confirme-la-mort-de-son-chef-militaire-dans-une-frappe-israelienne-au-sud-de-beyrouth_8345765.html#xtor=RSS-3-[lestitres]"
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261227-trump-refuse-de-signer-la-loi-de-restriction-des-exportations-de-puces-mais-la-laissera-entrer-en-vigueur"
         },
         {
           "language": "es",
           "source": "elpais.com",
           "source_country": "spain",
-          "url": "https://elpais.com/internacional/2026-12-26/el-ejercito-israeli-asegura-haber-matado-al-jefe-militar-de-hezbola-en-un-bombardeo-aereo-cerca-de-beirut.html"
+          "url": "https://elpais.com/us/2026-12-27/trump-dice-que-no-firmara-la-ley-que-restringe-la-exportacion-de-chips-pero-tampoco-impedira-que-entre-en-vigor.html"
         },
         {
           "language": "es",
-          "source": "lavanguardia.com",
+          "source": "20minutos.es",
           "source_country": "spain",
-          "url": "https://www.lavanguardia.com/internacional/20261226/11717345/israel-dice-matado-jefe-mayor-hizbula.html"
+          "url": "https://www.20minutos.es/internacional/trump-cambia-opinion-no-firmara-ley-control-chips-que-rechaza-china_7078143_0.html"
         },
         {
-          "language": "es",
-          "source": "elespanol.com",
-          "source_country": "spain",
-          "url": "https://www.elespanol.com/mundo/oriente-proximo/20261226/israel-asegura-matado-jefe-mayor-hezbola-bombardeo-aereo-cerca-beirut/1003744507975_0.html"
+          "language": "en",
+          "source": "bbc.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "language": "de",
+          "source": "tagesschau.de",
+          "source_country": "germany",
+          "url": "https://www.tagesschau.de/ausland/amerika/trump-ki-chips-china-100.html"
+        },
+        {
+          "language": "en",
+          "source": "euronews.com",
+          "source_country": "it",
+          "url": "https://www.euronews.com/2026/12/28/trump-says-he-wont-sign-chips-export-control-bill"
         },
         {
           "language": "pt",
           "source": "globo.com",
           "source_country": "brazil",
-          "url": "https://g1.globo.com/mundo/noticia/2026/12/27/exercito-israelense-mata-comandante-do-hezbollah-afirma-grupo.ghtml"
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/27/trump-anuncia-que-nao-assinara-lei-sobre-exportacao-de-chips-china.ghtml"
         },
         {
-          "language": "fr",
-          "source": "lopinion.fr",
-          "source_country": "france",
-          "url": "https://www.lopinion.fr/international/liban-le-hezbollah-annonce-la-mort-de-son-chef-militaire"
+          "language": "en",
+          "source": "fox10phoenix.com",
+          "source_country": "united-states",
+          "url": "https://www.fox10phoenix.com/news/trump-says-he-wont-sign-new-chip-export-bill-he-wont-veto-either"
+        },
+        {
+          "language": "en",
+          "source": "fox5ny.com",
+          "source_country": "united-states",
+          "url": "https://www.fox5ny.com/news/trump-says-he-wont-sign-new-chip-export-bill-he-wont-veto-either"
+        },
+        {
+          "language": "en",
+          "source": "thehindubusinessline.com",
+          "source_country": "india",
+          "url": "https://www.thehindubusinessline.com/info-tech/trump-says-he-wont-sign-chips-export-control-bill-but-it-will-become-law-without-him/article71863810.ece"
+        },
+        {
+          "language": "de",
+          "source": "gmx.at",
+          "source_country": "au",
+          "url": "https://www.gmx.at/magazine/politik/us-politik/trump-chipgesetz-unterzeichnen-stoppen-43090806"
+        },
+        {
+          "language": "es",
+          "source": "biobiochile.cl",
+          "source_country": "ci",
+          "url": "https://www.biobiochile.cl/noticias/internacional/eeuu/2026/12/27/trump-cambia-de-opinion-y-dice-que-no-firmara-ley-de-control-de-las-exportaciones-de-chips.shtml"
+        },
+        {
+          "language": "es",
+          "source": "lopezdoriga.com",
+          "source_country": "mx",
+          "url": "https://lopezdoriga.com/ciencia-tecnologia/trump-rechaza-firmar-controles-a-chips-por-riesgo-para-su-relacion-con-china/"
+        },
+        {
+          "language": "en",
+          "source": "bbc.com",
+          "source_country": "united-kingdom",
+          "url": "https://www.bbc.com/news/articles/cr4ggw79p2qvo"
         }
       ],
       "mentioned_countries": [
-        "le",
-        "is"
+        "china"
       ],
-      "origin_country": "brazil",
-      "outbound_source": "lavanguardia.com",
-      "outbound_url": "https://www.lavanguardia.com/internacional/20261226/11717345/israel-dice-matado-jefe-mayor-hizbula.html",
-      "rank": 2,
-      "reference_newsroom_count": 8,
+      "origin_country": "au",
+      "outbound_source": "globo.com",
+      "outbound_url": "https://g1.globo.com/mundo/noticia/2026/12/27/trump-anuncia-que-nao-assinara-lei-sobre-exportacao-de-chips-china.ghtml",
+      "rank": 1,
+      "reference_newsroom_count": 7,
       "reference_newsrooms": [
-        "elespanol.com",
+        "20minutos.es",
+        "bbc.co.uk",
         "elpais.com",
-        "francetvinfo.fr",
+        "euronews.com",
         "globo.com",
-        "lavanguardia.com",
-        "lefigaro.fr",
-        "lemonde.fr",
-        "mediapart.fr"
+        "rfi.fr",
+        "tagesschau.de"
       ],
       "score": {
         "components": {
-          "coherence": 0.478,
-          "corroboration": 0.6,
+          "coherence": 0.4673,
+          "corroboration": 0.8462,
+          "editorial_weight": 0.4667,
+          "freshness": 1.0,
+          "geographic_relevance": 1.0,
+          "impact": 1.0,
+          "novelty": 1.0,
+          "prominence": 0.7778,
+          "source_reliability": 0.814
+        },
+        "total": 0.7767,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "trump",
+      "subject_names": [
+        "donald trump",
+        "somalia",
+        "taiwan",
+        "trump"
+      ],
+      "subject_newsroom_count": 33,
+      "summary": "El presidente Donald Trump anunció que no firmará la nueva ley que impone controles estrictos a la exportación de chips, en particular los usados para inteligencia artificial, pero tampoco ejercerá el veto, por lo que la medida entrará en vigor sin su firma; varios medios coinciden en que su decisión evita bloquear la norma y podría responder a preocupaciones sobre la relación con China."
+    },
+    {
+      "cluster_id": "subject-tiakola-113847afcc95",
+      "coherence": 0.47933552545716596,
+      "consequence": 3,
+      "countries": [
+        "france",
+        "it",
+        "sg",
+        "spain",
+        "united-kingdom"
+      ],
+      "country_count": 5,
+      "editorial_day": "2026-12-28",
+      "headline": "Al menos 21 muertos en una estampida antes del concierto de Tiakola en Camerún",
+      "independent_source_count": 9,
+      "members": [
+        {
+          "language": "fr",
+          "source": "liberation.fr",
+          "source_country": "france",
+          "url": "https://www.liberation.fr/international/afrique/concert-de-tiakola-au-cameroun-une-bousculade-fait-au-moins-neuf-morts-20261227_KSHSZWHGANACXHA6AHIXWXLXUQ/"
+        },
+        {
+          "language": "fr",
+          "source": "la-croix.com",
+          "source_country": "france",
+          "url": "https://www.la-croix.com/cameroun-21-morts-et-31-blesses-dans-une-bousculade-avant-un-concert-du-rappeur-tiakola-20261227"
+        },
+        {
+          "language": "fr",
+          "source": "france24.com",
+          "source_country": "france",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261228-cameroun-21-morts-et-plusieurs-bless%C3%A9s-dans-une-bousculade-lors-d-un-concert"
+        },
+        {
+          "language": "es",
+          "source": "lavanguardia.com",
+          "source_country": "spain",
+          "url": "https://www.lavanguardia.com/internacional/20261227/11717600/nueve-muertas-camerun-concierto-rapero-tiakola.html"
+        },
+        {
+          "language": "en",
+          "source": "theguardian.com",
+          "source_country": "united-kingdom",
+          "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon"
+        },
+        {
+          "language": "en",
+          "source": "bbc.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "language": "it",
+          "source": "repubblica.it",
+          "source_country": "it",
+          "url": "https://www.repubblica.it/esteri/2026/12/27/news/camerun_calca_concerto_tiakola_9_morti-425827829/?rss"
+        },
+        {
+          "language": "fr",
+          "source": "senenews.com",
+          "source_country": "sg",
+          "url": "https://www.senenews.com/senenews-people/drame-au-concert-de-tiakola-a-yaounde-21-morts-confirmees_610788.html"
+        },
+        {
+          "language": "fr",
+          "source": "radiofrance.fr",
+          "source_country": "france",
+          "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/cameroun-21-morts-et-31-blesses-dans-une-bousculade-avant-un-concert-du-rappeur-tiakola-8899821"
+        }
+      ],
+      "mentioned_countries": [
+        "france",
+        "cm"
+      ],
+      "origin_country": "france",
+      "outbound_source": "lavanguardia.com",
+      "outbound_url": "https://www.lavanguardia.com/internacional/20261227/11717600/nueve-muertas-camerun-concierto-rapero-tiakola.html",
+      "rank": 2,
+      "reference_newsroom_count": 8,
+      "reference_newsrooms": [
+        "bbc.co.uk",
+        "france24.com",
+        "la-croix.com",
+        "lavanguardia.com",
+        "liberation.fr",
+        "radiofrance.fr",
+        "repubblica.it",
+        "theguardian.com"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.4793,
+          "corroboration": 0.7143,
           "editorial_weight": 0.5,
           "freshness": 1.0,
           "geographic_relevance": 1.0,
@@ -235,59 +251,44 @@
           "prominence": 0.6923,
           "source_reliability": 0.7647
         },
-        "total": 0.7564,
+        "total": 0.768,
         "weights_version": "2026-08-20.4"
       },
-      "subject_label": "hezbollah",
+      "subject_label": "tiakola",
       "subject_names": [
-        "beirut",
-        "beyrouth",
-        "estado mayor",
-        "hezbola",
-        "hezbollah",
-        "israel",
-        "liban",
-        "libano"
+        "cameroon",
+        "cameroun",
+        "french",
+        "tiakola"
       ],
-      "subject_newsroom_count": 21,
-      "summary": "El movimiento chií libanés Hezbolá anunció que su jefe militar, identificado por los medios como Bilal Abou Issa, murió en una huelga aérea israelí en el sur de Beirut; varios artículos señalan que ataques israelíes también alcanzaron el este del Líbano en el marco de estos bombardeos."
+      "subject_newsroom_count": 10,
+      "summary": "Antes del concierto del rapero francés Tiakola en Yaoundé, Camerún, se produjo una bousculade/estampida en la que al menos 21 personas murieron y decenas resultaron heridas (informes indican 31 heridos). El incidente ocurrió en las inmediaciones del estadio/sitio del espectáculo y, tras la tragedia, las autoridades detuvieron a organizadores mientras se investigan las circunstancias exactas."
     },
     {
-      "cluster_id": "subject-congo-caab7f903fc3",
-      "coherence": 0.47960680181221027,
+      "cluster_id": "subject-congo-c771764948ba",
+      "coherence": 0.49385207296914724,
       "consequence": 3,
       "countries": [
+        "as",
         "brazil",
-        "france",
         "germany",
+        "gt",
+        "india",
         "it",
-        "mx",
-        "po",
+        "rp",
         "spain",
         "united-states"
       ],
-      "country_count": 8,
-      "editorial_day": "2026-12-27",
-      "headline": "El brote de ébola en la República Democrática del Congo supera los 7.000 muertos",
+      "country_count": 9,
+      "editorial_day": "2026-12-28",
+      "headline": "El brote de ébola en la RDC supera los 14.000 casos y causa más de 7.000 muertes",
       "independent_source_count": 12,
       "members": [
-        {
-          "language": "fr",
-          "source": "francetvinfo.fr",
-          "source_country": "france",
-          "url": "https://www.franceinfo.fr/sante/maladie/ebola/l-epidemie-d-ebola-a-fait-plus-de-7-000-morts-en-republique-democratique-du-congo_8345450.html#xtor=RSS-3-%5Bmonde%5D"
-        },
         {
           "language": "es",
           "source": "lavanguardia.com",
           "source_country": "spain",
           "url": "https://www.lavanguardia.com/internacional/20261226/11717152/congo-afirma-numero-fallecidos-brote-ebola-supera-7-000.html"
-        },
-        {
-          "language": "es",
-          "source": "20minutos.es",
-          "source_country": "spain",
-          "url": "https://www.20minutos.es/internacional/brote-ebola-republica-democratica-congo-supera-los-7-000-muertos_7077894_0.html"
         },
         {
           "language": "en",
@@ -296,260 +297,362 @@
           "url": "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-world-4025-rdf"
         },
         {
+          "language": "en",
+          "source": "euronews.com",
+          "source_country": "it",
+          "url": "https://www.euronews.com/2026/12/27/ebola-epidemic-claims-over-7000-lives-from-nearly-14000-cases-in-dr-congo"
+        },
+        {
+          "language": "en",
+          "source": "npr.org",
+          "source_country": "united-states",
+          "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says"
+        },
+        {
+          "language": "en",
+          "source": "pbs.org",
+          "source_country": "united-states",
+          "url": "https://www.pbs.org/newshour/health/the-number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says"
+        },
+        {
           "language": "pt",
           "source": "globo.com",
           "source_country": "brazil",
           "url": "https://g1.globo.com/saude/noticia/2026/12/26/numero-de-mortos-por-ebola-ultrapassa-7-mil-no-congo.ghtml"
         },
         {
-          "language": "pt",
-          "source": "sapo.pt",
-          "source_country": "po",
-          "url": "https://sapo.pt/artigo/surto-de-ebola-no-congo-faz-mais-de-7-000-mortos-6b307368425707e5abd8020b"
+          "language": "en",
+          "source": "calcuttanews.net",
+          "source_country": "india",
+          "url": "http://www.calcuttanews.net/news/279526782/over-7-000-dead-in-congo-ebola-outbreak-ministry-says"
         },
         {
           "language": "en",
-          "source": "wn.com",
+          "source": "australiannews.net",
+          "source_country": "as",
+          "url": "http://www.australiannews.net/news/279526782/over-7-000-dead-in-congo-ebola-outbreak-ministry-says"
+        },
+        {
+          "language": "en",
+          "source": "manilatimes.net",
+          "source_country": "rp",
+          "url": "https://www.manilatimes.net/2026/12/28/world/americas-emea/the-number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says/2497990"
+        },
+        {
+          "language": "en",
+          "source": "wmuk.org",
           "source_country": "united-states",
-          "url": "https://article.wn.com/view/2026/12/26/DR_Congo_Ebola_death_toll_surpasses_7000_government_data_sho/"
+          "url": "https://www.wmuk.org/npr-news/2026-12-27/the-number-of-confirmed-ebola-cases-in-congo-tops-14-000-government-says"
+        },
+        {
+          "language": "en",
+          "source": "wyso.org",
+          "source_country": "united-states",
+          "url": "https://www.wyso.org/2026-12-27/the-number-of-confirmed-ebola-cases-in-congo-tops-14-000-government-says"
         },
         {
           "language": "es",
-          "source": "lajornadasanluis.com.mx",
-          "source_country": "mx",
-          "url": "https://lajornadasanluis.com.mx/ultimo-brote-de-ebola-ha-matado-a-mas-de-7-mil-personas-en-republica-democratica-del-congo/"
-        },
-        {
-          "language": "fr",
-          "source": "dna.fr",
-          "source_country": "france",
-          "url": "https://www.dna.fr/sante/2026/12/26/epidemie-d-ebola-le-bilan-grimpe-a-plus-de-7-000-morts-pres-de-14-000-cas-confirmes-a-ce-stade"
-        },
-        {
-          "language": "fr",
-          "source": "estrepublicain.fr",
-          "source_country": "france",
-          "url": "https://www.estrepublicain.fr/sante/2026/12/26/epidemie-d-ebola-le-bilan-grimpe-a-plus-de-7-000-morts-pres-de-14-000-cas-confirmes-a-ce-stade"
-        },
-        {
-          "language": "it",
-          "source": "gazzettadiparma.it",
-          "source_country": "it",
-          "url": "https://www.gazzettadiparma.it/italia-mondo/2026/12/26/news/oltre-7mila-morti-per-l-epidemia-di-ebola-nella-repubblica-democratica-del-congo-989696/"
-        },
-        {
-          "language": "it",
-          "source": "ilgiornaledivicenza.it",
-          "source_country": "it",
-          "url": "https://www.ilgiornaledivicenza.it/news/mondo/oltre-7mila-morti-per-l-epidemia-di-ebola-nella-repubblica-democratica-del-congo-1.13222380"
+          "source": "dca.gob.gt",
+          "source_country": "gt",
+          "url": "https://dca.gob.gt/noticias-guatemala-diario-centro-america/republica-democratica-del-congo-supera-14-mil-casos-de-ebola-incluidos-mas-de-7-mil-muertos/"
         }
       ],
       "mentioned_countries": [
         "cf"
       ],
-      "origin_country": "brazil",
+      "origin_country": "as",
       "outbound_source": "globo.com",
       "outbound_url": "https://g1.globo.com/saude/noticia/2026/12/26/numero-de-mortos-por-ebola-ultrapassa-7-mil-no-congo.ghtml",
       "rank": 3,
-      "reference_newsroom_count": 5,
+      "reference_newsroom_count": 6,
       "reference_newsrooms": [
-        "20minutos.es",
         "dw.com",
-        "francetvinfo.fr",
+        "euronews.com",
         "globo.com",
-        "lavanguardia.com"
+        "lavanguardia.com",
+        "npr.org",
+        "pbs.org"
       ],
       "score": {
         "components": {
-          "coherence": 0.4796,
-          "corroboration": 0.8,
-          "editorial_weight": 0.3846,
+          "coherence": 0.4939,
+          "corroboration": 0.8182,
+          "editorial_weight": 0.4286,
           "freshness": 1.0,
           "geographic_relevance": 1.0,
           "impact": 1.0,
           "novelty": 1.0,
           "prominence": 0.75,
-          "source_reliability": 0.7838
+          "source_reliability": 0.7895
         },
-        "total": 0.7515,
+        "total": 0.7659,
         "weights_version": "2026-08-20.4"
       },
       "subject_label": "congo",
       "subject_names": [
-        "congo",
-        "kinshasa"
+        "congo"
       ],
-      "subject_newsroom_count": 9,
-      "summary": "Los artículos coinciden en que el último brote de ébola en la República Democrática del Congo ha causado más de 7.000 muertes; las informaciones también indican cerca de 14.000 casos confirmados según datos oficiales citados en varios textos."
+      "subject_newsroom_count": 7,
+      "summary": "El gobierno de la República Democrática del Congo ha informado que el número de casos confirmados de ébola ha superado los 14.000 y que el brote ha provocado más de 7.000 fallecidos, según los datos oficiales recopilados durante la epidemia."
     },
     {
-      "cluster_id": "subject-hezbollah-6550822d9f3d",
-      "coherence": 0.5040585898128002,
+      "cluster_id": "subject-trump-9892db31d546",
+      "coherence": 0.5665992926788689,
       "consequence": 3,
       "countries": [
-        "be",
-        "france"
+        "brazil",
+        "india",
+        "it",
+        "ni",
+        "sy",
+        "sz",
+        "united-kingdom",
+        "united-states"
       ],
-      "country_count": 2,
-      "editorial_day": "2026-12-27",
-      "headline": "Israel realiza ataques en Líbano y el presidente libanés denuncia una \"peligrosa escalada\"",
-      "independent_source_count": 5,
-      "members": [
-        {
-          "language": "fr",
-          "source": "lefigaro.fr",
-          "source_country": "france",
-          "url": "https://www.lefigaro.fr/international/frappes-israeliennes-au-liban-le-president-denonce-une-dangereuse-escalade-20261227"
-        },
-        {
-          "language": "fr",
-          "source": "liberation.fr",
-          "source_country": "france",
-          "url": "https://www.liberation.fr/international/moyen-orient/israel-frappe-le-liban-et-tue-le-chef-militaire-du-hezbollah-le-president-aoun-denonce-une-dangereuse-escalade-20261227_TUNKIHYS4BB6DI2Q6VWXPQ2CCE/"
-        },
-        {
-          "language": "fr",
-          "source": "la-croix.com",
-          "source_country": "france",
-          "url": "https://www.la-croix.com/international/guerre-au-moyen-orient-le-president-libanais-denonce-une-dangereuse-escalade-apres-les-frappes-israeliennes-20261227"
-        },
-        {
-          "language": "fr",
-          "source": "francetvinfo.fr",
-          "source_country": "france",
-          "url": "https://www.franceinfo.fr/monde/proche-orient/liban/direct-frappes-israeliennes-au-liban-le-president-libanais-denonce-une-dangereuse-escalade_8345849.html#xtor=RSS-3-[lestitres]"
-        },
-        {
-          "language": "fr",
-          "source": "francetvinfo.fr",
-          "source_country": "france",
-          "url": "https://www.franceinfo.fr/monde/proche-orient/liban/direct-frappes-israeliennes-au-liban-le-president-libanais-denonce-une-dangereuse-escalade_8345849.html#xtor=RSS-3-%5Bmonde%5D"
-        },
-        {
-          "language": "fr",
-          "source": "dhnet.be",
-          "source_country": "be",
-          "url": "https://www.dhnet.be/dernieres-depeches/2026/12/27/le-liban-denonce-une-escalade-apres-une-serie-de-frappes-israeliennes-LBB5PH65CBHMHNJYN6KHQBFKG4/"
-        }
-      ],
-      "mentioned_countries": [
-        "le"
-      ],
-      "origin_country": "be",
-      "outbound_source": "liberation.fr",
-      "outbound_url": "https://www.liberation.fr/international/moyen-orient/israel-frappe-le-liban-et-tue-le-chef-militaire-du-hezbollah-le-president-aoun-denonce-une-dangereuse-escalade-20261227_TUNKIHYS4BB6DI2Q6VWXPQ2CCE/",
-      "rank": 4,
-      "reference_newsroom_count": 4,
-      "reference_newsrooms": [
-        "francetvinfo.fr",
-        "la-croix.com",
-        "lefigaro.fr",
-        "liberation.fr"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.5041,
-          "corroboration": 0.5,
-          "editorial_weight": 0.3333,
-          "freshness": 1.0,
-          "geographic_relevance": 1.0,
-          "impact": 1.0,
-          "novelty": 1.0,
-          "prominence": 0.5556,
-          "source_reliability": 0.68
-        },
-        "total": 0.7012,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "hezbollah",
-      "subject_names": [
-        "beirut",
-        "beyrouth",
-        "hezbollah",
-        "liban"
-      ],
-      "subject_newsroom_count": 21,
-      "summary": "Una serie de explosiones atribuida a ataques israelíes golpeó objetivos en Líbano, entre ellos la muerte del jefe militar de Hezbolá según los artículos, y el presidente libanés Michel Aoun calificó los hechos de \"peligrosa escalada\". Diversos medios coinciden en que las ofensivas provocaron condenas oficiales en Líbano y aumentaron las tensiones en la región."
-    },
-    {
-      "cluster_id": "subject-pakistan-8ba2b1a1a5cc",
-      "coherence": 0.45740021316022483,
-      "consequence": 3,
-      "countries": [
-        "id",
-        "nl",
-        "united-kingdom"
-      ],
-      "country_count": 3,
-      "editorial_day": "2026-12-27",
-      "headline": "Pakistán prohíbe la operación de la cadena Al Jazeera en el país",
-      "independent_source_count": 4,
+      "country_count": 8,
+      "editorial_day": "2026-12-28",
+      "headline": "Trump anuncia planes para prohibir envíos de dinero desde EE. UU. a Somalia",
+      "independent_source_count": 14,
       "members": [
         {
           "language": "en",
-          "source": "theguardian.com",
+          "source": "euronews.com",
+          "source_country": "it",
+          "url": "https://www.euronews.com/2026/12/27/trump-plans-to-ban-money-transfers-from-us-to-somalia-over-alleged-links-to-terrorism"
+        },
+        {
+          "language": "en",
+          "source": "pbs.org",
+          "source_country": "united-states",
+          "url": "https://www.pbs.org/newshour/politics/trump-targets-somali-remittances-in-new-national-security-move"
+        },
+        {
+          "language": "pt",
+          "source": "globo.com",
+          "source_country": "brazil",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/27/trump-anuncia-que-vai-proibir-envio-de-dinheiro-dos-eua-a-somalia.ghtml"
+        },
+        {
+          "language": "en",
+          "source": "prokerala.com",
+          "source_country": "india",
+          "url": "https://www.prokerala.com/news/articles/a1854357.html"
+        },
+        {
+          "language": "en",
+          "source": "allafrica.com",
+          "source_country": "ni",
+          "url": "https://allafrica.com/stories/202612280049.html"
+        },
+        {
+          "language": "de",
+          "source": "watson.ch",
+          "source_country": "sz",
+          "url": "https://www.watson.ch/international/usa/174551405-trump-will-somaliern-geldtransfers-in-heimatland-verbieten"
+        },
+        {
+          "language": "en",
+          "source": "wboc.com",
+          "source_country": "united-states",
+          "url": "https://www.wboc.com/news/national/trump-targets-somali-remittances-in-new-national-security-move/article_682f5e20-6d0d-5d5a-9d6c-84a20956699c.html"
+        },
+        {
+          "language": "en",
+          "source": "theepochtimes.com",
+          "source_country": "united-states",
+          "url": "https://www.theepochtimes.com/us/trump-announces-plans-to-ban-money-transfers-from-us-to-somalia-6141727"
+        },
+        {
+          "language": "en",
+          "source": "bbc.com",
           "source_country": "united-kingdom",
-          "url": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage"
+          "url": "https://www.bbc.com/news/articles/cqm223kp3py8o"
+        },
+        {
+          "language": "en",
+          "source": "wyff4.com",
+          "source_country": "united-states",
+          "url": "https://www.wyff4.com/article/trump-bans-somali-remittances-national-security/74799194"
+        },
+        {
+          "language": "en",
+          "source": "khqa.com",
+          "source_country": "united-states",
+          "url": "https://www.khqa.com/news/nation-world/trump-targets-somali-remittances-in-new-national-security-move/article_dff201bd-1354-59b5-97fe-f3ace4ff99e7.html"
         },
         {
           "language": "en",
           "source": "bbc.co.uk",
           "source_country": "united-kingdom",
-          "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cqm223kp3py8o"
         },
         {
-          "language": "nl",
-          "source": "nos.nl",
-          "source_country": "nl",
-          "url": "https://nos.nl/l/2645432"
+          "language": "en",
+          "source": "wiky.com",
+          "source_country": "united-states",
+          "url": "https://wiky.com/2026/12/27/trump-seeks-to-ban-somalis-from-sending-money-from-us-to-somalia/"
         },
         {
-          "language": "ind",
-          "source": "liputan6.com",
-          "source_country": "id",
-          "url": "https://www.liputan6.com/global/read/8360535/pakistan-larang-al-jazeera-beroperasi"
+          "language": "tur",
+          "source": "sana.sy",
+          "source_country": "sy",
+          "url": "https://sana.sy/tr/international/2341922/"
         }
       ],
       "mentioned_countries": [
-        "pk"
+        "so",
+        "united-states"
       ],
-      "origin_country": "id",
-      "outbound_source": "bbc.co.uk",
-      "outbound_url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
-      "rank": 5,
-      "reference_newsroom_count": 3,
+      "origin_country": "brazil",
+      "outbound_source": "globo.com",
+      "outbound_url": "https://g1.globo.com/mundo/noticia/2026/12/27/trump-anuncia-que-vai-proibir-envio-de-dinheiro-dos-eua-a-somalia.ghtml",
+      "rank": 4,
+      "reference_newsroom_count": 4,
       "reference_newsrooms": [
         "bbc.co.uk",
-        "nos.nl",
-        "theguardian.com"
+        "euronews.com",
+        "globo.com",
+        "pbs.org"
       ],
       "score": {
         "components": {
-          "coherence": 0.4574,
-          "corroboration": 0.6,
-          "editorial_weight": 0.2727,
+          "coherence": 0.5666,
+          "corroboration": 0.8,
+          "editorial_weight": 0.3333,
           "freshness": 1.0,
           "geographic_relevance": 1.0,
           "impact": 1.0,
           "novelty": 1.0,
-          "prominence": 0.5,
-          "source_reliability": 0.5789
+          "prominence": 0.7778,
+          "source_reliability": 0.8
         },
-        "total": 0.6843,
+        "total": 0.7513,
         "weights_version": "2026-08-20.4"
       },
-      "subject_label": "pakistan",
+      "subject_label": "trump",
       "subject_names": [
-        "jazeera",
-        "pakistan"
+        "donald trump",
+        "somalia",
+        "taiwan",
+        "trump"
       ],
-      "subject_newsroom_count": 5,
-      "summary": "Las autoridades paquistaníes han prohibido que la red de noticias Al Jazeera opere en Pakistán; los gobiernos citaron la cobertura del canal sobre un ataque a una mina de oro como motivo de la suspensión, y la medida implica el cierre de sus oficinas y la restricción de sus actividades en el país."
+      "subject_newsroom_count": 33,
+      "summary": "Varios informes coinciden en que el presidente Donald Trump dijo que tiene la intención de prohibir las transferencias de dinero de Estados Unidos a Somalia, indicando que la medida se vincula a preocupaciones de seguridad nacional y presuntos lazos con el terrorismo."
+    },
+    {
+      "cluster_id": "subject-etats-unis-47d2e091843e",
+      "coherence": 0.4271184616212076,
+      "consequence": 3,
+      "countries": [
+        "france",
+        "spain"
+      ],
+      "country_count": 2,
+      "editorial_day": "2026-12-28",
+      "headline": "Cuba rompe relaciones diplomáticas con Estados Unidos tras ataques",
+      "independent_source_count": 6,
+      "members": [
+        {
+          "language": "fr",
+          "source": "lefigaro.fr",
+          "source_country": "france",
+          "url": "https://www.lefigaro.fr/international/en-direct-cuba-les-etats-unis-lance-une-premiere-frappe-a-la-havane-et-menacent-d-une-attaque-plus-puissante-20261228"
+        },
+        {
+          "language": "fr",
+          "source": "lefigaro.fr",
+          "source_country": "france",
+          "url": "https://www.lefigaro.fr/international/attaques-a-cuba-la-havane-annonce-la-rupture-de-ses-relations-diplomatiques-avec-les-etats-unis-20261228"
+        },
+        {
+          "language": "fr",
+          "source": "la-croix.com",
+          "source_country": "france",
+          "url": "https://www.la-croix.com/international/cuba-donald-trump-annonce-que-les-etats-unis-ont-frappe-le-port-de-la-havane-20261228"
+        },
+        {
+          "language": "fr",
+          "source": "francetvinfo.fr",
+          "source_country": "france",
+          "url": "https://www.franceinfo.fr/monde/cuba/les-etats-unis-ont-lance-une-frappe-de-precision-contre-cuba-annonce-donald-trump_8346746.html#xtor=RSS-3-[lestitres]"
+        },
+        {
+          "language": "fr",
+          "source": "rfi.fr",
+          "source_country": "france",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261228-les-%C3%A9tats-unis-ont-lanc%C3%A9-une-frappe-de-pr%C3%A9cision-contre-cuba-selon-le-pr%C3%A9sident-donald-trump"
+        },
+        {
+          "language": "fr",
+          "source": "lexpress.fr",
+          "source_country": "france",
+          "url": "https://www.lexpress.fr/monde/amerique/en-direct-les-etats-unis-annoncent-avoir-frappe-des-sites-militaires-a-cuba-URIZZHILUNHVXABYRWKALJKY6A/"
+        },
+        {
+          "language": "es",
+          "source": "abc.es",
+          "source_country": "spain",
+          "url": "https://www.abc.es/internacional/estados-unidos-ataca-cuba-directo-ultima-hora-20261228084630-di.html"
+        }
+      ],
+      "mentioned_countries": [
+        "united-states"
+      ],
+      "origin_country": "france",
+      "outbound_source": "rfi.fr",
+      "outbound_url": "https://www.rfi.fr/fr/am%C3%A9riques/20261228-les-%C3%A9tats-unis-ont-lanc%C3%A9-une-frappe-de-pr%C3%A9cision-contre-cuba-selon-le-pr%C3%A9sident-donald-trump",
+      "rank": 5,
+      "reference_newsroom_count": 6,
+      "reference_newsrooms": [
+        "abc.es",
+        "francetvinfo.fr",
+        "la-croix.com",
+        "lefigaro.fr",
+        "lexpress.fr",
+        "rfi.fr"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.4271,
+          "corroboration": 0.5,
+          "editorial_weight": 0.4286,
+          "freshness": 1.0,
+          "geographic_relevance": 1.0,
+          "impact": 1.0,
+          "novelty": 1.0,
+          "prominence": 0.6,
+          "source_reliability": 0.7241
+        },
+        "total": 0.7183,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "etats-unis",
+      "subject_names": [
+        "america",
+        "donald trump",
+        "eeuu",
+        "estados unidos",
+        "etats-unis",
+        "habana",
+        "havana",
+        "havane",
+        "kuba",
+        "mexico",
+        "onu",
+        "somalia",
+        "taiwan",
+        "trump",
+        "usa",
+        "venezuela",
+        "washington"
+      ],
+      "subject_newsroom_count": 17,
+      "summary": "Tras ataques estadounidenses en La Habana, el gobierno cubano negó haber tenido contacto con Washington antes, durante o después de las operaciones, anunció la ruptura de relaciones diplomáticas y convocó a manifestaciones frente a la embajada estadounidense."
     }
   ],
-  "discarded_ingested": 210,
+  "discarded_ingested": 289,
   "discarded_kept": 5,
-  "generated_at": "2026-12-27T11:57:30.721880+00:00",
+  "generated_at": "2026-12-28T14:42:54.417343+00:00",
   "language": "es",
   "period": "day",
   "schema_version": 2,

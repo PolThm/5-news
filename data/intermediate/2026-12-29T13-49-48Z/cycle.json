@@ -1,0 +1,40 @@
+{
+  "articles_collected": 10569,
+  "briefings_path": "data/briefings",
+  "clusters_after_grouping": 9210,
+  "clusters_selected": 11,
+  "completed": true,
+  "cycle_id": "2026-12-29T13-49-48Z",
+  "degraded": true,
+  "failures": [
+    {
+      "adapter": "rss",
+      "detail": "nouvelobs.com: HTTP 404"
+    },
+    {
+      "adapter": "rss",
+      "detail": "euronews.com: HTTP 404"
+    },
+    {
+      "adapter": "gateway",
+      "detail": "subject-espana-0fc0b8f34398: HTTP 400"
+    },
+    {
+      "adapter": "gateway",
+      "detail": "subject-espana-0fc0b8f34398: HTTP 400"
+    },
+    {
+      "adapter": "claude",
+      "detail": "cluster subject-ukraine-a05f8b644663: response was not valid JSON (likely truncated or refused): Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "adapter": "gateway",
+      "detail": "subject-espana-0fc0b8f34398: HTTP 400"
+    }
+  ],
+  "groups_after_dedupe": 9376,
+  "phase": "published",
+  "published": true,
+  "started_at": "2026-12-29T13:49:48.267967+00:00",
+  "summarize_batches": {}
+}

@@ -1,634 +1,321 @@
 {
   "clusters": [
     {
-      "cluster_id": "subject-trump-1dda87de8cb0",
-      "coherence": 0.4673436755810638,
+      "cluster_id": "subject-gaza-f6ce3d2e14da",
+      "coherence": 0.49305903198530265,
       "consequence": 3,
       "countries": [
-        "au",
         "brazil",
-        "ci",
+        "es",
         "france",
-        "germany",
-        "india",
+        "is",
         "it",
-        "mx",
+        "po",
+        "sn",
         "spain",
-        "united-kingdom",
         "united-states"
       ],
-      "country_count": 11,
-      "editorial_day": "2026-12-28",
-      "headline": "Trump no firmará la ley que restringe las exportaciones de chips pero la dejará convertirse en ley",
-      "independent_source_count": 14,
+      "country_count": 9,
+      "editorial_day": "2026-12-29",
+      "headline": "El Ministerio de Salud de Gaza sitúa el saldo de muertos en 75.000",
+      "independent_source_count": 16,
       "members": [
+        {
+          "language": "fr",
+          "source": "lemonde.fr",
+          "source_country": "france",
+          "url": "https://www.lemonde.fr/guerre-au-proche-orient/article/2026/12/29/bande-de-gaza-75-000-personnes-ont-ete-tuees-depuis-le-debut-de-la-guerre-selon-le-ministere-de-la-sante-du-hamas_6826223_6325529.html"
+        },
+        {
+          "language": "fr",
+          "source": "liberation.fr",
+          "source_country": "france",
+          "url": "https://www.liberation.fr/international/moyen-orient/le-bilan-des-morts-a-gaza-atteint-75-000-selon-le-ministere-de-la-sante-20261229_7O4F6DXKSBCJBIB7KC4D3GQCIU/"
+        },
+        {
+          "language": "fr",
+          "source": "la-croix.com",
+          "source_country": "france",
+          "url": "https://www.la-croix.com/international/gaza-le-bilan-des-morts-atteint-75-000-selon-le-ministere-de-la-sante-20261228"
+        },
         {
           "language": "fr",
           "source": "rfi.fr",
           "source_country": "france",
-          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261227-trump-refuse-de-signer-la-loi-de-restriction-des-exportations-de-puces-mais-la-laissera-entrer-en-vigueur"
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261228-palestine-le-bilan-des-morts-%C3%A0-gaza-atteint-75-000-personnes-selon-le-minist%C3%A8re-de-la-sant%C3%A9"
         },
         {
           "language": "es",
           "source": "elpais.com",
           "source_country": "spain",
-          "url": "https://elpais.com/us/2026-12-27/trump-dice-que-no-firmara-la-ley-que-restringe-la-exportacion-de-chips-pero-tampoco-impedira-que-entre-en-vigor.html"
-        },
-        {
-          "language": "es",
-          "source": "20minutos.es",
-          "source_country": "spain",
-          "url": "https://www.20minutos.es/internacional/trump-cambia-opinion-no-firmara-ley-control-chips-que-rechaza-china_7078143_0.html"
-        },
-        {
-          "language": "en",
-          "source": "bbc.co.uk",
-          "source_country": "united-kingdom",
-          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "language": "de",
-          "source": "tagesschau.de",
-          "source_country": "germany",
-          "url": "https://www.tagesschau.de/ausland/amerika/trump-ki-chips-china-100.html"
-        },
-        {
-          "language": "en",
-          "source": "euronews.com",
-          "source_country": "it",
-          "url": "https://www.euronews.com/2026/12/28/trump-says-he-wont-sign-chips-export-control-bill"
-        },
-        {
-          "language": "pt",
-          "source": "globo.com",
-          "source_country": "brazil",
-          "url": "https://g1.globo.com/mundo/noticia/2026/12/27/trump-anuncia-que-nao-assinara-lei-sobre-exportacao-de-chips-china.ghtml"
-        },
-        {
-          "language": "en",
-          "source": "fox10phoenix.com",
-          "source_country": "united-states",
-          "url": "https://www.fox10phoenix.com/news/trump-says-he-wont-sign-new-chip-export-bill-he-wont-veto-either"
-        },
-        {
-          "language": "en",
-          "source": "fox5ny.com",
-          "source_country": "united-states",
-          "url": "https://www.fox5ny.com/news/trump-says-he-wont-sign-new-chip-export-bill-he-wont-veto-either"
-        },
-        {
-          "language": "en",
-          "source": "thehindubusinessline.com",
-          "source_country": "india",
-          "url": "https://www.thehindubusinessline.com/info-tech/trump-says-he-wont-sign-chips-export-control-bill-but-it-will-become-law-without-him/article71863810.ece"
-        },
-        {
-          "language": "de",
-          "source": "gmx.at",
-          "source_country": "au",
-          "url": "https://www.gmx.at/magazine/politik/us-politik/trump-chipgesetz-unterzeichnen-stoppen-43090806"
-        },
-        {
-          "language": "es",
-          "source": "biobiochile.cl",
-          "source_country": "ci",
-          "url": "https://www.biobiochile.cl/noticias/internacional/eeuu/2026/12/27/trump-cambia-de-opinion-y-dice-que-no-firmara-ley-de-control-de-las-exportaciones-de-chips.shtml"
-        },
-        {
-          "language": "es",
-          "source": "lopezdoriga.com",
-          "source_country": "mx",
-          "url": "https://lopezdoriga.com/ciencia-tecnologia/trump-rechaza-firmar-controles-a-chips-por-riesgo-para-su-relacion-con-china/"
-        },
-        {
-          "language": "en",
-          "source": "bbc.com",
-          "source_country": "united-kingdom",
-          "url": "https://www.bbc.com/news/articles/cr4ggw79p2qvo"
-        }
-      ],
-      "mentioned_countries": [
-        "china"
-      ],
-      "origin_country": "au",
-      "outbound_source": "globo.com",
-      "outbound_url": "https://g1.globo.com/mundo/noticia/2026/12/27/trump-anuncia-que-nao-assinara-lei-sobre-exportacao-de-chips-china.ghtml",
-      "rank": 1,
-      "reference_newsroom_count": 7,
-      "reference_newsrooms": [
-        "20minutos.es",
-        "bbc.co.uk",
-        "elpais.com",
-        "euronews.com",
-        "globo.com",
-        "rfi.fr",
-        "tagesschau.de"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.4673,
-          "corroboration": 0.8462,
-          "editorial_weight": 0.4667,
-          "freshness": 1.0,
-          "geographic_relevance": 1.0,
-          "impact": 1.0,
-          "novelty": 1.0,
-          "prominence": 0.7778,
-          "source_reliability": 0.814
-        },
-        "total": 0.7767,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "trump",
-      "subject_names": [
-        "donald trump",
-        "somalia",
-        "taiwan",
-        "trump"
-      ],
-      "subject_newsroom_count": 33,
-      "summary": "El presidente Donald Trump anunció que no firmará la nueva ley que impone controles estrictos a la exportación de chips, en particular los usados para inteligencia artificial, pero tampoco ejercerá el veto, por lo que la medida entrará en vigor sin su firma; varios medios coinciden en que su decisión evita bloquear la norma y podría responder a preocupaciones sobre la relación con China."
-    },
-    {
-      "cluster_id": "subject-tiakola-113847afcc95",
-      "coherence": 0.47933552545716596,
-      "consequence": 3,
-      "countries": [
-        "france",
-        "it",
-        "sg",
-        "spain",
-        "united-kingdom"
-      ],
-      "country_count": 5,
-      "editorial_day": "2026-12-28",
-      "headline": "Al menos 21 muertos en una estampida antes del concierto de Tiakola en Camerún",
-      "independent_source_count": 9,
-      "members": [
-        {
-          "language": "fr",
-          "source": "liberation.fr",
-          "source_country": "france",
-          "url": "https://www.liberation.fr/international/afrique/concert-de-tiakola-au-cameroun-une-bousculade-fait-au-moins-neuf-morts-20261227_KSHSZWHGANACXHA6AHIXWXLXUQ/"
-        },
-        {
-          "language": "fr",
-          "source": "la-croix.com",
-          "source_country": "france",
-          "url": "https://www.la-croix.com/cameroun-21-morts-et-31-blesses-dans-une-bousculade-avant-un-concert-du-rappeur-tiakola-20261227"
-        },
-        {
-          "language": "fr",
-          "source": "france24.com",
-          "source_country": "france",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261228-cameroun-21-morts-et-plusieurs-bless%C3%A9s-dans-une-bousculade-lors-d-un-concert"
+          "url": "https://elpais.com/internacional/2026-12-28/mas-de-75000-palestinos-han-muerto-en-gaza-desde-octubre-2023.html"
         },
         {
           "language": "es",
           "source": "lavanguardia.com",
           "source_country": "spain",
-          "url": "https://www.lavanguardia.com/internacional/20261227/11717600/nueve-muertas-camerun-concierto-rapero-tiakola.html"
+          "url": "https://www.lavanguardia.com/internacional/20261229/11718665/muertos-gaza-son-75-000.html"
         },
-        {
-          "language": "en",
-          "source": "theguardian.com",
-          "source_country": "united-kingdom",
-          "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon"
-        },
-        {
-          "language": "en",
-          "source": "bbc.co.uk",
-          "source_country": "united-kingdom",
-          "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "language": "it",
-          "source": "repubblica.it",
-          "source_country": "it",
-          "url": "https://www.repubblica.it/esteri/2026/12/27/news/camerun_calca_concerto_tiakola_9_morti-425827829/?rss"
-        },
-        {
-          "language": "fr",
-          "source": "senenews.com",
-          "source_country": "sg",
-          "url": "https://www.senenews.com/senenews-people/drame-au-concert-de-tiakola-a-yaounde-21-morts-confirmees_610788.html"
-        },
-        {
-          "language": "fr",
-          "source": "radiofrance.fr",
-          "source_country": "france",
-          "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/cameroun-21-morts-et-31-blesses-dans-une-bousculade-avant-un-concert-du-rappeur-tiakola-8899821"
-        }
-      ],
-      "mentioned_countries": [
-        "france",
-        "cm"
-      ],
-      "origin_country": "france",
-      "outbound_source": "lavanguardia.com",
-      "outbound_url": "https://www.lavanguardia.com/internacional/20261227/11717600/nueve-muertas-camerun-concierto-rapero-tiakola.html",
-      "rank": 2,
-      "reference_newsroom_count": 8,
-      "reference_newsrooms": [
-        "bbc.co.uk",
-        "france24.com",
-        "la-croix.com",
-        "lavanguardia.com",
-        "liberation.fr",
-        "radiofrance.fr",
-        "repubblica.it",
-        "theguardian.com"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.4793,
-          "corroboration": 0.7143,
-          "editorial_weight": 0.5,
-          "freshness": 1.0,
-          "geographic_relevance": 1.0,
-          "impact": 1.0,
-          "novelty": 1.0,
-          "prominence": 0.6923,
-          "source_reliability": 0.7647
-        },
-        "total": 0.768,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "tiakola",
-      "subject_names": [
-        "cameroon",
-        "cameroun",
-        "french",
-        "tiakola"
-      ],
-      "subject_newsroom_count": 10,
-      "summary": "Antes del concierto del rapero francés Tiakola en Yaoundé, Camerún, se produjo una bousculade/estampida en la que al menos 21 personas murieron y decenas resultaron heridas (informes indican 31 heridos). El incidente ocurrió en las inmediaciones del estadio/sitio del espectáculo y, tras la tragedia, las autoridades detuvieron a organizadores mientras se investigan las circunstancias exactas."
-    },
-    {
-      "cluster_id": "subject-congo-c771764948ba",
-      "coherence": 0.49385207296914724,
-      "consequence": 3,
-      "countries": [
-        "as",
-        "brazil",
-        "germany",
-        "gt",
-        "india",
-        "it",
-        "rp",
-        "spain",
-        "united-states"
-      ],
-      "country_count": 9,
-      "editorial_day": "2026-12-28",
-      "headline": "El brote de ébola en la RDC supera los 14.000 casos y causa más de 7.000 muertes",
-      "independent_source_count": 12,
-      "members": [
         {
           "language": "es",
-          "source": "lavanguardia.com",
+          "source": "eldiario.es",
           "source_country": "spain",
-          "url": "https://www.lavanguardia.com/internacional/20261226/11717152/congo-afirma-numero-fallecidos-brote-ebola-supera-7-000.html"
-        },
-        {
-          "language": "en",
-          "source": "dw.com",
-          "source_country": "germany",
-          "url": "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-world-4025-rdf"
+          "url": "https://www.eldiario.es/internacional/gaza-supera-75-000-asesinados-israel-2023_1_13762868.html"
         },
         {
           "language": "en",
           "source": "euronews.com",
           "source_country": "it",
-          "url": "https://www.euronews.com/2026/12/27/ebola-epidemic-claims-over-7000-lives-from-nearly-14000-cases-in-dr-congo"
+          "url": "https://www.euronews.com/2026/12/29/death-toll-reaches-75000-in-gaza-hamas-run-health-authority"
         },
         {
           "language": "en",
           "source": "npr.org",
           "source_country": "united-states",
-          "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says"
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza"
         },
         {
           "language": "en",
           "source": "pbs.org",
           "source_country": "united-states",
-          "url": "https://www.pbs.org/newshour/health/the-number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says"
+          "url": "https://www.pbs.org/newshour/world/palestinian-death-toll-from-israel-hamas-war-has-reached-75000-gazas-health-ministry-says"
         },
         {
           "language": "pt",
           "source": "globo.com",
           "source_country": "brazil",
-          "url": "https://g1.globo.com/saude/noticia/2026/12/26/numero-de-mortos-por-ebola-ultrapassa-7-mil-no-congo.ghtml"
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/29/numero-de-mortos-em-gaza-desde-o-inicio-da-guerra-chega-a-75-mil.ghtml"
         },
         {
           "language": "en",
-          "source": "calcuttanews.net",
-          "source_country": "india",
-          "url": "http://www.calcuttanews.net/news/279526782/over-7-000-dead-in-congo-ebola-outbreak-ministry-says"
-        },
-        {
-          "language": "en",
-          "source": "australiannews.net",
-          "source_country": "as",
-          "url": "http://www.australiannews.net/news/279526782/over-7-000-dead-in-congo-ebola-outbreak-ministry-says"
-        },
-        {
-          "language": "en",
-          "source": "manilatimes.net",
-          "source_country": "rp",
-          "url": "https://www.manilatimes.net/2026/12/28/world/americas-emea/the-number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says/2497990"
-        },
-        {
-          "language": "en",
-          "source": "wmuk.org",
+          "source": "wn.com",
           "source_country": "united-states",
-          "url": "https://www.wmuk.org/npr-news/2026-12-27/the-number-of-confirmed-ebola-cases-in-congo-tops-14-000-government-says"
+          "url": "https://article.wn.com/view/2026/12/29/Palestinian_death_toll_from_Israels_Gaza_genocide_crosses_75/"
         },
         {
           "language": "en",
-          "source": "wyso.org",
+          "source": "middleeasteye.net",
+          "source_country": "is",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/death-toll-israels-genocide-gaza-exceeds-75000"
+        },
+        {
+          "language": "en",
+          "source": "wn.com",
           "source_country": "united-states",
-          "url": "https://www.wyso.org/2026-12-27/the-number-of-confirmed-ebola-cases-in-congo-tops-14-000-government-says"
+          "url": "https://article.wn.com/view/2026/12/29/War_in_Gaza_death_toll_reaches_75000_Health_Ministry/"
+        },
+        {
+          "language": "en",
+          "source": "asiaone.com",
+          "source_country": "sn",
+          "url": "https://www.asiaone.com/asia/palestinian-death-toll-israel-hamas-war-has-reached-75000-gazas-health-ministry-says"
+        },
+        {
+          "language": "pt",
+          "source": "rtp.pt",
+          "source_country": "po",
+          "url": "https://www.rtp.pt/noticias/guerra-no-medio-oriente/sao-ja-75-mil-as-pessoas-mortas-em-gaza-pela-maquina-de-guerra-israelita_n1788223"
         },
         {
           "language": "es",
-          "source": "dca.gob.gt",
-          "source_country": "gt",
-          "url": "https://dca.gob.gt/noticias-guatemala-diario-centro-america/republica-democratica-del-congo-supera-14-mil-casos-de-ebola-incluidos-mas-de-7-mil-muertos/"
+          "source": "diario1.com",
+          "source_country": "es",
+          "url": "https://diario1.com/mundo/tropas-israelies-matan-a-una-mujer-en-gaza-ya-son-mas-de-75000-muertos-desde-2023/"
         }
       ],
       "mentioned_countries": [
-        "cf"
+        "gz",
+        "is"
       ],
-      "origin_country": "as",
-      "outbound_source": "globo.com",
-      "outbound_url": "https://g1.globo.com/saude/noticia/2026/12/26/numero-de-mortos-por-ebola-ultrapassa-7-mil-no-congo.ghtml",
-      "rank": 3,
-      "reference_newsroom_count": 6,
+      "origin_country": "brazil",
+      "outbound_source": "eldiario.es",
+      "outbound_url": "https://www.eldiario.es/internacional/gaza-supera-75-000-asesinados-israel-2023_1_13762868.html",
+      "rank": 1,
+      "reference_newsroom_count": 11,
       "reference_newsrooms": [
-        "dw.com",
+        "eldiario.es",
+        "elpais.com",
         "euronews.com",
         "globo.com",
+        "la-croix.com",
         "lavanguardia.com",
+        "lemonde.fr",
+        "liberation.fr",
         "npr.org",
-        "pbs.org"
+        "pbs.org",
+        "rfi.fr"
       ],
       "score": {
         "components": {
-          "coherence": 0.4939,
+          "coherence": 0.4931,
           "corroboration": 0.8182,
-          "editorial_weight": 0.4286,
+          "editorial_weight": 0.5789,
           "freshness": 1.0,
           "geographic_relevance": 1.0,
           "impact": 1.0,
           "novelty": 1.0,
-          "prominence": 0.75,
-          "source_reliability": 0.7895
+          "prominence": 0.8,
+          "source_reliability": 0.8491
         },
-        "total": 0.7659,
+        "total": 0.8064,
         "weights_version": "2026-08-20.4"
       },
-      "subject_label": "congo",
+      "subject_label": "gaza",
       "subject_names": [
-        "congo"
+        "gaza",
+        "hamas",
+        "palestinian"
       ],
-      "subject_newsroom_count": 7,
-      "summary": "El gobierno de la República Democrática del Congo ha informado que el número de casos confirmados de ébola ha superado los 14.000 y que el brote ha provocado más de 7.000 fallecidos, según los datos oficiales recopilados durante la epidemia."
+      "subject_newsroom_count": 17,
+      "summary": "Las fuentes citadas por los artículos coinciden en que el Ministerio de Salud de Gaza, controlado por Hamas, ha comunicado que el número de fallecidos en la Franja de Gaza desde el inicio del conflicto ha alcanzado 75.000 personas."
     },
     {
-      "cluster_id": "subject-trump-9892db31d546",
-      "coherence": 0.5665992926788689,
+      "cluster_id": "subject-cuba-cf4296be093d",
+      "coherence": 0.46035079375282784,
       "consequence": 3,
       "countries": [
         "brazil",
+        "ca",
+        "gh",
         "india",
         "it",
-        "ni",
-        "sy",
-        "sz",
+        "rp",
+        "spain",
         "united-kingdom",
         "united-states"
       ],
-      "country_count": 8,
-      "editorial_day": "2026-12-28",
-      "headline": "Trump anuncia planes para prohibir envíos de dinero desde EE. UU. a Somalia",
+      "country_count": 9,
+      "editorial_day": "2026-12-29",
+      "headline": "Estados Unidos lanza ataques militares contra Cuba",
       "independent_source_count": 14,
       "members": [
         {
-          "language": "en",
-          "source": "euronews.com",
-          "source_country": "it",
-          "url": "https://www.euronews.com/2026/12/27/trump-plans-to-ban-money-transfers-from-us-to-somalia-over-alleged-links-to-terrorism"
-        },
-        {
-          "language": "en",
-          "source": "pbs.org",
-          "source_country": "united-states",
-          "url": "https://www.pbs.org/newshour/politics/trump-targets-somali-remittances-in-new-national-security-move"
-        },
-        {
-          "language": "pt",
-          "source": "globo.com",
-          "source_country": "brazil",
-          "url": "https://g1.globo.com/mundo/noticia/2026/12/27/trump-anuncia-que-vai-proibir-envio-de-dinheiro-dos-eua-a-somalia.ghtml"
-        },
-        {
-          "language": "en",
-          "source": "prokerala.com",
-          "source_country": "india",
-          "url": "https://www.prokerala.com/news/articles/a1854357.html"
-        },
-        {
-          "language": "en",
-          "source": "allafrica.com",
-          "source_country": "ni",
-          "url": "https://allafrica.com/stories/202612280049.html"
-        },
-        {
-          "language": "de",
-          "source": "watson.ch",
-          "source_country": "sz",
-          "url": "https://www.watson.ch/international/usa/174551405-trump-will-somaliern-geldtransfers-in-heimatland-verbieten"
-        },
-        {
-          "language": "en",
-          "source": "wboc.com",
-          "source_country": "united-states",
-          "url": "https://www.wboc.com/news/national/trump-targets-somali-remittances-in-new-national-security-move/article_682f5e20-6d0d-5d5a-9d6c-84a20956699c.html"
-        },
-        {
-          "language": "en",
-          "source": "theepochtimes.com",
-          "source_country": "united-states",
-          "url": "https://www.theepochtimes.com/us/trump-announces-plans-to-ban-money-transfers-from-us-to-somalia-6141727"
-        },
-        {
-          "language": "en",
-          "source": "bbc.com",
-          "source_country": "united-kingdom",
-          "url": "https://www.bbc.com/news/articles/cqm223kp3py8o"
-        },
-        {
-          "language": "en",
-          "source": "wyff4.com",
-          "source_country": "united-states",
-          "url": "https://www.wyff4.com/article/trump-bans-somali-remittances-national-security/74799194"
-        },
-        {
-          "language": "en",
-          "source": "khqa.com",
-          "source_country": "united-states",
-          "url": "https://www.khqa.com/news/nation-world/trump-targets-somali-remittances-in-new-national-security-move/article_dff201bd-1354-59b5-97fe-f3ace4ff99e7.html"
+          "language": "es",
+          "source": "eldiario.es",
+          "source_country": "spain",
+          "url": "https://www.eldiario.es/internacional/eeuu-ataca-cuba_1_13761088.html"
         },
         {
           "language": "en",
           "source": "bbc.co.uk",
           "source_country": "united-kingdom",
-          "url": "https://www.bbc.co.uk/news/articles/cqm223kp3py8o"
+          "url": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss"
         },
         {
           "language": "en",
-          "source": "wiky.com",
-          "source_country": "united-states",
-          "url": "https://wiky.com/2026/12/27/trump-seeks-to-ban-somalis-from-sending-money-from-us-to-somalia/"
+          "source": "bbc.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "language": "tur",
-          "source": "sana.sy",
-          "source_country": "sy",
-          "url": "https://sana.sy/tr/international/2341922/"
+          "language": "en",
+          "source": "euronews.com",
+          "source_country": "it",
+          "url": "https://www.euronews.com/2026/12/28/why-the-united-states-attacked-cuba-after-months-of-pressure"
+        },
+        {
+          "language": "en",
+          "source": "pbs.org",
+          "source_country": "united-states",
+          "url": "https://www.pbs.org/newshour/world/what-we-know-about-the-u-s-military-strike-on-cuba"
+        },
+        {
+          "language": "pt",
+          "source": "globo.com",
+          "source_country": "brazil",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/28/trump-anuncia-ataque-militar-dos-eua-contra-cuba.ghtml"
+        },
+        {
+          "language": "en",
+          "source": "edmontonjournal.com",
+          "source_country": "ca",
+          "url": "https://edmontonjournal.com/news/why-the-u-s-says-it-had-to-strike-cuba-and-the-likelihood-of-regime-change/"
+        },
+        {
+          "language": "en",
+          "source": "foxbaltimore.com",
+          "source_country": "united-states",
+          "url": "https://foxbaltimore.com/fox45-mornings/military-strikes-in-cuba"
+        },
+        {
+          "language": "en",
+          "source": "ghanamma.com",
+          "source_country": "gh",
+          "url": "https://www.ghanamma.com/2026/12/29/why-has-the-us-struck-cuba-50/"
+        },
+        {
+          "language": "en",
+          "source": "rappler.com",
+          "source_country": "rp",
+          "url": "https://www.rappler.com/world/us-canada/things-to-know-legality-united-attack-cuba/"
+        },
+        {
+          "language": "en",
+          "source": "kasu.org",
+          "source_country": "united-states",
+          "url": "https://www.kasu.org/2026-12-28/why-did-the-u-s-attack-cuba"
+        },
+        {
+          "language": "en",
+          "source": "politicaldog101.com",
+          "source_country": "united-states",
+          "url": "https://politicaldog101.com/tag/us-cuba-attacks/"
+        },
+        {
+          "language": "en",
+          "source": "sanangelolive.com",
+          "source_country": "united-states",
+          "url": "https://sanangelolive.com/news/national/2026-12-28/us-launches-military-strikes-against-cuba"
+        },
+        {
+          "language": "en",
+          "source": "navhindtimes.in",
+          "source_country": "india",
+          "url": "https://navhindtimes.in/worldnews/us-strikes-cuba-in-major-escalation/"
+        },
+        {
+          "language": "en",
+          "source": "ualrpublicradio.org",
+          "source_country": "united-states",
+          "url": "https://www.ualrpublicradio.org/npr-news/2026-12-28/why-did-the-u-s-attack-cuba"
         }
       ],
       "mentioned_countries": [
-        "so",
+        "cu",
         "united-states"
       ],
       "origin_country": "brazil",
       "outbound_source": "globo.com",
-      "outbound_url": "https://g1.globo.com/mundo/noticia/2026/12/27/trump-anuncia-que-vai-proibir-envio-de-dinheiro-dos-eua-a-somalia.ghtml",
-      "rank": 4,
-      "reference_newsroom_count": 4,
+      "outbound_url": "https://g1.globo.com/mundo/noticia/2026/12/28/trump-anuncia-ataque-militar-dos-eua-contra-cuba.ghtml",
+      "rank": 2,
+      "reference_newsroom_count": 5,
       "reference_newsrooms": [
         "bbc.co.uk",
+        "eldiario.es",
         "euronews.com",
         "globo.com",
         "pbs.org"
       ],
       "score": {
         "components": {
-          "coherence": 0.5666,
-          "corroboration": 0.8,
-          "editorial_weight": 0.3333,
+          "coherence": 0.4604,
+          "corroboration": 0.8182,
+          "editorial_weight": 0.3846,
           "freshness": 1.0,
           "geographic_relevance": 1.0,
           "impact": 1.0,
           "novelty": 1.0,
           "prominence": 0.7778,
-          "source_reliability": 0.8
+          "source_reliability": 0.8182
         },
-        "total": 0.7513,
+        "total": 0.7536,
         "weights_version": "2026-08-20.4"
       },
-      "subject_label": "trump",
+      "subject_label": "cuba",
       "subject_names": [
-        "donald trump",
-        "somalia",
-        "taiwan",
-        "trump"
-      ],
-      "subject_newsroom_count": 33,
-      "summary": "Varios informes coinciden en que el presidente Donald Trump dijo que tiene la intención de prohibir las transferencias de dinero de Estados Unidos a Somalia, indicando que la medida se vincula a preocupaciones de seguridad nacional y presuntos lazos con el terrorismo."
-    },
-    {
-      "cluster_id": "subject-etats-unis-47d2e091843e",
-      "coherence": 0.4271184616212076,
-      "consequence": 3,
-      "countries": [
-        "france",
-        "spain"
-      ],
-      "country_count": 2,
-      "editorial_day": "2026-12-28",
-      "headline": "Cuba rompe relaciones diplomáticas con Estados Unidos tras ataques",
-      "independent_source_count": 6,
-      "members": [
-        {
-          "language": "fr",
-          "source": "lefigaro.fr",
-          "source_country": "france",
-          "url": "https://www.lefigaro.fr/international/en-direct-cuba-les-etats-unis-lance-une-premiere-frappe-a-la-havane-et-menacent-d-une-attaque-plus-puissante-20261228"
-        },
-        {
-          "language": "fr",
-          "source": "lefigaro.fr",
-          "source_country": "france",
-          "url": "https://www.lefigaro.fr/international/attaques-a-cuba-la-havane-annonce-la-rupture-de-ses-relations-diplomatiques-avec-les-etats-unis-20261228"
-        },
-        {
-          "language": "fr",
-          "source": "la-croix.com",
-          "source_country": "france",
-          "url": "https://www.la-croix.com/international/cuba-donald-trump-annonce-que-les-etats-unis-ont-frappe-le-port-de-la-havane-20261228"
-        },
-        {
-          "language": "fr",
-          "source": "francetvinfo.fr",
-          "source_country": "france",
-          "url": "https://www.franceinfo.fr/monde/cuba/les-etats-unis-ont-lance-une-frappe-de-precision-contre-cuba-annonce-donald-trump_8346746.html#xtor=RSS-3-[lestitres]"
-        },
-        {
-          "language": "fr",
-          "source": "rfi.fr",
-          "source_country": "france",
-          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261228-les-%C3%A9tats-unis-ont-lanc%C3%A9-une-frappe-de-pr%C3%A9cision-contre-cuba-selon-le-pr%C3%A9sident-donald-trump"
-        },
-        {
-          "language": "fr",
-          "source": "lexpress.fr",
-          "source_country": "france",
-          "url": "https://www.lexpress.fr/monde/amerique/en-direct-les-etats-unis-annoncent-avoir-frappe-des-sites-militaires-a-cuba-URIZZHILUNHVXABYRWKALJKY6A/"
-        },
-        {
-          "language": "es",
-          "source": "abc.es",
-          "source_country": "spain",
-          "url": "https://www.abc.es/internacional/estados-unidos-ataca-cuba-directo-ultima-hora-20261228084630-di.html"
-        }
-      ],
-      "mentioned_countries": [
-        "united-states"
-      ],
-      "origin_country": "france",
-      "outbound_source": "rfi.fr",
-      "outbound_url": "https://www.rfi.fr/fr/am%C3%A9riques/20261228-les-%C3%A9tats-unis-ont-lanc%C3%A9-une-frappe-de-pr%C3%A9cision-contre-cuba-selon-le-pr%C3%A9sident-donald-trump",
-      "rank": 5,
-      "reference_newsroom_count": 6,
-      "reference_newsrooms": [
-        "abc.es",
-        "francetvinfo.fr",
-        "la-croix.com",
-        "lefigaro.fr",
-        "lexpress.fr",
-        "rfi.fr"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.4271,
-          "corroboration": 0.5,
-          "editorial_weight": 0.4286,
-          "freshness": 1.0,
-          "geographic_relevance": 1.0,
-          "impact": 1.0,
-          "novelty": 1.0,
-          "prominence": 0.6,
-          "source_reliability": 0.7241
-        },
-        "total": 0.7183,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "etats-unis",
-      "subject_names": [
-        "america",
+        "caribe",
+        "cuba",
+        "diaz-canel",
         "donald trump",
         "eeuu",
         "estados unidos",
@@ -636,23 +323,369 @@
         "habana",
         "havana",
         "havane",
-        "kuba",
-        "mexico",
-        "onu",
-        "somalia",
-        "taiwan",
+        "iran",
+        "maduro",
+        "miami",
+        "new york",
         "trump",
-        "usa",
+        "trump's",
         "venezuela",
         "washington"
       ],
-      "subject_newsroom_count": 17,
-      "summary": "Tras ataques estadounidenses en La Habana, el gobierno cubano negó haber tenido contacto con Washington antes, durante o después de las operaciones, anunció la ruptura de relaciones diplomáticas y convocó a manifestaciones frente a la embajada estadounidense."
+      "subject_newsroom_count": 32,
+      "summary": "Varios medios coinciden en que Estados Unidos llevó a cabo ataques militares contra objetivos en Cuba tras meses de tensiones y presiones; las piezas informan que Washington justificó los ataques por razones de seguridad y responsabilidad por acciones atribuidas a actores cubanos, y señalan que la operación supone una escalada significativa con implicaciones legales y políticas que están siendo debatidas internacionalmente."
+    },
+    {
+      "cluster_id": "subject-finlande-44869a041a56",
+      "coherence": 0.4432265596483944,
+      "consequence": 3,
+      "countries": [
+        "brazil",
+        "france",
+        "spain"
+      ],
+      "country_count": 3,
+      "editorial_day": "2026-12-29",
+      "headline": "Putin reconoce que un misil ruso entró en Finlandia y atribuye el incidente a una falla técnica",
+      "independent_source_count": 10,
+      "members": [
+        {
+          "language": "fr",
+          "source": "lemonde.fr",
+          "source_country": "france",
+          "url": "https://www.lemonde.fr/international/article/2026/12/28/missile-russe-abattu-en-finlande-vladimir-poutine-reconnait-la-responsabilite-de-la-russie-et-evoque-une-erreur-technique_6826073_3211.html"
+        },
+        {
+          "language": "fr",
+          "source": "liberation.fr",
+          "source_country": "france",
+          "url": "https://www.liberation.fr/international/europe/missile-abattu-en-finlande-poutine-reconnait-la-responsabilite-de-la-russie-et-evoque-une-defaillance-technique-20261228_YAKI6NGM75DTHNU7EAOPUJPNSU/"
+        },
+        {
+          "language": "fr",
+          "source": "france24.com",
+          "source_country": "france",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261229-finlande-poutine-%C3%A9voque-une-erreur-technique-apr%C3%A8s-l-incursion-d-un-missile-russe"
+        },
+        {
+          "language": "fr",
+          "source": "rfi.fr",
+          "source_country": "france",
+          "url": "https://www.rfi.fr/fr/europe/20261228-missile-abattu-en-finlande-vladimir-poutine-reconna%C3%AEt-la-responsabilit%C3%A9-de-la-russie"
+        },
+        {
+          "language": "es",
+          "source": "abc.es",
+          "source_country": "spain",
+          "url": "https://www.abc.es/internacional/putin-atribuye-misil-ruso-entro-finlandia-error-20261229121937-nt.html"
+        },
+        {
+          "language": "es",
+          "source": "lavanguardia.com",
+          "source_country": "spain",
+          "url": "https://www.lavanguardia.com/internacional/20261228/11718303/finlandia-asegura-putin-confirmado-misil-derribado-espacio-aereo-ruso.html"
+        },
+        {
+          "language": "es",
+          "source": "20minutos.es",
+          "source_country": "spain",
+          "url": "https://www.20minutos.es/internacional/putin-reconoce-presidente-finlandia-entrada-un-misil-ruso-su-espacio-aereo-debido-un-fallo-tecnico_7078436_0.html"
+        },
+        {
+          "language": "pt",
+          "source": "globo.com",
+          "source_country": "brazil",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/28/putin-admite-invasao-do-espaco-aereo-da-finlandia-por-missil-russo-artefato-foi-abatido.ghtml"
+        },
+        {
+          "language": "pt",
+          "source": "rondoniadinamica.com",
+          "source_country": "brazil",
+          "url": "https://www.rondoniadinamica.com/noticias/2026/12/putin-admite-invasao-do-espaco-aereo-da-finlandia-por-missil-russo-artefato-foi-abatido,261935.shtml"
+        },
+        {
+          "language": "es",
+          "source": "heraldo.es",
+          "source_country": "spain",
+          "url": "https://www.heraldo.es/noticias/internacional/2026/12/28/putin-misil-derribado-dirigio-finlandia-fallo-tecnico-segun-presidente-finlandes-2080460.html"
+        }
+      ],
+      "mentioned_countries": [
+        "fi",
+        "rs"
+      ],
+      "origin_country": "brazil",
+      "outbound_source": "lavanguardia.com",
+      "outbound_url": "https://www.lavanguardia.com/internacional/20261228/11718303/finlandia-asegura-putin-confirmado-misil-derribado-espacio-aereo-ruso.html",
+      "rank": 3,
+      "reference_newsroom_count": 8,
+      "reference_newsrooms": [
+        "20minutos.es",
+        "abc.es",
+        "france24.com",
+        "globo.com",
+        "lavanguardia.com",
+        "lemonde.fr",
+        "liberation.fr",
+        "rfi.fr"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.4432,
+          "corroboration": 0.6,
+          "editorial_weight": 0.5,
+          "freshness": 1.0,
+          "geographic_relevance": 1.0,
+          "impact": 1.0,
+          "novelty": 1.0,
+          "prominence": 0.7143,
+          "source_reliability": 0.7778
+        },
+        "total": 0.7535,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "finlande",
+      "subject_names": [
+        "fico",
+        "finland",
+        "finlande",
+        "finlandia",
+        "kyiv",
+        "poutine",
+        "putin",
+        "russian",
+        "russie",
+        "ukraine",
+        "vladimir poutine"
+      ],
+      "subject_newsroom_count": 11,
+      "summary": "El presidente ruso, Vladimir Putin, admitió que un misil ruso penetró en espacio aéreo finlandés y dijo que fue abatido; atribuyó la incursión a una «falla técnica» (o «error técnico»), reconoció la responsabilidad de Rusia y expresó que el hecho no debería repetirse, ofreciendo además disculpas por el incidente."
+    },
+    {
+      "cluster_id": "subject-ukraine-a05f8b644663",
+      "coherence": 0.7584187748620966,
+      "consequence": 3,
+      "countries": [
+        "it",
+        "sn",
+        "united-kingdom",
+        "united-states"
+      ],
+      "country_count": 4,
+      "editorial_day": "2026-12-29",
+      "headline": "Russian overnight strikes kill at least four in Ukraine and trigger blackout in Kyiv",
+      "independent_source_count": 8,
+      "members": [
+        {
+          "language": "en",
+          "source": "euronews.com",
+          "source_country": "it",
+          "url": "https://www.euronews.com/2026/12/28/russian-overnight-strikes-kill-at-least-four-in-ukraine-and-trigger-blackout-in-kyiv"
+        },
+        {
+          "language": "en",
+          "source": "pbs.org",
+          "source_country": "united-states",
+          "url": "https://www.pbs.org/newshour/world/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-ahead-of-2nd-planned-ceasefire"
+        },
+        {
+          "language": "en",
+          "source": "asiaone.com",
+          "source_country": "sn",
+          "url": "https://www.asiaone.com/world/russian-strikes-ukraine-kill-4-and-bring-new-blackouts-ahead-planned-ceasefire"
+        },
+        {
+          "language": "en",
+          "source": "thetelegraphandargus.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.thetelegraphandargus.co.uk/news/national/26849647.russian-strikes-ukraine-kill-four-bring-blackouts-ahead-planned-truce/"
+        },
+        {
+          "language": "en",
+          "source": "richmondandtwickenhamtimes.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.richmondandtwickenhamtimes.co.uk/news/national/26849647.russian-strikes-ukraine-kill-four-bring-blackouts-ahead-planned-truce/"
+        },
+        {
+          "language": "en",
+          "source": "eadt.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.eadt.co.uk/news/national/26849647.russian-strikes-ukraine-kill-four-bring-blackouts-ahead-planned-truce/"
+        },
+        {
+          "language": "en",
+          "source": "kilburntimes.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.kilburntimes.co.uk/news/national/26849647.russian-strikes-ukraine-kill-four-bring-blackouts-ahead-planned-truce/"
+        },
+        {
+          "language": "en",
+          "source": "bridportnews.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.bridportnews.co.uk/news/national/26849647.russian-strikes-ukraine-kill-four-bring-blackouts-ahead-planned-truce/"
+        }
+      ],
+      "mentioned_countries": [
+        "up",
+        "rs"
+      ],
+      "origin_country": "it",
+      "outbound_source": "euronews.com",
+      "outbound_url": "https://www.euronews.com/2026/12/28/russian-overnight-strikes-kill-at-least-four-in-ukraine-and-trigger-blackout-in-kyiv",
+      "rank": 4,
+      "reference_newsroom_count": 2,
+      "reference_newsrooms": [
+        "euronews.com",
+        "pbs.org"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.7584,
+          "corroboration": 0.6667,
+          "editorial_weight": 0.2,
+          "freshness": 1.0,
+          "geographic_relevance": 1.0,
+          "impact": 1.0,
+          "novelty": 1.0,
+          "prominence": 0.6667,
+          "source_reliability": 0.6923
+        },
+        "total": 0.7203,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "ukraine",
+      "subject_names": [
+        "kyiv",
+        "russian",
+        "ukraine"
+      ],
+      "subject_newsroom_count": 14,
+      "summary": "Russian overnight strikes kill at least four in Ukraine and trigger blackout in Kyiv"
+    },
+    {
+      "cluster_id": "subject-taiwan-741b802111a9",
+      "coherence": 0.4579620068418221,
+      "consequence": 3,
+      "countries": [
+        "brazil",
+        "ca",
+        "eg",
+        "germany",
+        "sn",
+        "spain",
+        "united-states"
+      ],
+      "country_count": 7,
+      "editorial_day": "2026-12-29",
+      "headline": "Trump afirma que Taiwán es parte de China y Taiwán lo rechaza",
+      "independent_source_count": 10,
+      "members": [
+        {
+          "language": "es",
+          "source": "lavanguardia.com",
+          "source_country": "spain",
+          "url": "https://www.lavanguardia.com/internacional/20261228/11718042/trump-afirma-taiwan-forma-parte-china.html"
+        },
+        {
+          "language": "de",
+          "source": "zeit.de",
+          "source_country": "germany",
+          "url": "https://www.zeit.de/politik/ausland/2026-12/donald-trump-taiwan-china-halbleiter-gxe"
+        },
+        {
+          "language": "pt",
+          "source": "globo.com",
+          "source_country": "brazil",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/28/trump-se-refere-a-taiwan-como-parte-da-china-em-publicacao-nas-redes-socias-governo-reage.ghtml"
+        },
+        {
+          "language": "en",
+          "source": "wboc.com",
+          "source_country": "united-states",
+          "url": "https://www.wboc.com/news/international/taiwan-pushes-back-against-trump-s-repeated-suggestions-the-island-is-part-of-china/article_28e291c2-b93b-59e6-aec6-ebcb072b12c6.html"
+        },
+        {
+          "language": "en",
+          "source": "wn.com",
+          "source_country": "united-states",
+          "url": "https://article.wn.com/view/2026/12/29/Taiwan_alarmed_after_Trump_describes_island_as_part_of_China/"
+        },
+        {
+          "language": "en",
+          "source": "stcatharinesstandard.ca",
+          "source_country": "ca",
+          "url": "https://www.stcatharinesstandard.ca/business/taiwan-pushes-back-against-trump-s-repeated-suggestions-the-island-is-part-of-china/article_f57d4bed-0831-564b-b84f-e458f0033918.html"
+        },
+        {
+          "language": "en",
+          "source": "wgal.com",
+          "source_country": "united-states",
+          "url": "https://www.wgal.com/article/taiwan-trump-island-china/74808885"
+        },
+        {
+          "language": "en",
+          "source": "asiaone.com",
+          "source_country": "sn",
+          "url": "https://www.asiaone.com:443/asia/taiwan-pushes-back-against-trumps-repeated-suggestions-island-part-china"
+        },
+        {
+          "language": "en",
+          "source": "el-balad.com",
+          "source_country": "eg",
+          "url": "https://www.el-balad.com/17080562"
+        },
+        {
+          "language": "en",
+          "source": "nbcchicago.com",
+          "source_country": "united-states",
+          "url": "https://www.nbcchicago.com/news/national-international/trump-calls-taiwan-part-china/4033594/"
+        }
+      ],
+      "mentioned_countries": [
+        "tw",
+        "china"
+      ],
+      "origin_country": "brazil",
+      "outbound_source": "lavanguardia.com",
+      "outbound_url": "https://www.lavanguardia.com/internacional/20261228/11718042/trump-afirma-taiwan-forma-parte-china.html",
+      "rank": 5,
+      "reference_newsroom_count": 3,
+      "reference_newsrooms": [
+        "globo.com",
+        "lavanguardia.com",
+        "zeit.de"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.458,
+          "corroboration": 0.7778,
+          "editorial_weight": 0.2727,
+          "freshness": 1.0,
+          "geographic_relevance": 1.0,
+          "impact": 1.0,
+          "novelty": 1.0,
+          "prominence": 0.7143,
+          "source_reliability": 0.7419
+        },
+        "total": 0.7167,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "taiwan",
+      "subject_names": [
+        "donald trump",
+        "iran",
+        "maduro",
+        "taiwan",
+        "trump",
+        "trump's"
+      ],
+      "subject_newsroom_count": 6,
+      "summary": "Varios medios coinciden en que el expresidente Donald Trump dijo en declaraciones públicas que Taiwán forma parte de China, y que el gobierno de la isla y autoridades taiwanesas rechazaron esas afirmaciones, expresando alarma o desmintiendo la caracterización en el contexto de discusiones sobre legislación y relaciones internacionales."
     }
   ],
-  "discarded_ingested": 289,
+  "discarded_ingested": 240,
   "discarded_kept": 5,
-  "generated_at": "2026-12-28T14:42:54.417343+00:00",
+  "generated_at": "2026-12-29T13:49:48.267967+00:00",
   "language": "es",
   "period": "day",
   "schema_version": 2,

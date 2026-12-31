@@ -1,460 +1,591 @@
 {
   "clusters": [
     {
-      "cluster_id": "subject-finlandia-45e7d3ed324c",
-      "coherence": 0.36574469487425476,
+      "cluster_id": "subject-trump-b7963e03a65d",
+      "coherence": 0.5677845940606898,
       "consequence": 3,
       "countries": [
         "brazil",
-        "france",
+        "ca",
+        "germany",
+        "gh",
+        "india",
         "it",
-        "spain"
-      ],
-      "country_count": 4,
-      "editorial_day": "2026-12-30",
-      "headline": "Poutine reconnaît qu’un missile russe a pénétré l’espace aérien finlandais et s’en excuse",
-      "independent_source_count": 6,
-      "members": [
-        {
-          "language": "fr",
-          "source": "lemonde.fr",
-          "source_country": "france",
-          "url": "https://www.lemonde.fr/international/article/2026/12/28/missile-russe-abattu-en-finlande-vladimir-poutine-reconnait-la-responsabilite-de-la-russie-et-evoque-une-erreur-technique_6826073_3211.html"
-        },
-        {
-          "language": "fr",
-          "source": "radiofrance.fr",
-          "source_country": "france",
-          "url": "https://www.radiofrance.fr/franceinter/podcasts/geopolitique/missile-russe-abattu-en-finlande-vladimir-poutine-presente-ses-excuses-8407871"
-        },
-        {
-          "language": "es",
-          "source": "abc.es",
-          "source_country": "spain",
-          "url": "https://www.abc.es/internacional/putin-atribuye-misil-ruso-entro-finlandia-error-20261229121937-nt.html"
-        },
-        {
-          "language": "es",
-          "source": "lavanguardia.com",
-          "source_country": "spain",
-          "url": "https://www.lavanguardia.com/internacional/20261228/11718303/finlandia-asegura-putin-confirmado-misil-derribado-espacio-aereo-ruso.html"
-        },
-        {
-          "language": "it",
-          "source": "repubblica.it",
-          "source_country": "it",
-          "url": "https://www.repubblica.it/esteri/2026/12/30/news/putin_scuse_finlandia_missile_russo_errore_tecnico-425835198/?rss"
-        },
-        {
-          "language": "pt",
-          "source": "globo.com",
-          "source_country": "brazil",
-          "url": "https://g1.globo.com/mundo/noticia/2026/12/28/putin-admite-invasao-do-espaco-aereo-da-finlandia-por-missil-russo-artefato-foi-abatido.ghtml"
-        }
-      ],
-      "mentioned_countries": [
-        "fi",
-        "rs"
-      ],
-      "origin_country": "brazil",
-      "outbound_source": "lavanguardia.com",
-      "outbound_url": "https://www.lavanguardia.com/internacional/20261228/11718303/finlandia-asegura-putin-confirmado-misil-derribado-espacio-aereo-ruso.html",
-      "rank": 1,
-      "reference_newsroom_count": 6,
-      "reference_newsrooms": [
-        "abc.es",
-        "globo.com",
-        "lavanguardia.com",
-        "lemonde.fr",
-        "radiofrance.fr",
-        "repubblica.it"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.3657,
-          "corroboration": 0.6667,
-          "editorial_weight": 0.4286,
-          "freshness": 1.0,
-          "geographic_relevance": 1.0,
-          "impact": 1.0,
-          "novelty": 1.0,
-          "prominence": 0.6,
-          "source_reliability": 0.6923
-        },
-        "total": 0.726,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "finlandia",
-      "subject_names": [
-        "finlande",
-        "finlandia",
-        "otan",
-        "putin",
-        "vladimir poutine"
-      ],
-      "subject_newsroom_count": 9,
-      "summary": "Le président russe Vladimir Poutine a reconnu que le missile abattu en Finlande était d’origine russe, a attribué l’incident à une erreur technique et a présenté des excuses à la Finlande; le projectile a été intercepté après être entré dans l’espace aérien finlandais."
-    },
-    {
-      "cluster_id": "subject-israel-dd4445af34d3",
-      "coherence": 0.4856215975098833,
-      "consequence": 3,
-      "countries": [
-        "brazil",
-        "it",
+        "my",
+        "nl",
         "spain",
-        "sy",
-        "united-kingdom"
+        "united-kingdom",
+        "united-states"
       ],
-      "country_count": 5,
-      "editorial_day": "2026-12-29",
-      "headline": "Le bilan des morts à Gaza atteint 75 000 selon les autorités sanitaires",
-      "independent_source_count": 7,
+      "country_count": 11,
+      "editorial_day": "2026-12-31",
+      "headline": "Trump signe une loi interdisant la vente de voitures chinoises aux États-Unis jusqu’en 2042",
+      "independent_source_count": 15,
       "members": [
         {
           "language": "es",
-          "source": "lavanguardia.com",
+          "source": "elpais.com",
           "source_country": "spain",
-          "url": "https://www.lavanguardia.com/internacional/20261229/11718665/muertos-gaza-son-75-000.html"
-        },
-        {
-          "language": "es",
-          "source": "eldiario.es",
-          "source_country": "spain",
-          "url": "https://www.eldiario.es/internacional/gaza-supera-75-000-asesinados-israel-2023_1_13762868.html"
+          "url": "https://elpais.com/economia/2026-12-31/trump-cierra-el-mercado-estadounidense-a-los-coches-chinos-al-menos-hasta-2042.html"
         },
         {
           "language": "en",
           "source": "theguardian.com",
           "source_country": "united-kingdom",
-          "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government"
-        },
-        {
-          "language": "en",
-          "source": "euronews.com",
-          "source_country": "it",
-          "url": "https://www.euronews.com/2026/12/29/death-toll-reaches-75000-in-gaza-hamas-run-health-authority"
-        },
-        {
-          "language": "it",
-          "source": "repubblica.it",
-          "source_country": "it",
-          "url": "https://www.repubblica.it/esteri/2026/12/29/news/gaza_superati_75mila_morti_guerra_israele-425833536/?rss"
-        },
-        {
-          "language": "pt",
-          "source": "globo.com",
-          "source_country": "brazil",
-          "url": "https://g1.globo.com/mundo/noticia/2026/12/29/numero-de-mortos-em-gaza-desde-o-inicio-da-guerra-chega-a-75-mil.ghtml"
-        },
-        {
-          "language": "en",
-          "source": "middleeaststar.com",
-          "source_country": "sy",
-          "url": "http://www.middleeaststar.com/news/279532197/gaza-war-death-toll-hits-75000-health-ministry"
-        }
-      ],
-      "mentioned_countries": [
-        "gz"
-      ],
-      "origin_country": "brazil",
-      "outbound_source": "eldiario.es",
-      "outbound_url": "https://www.eldiario.es/internacional/gaza-supera-75-000-asesinados-israel-2023_1_13762868.html",
-      "rank": 2,
-      "reference_newsroom_count": 6,
-      "reference_newsrooms": [
-        "eldiario.es",
-        "euronews.com",
-        "globo.com",
-        "lavanguardia.com",
-        "repubblica.it",
-        "theguardian.com"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.4856,
-          "corroboration": 0.7143,
-          "editorial_weight": 0.4286,
-          "freshness": 0.7071,
-          "geographic_relevance": 1.0,
-          "impact": 1.0,
-          "novelty": 1.0,
-          "prominence": 0.6364,
-          "source_reliability": 0.7143
-        },
-        "total": 0.7122,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "israel",
-      "subject_names": [
-        "gaza",
-        "hezbollah",
-        "israel",
-        "teheran"
-      ],
-      "subject_newsroom_count": 17,
-      "summary": "Les articles indiquent que le nombre de Palestiniens tués à Gaza a dépassé les 75 000 depuis le début du conflit en 2023, chiffre fourni par les autorités sanitaires locales et repris par plusieurs médias ; parmi les victimes figure une fillette de 10 ans mentionnée dans certains comptes rendus."
-    },
-    {
-      "cluster_id": "subject-taiwan-feb22f72483a",
-      "coherence": 0.4221158975798911,
-      "consequence": 3,
-      "countries": [
-        "brazil",
-        "it",
-        "spain",
-        "united-states"
-      ],
-      "country_count": 4,
-      "editorial_day": "2026-12-30",
-      "headline": "Trump affirme que Taïwan fait partie de la Chine et suscite des réactions",
-      "independent_source_count": 4,
-      "members": [
-        {
-          "language": "es",
-          "source": "lavanguardia.com",
-          "source_country": "spain",
-          "url": "https://www.lavanguardia.com/internacional/20261228/11718042/trump-afirma-taiwan-forma-parte-china.html"
-        },
-        {
-          "language": "en",
-          "source": "euronews.com",
-          "source_country": "it",
-          "url": "https://www.euronews.com/2026/12/30/taiwan-says-trumps-repeated-suggestions-the-island-is-part-of-china-hurt-chip-supply-chain"
-        },
-        {
-          "language": "en",
-          "source": "pbs.org",
-          "source_country": "united-states",
-          "url": "https://www.pbs.org/newshour/world/taiwan-pushes-back-against-trumps-suggestions-the-island-is-part-of-china"
-        },
-        {
-          "language": "pt",
-          "source": "globo.com",
-          "source_country": "brazil",
-          "url": "https://g1.globo.com/mundo/noticia/2026/12/28/trump-se-refere-a-taiwan-como-parte-da-china-em-publicacao-nas-redes-socias-governo-reage.ghtml"
-        }
-      ],
-      "mentioned_countries": [
-        "china"
-      ],
-      "origin_country": "brazil",
-      "outbound_source": "lavanguardia.com",
-      "outbound_url": "https://www.lavanguardia.com/internacional/20261228/11718042/trump-afirma-taiwan-forma-parte-china.html",
-      "rank": 3,
-      "reference_newsroom_count": 4,
-      "reference_newsrooms": [
-        "euronews.com",
-        "globo.com",
-        "lavanguardia.com",
-        "pbs.org"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.4221,
-          "corroboration": 0.6667,
-          "editorial_weight": 0.3333,
-          "freshness": 1.0,
-          "geographic_relevance": 1.0,
-          "impact": 1.0,
-          "novelty": 1.0,
-          "prominence": 0.5,
-          "source_reliability": 0.6
-        },
-        "total": 0.7023,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "taiwan",
-      "subject_names": [
-        "congreso",
-        "donald trump",
-        "habana",
-        "iran",
-        "taiwan",
-        "trump",
-        "trump's",
-        "washington"
-      ],
-      "subject_newsroom_count": 7,
-      "summary": "Plusieurs articles indiquent que Donald Trump a déclaré que Taïwan fait partie de la Chine; ces déclarations ont provoqué des réactions officielles de Taïwan qui contestent cette position et estiment que les propos nuisent aux efforts liés à la chaîne d’approvisionnement des puces."
-    },
-    {
-      "cluster_id": "subject-cuba-04caa52f8562",
-      "coherence": 0.4027218776663155,
-      "consequence": 3,
-      "countries": [
-        "brazil",
-        "france",
-        "spain",
-        "united-kingdom"
-      ],
-      "country_count": 4,
-      "editorial_day": "2026-12-30",
-      "headline": "Les démocrates demandent des limites au président après les frappes américaines à Cuba",
-      "independent_source_count": 4,
-      "members": [
-        {
-          "language": "fr",
-          "source": "lemonde.fr",
-          "source_country": "france",
-          "url": "https://www.lemonde.fr/international/article/2026/12/30/bombardements-americains-a-cuba-les-democrates-comptent-mettre-la-pression-sur-donald-trump-au-congres_6826552_3210.html"
-        },
-        {
-          "language": "es",
-          "source": "abc.es",
-          "source_country": "spain",
-          "url": "https://www.abc.es/internacional/democratas-amenazan-cortar-fondos-trump-impedir-ataques-20261230011505-nt.html"
+          "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill"
         },
         {
           "language": "en",
           "source": "bbc.co.uk",
           "source_country": "united-kingdom",
-          "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "language": "de",
+          "source": "tagesschau.de",
+          "source_country": "germany",
+          "url": "https://www.tagesschau.de/ausland/asien/china-usa-automobile-100.html"
+        },
+        {
+          "language": "nl",
+          "source": "nos.nl",
+          "source_country": "nl",
+          "url": "https://nos.nl/l/2645991"
         },
         {
           "language": "pt",
           "source": "globo.com",
           "source_country": "brazil",
-          "url": "https://g1.globo.com/mundo/noticia/2026/12/28/ataques-a-cuba-levam-democratas-a-buscar-restricoes-aos-poderes-de-guerra-de-trump.ghtml"
+          "url": "https://g1.globo.com/carros/noticia/2026/12/31/trump-sanciona-lei-que-proibe-carros-chineses-nos-eua-ate-pelo-menos-2042.ghtml"
+        },
+        {
+          "language": "en",
+          "source": "nationalpost.com",
+          "source_country": "ca",
+          "url": "https://nationalpost.com/news/world/united-states/trump-signs-bill-banning-chinese-car-sales-in-u-s-for-15-years/"
+        },
+        {
+          "language": "en",
+          "source": "ghanamma.com",
+          "source_country": "gh",
+          "url": "https://www.ghanamma.com/2026/12/31/trump-signs-legislation-to-ban-chinese-cars-from-us-market-until-2042-12/"
+        },
+        {
+          "language": "en",
+          "source": "insideevs.com",
+          "source_country": "united-states",
+          "url": "https://insideevs.com/news/820562/trump-signs-chinese-car-ban-2042/"
+        },
+        {
+          "language": "it",
+          "source": "ilfattoquotidiano.it",
+          "source_country": "it",
+          "url": "https://www.ilfattoquotidiano.it/2026/12/31/auto-cinesi-vietate-usa-trump-notizie/8616756/"
+        },
+        {
+          "language": "it",
+          "source": "quattroruote.it",
+          "source_country": "it",
+          "url": "https://www.quattroruote.it/news/industria-finanza/2026/12/31/trump_firma_legge_ban_auto_cinesi_in_usa.html"
+        },
+        {
+          "language": "en",
+          "source": "thehindu.com",
+          "source_country": "india",
+          "url": "https://www.thehindu.com/news/international/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042/article71875274.ece"
+        },
+        {
+          "language": "en",
+          "source": "freemalaysiatoday.com",
+          "source_country": "my",
+          "url": "https://www.freemalaysiatoday.com/category/business/2026/12/31/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042"
+        },
+        {
+          "language": "en",
+          "source": "indiatimes.com",
+          "source_country": "india",
+          "url": "https://economictimes.indiatimes.com/news/international/business/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042/articleshow/137186905.cms"
+        },
+        {
+          "language": "en",
+          "source": "wkzo.com",
+          "source_country": "united-states",
+          "url": "https://wkzo.com/2026/12/30/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042/"
         }
       ],
-      "mentioned_countries": [],
+      "mentioned_countries": [
+        "china",
+        "united-states"
+      ],
       "origin_country": "brazil",
-      "outbound_source": "globo.com",
-      "outbound_url": "https://g1.globo.com/mundo/noticia/2026/12/28/ataques-a-cuba-levam-democratas-a-buscar-restricoes-aos-poderes-de-guerra-de-trump.ghtml",
-      "rank": 4,
-      "reference_newsroom_count": 4,
+      "outbound_source": "indiatimes.com",
+      "outbound_url": "https://economictimes.indiatimes.com/news/international/business/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042/articleshow/137186905.cms",
+      "rank": 1,
+      "reference_newsroom_count": 6,
       "reference_newsrooms": [
-        "abc.es",
         "bbc.co.uk",
+        "elpais.com",
         "globo.com",
-        "lemonde.fr"
+        "nos.nl",
+        "tagesschau.de",
+        "theguardian.com"
       ],
       "score": {
         "components": {
-          "coherence": 0.4027,
+          "coherence": 0.5678,
+          "corroboration": 0.8462,
+          "editorial_weight": 0.4286,
+          "freshness": 1.0,
+          "geographic_relevance": 1.0,
+          "impact": 1.0,
+          "novelty": 1.0,
+          "prominence": 0.7895,
+          "source_reliability": 0.8182
+        },
+        "total": 0.7802,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "trump",
+      "subject_names": [
+        "chinese",
+        "cia",
+        "donald trump",
+        "eeuu",
+        "etats-unis",
+        "trump",
+        "trump's"
+      ],
+      "subject_newsroom_count": 31,
+      "summary": "Le président Donald Trump a promulgué une législation qui interdit la vente de véhicules chinois sur le marché américain au moins jusqu’en 2042. La mesure a été annoncée par la Maison-Blanche et reprise par plusieurs médias internationaux, qui indiquent qu’elle vise à bloquer l’accès des constructeurs automobiles chinois au marché des États-Unis et a suscité des réactions de la part de la Chine."
+    },
+    {
+      "cluster_id": "subject-ucrania-7bbbe8630da2",
+      "coherence": 0.4302624185171735,
+      "consequence": 3,
+      "countries": [
+        "brazil",
+        "germany",
+        "spain",
+        "united-states"
+      ],
+      "country_count": 4,
+      "editorial_day": "2026-12-31",
+      "headline": "La Russie et l’Ukraine procèdent à des échanges de prisonniers de guerre",
+      "independent_source_count": 6,
+      "members": [
+        {
+          "language": "es",
+          "source": "lavanguardia.com",
+          "source_country": "spain",
+          "url": "https://www.lavanguardia.com/internacional/20261230/11719605/rusia-y-ucrania-intercambian-350-prisioneros-de-guerra-cada-uno.html"
+        },
+        {
+          "language": "es",
+          "source": "20minutos.es",
+          "source_country": "spain",
+          "url": "https://www.20minutos.es/internacional/rusia-ucrania-intercambian-otros-700-prisioneros-moscu-acusa-kiev-violar-tregua-ano-nuevo-mas-400-veces_7079414_0.html"
+        },
+        {
+          "language": "pt",
+          "source": "globo.com",
+          "source_country": "brazil",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/29/russia-e-ucrania-devem-trocar-700-prisioneiros-de-guerra-em-meio-a-alerta-de-novo-ataque-russo.ghtml"
+        },
+        {
+          "language": "es",
+          "source": "elmundo.es",
+          "source_country": "spain",
+          "url": "https://www.elmundo.es/internacional/2026/12/31/6b362c9ae4d4d8e72b8b45c1.html"
+        },
+        {
+          "language": "es",
+          "source": "dw.com",
+          "source_country": "germany",
+          "url": "https://www.dw.com/es/pese-a-violar-la-tregua-rusia-y-ucrania-intercambian-350-prisioneros/a-80325268"
+        },
+        {
+          "language": "es",
+          "source": "telesurtv.net",
+          "source_country": "united-states",
+          "url": "https://www.telesurtv.net/rusia-ucrania-intercambian-prisioneros/"
+        }
+      ],
+      "mentioned_countries": [
+        "rs",
+        "up"
+      ],
+      "origin_country": "brazil",
+      "outbound_source": "globo.com",
+      "outbound_url": "https://g1.globo.com/mundo/noticia/2026/12/29/russia-e-ucrania-devem-trocar-700-prisioneiros-de-guerra-em-meio-a-alerta-de-novo-ataque-russo.ghtml",
+      "rank": 2,
+      "reference_newsroom_count": 5,
+      "reference_newsrooms": [
+        "20minutos.es",
+        "dw.com",
+        "elmundo.es",
+        "globo.com",
+        "lavanguardia.com"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.4303,
+          "corroboration": 0.6667,
+          "editorial_weight": 0.3846,
+          "freshness": 1.0,
+          "geographic_relevance": 1.0,
+          "impact": 1.0,
+          "novelty": 1.0,
+          "prominence": 0.6,
+          "source_reliability": 0.68
+        },
+        "total": 0.7226,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "ucrania",
+      "subject_names": [
+        "ano nuevo",
+        "kiev",
+        "moscou",
+        "new year's",
+        "nochevieja",
+        "rusia",
+        "russia",
+        "russian",
+        "russie",
+        "ucrania",
+        "ukraine"
+      ],
+      "subject_newsroom_count": 8,
+      "summary": "Les articles indiquent que la Russie et l’Ukraine ont effectué des échanges de prisonniers de guerre, avec des opérations comptant 350 prisonniers de chaque côté lors d’un premier échange et un total rapporté de 700 détenus échangés dans une autre opération humanitaire; certains textes mentionnent que ces échanges ont eu lieu alors que Moscou accusait Kiev de violations du cessez‑le‑feu."
+    },
+    {
+      "cluster_id": "subject-trump-ea2c3cd69ac4",
+      "coherence": 0.4800405066600667,
+      "consequence": 3,
+      "countries": [
+        "as",
+        "france",
+        "germany",
+        "it"
+      ],
+      "country_count": 4,
+      "editorial_day": "2026-12-31",
+      "headline": "Donald Trump envisage une nouvelle série de frappes contre l'Iran",
+      "independent_source_count": 8,
+      "members": [
+        {
+          "language": "fr",
+          "source": "france24.com",
+          "source_country": "france",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-iran-donald-trump-envisage-de-nouvelles-frappes-selon-plusieurs-m%C3%A9dias"
+        },
+        {
+          "language": "fr",
+          "source": "france24.com",
+          "source_country": "france",
+          "url": "https://www.france24.com/fr/moyen-orient/20261231-donald-trump-envisage-nouvelle-salve-frappes-sur-iran-selon-plusieurs-medias-axios-reunion"
+        },
+        {
+          "language": "de",
+          "source": "zeit.de",
+          "source_country": "germany",
+          "url": "https://www.zeit.de/politik/2026-12/usa-iran-donald-trump-nachrichtenpodcast"
+        },
+        {
+          "language": "de",
+          "source": "zeit.de",
+          "source_country": "germany",
+          "url": "https://www.zeit.de/politik/ausland/2026-12/donald-trump-iran-angriffe-usa-mar-a-lago"
+        },
+        {
+          "language": "en",
+          "source": "euronews.com",
+          "source_country": "it",
+          "url": "https://www.euronews.com/2026/12/31/trump-reportedly-considering-fresh-wave-of-military-strikes-on-iran-us-media-say"
+        },
+        {
+          "language": "fr",
+          "source": "radiofrance.fr",
+          "source_country": "france",
+          "url": "https://www.radiofrance.fr/franceculture/podcasts/journal-de-12h30/journal-de-12h30-du-jeudi-31-decembre-2026-7896697"
+        },
+        {
+          "language": "en",
+          "source": "afr.com",
+          "source_country": "as",
+          "url": "https://www.afr.com/world/north-america/trump-considers-new-round-of-strikes-against-iran-20261231-p61pij"
+        },
+        {
+          "language": "en",
+          "source": "canberratimes.com.au",
+          "source_country": "as",
+          "url": "https://www.canberratimes.com.au/story/9415606/trump-weighs-new-round-of-strikes-against-iran-reports/"
+        },
+        {
+          "language": "en",
+          "source": "standard.net.au",
+          "source_country": "as",
+          "url": "https://www.standard.net.au/story/9415606/trump-weighs-new-round-of-strikes-against-iran-reports/"
+        },
+        {
+          "language": "en",
+          "source": "centralwesterndaily.com.au",
+          "source_country": "as",
+          "url": "https://www.centralwesterndaily.com.au/story/9415606/trump-weighs-new-round-of-strikes-against-iran-reports/"
+        }
+      ],
+      "mentioned_countries": [
+        "ir"
+      ],
+      "origin_country": "as",
+      "outbound_source": "zeit.de",
+      "outbound_url": "https://www.zeit.de/politik/ausland/2026-12/donald-trump-iran-angriffe-usa-mar-a-lago",
+      "rank": 3,
+      "reference_newsroom_count": 4,
+      "reference_newsrooms": [
+        "euronews.com",
+        "france24.com",
+        "radiofrance.fr",
+        "zeit.de"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.48,
           "corroboration": 0.6667,
           "editorial_weight": 0.3333,
           "freshness": 1.0,
           "geographic_relevance": 1.0,
           "impact": 1.0,
           "novelty": 1.0,
-          "prominence": 0.5,
-          "source_reliability": 0.6
+          "prominence": 0.6667,
+          "source_reliability": 0.7647
         },
-        "total": 0.7,
+        "total": 0.7225,
         "weights_version": "2026-08-20.4"
       },
-      "subject_label": "cuba",
+      "subject_label": "trump",
       "subject_names": [
-        "congreso",
-        "cuba",
-        "diaz-canel",
+        "chinese",
         "donald trump",
-        "eeuu",
-        "estados unidos",
-        "habana",
-        "havana",
-        "havane",
         "iran",
-        "kuba",
-        "leon xiv",
-        "onu",
-        "polymarket",
+        "ormuz",
+        "teheran",
         "trump",
-        "trump's",
-        "usa",
-        "venezuela",
-        "washington"
+        "trump's"
       ],
-      "subject_newsroom_count": 35,
-      "summary": "Après des frappes menées par les États-Unis à Cuba, des élus démocrates au Congrès cherchent à restreindre les pouvoirs de guerre de Donald Trump et envisagent d'utiliser le contrôle des crédits pour empêcher de nouveaux attaques; ils préparent une mesure législative pour encadrer ou bloquer de futures opérations militaires."
+      "subject_newsroom_count": 31,
+      "summary": "Plusieurs médias rapportent que le président américain Donald Trump envisage d'ordonner une nouvelle série de frappes contre l'Iran ; les articles concordent sur l'information générale selon laquelle des responsables ou sources médiatiques signalent que de nouvelles opérations militaires sont à l'étude, sans détailler de plan précis ni fournir de calendrier."
     },
     {
-      "cluster_id": "subject-leverkusen-caaf54bdb03a",
-      "coherence": 0.500856032759398,
+      "cluster_id": "subject-jazeera-55ac7ca8dabd",
+      "coherence": 0.5045395511173625,
       "consequence": 3,
       "countries": [
-        "be",
         "france",
-        "sy"
+        "spain",
+        "sz"
       ],
       "country_count": 3,
-      "editorial_day": "2026-12-30",
-      "headline": "L’effondrement d’un immeuble à Leverkusen a fait huit morts",
+      "editorial_day": "2026-12-31",
+      "headline": "Une attaque de drones à Gedaref, trois morts dont un caméraman d’Al Jazeera",
       "independent_source_count": 5,
       "members": [
         {
           "language": "fr",
-          "source": "lemonde.fr",
+          "source": "france24.com",
           "source_country": "france",
-          "url": "https://www.lemonde.fr/international/article/2026/12/30/allemagne-le-bilan-de-l-effondrement-d-un-immeuble-a-leverkusen-s-alourdit-a-huit-morts-une-enquete-ouverte-contre-un-habitant_6826569_3210.html"
+          "url": "https://www.france24.com/fr/afrique/20261231-soudan-cameraman-al-jazeera-tue-dans-attaque-de-drones-gedaref-ethiopie-guerre-frontiere"
         },
         {
           "language": "fr",
-          "source": "liberation.fr",
+          "source": "rfi.fr",
           "source_country": "france",
-          "url": "https://www.liberation.fr/international/europe/en-allemagne-leffondrement-dun-immeuble-fait-quatre-morts-20261229_I6M7UTESY5DNJFNUOFTZ2GQY4Q/"
+          "url": "https://www.rfi.fr/fr/afrique/20261231-est-du-soudan-attaque-de-drones-sur-gedaref-un-cam%C3%A9raman-d-al-jazeera-tu%C3%A9"
+        },
+        {
+          "language": "es",
+          "source": "elpais.com",
+          "source_country": "spain",
+          "url": "https://elpais.com/internacional/2026-12-31/un-camara-de-al-jazeera-muere-en-un-ataque-con-dron-en-el-este-de-sudan.html"
+        },
+        {
+          "language": "es",
+          "source": "lavanguardia.com",
+          "source_country": "spain",
+          "url": "https://www.lavanguardia.com/internacional/20261231/11720119/tres-muertos-incluido-periodista-jazeera-ataque-far-sudan.html"
         },
         {
           "language": "fr",
-          "source": "francetvinfo.fr",
-          "source_country": "france",
-          "url": "https://www.franceinfo.fr/monde/europe/allemagne/le-bilan-de-l-effondrement-d-un-immeuble-en-allemagne-grimpe-a-huit-morts_8349668.html#xtor=RSS-3-[lestitres]"
-        },
-        {
-          "language": "fr",
-          "source": "sana.sy",
-          "source_country": "sy",
-          "url": "https://sana.sy/fr/international/2351488/"
-        },
-        {
-          "language": "fr",
-          "source": "lavenir.net",
-          "source_country": "be",
-          "url": "https://www.lavenir.net/actu/monde/2026/12/29/effondrement-dun-immeuble-en-allemagne-le-bilan-salourdit-a-quatre-morts-IUMKTTDGSZHCHDOYOVAIQKBL44/"
+          "source": "letemps.ch",
+          "source_country": "sz",
+          "url": "https://www.letemps.ch/monde/une-attaque-de-drones-cible-gedaref-au-soudan-un-cameraman-tue"
         }
       ],
       "mentioned_countries": [
-        "germany"
+        "su"
       ],
-      "origin_country": "be",
-      "outbound_source": "lavenir.net",
-      "outbound_url": "https://www.lavenir.net/actu/monde/2026/12/29/effondrement-dun-immeuble-en-allemagne-le-bilan-salourdit-a-quatre-morts-IUMKTTDGSZHCHDOYOVAIQKBL44/",
-      "rank": 5,
-      "reference_newsroom_count": 3,
+      "origin_country": "france",
+      "outbound_source": "france24.com",
+      "outbound_url": "https://www.france24.com/fr/afrique/20261231-soudan-cameraman-al-jazeera-tue-dans-attaque-de-drones-gedaref-ethiopie-guerre-frontiere",
+      "rank": 4,
+      "reference_newsroom_count": 4,
       "reference_newsrooms": [
-        "francetvinfo.fr",
-        "lemonde.fr",
-        "liberation.fr"
+        "elpais.com",
+        "france24.com",
+        "lavanguardia.com",
+        "rfi.fr"
       ],
       "score": {
         "components": {
-          "coherence": 0.5009,
+          "coherence": 0.5045,
           "corroboration": 0.6,
-          "editorial_weight": 0.2727,
+          "editorial_weight": 0.3333,
           "freshness": 1.0,
           "geographic_relevance": 1.0,
           "impact": 1.0,
           "novelty": 1.0,
           "prominence": 0.5556,
-          "source_reliability": 0.619
+          "source_reliability": 0.6364
         },
-        "total": 0.6932,
+        "total": 0.709,
         "weights_version": "2026-08-20.4"
       },
-      "subject_label": "leverkusen",
+      "subject_label": "jazeera",
       "subject_names": [
-        "allemagne",
-        "leverkusen"
+        "jazeera",
+        "soudan",
+        "sudan"
       ],
-      "subject_newsroom_count": 7,
-      "summary": "Un immeuble s’est effondré à Leverkusen, en Allemagne ; le bilan communiqué par plusieurs sources est de huit personnes mortes. Les autorités ont ouvert une enquête et la police soupçonne un acte criminel, une enquête visant au moins un habitant ayant été lancée."
+      "subject_newsroom_count": 6,
+      "summary": "Des drones ont frappé la ville de Gedaref, dans l’est du Soudan, faisant trois morts, parmi lesquels un caméraman travaillant pour Al Jazeera; les articles indiquent que l’attaque a visé cette zone et ont confirmé le décès du journaliste sans fournir de détails contradictoires sur le nombre de victimes."
+    },
+    {
+      "cluster_id": "subject-snapchat-93f188626a27",
+      "coherence": 0.47613331253458047,
+      "consequence": 3,
+      "countries": [
+        "ni",
+        "spain",
+        "united-kingdom",
+        "united-states",
+        "unknown"
+      ],
+      "country_count": 5,
+      "editorial_day": "2026-12-31",
+      "headline": "Snapchat accepte de verser jusqu’à 500 millions de dollars pour des questions de sécurité des enfants",
+      "independent_source_count": 12,
+      "members": [
+        {
+          "language": "es",
+          "source": "20minutos.es",
+          "source_country": "spain",
+          "url": "https://www.20minutos.es/internacional/snapchat-acuerda-pagar-hasta-500-millones-por-los-danos-red-social-menores_7079294_0.html"
+        },
+        {
+          "language": "en",
+          "source": "bbc.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "language": "en",
+          "source": "newschannel5.com",
+          "source_country": "united-states",
+          "url": "https://www.newschannel5.com/science-and-tech/snapchat-agrees-to-350-million-settlement-stronger-protections-for-teens"
+        },
+        {
+          "language": "en",
+          "source": "bbc.com",
+          "source_country": "united-kingdom",
+          "url": "https://www.bbc.com/news/articles/cwm22x8rrjvgo"
+        },
+        {
+          "language": "en",
+          "source": "mcall.com",
+          "source_country": "united-states",
+          "url": "https://www.mcall.com/2026/12/30/snapchat-settles-lawsuits-states/"
+        },
+        {
+          "language": "en",
+          "source": "4029tv.com",
+          "source_country": "united-states",
+          "url": "https://www.4029tv.com/article/snap-settles-350-million-teen-safety/74818766"
+        },
+        {
+          "language": "en",
+          "source": "crossmap.com",
+          "source_country": "united-states",
+          "url": "https://news.crossmap.com/2026/12/30/snapchat-to-pay-out-up-to-500m-over-child-safety-issues/"
+        },
+        {
+          "language": "en",
+          "source": "punchng.com",
+          "source_country": "ni",
+          "url": "https://punchng.com/snapchat-agrees-to-350m-settlement-90-minute-daily-limit-for-under-18s-in-us/"
+        },
+        {
+          "language": "en",
+          "source": "dailylocal.com",
+          "source_country": "united-states",
+          "url": "https://www.dailylocal.com/2026/12/30/snapchat-settles-lawsuits-states/"
+        },
+        {
+          "language": "en",
+          "source": "kotaradio.com",
+          "source_country": "united-states",
+          "url": "https://www.kotaradio.com/2026/12/30/south-dakota-to-receive-1-9-million-in-snapchat-child-safety-settlement/"
+        },
+        {
+          "language": "en",
+          "source": "kktv.com",
+          "source_country": "united-states",
+          "url": "https://www.kktv.com/science-and-tech/snapchat-agrees-to-350-million-settlement-stronger-protections-for-teens"
+        },
+        {
+          "language": "ru",
+          "source": "unn.ua",
+          "source_country": "unknown",
+          "url": "https://unn.ua/ru/news/vladeltsi-snapchat-viplatyat-do-500-mln-dollarov-iz-za-obvinenii-v-negativnom-vliyanii-sotsseti-na-detei"
+        }
+      ],
+      "mentioned_countries": [
+        "united-states"
+      ],
+      "origin_country": "ni",
+      "outbound_source": "bbc.co.uk",
+      "outbound_url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+      "rank": 5,
+      "reference_newsroom_count": 2,
+      "reference_newsrooms": [
+        "20minutos.es",
+        "bbc.co.uk"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.4761,
+          "corroboration": 0.7143,
+          "editorial_weight": 0.2,
+          "freshness": 1.0,
+          "geographic_relevance": 1.0,
+          "impact": 1.0,
+          "novelty": 1.0,
+          "prominence": 0.75,
+          "source_reliability": 0.7647
+        },
+        "total": 0.6973,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "snapchat",
+      "subject_names": [
+        "snapchat"
+      ],
+      "subject_newsroom_count": 5,
+      "summary": "La maison mère de Snapchat a conclu un accord financier et de mesures de protection liées aux risques allégués pour les mineurs sur l’application, prévoyant des versements allant jusqu’à 500 millions de dollars (avec des montants rapportés aussi à 350 millions selon certains articles) et des renforcements des protections pour les adolescents, ainsi que des distributions aux États concernés."
     }
   ],
-  "discarded_ingested": 241,
+  "discarded_ingested": 264,
   "discarded_kept": 5,
-  "generated_at": "2026-12-30T13:01:21.913848+00:00",
+  "generated_at": "2026-12-31T13:21:59.931275+00:00",
   "language": "fr",
   "period": "day",
   "schema_version": 2,

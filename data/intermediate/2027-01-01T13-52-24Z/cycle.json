@@ -1,0 +1,28 @@
+{
+  "articles_collected": 7681,
+  "briefings_path": "data/briefings",
+  "clusters_after_grouping": 6675,
+  "clusters_selected": 12,
+  "completed": true,
+  "cycle_id": "2027-01-01T13-52-24Z",
+  "degraded": true,
+  "failures": [
+    {
+      "adapter": "rss",
+      "detail": "nouvelobs.com: HTTP 404"
+    },
+    {
+      "adapter": "rss",
+      "detail": "euronews.com: HTTP 404"
+    },
+    {
+      "adapter": "claude",
+      "detail": "cluster subject-israel-f10175d6c430: response was not valid JSON (likely truncated or refused): Expecting value: line 1 column 1 (char 0)"
+    }
+  ],
+  "groups_after_dedupe": 6802,
+  "phase": "published",
+  "published": true,
+  "started_at": "2027-01-01T13:52:24.664579+00:00",
+  "summarize_batches": {}
+}

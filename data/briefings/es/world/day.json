@@ -1,27 +1,30 @@
 {
   "clusters": [
     {
-      "cluster_id": "subject-trump-b7963e03a65d",
-      "coherence": 0.5677845940606898,
+      "cluster_id": "subject-trump-56ce0e4aeb04",
+      "coherence": 0.48299777309746217,
       "consequence": 3,
       "countries": [
         "brazil",
-        "ca",
+        "france",
         "germany",
         "gh",
-        "india",
-        "it",
-        "my",
         "nl",
         "spain",
         "united-kingdom",
         "united-states"
       ],
-      "country_count": 11,
-      "editorial_day": "2026-12-31",
-      "headline": "Trump promulga ley que prohíbe la venta de coches chinos en EE. UU. hasta 2042",
-      "independent_source_count": 15,
+      "country_count": 8,
+      "editorial_day": "2027-01-01",
+      "headline": "Trump firma ley que prohíbe la venta de coches chinos en EE. UU. por al menos 15 años",
+      "independent_source_count": 13,
       "members": [
+        {
+          "language": "fr",
+          "source": "liberation.fr",
+          "source_country": "france",
+          "url": "https://www.liberation.fr/international/amerique/etats-unis-donald-trump-fait-interdire-la-vente-de-voitures-chinoises-pendant-quinze-ans-20261231_2RX3RO5K3VDIRCWU5UGR5DRDWY/"
+        },
         {
           "language": "es",
           "source": "elpais.com",
@@ -53,6 +56,18 @@
           "url": "https://nos.nl/l/2645991"
         },
         {
+          "language": "en",
+          "source": "pbs.org",
+          "source_country": "united-states",
+          "url": "https://www.pbs.org/newshour/politics/trump-signs-bill-banning-chinese-autos-from-u-s-for-at-least-15-years-handing-a-win-to-u-s-automakers"
+        },
+        {
+          "language": "pt",
+          "source": "globo.com",
+          "source_country": "brazil",
+          "url": "https://g1.globo.com/mundo/noticia/2027/01/01/por-que-trump-assinou-lei-que-proibe-venda-de-carros-chineses-nos-eua-ate-2042.ghtml"
+        },
+        {
           "language": "pt",
           "source": "globo.com",
           "source_country": "brazil",
@@ -60,57 +75,39 @@
         },
         {
           "language": "en",
-          "source": "nationalpost.com",
-          "source_country": "ca",
-          "url": "https://nationalpost.com/news/world/united-states/trump-signs-bill-banning-chinese-car-sales-in-u-s-for-15-years/"
-        },
-        {
-          "language": "en",
           "source": "ghanamma.com",
           "source_country": "gh",
-          "url": "https://www.ghanamma.com/2026/12/31/trump-signs-legislation-to-ban-chinese-cars-from-us-market-until-2042-12/"
+          "url": "https://www.ghanamma.com/2026/12/31/trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years-8/"
         },
         {
           "language": "en",
-          "source": "insideevs.com",
+          "source": "iheart.com",
           "source_country": "united-states",
-          "url": "https://insideevs.com/news/820562/trump-signs-chinese-car-ban-2042/"
-        },
-        {
-          "language": "it",
-          "source": "ilfattoquotidiano.it",
-          "source_country": "it",
-          "url": "https://www.ilfattoquotidiano.it/2026/12/31/auto-cinesi-vietate-usa-trump-notizie/8616756/"
-        },
-        {
-          "language": "it",
-          "source": "quattroruote.it",
-          "source_country": "it",
-          "url": "https://www.quattroruote.it/news/industria-finanza/2026/12/31/trump_firma_legge_ban_auto_cinesi_in_usa.html"
+          "url": "https://knrs.iheart.com/content/2026-12-31-president-trump-signs-15-year-ban-on-chinese-cars-entering-united-states/"
         },
         {
           "language": "en",
-          "source": "thehindu.com",
-          "source_country": "india",
-          "url": "https://www.thehindu.com/news/international/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042/article71875274.ece"
-        },
-        {
-          "language": "en",
-          "source": "freemalaysiatoday.com",
-          "source_country": "my",
-          "url": "https://www.freemalaysiatoday.com/category/business/2026/12/31/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042"
-        },
-        {
-          "language": "en",
-          "source": "indiatimes.com",
-          "source_country": "india",
-          "url": "https://economictimes.indiatimes.com/news/international/business/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042/articleshow/137186905.cms"
-        },
-        {
-          "language": "en",
-          "source": "wkzo.com",
+          "source": "iheart.com",
           "source_country": "united-states",
-          "url": "https://wkzo.com/2026/12/30/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042/"
+          "url": "https://khow.iheart.com/content/2026-12-31-president-trump-signs-15-year-ban-on-chinese-cars-entering-united-states/"
+        },
+        {
+          "language": "en",
+          "source": "vindy.com",
+          "source_country": "united-states",
+          "url": "https://www.vindy.com/news/2026/12/trump-signs-bill-banning-chinese-autos-from-us-for-at-least-15-years-handing-a-win-to-us-automakers/"
+        },
+        {
+          "language": "en",
+          "source": "bemidjipioneer.com",
+          "source_country": "united-states",
+          "url": "https://www.bemidjipioneer.com/news/national/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042"
+        },
+        {
+          "language": "en",
+          "source": "dailygazette.com",
+          "source_country": "united-states",
+          "url": "https://www.dailygazette.com/ade/ap/business/trump-signs-bill-banning-chinese-autos-from-us-for-at-least-15-years-handing-a/article_680d3b2c-2173-5f85-ad19-6d167af657c7.html"
         }
       ],
       "mentioned_countries": [
@@ -118,474 +115,449 @@
         "united-states"
       ],
       "origin_country": "brazil",
-      "outbound_source": "indiatimes.com",
-      "outbound_url": "https://economictimes.indiatimes.com/news/international/business/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042/articleshow/137186905.cms",
+      "outbound_source": "globo.com",
+      "outbound_url": "https://g1.globo.com/carros/noticia/2026/12/31/trump-sanciona-lei-que-proibe-carros-chineses-nos-eua-ate-pelo-menos-2042.ghtml",
       "rank": 1,
-      "reference_newsroom_count": 6,
+      "reference_newsroom_count": 8,
       "reference_newsrooms": [
         "bbc.co.uk",
         "elpais.com",
         "globo.com",
+        "liberation.fr",
         "nos.nl",
+        "pbs.org",
         "tagesschau.de",
         "theguardian.com"
       ],
       "score": {
         "components": {
-          "coherence": 0.5678,
-          "corroboration": 0.8462,
-          "editorial_weight": 0.4286,
+          "coherence": 0.483,
+          "corroboration": 0.8,
+          "editorial_weight": 0.5,
           "freshness": 1.0,
           "geographic_relevance": 1.0,
           "impact": 1.0,
           "novelty": 1.0,
-          "prominence": 0.7895,
-          "source_reliability": 0.8182
+          "prominence": 0.7647,
+          "source_reliability": 0.8222
         },
-        "total": 0.7802,
+        "total": 0.782,
         "weights_version": "2026-08-20.4"
       },
       "subject_label": "trump",
       "subject_names": [
+        "canada",
+        "chine",
         "chinese",
-        "cia",
         "donald trump",
         "eeuu",
+        "epstein",
         "etats-unis",
+        "pekin",
+        "teheran",
         "trump",
-        "trump's"
+        "washington"
       ],
-      "subject_newsroom_count": 31,
-      "summary": "El presidente Donald Trump ha firmado una ley que prohíbe la venta de automóviles fabricados en China en el mercado estadounidense hasta, al menos, el año 2042; la medida ha provocado reacciones y protestas diplomáticas de China según las informaciones publicadas."
+      "subject_newsroom_count": 30,
+      "summary": "El presidente Donald Trump ha firmado una ley que prohíbe la venta de automóviles fabricados en China en el mercado estadounidense durante al menos quince años (hasta por lo menos 2042), una medida presentada como una victoria para la industria automotriz de Estados Unidos; las informaciones indican además que Pekín ha anunciado que dará una respuesta."
     },
     {
-      "cluster_id": "subject-ucrania-7bbbe8630da2",
-      "coherence": 0.4302624185171735,
+      "cluster_id": "subject-israel-f10175d6c430",
+      "coherence": 0.54238569232901,
       "consequence": 3,
       "countries": [
-        "brazil",
-        "germany",
-        "spain",
-        "united-states"
+        "france",
+        "spain"
       ],
-      "country_count": 4,
-      "editorial_day": "2026-12-31",
-      "headline": "Rusia y Ucrania intercambian prisioneros de guerra en dos operaciones",
-      "independent_source_count": 6,
+      "country_count": 2,
+      "editorial_day": "2027-01-01",
+      "headline": "A Gaza, 15 morts, dont deux enfants de 4 et 15 ans, à la suite de bombardements et de tirs israéliens",
+      "independent_source_count": 5,
       "members": [
+        {
+          "language": "fr",
+          "source": "lemonde.fr",
+          "source_country": "france",
+          "url": "https://www.lemonde.fr/international/article/2027/01/01/a-gaza-13-morts-dont-deux-enfants-de-4-et-15-ans-a-la-suite-de-bombardements-et-de-tirs-israeliens_6827287_3210.html"
+        },
+        {
+          "language": "fr",
+          "source": "liberation.fr",
+          "source_country": "france",
+          "url": "https://www.liberation.fr/international/moyen-orient/gaza-13-morts-dont-deux-enfants-dans-des-frappes-israeliennes-20270101_KRAQQJMUXVFRPPNBBT5SZXA6IM/"
+        },
+        {
+          "language": "fr",
+          "source": "francetvinfo.fr",
+          "source_country": "france",
+          "url": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/a-gaza-des-frappes-israeliennes-font-15-morts-dont-deux-enfants_8352491.html#xtor=RSS-3-[lestitres]"
+        },
+        {
+          "language": "fr",
+          "source": "france24.com",
+          "source_country": "france",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-gaza-15-morts-dont-deux-enfants-dans-des-frappes-et-tirs-isra%C3%A9liens"
+        },
+        {
+          "language": "fr",
+          "source": "france24.com",
+          "source_country": "france",
+          "url": "https://www.france24.com/fr/moyen-orient/20270101-gaza-15-morts-dont-deux-enfants-dans-des-frappes-isra%C3%A9liennes"
+        },
         {
           "language": "es",
           "source": "lavanguardia.com",
           "source_country": "spain",
-          "url": "https://www.lavanguardia.com/internacional/20261230/11719605/rusia-y-ucrania-intercambian-350-prisioneros-de-guerra-cada-uno.html"
-        },
-        {
-          "language": "es",
-          "source": "20minutos.es",
-          "source_country": "spain",
-          "url": "https://www.20minutos.es/internacional/rusia-ucrania-intercambian-otros-700-prisioneros-moscu-acusa-kiev-violar-tregua-ano-nuevo-mas-400-veces_7079414_0.html"
-        },
-        {
-          "language": "pt",
-          "source": "globo.com",
-          "source_country": "brazil",
-          "url": "https://g1.globo.com/mundo/noticia/2026/12/29/russia-e-ucrania-devem-trocar-700-prisioneiros-de-guerra-em-meio-a-alerta-de-novo-ataque-russo.ghtml"
-        },
-        {
-          "language": "es",
-          "source": "elmundo.es",
-          "source_country": "spain",
-          "url": "https://www.elmundo.es/internacional/2026/12/31/6b362c9ae4d4d8e72b8b45c1.html"
-        },
-        {
-          "language": "es",
-          "source": "dw.com",
-          "source_country": "germany",
-          "url": "https://www.dw.com/es/pese-a-violar-la-tregua-rusia-y-ucrania-intercambian-350-prisioneros/a-80325268"
-        },
-        {
-          "language": "es",
-          "source": "telesurtv.net",
-          "source_country": "united-states",
-          "url": "https://www.telesurtv.net/rusia-ucrania-intercambian-prisioneros/"
+          "url": "https://www.lavanguardia.com/internacional/20270101/11720532/ataque-israeli-causa-quince-muertos-gaza-dos-bebes.html"
         }
       ],
       "mentioned_countries": [
-        "rs",
-        "up"
+        "gz"
       ],
-      "origin_country": "brazil",
-      "outbound_source": "globo.com",
-      "outbound_url": "https://g1.globo.com/mundo/noticia/2026/12/29/russia-e-ucrania-devem-trocar-700-prisioneiros-de-guerra-em-meio-a-alerta-de-novo-ataque-russo.ghtml",
+      "origin_country": "france",
+      "outbound_source": "lemonde.fr",
+      "outbound_url": "https://www.lemonde.fr/international/article/2027/01/01/a-gaza-13-morts-dont-deux-enfants-de-4-et-15-ans-a-la-suite-de-bombardements-et-de-tirs-israeliens_6827287_3210.html",
       "rank": 2,
       "reference_newsroom_count": 5,
       "reference_newsrooms": [
-        "20minutos.es",
-        "dw.com",
-        "elmundo.es",
-        "globo.com",
-        "lavanguardia.com"
+        "france24.com",
+        "francetvinfo.fr",
+        "lavanguardia.com",
+        "lemonde.fr",
+        "liberation.fr"
       ],
       "score": {
         "components": {
-          "coherence": 0.4303,
-          "corroboration": 0.6667,
+          "coherence": 0.5424,
+          "corroboration": 0.5,
           "editorial_weight": 0.3846,
           "freshness": 1.0,
           "geographic_relevance": 1.0,
           "impact": 1.0,
           "novelty": 1.0,
-          "prominence": 0.6,
-          "source_reliability": 0.68
+          "prominence": 0.5556,
+          "source_reliability": 0.6923
         },
-        "total": 0.7226,
+        "total": 0.7187,
         "weights_version": "2026-08-20.4"
       },
-      "subject_label": "ucrania",
+      "subject_label": "israel",
       "subject_names": [
-        "ano nuevo",
-        "kiev",
-        "moscou",
-        "new year's",
-        "nochevieja",
-        "rusia",
-        "russia",
-        "russian",
-        "russie",
-        "ucrania",
-        "ukraine"
+        "gaza",
+        "hamas",
+        "israel"
       ],
-      "subject_newsroom_count": 8,
-      "summary": "Rusia y Ucrania realizaron canjes de prisioneros de guerra que implicaron intercambios de 350 prisioneros por bando en una primera operación y un total de 700 prisioneros en una operación posterior, acciones descritas como operaciones humanitarias en medio de tensiones y acusaciones mutuas relacionadas con violaciones de la tregua."
+      "subject_newsroom_count": 17,
+      "summary": "A Gaza, 15 morts, dont deux enfants de 4 et 15 ans, à la suite de bombardements et de tirs israéliens"
     },
     {
-      "cluster_id": "subject-trump-ea2c3cd69ac4",
-      "coherence": 0.4800405066600667,
-      "consequence": 3,
+      "cluster_id": "subject-raul-castro-e3ebd3edaa6f",
+      "coherence": 0.5063731517405072,
+      "consequence": 2,
       "countries": [
-        "as",
+        "brazil",
         "france",
-        "germany",
-        "it"
+        "it",
+        "spain",
+        "united-kingdom",
+        "vm"
       ],
-      "country_count": 4,
-      "editorial_day": "2026-12-31",
-      "headline": "Donald Trump contempla nuevas rondas de ataques contra Irán",
-      "independent_source_count": 8,
+      "country_count": 6,
+      "editorial_day": "2027-01-01",
+      "headline": "Raúl Castro dice que Cuba podrá superar todos los obstáculos tras el ataque",
+      "independent_source_count": 11,
       "members": [
         {
           "language": "fr",
-          "source": "france24.com",
+          "source": "lemonde.fr",
           "source_country": "france",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-iran-donald-trump-envisage-de-nouvelles-frappes-selon-plusieurs-m%C3%A9dias"
+          "url": "https://www.lemonde.fr/international/article/2027/01/01/cuba-peut-surmonter-tous-les-obstacles-affirme-raul-castro-dans-sa-premiere-declaration-depuis-l-attaque-americaine_6827288_3210.html"
+        },
+        {
+          "language": "fr",
+          "source": "liberation.fr",
+          "source_country": "france",
+          "url": "https://www.liberation.fr/international/amerique/cuba-peut-surmonter-tous-les-obstacles-affirme-raul-castro-dans-son-premier-message-depuis-la-frappe-americaine-20270101_ULX5WL6KTNDUXGY3DGSGUOHDDQ/"
+        },
+        {
+          "language": "fr",
+          "source": "francetvinfo.fr",
+          "source_country": "france",
+          "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/cuba-peut-surmonter-tous-les-obstacles-affirme-raul-castro-dans-sa-premiere-declaration-depuis-l-attaque-americaine_8352269.html#xtor=RSS-3-[lestitres]"
         },
         {
           "language": "fr",
           "source": "france24.com",
           "source_country": "france",
-          "url": "https://www.france24.com/fr/moyen-orient/20261231-donald-trump-envisage-nouvelle-salve-frappes-sur-iran-selon-plusieurs-medias-axios-reunion"
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20270101-cuba-surmontera-tous-les-obstacles-raul-castro-sort-de-son-silence-apr%C3%A8s-l-attaque-am%C3%A9ricaine"
         },
         {
-          "language": "de",
-          "source": "zeit.de",
-          "source_country": "germany",
-          "url": "https://www.zeit.de/politik/2026-12/usa-iran-donald-trump-nachrichtenpodcast"
+          "language": "es",
+          "source": "abc.es",
+          "source_country": "spain",
+          "url": "https://www.abc.es/internacional/raul-castro-afirma-cuba-puede-superar-obstaculos-20270101104924-nt.html"
         },
         {
-          "language": "de",
-          "source": "zeit.de",
-          "source_country": "germany",
-          "url": "https://www.zeit.de/politik/ausland/2026-12/donald-trump-iran-angriffe-usa-mar-a-lago"
+          "language": "es",
+          "source": "20minutos.es",
+          "source_country": "spain",
+          "url": "https://www.20minutos.es/internacional/raul-castro-se-pronuncia-por-primera-vez-tras-ataque-eeuu-cuba-saldremos-adelante-venceremos-todos-los-obstaculos_7079589_0.html"
+        },
+        {
+          "language": "en",
+          "source": "theguardian.com",
+          "source_country": "united-kingdom",
+          "url": "https://www.theguardian.com/world/2027/jan/01/raul-castro-confidence-cubans-overcome-obstacles"
+        },
+        {
+          "language": "en",
+          "source": "bbc.co.uk",
+          "source_country": "united-kingdom",
+          "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss"
         },
         {
           "language": "en",
           "source": "euronews.com",
           "source_country": "it",
-          "url": "https://www.euronews.com/2026/12/31/trump-reportedly-considering-fresh-wave-of-military-strikes-on-iran-us-media-say"
+          "url": "https://www.euronews.com/2027/01/01/raul-castro-says-cuba-can-overcome-all-obstacles-in-first-remarks-since-us-attack"
         },
         {
-          "language": "fr",
-          "source": "radiofrance.fr",
-          "source_country": "france",
-          "url": "https://www.radiofrance.fr/franceculture/podcasts/journal-de-12h30/journal-de-12h30-du-jeudi-31-decembre-2026-7896697"
+          "language": "pt",
+          "source": "globo.com",
+          "source_country": "brazil",
+          "url": "https://g1.globo.com/mundo/noticia/2027/01/01/raul-castro-afirma-que-cuba-vencera-todos-os-obstaculos-em-sua-primeira-mensagem-apos-ataque-dos-eua.ghtml"
         },
         {
-          "language": "en",
-          "source": "afr.com",
-          "source_country": "as",
-          "url": "https://www.afr.com/world/north-america/trump-considers-new-round-of-strikes-against-iran-20261231-p61pij"
-        },
-        {
-          "language": "en",
-          "source": "canberratimes.com.au",
-          "source_country": "as",
-          "url": "https://www.canberratimes.com.au/story/9415606/trump-weighs-new-round-of-strikes-against-iran-reports/"
-        },
-        {
-          "language": "en",
-          "source": "standard.net.au",
-          "source_country": "as",
-          "url": "https://www.standard.net.au/story/9415606/trump-weighs-new-round-of-strikes-against-iran-reports/"
-        },
-        {
-          "language": "en",
-          "source": "centralwesterndaily.com.au",
-          "source_country": "as",
-          "url": "https://www.centralwesterndaily.com.au/story/9415606/trump-weighs-new-round-of-strikes-against-iran-reports/"
+          "language": "vie",
+          "source": "tuoitre.vn",
+          "source_country": "vm",
+          "url": "https://tuoitre.vn/dai-tuong-raul-castro-cuba-se-vung-buoc-tien-len-vuot-qua-moi-tro-ngai-100270101182442736.htm"
         }
       ],
       "mentioned_countries": [
-        "ir"
+        "united-states"
       ],
-      "origin_country": "as",
-      "outbound_source": "zeit.de",
-      "outbound_url": "https://www.zeit.de/politik/ausland/2026-12/donald-trump-iran-angriffe-usa-mar-a-lago",
+      "origin_country": "brazil",
+      "outbound_source": "20minutos.es",
+      "outbound_url": "https://www.20minutos.es/internacional/raul-castro-se-pronuncia-por-primera-vez-tras-ataque-eeuu-cuba-saldremos-adelante-venceremos-todos-los-obstaculos_7079589_0.html",
       "rank": 3,
-      "reference_newsroom_count": 4,
+      "reference_newsroom_count": 10,
       "reference_newsrooms": [
+        "20minutos.es",
+        "abc.es",
+        "bbc.co.uk",
         "euronews.com",
         "france24.com",
-        "radiofrance.fr",
-        "zeit.de"
+        "francetvinfo.fr",
+        "globo.com",
+        "lemonde.fr",
+        "liberation.fr",
+        "theguardian.com"
       ],
       "score": {
         "components": {
-          "coherence": 0.48,
+          "coherence": 0.5064,
+          "corroboration": 0.75,
+          "editorial_weight": 0.5556,
+          "freshness": 1.0,
+          "geographic_relevance": 1.0,
+          "impact": 0.6667,
+          "novelty": 1.0,
+          "prominence": 0.7333,
+          "source_reliability": 0.8
+        },
+        "total": 0.7178,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "raul castro",
+      "subject_names": [
+        "america latina",
+        "castro",
+        "cia",
+        "cuba",
+        "estados unidos",
+        "habana",
+        "havana",
+        "havane",
+        "raul castro",
+        "venezuela"
+      ],
+      "subject_newsroom_count": 12,
+      "summary": "En su primera declaración desde el ataque estadounidense, Raúl Castro afirmó que Cuba «puede superar todos los obstáculos» y expresó confianza en que la nación saldrá adelante; los artículos coinciden en que fue su primer mensaje público tras el incidente y en el tono de determinación del líder."
+    },
+    {
+      "cluster_id": "subject-royaume-uni-30e58da773d2",
+      "coherence": 0.4829240151631108,
+      "consequence": 3,
+      "countries": [
+        "brazil",
+        "france",
+        "po",
+        "uy"
+      ],
+      "country_count": 4,
+      "editorial_day": "2027-01-01",
+      "headline": "Reino Unido prohíbe de por vida la venta de tabaco a quienes nazcan a partir de 2009",
+      "independent_source_count": 6,
+      "members": [
+        {
+          "language": "fr",
+          "source": "lemonde.fr",
+          "source_country": "france",
+          "url": "https://www.lemonde.fr/international/article/2027/01/01/au-royaume-uni-une-loi-interdisant-a-vie-la-vente-de-cigarettes-aux-personnes-nees-a-partir-de-2009-entre-en-vigueur_6827306_3210.html"
+        },
+        {
+          "language": "fr",
+          "source": "rfi.fr",
+          "source_country": "france",
+          "url": "https://www.rfi.fr/fr/europe/20270101-royaume-uni-le-gouvernement-interdit-la-vente-de-tabac-aux-personnes-n%C3%A9es-apr%C3%A8s-2009-une-mesure-in%C3%A9dite"
+        },
+        {
+          "language": "fr",
+          "source": "lexpress.fr",
+          "source_country": "france",
+          "url": "https://www.lexpress.fr/monde/europe/tabac-le-royaume-uni-interdit-a-vie-la-vente-de-cigarettes-aux-personnes-nees-a-partir-de-2009-TFBZ27WNIBBVXB2ZJDQM3E2XUU/"
+        },
+        {
+          "language": "pt",
+          "source": "globo.com",
+          "source_country": "brazil",
+          "url": "https://g1.globo.com/mundo/noticia/2027/01/01/reino-unido-proibe-venda-de-cigarros.ghtml"
+        },
+        {
+          "language": "es",
+          "source": "elpais.com.uy",
+          "source_country": "uy",
+          "url": "https://www.elpais.com.uy/mundo/generacion-libre-de-humo-reino-unido-prohibe-de-por-vida-vender-cigarrillos-a-los-nacidos-a-partir-de-2009"
+        },
+        {
+          "language": "pt",
+          "source": "sapo.pt",
+          "source_country": "po",
+          "url": "https://sapo.pt/artigo/reino-unido-proibida-venda-de-tabaco-a-nascidos-apos-2008-6b379f90a27590ca0e7a5b20"
+        }
+      ],
+      "mentioned_countries": [
+        "united-kingdom"
+      ],
+      "origin_country": "brazil",
+      "outbound_source": "globo.com",
+      "outbound_url": "https://g1.globo.com/mundo/noticia/2027/01/01/reino-unido-proibe-venda-de-cigarros.ghtml",
+      "rank": 4,
+      "reference_newsroom_count": 4,
+      "reference_newsrooms": [
+        "globo.com",
+        "lemonde.fr",
+        "lexpress.fr",
+        "rfi.fr"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.4829,
           "corroboration": 0.6667,
           "editorial_weight": 0.3333,
           "freshness": 1.0,
           "geographic_relevance": 1.0,
           "impact": 1.0,
           "novelty": 1.0,
-          "prominence": 0.6667,
-          "source_reliability": 0.7647
+          "prominence": 0.6,
+          "source_reliability": 0.6667
         },
-        "total": 0.7225,
+        "total": 0.716,
         "weights_version": "2026-08-20.4"
       },
-      "subject_label": "trump",
+      "subject_label": "royaume-uni",
       "subject_names": [
-        "chinese",
-        "donald trump",
-        "iran",
-        "ormuz",
-        "teheran",
-        "trump",
-        "trump's"
+        "reino unido",
+        "royaume-uni"
       ],
-      "subject_newsroom_count": 31,
-      "summary": "Varios medios informan que el presidente estadounidense Donald Trump está considerando ordenar una nueva serie de ataques militares contra Irán; las informaciones coinciden en que se trata de evaluaciones en curso y provienen de fuentes mediáticas de Estados Unidos y prensa internacional."
+      "subject_newsroom_count": 9,
+      "summary": "El gobierno del Reino Unido ha aprobado una medida que impide de forma permanente la venta de cigarrillos a las personas nacidas a partir de 2009 (las nuevas generaciones), con lo que se convierte en la primera jurisdicción europea en instaurar esta prohibición intergeneracional."
     },
     {
-      "cluster_id": "subject-jazeera-55ac7ca8dabd",
-      "coherence": 0.5045395511173625,
+      "cluster_id": "subject-trump-fb1433625691",
+      "coherence": 0.4369989361876446,
       "consequence": 3,
       "countries": [
         "france",
-        "spain",
-        "sz"
+        "it",
+        "sn",
+        "sy"
       ],
-      "country_count": 3,
-      "editorial_day": "2026-12-31",
-      "headline": "Ataque con drones en Gedaref, Sudán, deja tres muertos incluido un camarógrafo",
-      "independent_source_count": 5,
+      "country_count": 4,
+      "editorial_day": "2027-01-01",
+      "headline": "Irán declara estar listo para reanudar la guerra mientras Trump contempla nuevas ofensivas",
+      "independent_source_count": 4,
       "members": [
         {
           "language": "fr",
-          "source": "france24.com",
+          "source": "lexpress.fr",
           "source_country": "france",
-          "url": "https://www.france24.com/fr/afrique/20261231-soudan-cameraman-al-jazeera-tue-dans-attaque-de-drones-gedaref-ethiopie-guerre-frontiere"
+          "url": "https://www.lexpress.fr/monde/proche-moyen-orient/guerre-en-iran-teheran-se-dit-pret-a-reprendre-le-conflit-alors-que-donald-trump-envisagerait-de-7T3PV6KBF5GODNZCLD5JEVHYF4/"
         },
         {
-          "language": "fr",
-          "source": "rfi.fr",
-          "source_country": "france",
-          "url": "https://www.rfi.fr/fr/afrique/20261231-est-du-soudan-attaque-de-drones-sur-gedaref-un-cam%C3%A9raman-d-al-jazeera-tu%C3%A9"
+          "language": "it",
+          "source": "repubblica.it",
+          "source_country": "it",
+          "url": "https://www.repubblica.it/esteri/2026/12/31/news/trump_guerra_stati_uniti_iran_ripresa_israele_allerta-425837304/?rss"
         },
         {
-          "language": "es",
-          "source": "elpais.com",
-          "source_country": "spain",
-          "url": "https://elpais.com/internacional/2026-12-31/un-camara-de-al-jazeera-muere-en-un-ataque-con-dron-en-el-este-de-sudan.html"
+          "language": "en",
+          "source": "asiaone.com",
+          "source_country": "sn",
+          "url": "https://www.asiaone.com/world/iran-says-it-ready-renewed-war-trump-weighs-resuming-strikes"
         },
         {
-          "language": "es",
-          "source": "lavanguardia.com",
-          "source_country": "spain",
-          "url": "https://www.lavanguardia.com/internacional/20261231/11720119/tres-muertos-incluido-periodista-jazeera-ataque-far-sudan.html"
-        },
-        {
-          "language": "fr",
-          "source": "letemps.ch",
-          "source_country": "sz",
-          "url": "https://www.letemps.ch/monde/une-attaque-de-drones-cible-gedaref-au-soudan-un-cameraman-tue"
+          "language": "en",
+          "source": "yalibnan.com",
+          "source_country": "sy",
+          "url": "https://yalibnan.com/2027/01/01/iran-claims-to-be-ready-for-renewed-war-as-trump-weighs-resuming-strikes/"
         }
       ],
       "mentioned_countries": [
-        "su"
+        "ir"
       ],
       "origin_country": "france",
-      "outbound_source": "france24.com",
-      "outbound_url": "https://www.france24.com/fr/afrique/20261231-soudan-cameraman-al-jazeera-tue-dans-attaque-de-drones-gedaref-ethiopie-guerre-frontiere",
-      "rank": 4,
-      "reference_newsroom_count": 4,
-      "reference_newsrooms": [
-        "elpais.com",
-        "france24.com",
-        "lavanguardia.com",
-        "rfi.fr"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.5045,
-          "corroboration": 0.6,
-          "editorial_weight": 0.3333,
-          "freshness": 1.0,
-          "geographic_relevance": 1.0,
-          "impact": 1.0,
-          "novelty": 1.0,
-          "prominence": 0.5556,
-          "source_reliability": 0.6364
-        },
-        "total": 0.709,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "jazeera",
-      "subject_names": [
-        "jazeera",
-        "soudan",
-        "sudan"
-      ],
-      "subject_newsroom_count": 6,
-      "summary": "Un ataque con drones alcanzó la ciudad de Gedaref, en el este de Sudán, provocando la muerte de tres personas, entre ellas un camarógrafo de Al Jazeera; los informes coinciden en que el incidente fue atribuido a las Fuerzas Armadas Reestructuradas (FAR)."
-    },
-    {
-      "cluster_id": "subject-snapchat-93f188626a27",
-      "coherence": 0.47613331253458047,
-      "consequence": 3,
-      "countries": [
-        "ni",
-        "spain",
-        "united-kingdom",
-        "united-states",
-        "unknown"
-      ],
-      "country_count": 5,
-      "editorial_day": "2026-12-31",
-      "headline": "Snapchat acuerda pagar hasta 500 millones de dólares por seguridad infantil",
-      "independent_source_count": 12,
-      "members": [
-        {
-          "language": "es",
-          "source": "20minutos.es",
-          "source_country": "spain",
-          "url": "https://www.20minutos.es/internacional/snapchat-acuerda-pagar-hasta-500-millones-por-los-danos-red-social-menores_7079294_0.html"
-        },
-        {
-          "language": "en",
-          "source": "bbc.co.uk",
-          "source_country": "united-kingdom",
-          "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "language": "en",
-          "source": "newschannel5.com",
-          "source_country": "united-states",
-          "url": "https://www.newschannel5.com/science-and-tech/snapchat-agrees-to-350-million-settlement-stronger-protections-for-teens"
-        },
-        {
-          "language": "en",
-          "source": "bbc.com",
-          "source_country": "united-kingdom",
-          "url": "https://www.bbc.com/news/articles/cwm22x8rrjvgo"
-        },
-        {
-          "language": "en",
-          "source": "mcall.com",
-          "source_country": "united-states",
-          "url": "https://www.mcall.com/2026/12/30/snapchat-settles-lawsuits-states/"
-        },
-        {
-          "language": "en",
-          "source": "4029tv.com",
-          "source_country": "united-states",
-          "url": "https://www.4029tv.com/article/snap-settles-350-million-teen-safety/74818766"
-        },
-        {
-          "language": "en",
-          "source": "crossmap.com",
-          "source_country": "united-states",
-          "url": "https://news.crossmap.com/2026/12/30/snapchat-to-pay-out-up-to-500m-over-child-safety-issues/"
-        },
-        {
-          "language": "en",
-          "source": "punchng.com",
-          "source_country": "ni",
-          "url": "https://punchng.com/snapchat-agrees-to-350m-settlement-90-minute-daily-limit-for-under-18s-in-us/"
-        },
-        {
-          "language": "en",
-          "source": "dailylocal.com",
-          "source_country": "united-states",
-          "url": "https://www.dailylocal.com/2026/12/30/snapchat-settles-lawsuits-states/"
-        },
-        {
-          "language": "en",
-          "source": "kotaradio.com",
-          "source_country": "united-states",
-          "url": "https://www.kotaradio.com/2026/12/30/south-dakota-to-receive-1-9-million-in-snapchat-child-safety-settlement/"
-        },
-        {
-          "language": "en",
-          "source": "kktv.com",
-          "source_country": "united-states",
-          "url": "https://www.kktv.com/science-and-tech/snapchat-agrees-to-350-million-settlement-stronger-protections-for-teens"
-        },
-        {
-          "language": "ru",
-          "source": "unn.ua",
-          "source_country": "unknown",
-          "url": "https://unn.ua/ru/news/vladeltsi-snapchat-viplatyat-do-500-mln-dollarov-iz-za-obvinenii-v-negativnom-vliyanii-sotsseti-na-detei"
-        }
-      ],
-      "mentioned_countries": [
-        "united-states"
-      ],
-      "origin_country": "ni",
-      "outbound_source": "bbc.co.uk",
-      "outbound_url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+      "outbound_source": "repubblica.it",
+      "outbound_url": "https://www.repubblica.it/esteri/2026/12/31/news/trump_guerra_stati_uniti_iran_ripresa_israele_allerta-425837304/?rss",
       "rank": 5,
       "reference_newsroom_count": 2,
       "reference_newsrooms": [
-        "20minutos.es",
-        "bbc.co.uk"
+        "lexpress.fr",
+        "repubblica.it"
       ],
       "score": {
         "components": {
-          "coherence": 0.4761,
-          "corroboration": 0.7143,
+          "coherence": 0.437,
+          "corroboration": 0.6667,
           "editorial_weight": 0.2,
           "freshness": 1.0,
           "geographic_relevance": 1.0,
           "impact": 1.0,
           "novelty": 1.0,
-          "prominence": 0.75,
-          "source_reliability": 0.7647
+          "prominence": 0.5,
+          "source_reliability": 0.5556
         },
-        "total": 0.6973,
+        "total": 0.6699,
         "weights_version": "2026-08-20.4"
       },
-      "subject_label": "snapchat",
+      "subject_label": "trump",
       "subject_names": [
-        "snapchat"
+        "canada",
+        "donald trump",
+        "eeuu",
+        "epstein",
+        "teheran",
+        "trump",
+        "washington"
       ],
-      "subject_newsroom_count": 5,
-      "summary": "Snapchat y su empresa matriz han acordado un acuerdo en Estados Unidos para pagar entre 350 y 500 millones de dólares y adoptar medidas adicionales de protección para menores tras reclamaciones de que la red social puede perjudicar a niños y adolescentes; el pacto incluye pagos a estados individuales y nuevas restricciones/controles para usuarios jóvenes, como límites de tiempo."
+      "subject_newsroom_count": 30,
+      "summary": "Varios medios coinciden en que Irán afirmó estar preparado para reanudar el conflicto mientras el presidente Donald Trump está considerando la posibilidad de reanudar ataques; las piezas señalan tensión creciente entre las dos partes sin aportar detalles concretos sobre fechas o objetivos."
     }
   ],
-  "discarded_ingested": 264,
+  "discarded_ingested": 205,
   "discarded_kept": 5,
-  "generated_at": "2026-12-31T13:21:59.931275+00:00",
+  "generated_at": "2027-01-01T13:52:24.664579+00:00",
   "language": "es",
   "period": "day",
   "schema_version": 2,

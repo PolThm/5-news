@@ -1,416 +1,325 @@
 {
   "clusters": [
     {
-      "cluster_id": "subject-france-d456ce96740c",
-      "coherence": null,
+      "cluster_id": "subject-moyen-orient-9a2b2202eaf8",
+      "coherence": 0.5711873949691131,
       "consequence": 3,
       "countries": [
         "france",
-        "it"
+        "unknown"
       ],
       "country_count": 2,
-      "editorial_day": "2027-01-01",
-      "headline": "French government warns of unprecedented wave of cyberattacks",
-      "independent_source_count": 2,
+      "editorial_day": "2027-01-02",
+      "headline": "Air France suspends flights to and from several Middle East destinations",
+      "independent_source_count": 3,
       "members": [
         {
           "language": "fr",
-          "source": "lexpress.fr",
+          "source": "lefigaro.fr",
           "source_country": "france",
-          "url": "https://www.lexpress.fr/economie/high-tech/vague-de-cyberattaques-sans-precedent-en-france-derriere-lalerte-de-sebastien-lecornu-les-chantiers-5PP4BUPTGJCGJLYPAXWRQTJ6NQ/"
+          "url": "https://www.lefigaro.fr/societes/guerre-au-moyen-orient-air-france-suspend-ses-vols-vers-plusieurs-pays-20270102"
         },
         {
-          "language": "it",
-          "source": "repubblica.it",
-          "source_country": "it",
-          "url": "https://www.repubblica.it/esteri/2026/12/30/news/francia_allarme_lecornu_ondata_cyberattacchi_colpito_sito_assemblee_nationale-425836648/?rss"
+          "language": "fr",
+          "source": "francetvinfo.fr",
+          "source_country": "france",
+          "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/air-france-suspend-ses-vols-en-partance-et-a-destination-de-plusieurs-pays-du-moyen-orient_8353394.html#xtor=RSS-3-[lestitres]"
+        },
+        {
+          "language": "fr",
+          "source": "tf1info.fr",
+          "source_country": "unknown",
+          "url": "https://www.tf1info.fr/international/dubai-tel-aviv-beyrouth-air-france-suspend-ses-liaisons-avec-le-moyen-orient-apres-les-frappes-americano-israeliennes-contre-l-iran-2486085.html"
         }
       ],
       "mentioned_countries": [
         "france"
       ],
       "origin_country": "france",
-      "outbound_source": "repubblica.it",
-      "outbound_url": "https://www.repubblica.it/esteri/2026/12/30/news/francia_allarme_lecornu_ondata_cyberattacchi_colpito_sito_assemblee_nationale-425836648/?rss",
+      "outbound_source": "lefigaro.fr",
+      "outbound_url": "https://www.lefigaro.fr/societes/guerre-au-moyen-orient-air-france-suspend-ses-vols-vers-plusieurs-pays-20270102",
       "rank": 1,
       "reference_newsroom_count": 2,
       "reference_newsrooms": [
-        "lexpress.fr",
-        "repubblica.it"
+        "francetvinfo.fr",
+        "lefigaro.fr"
       ],
       "score": {
         "components": {
-          "coherence": 0.5,
+          "coherence": 0.5712,
           "corroboration": 0.5,
           "editorial_weight": 0.2,
           "freshness": 1.0,
           "geographic_relevance": 1.0,
           "impact": 1.0,
           "novelty": 1.0,
-          "prominence": 0.3333,
-          "source_reliability": 0.4286
-        },
-        "total": 0.6494,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "france",
-      "subject_names": [
-        "france",
-        "francia",
-        "paris"
-      ],
-      "subject_newsroom_count": 21,
-      "summary": "French Defence Minister Sébastien Lecornu warned of an ‘unprecedented’ wave of cyberattacks affecting France, and government authorities reported that the website of the National Assembly was hit during the incidents. Officials have raised the national alert and identified cyber defence and urgent security measures among the immediate priorities."
-    },
-    {
-      "cluster_id": "subject-eric-8c8f2431d968",
-      "coherence": 0.39524444176035234,
-      "consequence": 1,
-      "countries": [
-        "france"
-      ],
-      "country_count": 1,
-      "editorial_day": "2027-01-01",
-      "headline": "Storm Éric disrupts transport and leaves some areas without power in France",
-      "independent_source_count": 5,
-      "members": [
-        {
-          "language": "fr",
-          "source": "lefigaro.fr",
-          "source_country": "france",
-          "url": "https://www.lefigaro.fr/conjoncture/tempete-eric-trains-interrompus-aeroports-surveilles-et-conduite-difficile-les-transports-lourdement-perturbes-ce-1er-janvier-20261231"
-        },
-        {
-          "language": "fr",
-          "source": "liberation.fr",
-          "source_country": "france",
-          "url": "https://www.liberation.fr/economie/transports/tempete-eric-trains-et-rer-supprimes-neige-et-verglas-sur-les-routes-les-transports-tres-perturbes-ce-vendredi-1er-janvier-20261231_NVBWQXUKH5BPJCZUUS7PI36EWI/"
-        },
-        {
-          "language": "fr",
-          "source": "francetvinfo.fr",
-          "source_country": "france",
-          "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/la-circulation-des-trains-perturbee-dans-quasiment-toutes-les-regions-en-raison-de-la-tempete-eric_8311656.html#xtor=RSS-3-[lestitres]"
-        },
-        {
-          "language": "fr",
-          "source": "france24.com",
-          "source_country": "france",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-la-temp%C3%AAte-%C3%A9ric-balaye-la-france-les-transports-fortement-affect%C3%A9s"
-        },
-        {
-          "language": "fr",
-          "source": "radiofrance.fr",
-          "source_country": "france",
-          "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/enedis-anticipe-les-consequences-de-la-tempete-eric-4284332"
-        }
-      ],
-      "mentioned_countries": [
-        "france"
-      ],
-      "origin_country": "france",
-      "outbound_source": "liberation.fr",
-      "outbound_url": "https://www.liberation.fr/economie/transports/tempete-eric-trains-et-rer-supprimes-neige-et-verglas-sur-les-routes-les-transports-tres-perturbes-ce-vendredi-1er-janvier-20261231_NVBWQXUKH5BPJCZUUS7PI36EWI/",
-      "rank": 2,
-      "reference_newsroom_count": 5,
-      "reference_newsrooms": [
-        "france24.com",
-        "francetvinfo.fr",
-        "lefigaro.fr",
-        "liberation.fr",
-        "radiofrance.fr"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.3952,
-          "corroboration": 0.3333,
-          "editorial_weight": 0.3846,
-          "freshness": 1.0,
-          "geographic_relevance": 1.0,
-          "impact": 0.3333,
-          "novelty": 1.0,
-          "prominence": 0.5556,
-          "source_reliability": 0.6522
-        },
-        "total": 0.5357,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "eric",
-      "subject_names": [
-        "enedis",
-        "eric",
-        "france",
-        "francia",
-        "gironde",
-        "landes",
-        "paris",
-        "tempete eric"
-      ],
-      "subject_newsroom_count": 12,
-      "summary": "Storm Éric swept across France on January 1, causing heavy disruption to transport networks: trains, RER services and regional services were cancelled or interrupted, roads were made hazardous by snow and ice, and airports were placed on alert. The storm also cut power to some households across multiple regions."
-    },
-    {
-      "cluster_id": "subject-emmanuel-macron-c3dcfb0c49cb",
-      "coherence": 0.4278142237049237,
-      "consequence": 1,
-      "countries": [
-        "france"
-      ],
-      "country_count": 1,
-      "editorial_day": "2027-01-01",
-      "headline": "Macron delivers final New Year address calling for unity and resistance",
-      "independent_source_count": 7,
-      "members": [
-        {
-          "language": "fr",
-          "source": "lefigaro.fr",
-          "source_country": "france",
-          "url": "https://www.lefigaro.fr/politique/derniers-voeux-d-emmanuel-macron-la-fin-d-une-epoque-et-un-elliptique-appel-a-la-resistance-20261231"
-        },
-        {
-          "language": "fr",
-          "source": "la-croix.com",
-          "source_country": "france",
-          "url": "https://www.la-croix.com/politique/derniers-voux-presidentiels-quand-emmanuel-macron-s-inspire-de-ses-predecesseurs-20270101"
-        },
-        {
-          "language": "fr",
-          "source": "la-croix.com",
-          "source_country": "france",
-          "url": "https://www.la-croix.com/politique/derniers-voux-d-emmanuel-macron-ce-quil-faut-retenir-de-lallocution-du-president-20261231"
-        },
-        {
-          "language": "fr",
-          "source": "mediapart.fr",
-          "source_country": "france",
-          "url": "https://www.mediapart.fr/journal/politique/311226/les-derniers-voeux-d-emmanuel-macron-l-illusion-d-un-bilan"
-        },
-        {
-          "language": "fr",
-          "source": "francetvinfo.fr",
-          "source_country": "france",
-          "url": "https://www.franceinfo.fr/politique/emmanuel-macron/bilan-appel-a-l-unite-soutien-a-l-ukraine-ce-qu-il-faut-retenir-des-derniers-v-ux-du-nouvel-an-d-emmanuel-macron_8351798.html#xtor=RSS-3-[lestitres]"
-        },
-        {
-          "language": "fr",
-          "source": "rtl.fr",
-          "source_country": "france",
-          "url": "https://www.rtl.fr/actu/politique/presidentielle-2027-esprit-de-resistance-bilan-ce-qu-il-faut-retenir-des-derniers-voeux-d-emmanuel-macron-aux-francais-7900712204"
-        },
-        {
-          "language": "fr",
-          "source": "lejsl.com",
-          "source_country": "france",
-          "url": "https://www.lejsl.com/politique/2026/12/31/c-est-sur-dix-annees-que-je-me-retourne-avec-vous-emmanuel-macron-presente-ses-derniers-voeux-aux-francais"
-        },
-        {
-          "language": "fr",
-          "source": "leparisien.fr",
-          "source_country": "france",
-          "url": "https://www.leparisien.fr/politique/direct-derniers-voeux-demmanuel-macron-suivez-en-direct-lallocution-du-president-de-la-republique-31-12-2026-QPME7M4QKNAT3BJVVVU7WUHLIY.php"
-        },
-        {
-          "language": "fr",
-          "source": "leparisien.fr",
-          "source_country": "france",
-          "url": "https://www.leparisien.fr/politique/bilan-perspectives-presidentielle-2027-ce-quil-faut-retenir-des-derniers-voeux-demmanuel-macron-a-lelysee-31-12-2026-4NOVXSY7QBAUPCCRU7RPE6OYM4.php"
-        }
-      ],
-      "mentioned_countries": [
-        "france"
-      ],
-      "origin_country": "france",
-      "outbound_source": "la-croix.com",
-      "outbound_url": "https://www.la-croix.com/politique/derniers-voux-d-emmanuel-macron-ce-quil-faut-retenir-de-lallocution-du-president-20261231",
-      "rank": 3,
-      "reference_newsroom_count": 4,
-      "reference_newsrooms": [
-        "francetvinfo.fr",
-        "la-croix.com",
-        "lefigaro.fr",
-        "mediapart.fr"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.4278,
-          "corroboration": 0.3333,
-          "editorial_weight": 0.3333,
-          "freshness": 1.0,
-          "geographic_relevance": 1.0,
-          "impact": 0.3333,
-          "novelty": 1.0,
-          "prominence": 0.6364,
-          "source_reliability": 0.7419
-        },
-        "total": 0.5342,
-        "weights_version": "2026-08-20.4"
-      },
-      "subject_label": "emmanuel macron",
-      "subject_names": [
-        "emmanuel macron",
-        "france",
-        "francia",
-        "macron",
-        "new year",
-        "new year's",
-        "paris",
-        "rio"
-      ],
-      "subject_newsroom_count": 13,
-      "summary": "In his last New Year’s address, President Emmanuel Macron reviewed his presidential record, called for national unity and an “spirit of resistance,” expressed support for Ukraine, and sketched a forward-looking vision without offering detailed policy announcements; several outlets note he echoed themes and formulas used by predecessors and framed the speech as the closing of an era ahead of the 2027 election."
-    },
-    {
-      "cluster_id": "subject-strasbourg-9675f888830d",
-      "coherence": 0.5936328881267818,
-      "consequence": 1,
-      "countries": [
-        "france"
-      ],
-      "country_count": 1,
-      "editorial_day": "2027-01-01",
-      "headline": "Two men shouted \"Allah akbar\" in Strasbourg churches and police found no link between incidents",
-      "independent_source_count": 3,
-      "members": [
-        {
-          "language": "fr",
-          "source": "liberation.fr",
-          "source_country": "france",
-          "url": "https://www.liberation.fr/societe/a-strasbourg-la-cathedrale-evacuee-apres-quun-homme-a-crie-allah-akbar-le-suspect-interpelle-20261231_5BMVQSYOTRHUPAJEQY4HLJMWNE/"
-        },
-        {
-          "language": "fr",
-          "source": "la-croix.com",
-          "source_country": "france",
-          "url": "https://www.la-croix.com/religion/cris-allah-akbar-dans-des-eglises-a-strasbourg-gardes-a-vue-levees-aucun-lien-entre-les-deux-affaires-20270101"
-        },
-        {
-          "language": "fr",
-          "source": "la-croix.com",
-          "source_country": "france",
-          "url": "https://www.la-croix.com/religion/cathedrale-de-strasbourg-un-homme-interpelle-apres-avoir-crie-allah-akbar-20261231"
-        },
-        {
-          "language": "fr",
-          "source": "francetvinfo.fr",
-          "source_country": "france",
-          "url": "https://www.franceinfo.fr/france/grand-est/bas-rhin/strasbourg/un-homme-interpelle-apres-avoir-crie-allah-akbar-dans-la-cathedrale-de-strasbourg_8351510.html#xtor=RSS-3-[lestitres]"
-        }
-      ],
-      "mentioned_countries": [
-        "france"
-      ],
-      "origin_country": "france",
-      "outbound_source": "la-croix.com",
-      "outbound_url": "https://www.la-croix.com/religion/cathedrale-de-strasbourg-un-homme-interpelle-apres-avoir-crie-allah-akbar-20261231",
-      "rank": 4,
-      "reference_newsroom_count": 3,
-      "reference_newsrooms": [
-        "francetvinfo.fr",
-        "la-croix.com",
-        "liberation.fr"
-      ],
-      "score": {
-        "components": {
-          "coherence": 0.5936,
-          "corroboration": 0.3333,
-          "editorial_weight": 0.2727,
-          "freshness": 1.0,
-          "geographic_relevance": 1.0,
-          "impact": 0.3333,
-          "novelty": 1.0,
           "prominence": 0.4286,
-          "source_reliability": 0.6
+          "source_reliability": 0.5
         },
-        "total": 0.5262,
+        "total": 0.6644,
         "weights_version": "2026-08-20.4"
       },
-      "subject_label": "strasbourg",
+      "subject_label": "moyen-orient",
       "subject_names": [
-        "strasbourg"
+        "irak",
+        "moyen-orient"
       ],
-      "subject_newsroom_count": 3,
-      "summary": "In Strasbourg, two separate incidents occurred in which men shouted \"Allah akbar\" — one at the cathedral and another in a different church; authorities detained individuals for questioning but released them after investigations determined there was no link between the two cases."
+      "subject_newsroom_count": 9,
+      "summary": "Air France has suspended its departures and arrivals to multiple Middle Eastern destinations, including Dubai, Tel Aviv and Beirut, following recent US‑Israeli strikes on Iran; the carrier halted those routes as a direct response to the attacks."
     },
     {
-      "cluster_id": "subject-royaume-uni-30e58da773d2",
-      "coherence": 0.4829240151631108,
-      "consequence": 3,
+      "cluster_id": "subject-eric-39a14f2d6299",
+      "coherence": 0.455156128547648,
+      "consequence": 1,
       "countries": [
-        "brazil",
         "france",
-        "po",
-        "uy"
+        "sz"
       ],
-      "country_count": 4,
-      "editorial_day": "2027-01-01",
-      "filled_from": "europe",
-      "headline": "United Kingdom bans cigarette sales for people born in or after 2009",
-      "independent_source_count": 6,
+      "country_count": 2,
+      "editorial_day": "2027-01-02",
+      "headline": "Storm Éric leaves hundreds of thousands without power across France",
+      "independent_source_count": 9,
       "members": [
         {
           "language": "fr",
           "source": "lemonde.fr",
           "source_country": "france",
-          "url": "https://www.lemonde.fr/international/article/2027/01/01/au-royaume-uni-une-loi-interdisant-a-vie-la-vente-de-cigarettes-aux-personnes-nees-a-partir-de-2009-entre-en-vigueur_6827306_3210.html"
+          "url": "https://www.lemonde.fr/planete/live/2027/01/02/en-direct-tempete-eric-de-la-normandie-a-l-auvergne-en-passant-par-le-grand-est-encore-290-000-foyers-prives-d-electricite-a-la-mi-journee_6827295_3244.html"
         },
         {
           "language": "fr",
-          "source": "rfi.fr",
+          "source": "lefigaro.fr",
           "source_country": "france",
-          "url": "https://www.rfi.fr/fr/europe/20270101-royaume-uni-le-gouvernement-interdit-la-vente-de-tabac-aux-personnes-n%C3%A9es-apr%C3%A8s-2009-une-mesure-in%C3%A9dite"
+          "url": "https://www.lefigaro.fr/actualite-france/en-direct-tempete-eric-vigilance-rouge-dans-les-landes-et-en-gironde-12-departements-en-vigilance-orange-ce-samedi-20270102"
         },
         {
           "language": "fr",
-          "source": "lexpress.fr",
+          "source": "liberation.fr",
           "source_country": "france",
-          "url": "https://www.lexpress.fr/monde/europe/tabac-le-royaume-uni-interdit-a-vie-la-vente-de-cigarettes-aux-personnes-nees-a-partir-de-2009-TFBZ27WNIBBVXB2ZJDQM3E2XUU/"
+          "url": "https://www.liberation.fr/environnement/climat/en-direct-tempete-eric-la-france-balayee-par-des-vents-violents-63-departements-en-vigilance-orange-20270101_TNEGPWYGIRBS7AGXCLPGTWGPJA/"
         },
         {
-          "language": "pt",
-          "source": "globo.com",
-          "source_country": "brazil",
-          "url": "https://g1.globo.com/mundo/noticia/2027/01/01/reino-unido-proibe-venda-de-cigarros.ghtml"
+          "language": "fr",
+          "source": "la-croix.com",
+          "source_country": "france",
+          "url": "https://www.la-croix.com/tempete-eric-fin-de-vigilance-rouge-en-gironde-et-dans-les-landes-13-departements-en-orange-20270102"
         },
         {
-          "language": "es",
-          "source": "elpais.com.uy",
-          "source_country": "uy",
-          "url": "https://www.elpais.com.uy/mundo/generacion-libre-de-humo-reino-unido-prohibe-de-por-vida-vender-cigarrillos-a-los-nacidos-a-partir-de-2009"
+          "language": "fr",
+          "source": "la-croix.com",
+          "source_country": "france",
+          "url": "https://www.la-croix.com/tempete-eric-appel-a-la-vigilance-pour-le-jour-de-l-an-20261231"
         },
         {
-          "language": "pt",
-          "source": "sapo.pt",
-          "source_country": "po",
-          "url": "https://sapo.pt/artigo/reino-unido-proibida-venda-de-tabaco-a-nascidos-apos-2008-6b379f90a27590ca0e7a5b20"
+          "language": "fr",
+          "source": "mediapart.fr",
+          "source_country": "france",
+          "url": "https://www.mediapart.fr/journal/ecologie/010127/la-tempete-eric-balaie-la-france-400-000-foyers-sans-electricite"
+        },
+        {
+          "language": "fr",
+          "source": "francetvinfo.fr",
+          "source_country": "france",
+          "url": "https://www.franceinfo.fr/environnement/meteo/direct-tempete-eric-les-cumuls-de-pluie-ont-atteint-entre-100-et-120-mm-dans-en-24-heures-dans-le-sud-de-la-gironde-des-communes-evacuees-cette-nuit_8353325.html#xtor=RSS-3-[lestitres]"
+        },
+        {
+          "language": "fr",
+          "source": "france24.com",
+          "source_country": "france",
+          "url": "https://www.france24.com/fr/france/20270102-temp%C3%AAte-eric-fin-de-vigilance-rouge-gironde-landes-13-d%C3%A9partements-orange"
+        },
+        {
+          "language": "fr",
+          "source": "lematin.ch",
+          "source_country": "sz",
+          "url": "https://www.lematin.ch/story/alerte-meteo-la-tempete-eric-deferle-sur-la-france-103695234"
+        },
+        {
+          "language": "fr",
+          "source": "lecourrierdelamayenne.fr",
+          "source_country": "france",
+          "url": "https://www.lecourrierdelamayenne.fr/actualite-42970-en-mayenne-tempete-eric-5-000-foyers-prives-d-electricite-aucun-blesse-signale"
         }
       ],
       "mentioned_countries": [
-        "united-kingdom"
+        "france"
       ],
-      "origin_country": "brazil",
-      "outbound_source": "globo.com",
-      "outbound_url": "https://g1.globo.com/mundo/noticia/2027/01/01/reino-unido-proibe-venda-de-cigarros.ghtml",
-      "rank": 5,
-      "reference_newsroom_count": 4,
+      "origin_country": "france",
+      "outbound_source": "mediapart.fr",
+      "outbound_url": "https://www.mediapart.fr/journal/ecologie/010127/la-tempete-eric-balaie-la-france-400-000-foyers-sans-electricite",
+      "rank": 2,
+      "reference_newsroom_count": 7,
       "reference_newsrooms": [
-        "globo.com",
+        "france24.com",
+        "francetvinfo.fr",
+        "la-croix.com",
+        "lefigaro.fr",
         "lemonde.fr",
-        "lexpress.fr",
-        "rfi.fr"
+        "liberation.fr",
+        "mediapart.fr"
       ],
       "score": {
         "components": {
-          "coherence": 0.4829,
-          "corroboration": 0.6667,
-          "editorial_weight": 0.3333,
+          "coherence": 0.4552,
+          "corroboration": 0.5,
+          "editorial_weight": 0.4667,
+          "freshness": 1.0,
+          "geographic_relevance": 1.0,
+          "impact": 0.3333,
+          "novelty": 1.0,
+          "prominence": 0.6923,
+          "source_reliability": 0.7778
+        },
+        "total": 0.5896,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "eric",
+      "subject_names": [
+        "eric",
+        "francia",
+        "tempete eric"
+      ],
+      "subject_newsroom_count": 15,
+      "summary": "Storm Éric swept across France, causing widespread power outages: reports consistently state that between about 50,000 and 550,000 households were affected at various points, with multiple sources noting roughly 290,000–400,000 homes still without electricity around midday and the following day. Authorities placed many departments under weather vigilance (orange or red in some areas), while local counts show outages ranging from a few thousand in specific departments to several hundred thousand nationally; no major injuries were reported in at least one local report."
+    },
+    {
+      "cluster_id": "subject-emmanuel-macron-feadfa7a4940",
+      "coherence": null,
+      "consequence": 1,
+      "countries": [
+        "it",
+        "spain",
+        "united-states"
+      ],
+      "country_count": 3,
+      "editorial_day": "2027-01-01",
+      "headline": "French President Macron says history will judge his decade in office",
+      "independent_source_count": 3,
+      "members": [
+        {
+          "language": "es",
+          "source": "lavanguardia.com",
+          "source_country": "spain",
+          "url": "https://www.lavanguardia.com/internacional/20261231/11720417/macron-defiende-diez-anos-mandato-historia-juzgara.html"
+        },
+        {
+          "language": "en",
+          "source": "euronews.com",
+          "source_country": "it",
+          "url": "https://www.euronews.com/2027/01/01/history-will-judge-my-years-in-office-french-president-emmanuel-macron-says-in-final-new-y"
+        },
+        {
+          "language": "en",
+          "source": "pbs.org",
+          "source_country": "united-states",
+          "url": "https://www.pbs.org/newshour/world/macron-says-history-will-judge-his-10-years-as-president-in-last-new-years-eve-address"
+        }
+      ],
+      "mentioned_countries": [
+        "france"
+      ],
+      "origin_country": "it",
+      "outbound_source": "lavanguardia.com",
+      "outbound_url": "https://www.lavanguardia.com/internacional/20261231/11720417/macron-defiende-diez-anos-mandato-historia-juzgara.html",
+      "rank": 3,
+      "reference_newsroom_count": 3,
+      "reference_newsrooms": [
+        "euronews.com",
+        "lavanguardia.com",
+        "pbs.org"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.5,
+          "corroboration": 0.6,
+          "editorial_weight": 0.2727,
+          "freshness": 0.7071,
+          "geographic_relevance": 1.0,
+          "impact": 0.3333,
+          "novelty": 1.0,
+          "prominence": 0.4286,
+          "source_reliability": 0.5294
+        },
+        "total": 0.503,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "emmanuel macron",
+      "subject_names": [
+        "emmanuel macron",
+        "eve",
+        "macron",
+        "new year",
+        "new year's"
+      ],
+      "subject_newsroom_count": 9,
+      "summary": "In his final New Year’s Eve address as president, Emmanuel Macron defended his ten years in office and said that history will judge his record. He acknowledged challenges during his presidency and used the speech to justify his actions and legacy as he leaves office."
+    },
+    {
+      "cluster_id": "subject-royaume-uni-960aad831ee8",
+      "coherence": 0.6614541937164822,
+      "consequence": 3,
+      "countries": [
+        "france",
+        "spain"
+      ],
+      "country_count": 2,
+      "editorial_day": "2027-01-02",
+      "filled_from": "europe",
+      "headline": "United Kingdom withdraws its diplomatic staff from Iran",
+      "independent_source_count": 4,
+      "members": [
+        {
+          "language": "fr",
+          "source": "lemonde.fr",
+          "source_country": "france",
+          "url": "https://www.lemonde.fr/international/article/2027/01/01/le-royaume-uni-annonce-le-retrait-de-son-personnel-diplomatique-en-iran_6827341_3210.html"
+        },
+        {
+          "language": "fr",
+          "source": "francetvinfo.fr",
+          "source_country": "france",
+          "url": "https://www.franceinfo.fr/monde/iran/le-royaume-uni-annonce-le-retrait-de-son-personnel-diplomatique-en-iran_8352869.html#xtor=RSS-3-[lestitres]"
+        },
+        {
+          "language": "es",
+          "source": "20minutos.es",
+          "source_country": "spain",
+          "url": "https://www.20minutos.es/internacional/reino-unido-retira-provisionalmente-su-personal-iran_7079694_0.html"
+        },
+        {
+          "language": "fr",
+          "source": "bfmtv.com",
+          "source_country": "france",
+          "url": "https://www.bfmtv.com/international/europe/angleterre/par-mesure-de-precaution-le-royaume-uni-annonce-le-retrait-de-son-personnel-diplomatique-en-iran_AD-202701010339.html"
+        }
+      ],
+      "mentioned_countries": [
+        "ir",
+        "united-kingdom"
+      ],
+      "origin_country": "france",
+      "outbound_source": "bfmtv.com",
+      "outbound_url": "https://www.bfmtv.com/international/europe/angleterre/par-mesure-de-precaution-le-royaume-uni-annonce-le-retrait-de-son-personnel-diplomatique-en-iran_AD-202701010339.html",
+      "rank": 4,
+      "reference_newsroom_count": 3,
+      "reference_newsrooms": [
+        "20minutos.es",
+        "francetvinfo.fr",
+        "lemonde.fr"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.6615,
+          "corroboration": 0.5,
+          "editorial_weight": 0.2727,
           "freshness": 1.0,
           "geographic_relevance": 0.5,
           "impact": 1.0,
           "novelty": 1.0,
-          "prominence": 0.6,
-          "source_reliability": 0.6667
+          "prominence": 0.5,
+          "source_reliability": 0.5789
         },
-        "total": 0.666,
+        "total": 0.6488,
         "weights_version": "2026-08-20.4"
       },
       "subject_label": "royaume-uni",
@@ -419,12 +328,78 @@
         "royaume-uni"
       ],
       "subject_newsroom_count": 9,
-      "summary": "The United Kingdom has enacted a law that permanently prohibits the sale of tobacco products to anyone born in 2009 or later, creating a generation that will never be legally sold cigarettes. The measure, described across multiple outlets as unprecedented in Europe, applies prospectively based on year of birth and is intended to reduce future smoking rates."
+      "summary": "The United Kingdom has announced the temporary withdrawal of its diplomatic personnel from Iran as a precautionary measure. Government sources said the move is provisional and intended to ensure staff safety; no further operational details or timelines were provided in the announcements."
+    },
+    {
+      "cluster_id": "subject-mourinho-68563d8ea37a",
+      "coherence": null,
+      "consequence": 0,
+      "countries": [
+        "co",
+        "spain"
+      ],
+      "country_count": 2,
+      "editorial_day": "2027-01-02",
+      "headline": "José Mourinho says losses were due to referee or VAR errors, regrets 'black hand' remark",
+      "independent_source_count": 3,
+      "members": [
+        {
+          "language": "es",
+          "source": "elpais.com",
+          "source_country": "spain",
+          "url": "https://elpais.com/deportes/futbol/2027-01-02/mourinho-los-partidos-que-hemos-perdido-los-hemos-perdido-por-errores-del-arbitro-o-del-var.html"
+        },
+        {
+          "language": "es",
+          "source": "elmundo.es",
+          "source_country": "spain",
+          "url": "https://www.elmundo.es/deportes/futbol/primera-division/2027/01/02/6b38cface9cf4a651c8b457b.html"
+        },
+        {
+          "language": "es",
+          "source": "notimerica.com",
+          "source_country": "co",
+          "url": "https://www.notimerica.com/deportes/noticia-mourinho-mano-negra-no-me-gusto-20270102113805.html"
+        }
+      ],
+      "mentioned_countries": [
+        "france"
+      ],
+      "origin_country": "co",
+      "outbound_source": "elpais.com",
+      "outbound_url": "https://elpais.com/deportes/futbol/2027-01-02/mourinho-los-partidos-que-hemos-perdido-los-hemos-perdido-por-errores-del-arbitro-o-del-var.html",
+      "rank": 5,
+      "reference_newsroom_count": 2,
+      "reference_newsrooms": [
+        "elmundo.es",
+        "elpais.com"
+      ],
+      "score": {
+        "components": {
+          "coherence": 0.5,
+          "corroboration": 0.5,
+          "editorial_weight": 0.2,
+          "freshness": 1.0,
+          "geographic_relevance": 1.0,
+          "impact": 0.0,
+          "novelty": 1.0,
+          "prominence": 0.4286,
+          "source_reliability": 0.5
+        },
+        "total": 0.4359,
+        "weights_version": "2026-08-20.4"
+      },
+      "subject_label": "mourinho",
+      "subject_names": [
+        "mourinho"
+      ],
+      "subject_newsroom_count": 3,
+      "summary": "José Mourinho said the matches his team lost were because of mistakes by the referee or the VAR and acknowledged that his earlier comment about a 'black hand' was something he did not like. The three articles agree he blamed officiating errors for defeats and expressed regret about that specific remark."
     }
   ],
-  "discarded_ingested": 24,
+  "discarded_ingested": 19,
   "discarded_kept": 5,
-  "generated_at": "2027-01-01T13:52:24.664579+00:00",
+  "generated_at": "2027-01-02T12:31:36.968985+00:00",
   "language": "en",
   "period": "day",
   "schema_version": 2,

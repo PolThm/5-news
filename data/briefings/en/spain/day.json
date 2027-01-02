@@ -1,155 +1,162 @@
 {
   "clusters": [
     {
-      "cluster_id": "subject-ano-nuevo-a13a037f1bae",
-      "coherence": null,
-      "consequence": 1,
+      "cluster_id": "subject-royaume-uni-960aad831ee8",
+      "coherence": 0.6614541937164822,
+      "consequence": 3,
       "countries": [
+        "france",
         "spain"
       ],
-      "country_count": 1,
-      "editorial_day": "2027-01-01",
-      "headline": "Two young people rescued from a steep area of Peñalara on New Year’s Eve",
-      "independent_source_count": 3,
+      "country_count": 2,
+      "editorial_day": "2027-01-02",
+      "filled_from": "europe",
+      "headline": "United Kingdom withdraws its diplomatic staff from Iran",
+      "independent_source_count": 4,
       "members": [
         {
-          "language": "es",
-          "source": "elmundo.es",
-          "source_country": "spain",
-          "url": "https://www.elmundo.es/madrid/2027/01/01/6b378a0b21efa0a6408b456f.html"
+          "language": "fr",
+          "source": "lemonde.fr",
+          "source_country": "france",
+          "url": "https://www.lemonde.fr/international/article/2027/01/01/le-royaume-uni-annonce-le-retrait-de-son-personnel-diplomatique-en-iran_6827341_3210.html"
         },
         {
-          "language": "es",
-          "source": "europapress.es",
-          "source_country": "spain",
-          "url": "https://www.europapress.es/madrid/noticia-rescatados-dos-jovenes-atrapados-zona-escarpada-pico-penalara-nochevieja-20270101115600.html"
+          "language": "fr",
+          "source": "francetvinfo.fr",
+          "source_country": "france",
+          "url": "https://www.franceinfo.fr/monde/iran/le-royaume-uni-annonce-le-retrait-de-son-personnel-diplomatique-en-iran_8352869.html#xtor=RSS-3-[lestitres]"
         },
         {
           "language": "es",
           "source": "20minutos.es",
           "source_country": "spain",
-          "url": "https://www.20minutos.es/madrid/rescatan-dos-jovenes-atrapados-una-zona-escarpada-un-los-picos-sierra-guadarrama-durante-nochevieja_7079625_0.html"
+          "url": "https://www.20minutos.es/internacional/reino-unido-retira-provisionalmente-su-personal-iran_7079694_0.html"
+        },
+        {
+          "language": "fr",
+          "source": "bfmtv.com",
+          "source_country": "france",
+          "url": "https://www.bfmtv.com/international/europe/angleterre/par-mesure-de-precaution-le-royaume-uni-annonce-le-retrait-de-son-personnel-diplomatique-en-iran_AD-202701010339.html"
         }
       ],
       "mentioned_countries": [
-        "spain"
+        "ir",
+        "united-kingdom"
       ],
-      "origin_country": "spain",
-      "outbound_source": "elmundo.es",
-      "outbound_url": "https://www.elmundo.es/madrid/2027/01/01/6b378a0b21efa0a6408b456f.html",
+      "origin_country": "france",
+      "outbound_source": "bfmtv.com",
+      "outbound_url": "https://www.bfmtv.com/international/europe/angleterre/par-mesure-de-precaution-le-royaume-uni-annonce-le-retrait-de-son-personnel-diplomatique-en-iran_AD-202701010339.html",
       "rank": 1,
       "reference_newsroom_count": 3,
       "reference_newsrooms": [
         "20minutos.es",
-        "elmundo.es",
-        "europapress.es"
+        "francetvinfo.fr",
+        "lemonde.fr"
       ],
       "score": {
         "components": {
-          "coherence": 0.5,
-          "corroboration": 0.3333,
+          "coherence": 0.6615,
+          "corroboration": 0.5,
           "editorial_weight": 0.2727,
           "freshness": 1.0,
-          "geographic_relevance": 1.0,
-          "impact": 0.3333,
+          "geographic_relevance": 0.5,
+          "impact": 1.0,
           "novelty": 1.0,
-          "prominence": 0.4286,
-          "source_reliability": 0.5294
+          "prominence": 0.5,
+          "source_reliability": 0.5789
         },
-        "total": 0.5114,
+        "total": 0.6488,
         "weights_version": "2026-08-20.4"
       },
-      "subject_label": "ano nuevo",
+      "subject_label": "royaume-uni",
       "subject_names": [
-        "ano nuevo",
-        "nochevieja",
-        "san silvestre"
+        "reino unido",
+        "royaume-uni"
       ],
-      "subject_newsroom_count": 10,
-      "summary": "Emergency services rescued two young people who became trapped in a steep area of the Peñalara peak in the Sierra de Guadarrama during New Year’s Eve. Rescue teams reached the pair on the mountain and brought them to safety."
+      "subject_newsroom_count": 9,
+      "summary": "The United Kingdom has announced the temporary withdrawal of its diplomatic personnel from Iran as a precautionary measure. Government sources said the move is provisional and intended to ensure staff safety; no further operational details or timelines were provided in the announcements."
     },
     {
-      "cluster_id": "subject-espana-2ba553ac54bd",
-      "coherence": null,
-      "consequence": 1,
+      "cluster_id": "subject-moyen-orient-9a2b2202eaf8",
+      "coherence": 0.5711873949691131,
+      "consequence": 3,
       "countries": [
-        "spain"
+        "france",
+        "unknown"
       ],
-      "country_count": 1,
-      "editorial_day": "2027-01-01",
-      "headline": "Spain’s 2027 work calendar sets nine nationwide holidays and four long weekends",
+      "country_count": 2,
+      "editorial_day": "2027-01-02",
+      "filled_from": "europe",
+      "headline": "Air France suspends flights to and from several Middle East destinations",
       "independent_source_count": 3,
       "members": [
         {
-          "language": "es",
-          "source": "eldiario.es",
-          "source_country": "spain",
-          "url": "https://www.eldiario.es/economia/calendario-laboral-2027-nueve-festivos-comunidades-cuatro-puentes-espana_1_13764072.html"
+          "language": "fr",
+          "source": "lefigaro.fr",
+          "source_country": "france",
+          "url": "https://www.lefigaro.fr/societes/guerre-au-moyen-orient-air-france-suspend-ses-vols-vers-plusieurs-pays-20270102"
         },
         {
-          "language": "es",
-          "source": "elmundo.es",
-          "source_country": "spain",
-          "url": "https://www.elmundo.es/economia/2027/01/01/6b377929e85ece8b2d8b4582.html"
+          "language": "fr",
+          "source": "francetvinfo.fr",
+          "source_country": "france",
+          "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/air-france-suspend-ses-vols-en-partance-et-a-destination-de-plusieurs-pays-du-moyen-orient_8353394.html#xtor=RSS-3-[lestitres]"
         },
         {
-          "language": "es",
-          "source": "europapress.es",
-          "source_country": "spain",
-          "url": "https://www.europapress.es/economia/laboral-00346/noticia-calendario-laboral-2027-recoge-festivos-comunes-toda-espana-varios-fines-semana-largos-20270101104249.html"
+          "language": "fr",
+          "source": "tf1info.fr",
+          "source_country": "unknown",
+          "url": "https://www.tf1info.fr/international/dubai-tel-aviv-beyrouth-air-france-suspend-ses-liaisons-avec-le-moyen-orient-apres-les-frappes-americano-israeliennes-contre-l-iran-2486085.html"
         }
       ],
       "mentioned_countries": [
-        "spain"
+        "france"
       ],
-      "origin_country": "spain",
-      "outbound_source": "eldiario.es",
-      "outbound_url": "https://www.eldiario.es/economia/calendario-laboral-2027-nueve-festivos-comunidades-cuatro-puentes-espana_1_13764072.html",
+      "origin_country": "france",
+      "outbound_source": "lefigaro.fr",
+      "outbound_url": "https://www.lefigaro.fr/societes/guerre-au-moyen-orient-air-france-suspend-ses-vols-vers-plusieurs-pays-20270102",
       "rank": 2,
-      "reference_newsroom_count": 3,
+      "reference_newsroom_count": 2,
       "reference_newsrooms": [
-        "eldiario.es",
-        "elmundo.es",
-        "europapress.es"
+        "francetvinfo.fr",
+        "lefigaro.fr"
       ],
       "score": {
         "components": {
-          "coherence": 0.5,
-          "corroboration": 0.3333,
-          "editorial_weight": 0.2727,
+          "coherence": 0.5712,
+          "corroboration": 0.5,
+          "editorial_weight": 0.2,
           "freshness": 1.0,
-          "geographic_relevance": 1.0,
-          "impact": 0.3333,
+          "geographic_relevance": 0.5,
+          "impact": 1.0,
           "novelty": 1.0,
           "prominence": 0.4286,
-          "source_reliability": 0.5294
+          "source_reliability": 0.5
         },
-        "total": 0.5114,
+        "total": 0.6144,
         "weights_version": "2026-08-20.4"
       },
-      "subject_label": "espana",
+      "subject_label": "moyen-orient",
       "subject_names": [
-        "espana",
-        "madrid"
+        "irak",
+        "moyen-orient"
       ],
-      "subject_newsroom_count": 12,
-      "summary": "Spain’s 2027 national work calendar includes nine public holidays observed across all regions and several long weekends, with four extended ‘bridge’ opportunities where holidays create longer breaks."
+      "subject_newsroom_count": 9,
+      "summary": "Air France has suspended its departures and arrivals to multiple Middle Eastern destinations, including Dubai, Tel Aviv and Beirut, following recent US‑Israeli strikes on Iran; the carrier halted those routes as a direct response to the attacks."
     },
     {
-      "cluster_id": "subject-royaume-uni-30e58da773d2",
-      "coherence": 0.4829240151631108,
+      "cluster_id": "subject-royaume-uni-b5516664ffaf",
+      "coherence": 0.4385756109312491,
       "consequence": 3,
       "countries": [
         "brazil",
-        "france",
-        "po",
-        "uy"
+        "france"
       ],
-      "country_count": 4,
+      "country_count": 2,
       "editorial_day": "2027-01-01",
       "filled_from": "europe",
-      "headline": "United Kingdom bans cigarette sales for people born in or after 2009",
-      "independent_source_count": 6,
+      "headline": "United Kingdom enacts law banning cigarette sales for people born in 2009 and after",
+      "independent_source_count": 4,
       "members": [
         {
           "language": "fr",
@@ -159,9 +166,9 @@
         },
         {
           "language": "fr",
-          "source": "rfi.fr",
+          "source": "france24.com",
           "source_country": "france",
-          "url": "https://www.rfi.fr/fr/europe/20270101-royaume-uni-le-gouvernement-interdit-la-vente-de-tabac-aux-personnes-n%C3%A9es-apr%C3%A8s-2009-une-mesure-in%C3%A9dite"
+          "url": "https://www.france24.com/fr/europe/20270101-au-royaume-uni-une-loi-pionni%C3%A8re-entre-en-vigueur-pour-une-g%C3%A9n%C3%A9ration-sans-tabac"
         },
         {
           "language": "fr",
@@ -174,18 +181,6 @@
           "source": "globo.com",
           "source_country": "brazil",
           "url": "https://g1.globo.com/mundo/noticia/2027/01/01/reino-unido-proibe-venda-de-cigarros.ghtml"
-        },
-        {
-          "language": "es",
-          "source": "elpais.com.uy",
-          "source_country": "uy",
-          "url": "https://www.elpais.com.uy/mundo/generacion-libre-de-humo-reino-unido-prohibe-de-por-vida-vender-cigarrillos-a-los-nacidos-a-partir-de-2009"
-        },
-        {
-          "language": "pt",
-          "source": "sapo.pt",
-          "source_country": "po",
-          "url": "https://sapo.pt/artigo/reino-unido-proibida-venda-de-tabaco-a-nascidos-apos-2008-6b379f90a27590ca0e7a5b20"
         }
       ],
       "mentioned_countries": [
@@ -197,24 +192,24 @@
       "rank": 3,
       "reference_newsroom_count": 4,
       "reference_newsrooms": [
+        "france24.com",
         "globo.com",
         "lemonde.fr",
-        "lexpress.fr",
-        "rfi.fr"
+        "lexpress.fr"
       ],
       "score": {
         "components": {
-          "coherence": 0.4829,
-          "corroboration": 0.6667,
+          "coherence": 0.4386,
+          "corroboration": 0.5,
           "editorial_weight": 0.3333,
-          "freshness": 1.0,
+          "freshness": 0.7071,
           "geographic_relevance": 0.5,
           "impact": 1.0,
           "novelty": 1.0,
-          "prominence": 0.6,
-          "source_reliability": 0.6667
+          "prominence": 0.5,
+          "source_reliability": 0.6
         },
-        "total": 0.666,
+        "total": 0.6025,
         "weights_version": "2026-08-20.4"
       },
       "subject_label": "royaume-uni",
@@ -223,155 +218,188 @@
         "royaume-uni"
       ],
       "subject_newsroom_count": 9,
-      "summary": "The United Kingdom has enacted a law that permanently prohibits the sale of tobacco products to anyone born in 2009 or later, creating a generation that will never be legally sold cigarettes. The measure, described across multiple outlets as unprecedented in Europe, applies prospectively based on year of birth and is intended to reduce future smoking rates."
+      "summary": "The United Kingdom has brought into force a pioneering law that permanently prohibits the sale of cigarettes to anyone born in or after 2009, creating a generation legally unable to purchase tobacco products; multiple outlets describe the measure as the first of its kind in Europe and say it aims to phase out smoking for future generations."
     },
     {
-      "cluster_id": "subject-france-d456ce96740c",
+      "cluster_id": "subject-europe-729dd1064c17",
       "coherence": null,
       "consequence": 3,
       "countries": [
         "france",
-        "it"
+        "spain"
       ],
       "country_count": 2,
       "editorial_day": "2027-01-01",
       "filled_from": "europe",
-      "headline": "French government warns of unprecedented wave of cyberattacks",
+      "headline": "Europe faces major elections amid unresolved wars and rising social unrest in 2027",
       "independent_source_count": 2,
       "members": [
         {
           "language": "fr",
-          "source": "lexpress.fr",
+          "source": "la-croix.com",
           "source_country": "france",
-          "url": "https://www.lexpress.fr/economie/high-tech/vague-de-cyberattaques-sans-precedent-en-france-derriere-lalerte-de-sebastien-lecornu-les-chantiers-5PP4BUPTGJCGJLYPAXWRQTJ6NQ/"
+          "url": "https://www.la-croix.com/international/elections-en-europe-guerres-en-ukraine-et-au-proche-orient-quels-seront-les-enjeux-internationaux-de-2027-20270101"
         },
         {
-          "language": "it",
-          "source": "repubblica.it",
-          "source_country": "it",
-          "url": "https://www.repubblica.it/esteri/2026/12/30/news/francia_allarme_lecornu_ondata_cyberattacchi_colpito_sito_assemblee_nationale-425836648/?rss"
+          "language": "es",
+          "source": "eldiario.es",
+          "source_country": "spain",
+          "url": "https://www.eldiario.es/internacional/mundo-avecina-2027-malestar-social-creciente-guerras-resolver-superciclo-electoral-europa_129_13765290.html"
         }
       ],
       "mentioned_countries": [
-        "france"
+        "up"
       ],
       "origin_country": "france",
-      "outbound_source": "repubblica.it",
-      "outbound_url": "https://www.repubblica.it/esteri/2026/12/30/news/francia_allarme_lecornu_ondata_cyberattacchi_colpito_sito_assemblee_nationale-425836648/?rss",
+      "outbound_source": "eldiario.es",
+      "outbound_url": "https://www.eldiario.es/internacional/mundo-avecina-2027-malestar-social-creciente-guerras-resolver-superciclo-electoral-europa_129_13765290.html",
       "rank": 4,
       "reference_newsroom_count": 2,
       "reference_newsrooms": [
-        "lexpress.fr",
-        "repubblica.it"
+        "eldiario.es",
+        "la-croix.com"
       ],
       "score": {
         "components": {
           "coherence": 0.5,
           "corroboration": 0.5,
           "editorial_weight": 0.2,
-          "freshness": 1.0,
+          "freshness": 0.7071,
           "geographic_relevance": 0.5,
           "impact": 1.0,
           "novelty": 1.0,
           "prominence": 0.3333,
           "source_reliability": 0.4286
         },
-        "total": 0.5994,
+        "total": 0.5643,
         "weights_version": "2026-08-20.4"
       },
-      "subject_label": "france",
+      "subject_label": "europe",
       "subject_names": [
-        "france",
-        "francia",
-        "paris"
+        "europa",
+        "europe",
+        "union"
       ],
-      "subject_newsroom_count": 21,
-      "summary": "French Defence Minister Sébastien Lecornu warned of an ‘unprecedented’ wave of cyberattacks affecting France, and government authorities reported that the website of the National Assembly was hit during the incidents. Officials have raised the national alert and identified cyber defence and urgent security measures among the immediate priorities."
+      "subject_newsroom_count": 14,
+      "summary": "Both articles say 2027 will be shaped by a wave of European elections occurring against the backdrop of continued wars in Ukraine and the Middle East, growing social discontent, and geopolitical tensions that will dominate international debates and policymaking."
     },
     {
-      "cluster_id": "subject-espana-62e00007b586",
-      "coherence": 0.5594308502731575,
+      "cluster_id": "subject-raul-cimas-822dd95b70c0",
+      "coherence": 0.588578799966202,
       "consequence": 0,
       "countries": [
+        "co",
         "spain"
       ],
-      "country_count": 1,
-      "editorial_day": "2027-01-01",
-      "headline": "Baby Vera was the first baby born in Spain in 2027",
-      "independent_source_count": 4,
+      "country_count": 2,
+      "editorial_day": "2027-01-02",
+      "headline": "Actor and comedian Raúl Cimas dies at 50",
+      "independent_source_count": 10,
       "members": [
+        {
+          "language": "es",
+          "source": "elpais.com",
+          "source_country": "spain",
+          "url": "https://elpais.com/cultura/2027-01-02/muere-raul-cimas-comico-y-actor-repentinamente-a-los-50-anos.html"
+        },
         {
           "language": "es",
           "source": "abc.es",
           "source_country": "spain",
-          "url": "https://www.abc.es/sociedad/vera-aitana-alejandra-suihuan-pablo-malen-primeros-20270101104808-nt.html"
+          "url": "https://www.abc.es/play/series/noticias/muere-raul-cimas-actor-poquita-anos-20270102120906-nt.html"
         },
         {
           "language": "es",
-          "source": "elmundo.es",
+          "source": "eldiario.es",
           "source_country": "spain",
-          "url": "https://www.elmundo.es/espana/2027/01/01/6b378c48e85ece4d1e8b4570.html"
+          "url": "https://www.eldiario.es/cultura/muere-actor-raul-cimas-50-anos_1_13770061.html"
+        },
+        {
+          "language": "es",
+          "source": "infolibre.es",
+          "source_country": "spain",
+          "url": "https://www.infolibre.es/cultura/raul-cimas-actor-humorista-muere-50-anos_1_2243787.html"
         },
         {
           "language": "es",
           "source": "elespanol.com",
           "source_country": "spain",
-          "url": "https://www.elespanol.com/madrid/sociedad/20270101/vera-primera-bebe-nacida-madrid-llego-mundo-justo-horas-hospital-publico/1003744513403_0.html"
+          "url": "https://www.elespanol.com/el-cultural/cine/20270102/muere-humorista-raul-cimas-anos/1003744513839_0.html"
         },
         {
           "language": "es",
-          "source": "europapress.es",
+          "source": "elmundo.es",
           "source_country": "spain",
-          "url": "https://www.europapress.es/sociedad/noticia-vera-nina-nacida-madrid-primera-bebe-espanola-2025-20270101121102.html"
+          "url": "https://www.elmundo.es/cultura/2027/01/02/6b38d9cbe4d4d8fd698b459a.html"
         },
         {
           "language": "es",
-          "source": "europapress.es",
+          "source": "notimerica.com",
+          "source_country": "co",
+          "url": "https://www.notimerica.com/sociedad/noticia-espana-sucesos-muere-comico-actor-albaceteno-raul-cimas-20270102123339.html"
+        },
+        {
+          "language": "es",
+          "source": "heraldo.es",
           "source_country": "spain",
-          "url": "https://www.europapress.es/madrid/noticia-vera-primera-bebe-nacida-2027-hospitales-publicos-madrid-20270101094644.html"
+          "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2027/01/02/muere-actor-humorista-raul-cimasraul-cimas-2081317.html"
+        },
+        {
+          "language": "es",
+          "source": "hobbyconsolas.com",
+          "source_country": "spain",
+          "url": "https://www.hobbyconsolas.com/hobbycine/muere-raul-cimas-actor-comico-espanol-los-50-anos_7079756_0.html"
+        },
+        {
+          "language": "es",
+          "source": "ultimahora.es",
+          "source_country": "spain",
+          "url": "https://www.ultimahora.es/noticias/cultura/2027/01/02/2780759/muere-anos-actor-humorista-raul-cimas-1.html"
         }
       ],
       "mentioned_countries": [
         "spain"
       ],
-      "origin_country": "spain",
-      "outbound_source": "europapress.es",
-      "outbound_url": "https://www.europapress.es/sociedad/noticia-vera-nina-nacida-madrid-primera-bebe-espanola-2025-20270101121102.html",
+      "origin_country": "co",
+      "outbound_source": "elpais.com",
+      "outbound_url": "https://elpais.com/cultura/2027-01-02/muere-raul-cimas-comico-y-actor-repentinamente-a-los-50-anos.html",
       "rank": 5,
-      "reference_newsroom_count": 4,
+      "reference_newsroom_count": 6,
       "reference_newsrooms": [
         "abc.es",
+        "eldiario.es",
         "elespanol.com",
         "elmundo.es",
-        "europapress.es"
+        "elpais.com",
+        "infolibre.es"
       ],
       "score": {
         "components": {
-          "coherence": 0.5594,
-          "corroboration": 0.3333,
-          "editorial_weight": 0.3333,
+          "coherence": 0.5886,
+          "corroboration": 0.5,
+          "editorial_weight": 0.4286,
           "freshness": 1.0,
           "geographic_relevance": 1.0,
           "impact": 0.0,
           "novelty": 1.0,
-          "prominence": 0.5,
-          "source_reliability": 0.6522
+          "prominence": 0.7143,
+          "source_reliability": 0.7647
         },
-        "total": 0.4681,
+        "total": 0.5232,
         "weights_version": "2026-08-20.4"
       },
-      "subject_label": "espana",
+      "subject_label": "raul cimas",
       "subject_names": [
-        "espana",
-        "madrid"
+        "poquita",
+        "raul cimas"
       ],
-      "subject_newsroom_count": 12,
-      "summary": "A baby girl named Vera was born in Madrid at exactly 00:00 on January 1, 2027, and is reported as the first baby born in Spain in 2027, delivered in a public hospital in Madrid."
+      "subject_newsroom_count": 6,
+      "summary": "Raúl Cimas, a Spanish actor and comedian known for his work in television and series such as Poquita fe and for his role in the ‘chanante’/Manchego comedy scene, has died at the age of 50; several outlets report his death was sudden and attributed to a heart attack."
     }
   ],
-  "discarded_ingested": 18,
+  "discarded_ingested": 10,
   "discarded_kept": 5,
-  "generated_at": "2027-01-01T13:52:24.664579+00:00",
+  "generated_at": "2027-01-02T12:31:36.968985+00:00",
   "language": "en",
   "period": "day",
   "schema_version": 2,
